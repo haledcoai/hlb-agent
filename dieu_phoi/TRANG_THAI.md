@@ -54,6 +54,7 @@ Quy trình mỗi lượt (không nhắn chat, mỗi lượt một phiên mới, 
 - 26/11/2026 (sau): người dùng chốt xóa sạch dữ liệu cũ trên bảng mới (11 từ khóa, 5 bài, 20 dòng ảnh, `cham_bai/tong_hop`), từ nay làm trên bảng mới. Đã ghi `da_xoa` cho cả 11 từ khóa, `xoa_nhap: false` (không đụng nháp WP). Hai mục `da_xoa` còn `cho_xu_ly` (`den-chong-chay-no-1m2`, `den-chong-chay-no-0-6m`): lượt Agent kế tiếp xóa 16 tài sản ảnh trên bảng (DIEU_PHOI mục 3b), giữ logo `68bc4a52...`. Lần chấm kế tiếp `cham_len_bang.py` gộp mọi phiếu nên tab Lịch sử chấm điểm sẽ hiện lại điểm các bài cũ.
 
 - 26/11/2026: chuyển sang bảng mới https://claude.ai/artifact/57apPM1U3HKFqe2PVvFsXM (bảng cũ ở tổ chức Claude khác). Dữ liệu dựng lại từ repo, id từ khóa là slug. Chưa có `trigger_id`, chưa có quyền `mcp`: nút gọi Agent ngay chưa chạy (`0_TONG_HOP` mục 8). Phiên cloud (lịch `trig_015wH6yUw1ZwT6sW57KQANC2`) KHÔNG đọc được bảng mới (khác tổ chức), vẫn chỉ thấy bảng cũ; 26/11 09:37 người dùng còn bấm nút trên bảng cũ. Cần người dùng chọn một bảng dùng chung cho cả máy và cloud.
+- 30/11/2026: tạo lịch cloud mới `trig_01BhymF1u3wo9zf4mDy4c89n` (env HLB-Agent, không cron) đọc được bảng mới; bảng thêm quyền `mcp` "Claude Code Remote" và `cau_hinh/chung.trigger_id`, nút trên bảng gọi Agent chạy ngay được. Chi tiết ở `dieu_phoi/prompt_lich_phien_rieng.md`.
 
 - PR #26: Agent xác nhận nhận việc, nút Chạy Agent ngay mờ khi đã giao, nút cố định vị trí.
 - PR #27: nạp trùng từ khóa thì mở sẵn từ khóa cũ; "Tất cả" gồm cả tạm dừng.
