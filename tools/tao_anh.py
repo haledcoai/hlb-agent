@@ -6,8 +6,6 @@ Cach dung:
   python tools/tao_anh.py phan-loai <file_bai.md>                # goi y nguon cho tung cho [ANH], doi chieu CSV san pham
   python tools/tao_anh.py san-pham <slug>                        # anh that cua san pham tren website
   python tools/tao_anh.py anh-bai-cu <file_bai.md | ID bai>      # anh dang co trong bai cu tren website (bai viet lai)
-  python tools/tao_anh.py tim-anh "<tu khoa tieng Anh>" [--kho pixabay|pexels|unsplash] [--so 8]
-                                                                 # tim anh kho mien phi (key: PIXABAY_API_KEY, PEXELS_API_KEY, UNSPLASH_ACCESS_KEY)
   python tools/tao_anh.py tai <url> <file_ra>                    # tai mot anh ve may
   python tools/tao_anh.py chuan-hoa <file_vao> <file_ra.jpg> [--cat] [--vung x,y,rong,cao]
                                                                  # --vung: cat vung (px tren anh goc) truoc khi doi ve 820 px
@@ -16,7 +14,6 @@ Cach dung:
                          [--url-nguon <link video co moc thoi gian> --kenh "<ten kenh>" --nen youtube|tiktok|facebook|instagram]
                                                                  # anh canva bat buoc --prompt (prompt da dung)
                                                                  # anh video bat buoc --url-nguon, --kenh, --nen (tools/anh_video.py)
-                                                                 # anh Unsplash bat buoc --tac-gia (ten tac gia, hien trong chu thich)
   python tools/tao_anh.py thu-vien "<tu khoa tieng Viet>"           # anh da duyet, da tai len o bai khac, dung lai duoc
   python tools/tao_anh.py dung-lai <file_bai.md> --ten <ten> --tu <bai>--<ten file> [--dai-dien]  # dung lai media co san, khong tai lai
   python tools/tao_anh.py kiem <file_bai.md> [--khong-web]       # du anh, dung chuan, alt hop le, ten anh khong trung slug
@@ -47,11 +44,12 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://denlednhaxuongcaocap.com"
 IMAGE = re.compile(r"\[ẢNH:([^\]]*)\]")
-NGUON = ("python", "canva", "kho-anh", "website", "nguoi-dung", "video")
+NGUON = ("python", "canva", "website", "nguoi-dung", "video")
+# Nguoi dung chot 30/11/2026: bo han lay anh kho (Unsplash, Pixabay, Pexels). Nguon "kho-anh" chi con o anh.json cu,
+# kiem va wp_draft.py van doc duoc; khong ghi anh kho moi, khong dung lai anh kho qua thu-vien.
+NGUON_MINH_HOA = ("canva", "kho-anh")
 # Anh cat tu video (tools/anh_video.py, chot 30/11/2026): chu thich ghi nguon anh (kenh, nen tang, link video)
 NEN = {"youtube": "YouTube", "tiktok": "TikTok", "facebook": "Facebook", "instagram": "Instagram"}
-# Kho anh mien phi cho dung thuong mai, duoc sua anh, khong bat buoc ghi ten tac gia
-GIAY_PHEP = {"pixabay": "Pixabay Content License", "pexels": "Pexels License", "unsplash": "Unsplash License"}
 RONG, MIN_RONG, MAX_RONG = 820, 800, 850
 MIN_CAO, MAX_CAO = 400, 800
 MAX_KB = 200  # nguoi dung chot 16/11/2026
@@ -303,60 +301,7 @@ def anh_bai_cu(args):
           "ảnh có logo, chữ, công trình của bên khác thì không dùng.")
 
 
-def tim_anh(args):
-    """In danh sach anh tu kho mien phi: so thu tu, kich thuoc, mo ta, trang goc, link tai ban lon.
-    Agent xem anh xem truoc, loai anh co logo, chu, bien hieu, nguoi nhan ra duoc, roi tai bang lenh tai."""
-    q = urllib.parse.quote(args.tu_khoa)
-    if args.kho == "pixabay":
-        key = os.environ.get("PIXABAY_API_KEY")
-        if not key:
-            sys.exit("Thiếu biến môi trường PIXABAY_API_KEY")
-        data = json.loads(get("https://pixabay.com/api/?key=%s&q=%s&image_type=photo&orientation=horizontal"
-                              "&min_width=1640&safesearch=true&per_page=%d" % (key, q, max(3, args.so))))
-        ds = [(h["id"], h["imageWidth"], h["imageHeight"], h["tags"], h["pageURL"], h["previewURL"], h["largeImageURL"])
-              for h in data.get("hits", [])]
-    elif args.kho == "unsplash":
-        # Theo API guidelines cua Unsplash: tai qua lenh `tai unsplash:<id>` de bao luot tai, ghi ten tac gia trong ghi chu
-        data = json.loads(get_unsplash("/search/photos?query=%s&orientation=landscape&per_page=%d" % (q, args.so)))
-        ds = [(h["id"], h["width"], h["height"],
-               "%s (tác giả: %s)" % (h.get("alt_description") or h.get("description") or "", h["user"]["name"]),
-               h["links"]["html"], h["urls"]["small"], "unsplash:%s" % h["id"])
-              for h in data.get("results", []) if h["width"] >= 1640]
-    else:
-        key = os.environ.get("PEXELS_API_KEY")
-        if not key:
-            sys.exit("Thiếu biến môi trường PEXELS_API_KEY")
-        req = urllib.request.Request("https://api.pexels.com/v1/search?query=%s&orientation=landscape&per_page=%d"
-                                     % (q, args.so), headers={"Authorization": key, "User-Agent": "HLB-anh/1.0"})
-        with urllib.request.urlopen(req, timeout=60) as r:
-            data = json.loads(r.read())
-        ds = [(h["id"], h["width"], h["height"], h.get("alt", ""), h["url"], h["src"]["medium"], h["src"]["large2x"])
-              for h in data.get("photos", []) if h["width"] >= 1640]
-    if not ds:
-        sys.exit("Không thấy ảnh phù hợp cho \"%s\" ở %s" % (args.tu_khoa, args.kho))
-    for i, (id_, w, h, mo_ta, trang, xem, lon) in enumerate(ds[:args.so], 1):
-        print("%d. %s %s, %d x %d: %s\n   trang gốc: %s\n   xem trước: %s\n   tải bản lớn: %s"
-              % (i, args.kho, id_, w, h, mo_ta, trang, xem, lon))
-    print("\nGiấy phép: %s. Ghi --ghi-chu gồm trang gốc và giấy phép khi chạy lệnh ghi với --nguon kho-anh." % GIAY_PHEP[args.kho])
-    if args.kho == "unsplash":
-        print("Unsplash: tải bằng `tai unsplash:<id> <file>` (không tải thẳng link ảnh), khi ghi thêm --tac-gia \"<tác giả>\".")
-
-
-def get_unsplash(duong_dan):
-    key = os.environ.get("UNSPLASH_ACCESS_KEY")
-    if not key:
-        sys.exit("Thiếu biến môi trường UNSPLASH_ACCESS_KEY")
-    req = urllib.request.Request("https://api.unsplash.com" + duong_dan, headers={
-        "Authorization": "Client-ID " + key, "Accept-Version": "v1", "User-Agent": "HLB-anh/1.0"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
-
-
 def tai(args):
-    if args.url.startswith("unsplash:"):
-        # Goi download endpoint (bat buoc theo guidelines) roi tai ban rong 1640 px
-        url = json.loads(get_unsplash("/photos/%s/download" % urllib.parse.quote(args.url[9:])))["url"]
-        args.url = url + ("&" if "?" in url else "?") + "w=1640&fm=jpg&q=85"
     if not args.url.startswith("https://"):
         sys.exit("Chỉ tải qua https")
     data = get(args.url)
@@ -415,11 +360,7 @@ def ghi(args):
     if args.nguon == "canva" and not args.prompt:
         sys.exit("Ảnh Canva phải ghi --prompt (prompt đã dùng), để làm lại đúng ý khi bị trả về")
     ghi_chu = args.ghi_chu or ""
-    if args.nguon == "kho-anh" and not any(g in ghi_chu for g in GIAY_PHEP.values()):
-        sys.exit("Ảnh kho-anh phải ghi trong --ghi-chu: trang gốc của ảnh và tên giấy phép (%s)" % ", ".join(GIAY_PHEP.values()))
-    if GIAY_PHEP["unsplash"] in ghi_chu and not args.tac_gia:
-        sys.exit("Ảnh Unsplash phải ghi --tac-gia (tên tác giả lệnh tim-anh in ra); chú thích ảnh sẽ ghi \"Ảnh: <tác giả> trên Unsplash\"")
-    if args.nguon in ("canva", "kho-anh") and "minh họa" not in ghi_chu.lower():
+    if args.nguon == "canva" and "minh họa" not in ghi_chu.lower():
         ghi_chu = ("Ảnh minh họa, không phải công trình thật. " + ghi_chu).strip()
     if args.nguon == "video":
         if not (args.url_nguon and args.url_nguon.startswith("https://") and args.kenh and args.nen):
@@ -445,8 +386,7 @@ def ghi(args):
         "dai_dien": bool(args.dai_dien),
         "ghi_chu": ghi_chu,
         "prompt": args.prompt or "",
-        "tac_gia": ("%s trên Unsplash" % args.tac_gia) if args.tac_gia and GIAY_PHEP["unsplash"] in ghi_chu
-                   else (args.tac_gia or ""),
+        "tac_gia": args.tac_gia or "",
         "url_nguon": args.url_nguon or "",
         "trang_thai": "cho_duyet",
     })
@@ -472,7 +412,7 @@ def duyet(args):
 
 
 def thu_vien(args):
-    """Tim anh da duyet va da tai len website o cac bai khac (kho-anh, canva, nguoi-dung) de dung lai,
+    """Tim anh da duyet va da tai len website o cac bai khac (canva, nguoi-dung, video) de dung lai,
     khong tao moi, khong tai len lai. So do python gan voi so lieu tung bai nen khong dua vao thu vien."""
     tu = [t for t in re.split(r"\s+", args.tu_khoa.lower()) if t]
     ds = []
@@ -481,7 +421,7 @@ def thu_vien(args):
             m = json.load(f)
         bai = os.path.basename(os.path.dirname(mf))
         for a in m.get("anh", []):
-            if a.get("trang_thai") != "duyet" or a["nguon"] not in ("kho-anh", "canva", "nguoi-dung", "video") \
+            if a.get("trang_thai") != "duyet" or a["nguon"] not in ("canva", "nguoi-dung", "video") \
                     or not (a.get("media_id") and a.get("url_da_tai")) or a.get("dung_lai_tu"):
                 continue
             chu = " ".join((a["ten"], a.get("mo_ta", ""), a.get("alt", ""), a.get("prompt", ""))).lower()
@@ -569,7 +509,7 @@ def kiem(args):
             loi.append("Alt của %s trống hoặc quá 125 ký tự" % c["ten"])
         if GACH.search(a["alt"]):
             loi.append("Alt của %s có em dash hoặc en dash, chỉ dùng hyphen" % c["ten"])
-        if a["nguon"] in ("canva", "kho-anh"):
+        if a["nguon"] in NGUON_MINH_HOA:
             if ALT_CONG_TRINH.search(a["alt"]):
                 loi.append("Alt của %s ngụ ý công trình thật (\"%s\") nhưng ảnh là minh họa AI. Báo để sửa alt trong bài"
                            % (c["ten"], ALT_CONG_TRINH.search(a["alt"]).group(0)))
@@ -615,9 +555,6 @@ def main():
     p = sub.add_parser("phan-loai"); p.add_argument("article"); p.set_defaults(func=phan_loai)
     p = sub.add_parser("san-pham"); p.add_argument("slug"); p.set_defaults(func=san_pham)
     p = sub.add_parser("anh-bai-cu"); p.add_argument("bai"); p.set_defaults(func=anh_bai_cu)
-    p = sub.add_parser("tim-anh"); p.add_argument("tu_khoa")
-    p.add_argument("--kho", choices=("pixabay", "pexels", "unsplash"), default="unsplash"); p.add_argument("--so", type=int, default=8)
-    p.set_defaults(func=tim_anh)
     p = sub.add_parser("tai"); p.add_argument("url"); p.add_argument("out"); p.set_defaults(func=tai)
     p = sub.add_parser("chuan-hoa"); p.add_argument("src"); p.add_argument("out")
     p.add_argument("--cat", action="store_true", help="cat giua khi anh qua cao (chi dung cho anh chup)")
@@ -627,7 +564,7 @@ def main():
     p.add_argument("--file", required=True); p.add_argument("--nguon", required=True, choices=NGUON)
     p.add_argument("--url-website"); p.add_argument("--media-id", type=int)
     p.add_argument("--dai-dien", action="store_true"); p.add_argument("--ghi-chu"); p.add_argument("--prompt")
-    p.add_argument("--tac-gia", help="ten tac gia anh kho-anh (bat buoc voi Unsplash)")
+    p.add_argument("--tac-gia", help="ten tac gia anh (nguoi-dung); anh video tu ghi tu --kenh, --nen")
     p.add_argument("--url-nguon", help="anh video: link video co moc thoi gian")
     p.add_argument("--kenh", help="anh video: ten kenh, tai khoan dang video")
     p.add_argument("--nen", choices=tuple(NEN), help="anh video: nen tang")

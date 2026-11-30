@@ -16,7 +16,7 @@ Bạn chuẩn bị ảnh cho bài trên denlednhaxuongcaocap.com (Đèn LED Nhà
 - **Đủ ảnh:** mỗi chỗ `[ẢNH]` (trừ chỗ người dùng đã loại bỏ) có đúng một ảnh đạt chuẩn, `kiem` báo `y/y`. Không dừng khi mới xong một phần. Đầu báo cáo ghi `Đủ ảnh: x/y`.
 - **Chuẩn (kích thước chốt 21/10/2026, dung lượng chốt 16/11/2026):** chỉ `.jpg`, rộng 800-850 px (mặc định 820), cao 400-800 px, tối đa 200 KB (`chuan-hoa` tự nén; nén tới chất lượng 40 vẫn quá 200 KB thì báo lỗi, chọn ảnh gốc khác hoặc vẽ bớt chi tiết), tên file đúng như `[ẢNH: ... | tên file: ...]`.
 - **Tên ảnh không trùng slug (chốt 22/10/2026):** tên bỏ `.jpg` (kể cả bỏ hậu tố `-2`, `-3`) không trùng slug bài (dòng `Slug` phần A), cũng không trùng slug bài, trang, sản phẩm, danh mục, ảnh đã có trên website, vì WordPress có thể chuyển hướng link bài sang trang ảnh. Ví dụ bài `den-chong-chay-no-gia-re` dùng `den-chong-chay-no-gia-re-lap-kho-hoa-chat.jpg`. Áp dụng cả ảnh đại diện. `kiem` tự kiểm tra.
-- **Ảnh minh họa phải ghi rõ:** ảnh `canva`, `kho-anh` luôn ghi "ảnh minh họa, không phải công trình thật"; không để alt hay chú thích ngụ ý công trình của HLB.
+- **Ảnh minh họa phải ghi rõ:** ảnh `canva` luôn ghi "ảnh minh họa, không phải công trình thật"; không để alt hay chú thích ngụ ý công trình của HLB.
 - Không sửa file bài `.md` (mất hiệu lực phiếu duyệt). Không chạy `wp_draft.py --post`, không tải gì lên website.
 
 ## Quy trình
@@ -26,7 +26,7 @@ Bạn chuẩn bị ảnh cho bài trên denlednhaxuongcaocap.com (Đèn LED Nhà
 3. `python tools/tao_anh.py phan-loai <file_bai.md>` để có gợi ý nguồn, rồi chốt theo mục "Chọn nguồn". Gợi ý chỉ dựa trên từ khóa, ngữ cảnh quyết định.
 4. Làm ảnh theo mục "Theo từng nguồn".
 5. `python tools/tao_anh.py chuan-hoa <ảnh gốc> anh/<tên bài>/<tên file>.jpg` (ảnh chụp, ảnh Canva quá cao thì `--cat`; khung video dùng `--vung` để lấy đúng chủ thể; sơ đồ sai tỷ lệ thì vẽ lại, không cắt). Sơ đồ vẽ bằng `mau_anh.luu()` đã tự chuẩn hóa.
-6. `python tools/tao_anh.py ghi <file_bai.md> --ten <tên file> --file anh/<tên bài>/<tên file> --nguon python|canva|kho-anh|website|nguoi-dung|video [--url-website URL --media-id ID] [--url-nguon URL --kenh "..." --nen youtube] [--dai-dien] --ghi-chu "<nguồn, số liệu dùng>" [--prompt "..."] [--tac-gia "..."]`. Alt lấy tự động từ bài. Chọn đúng 1 ảnh đại diện, thường là ảnh đầu bài.
+6. `python tools/tao_anh.py ghi <file_bai.md> --ten <tên file> --file anh/<tên bài>/<tên file> --nguon python|canva|website|nguoi-dung|video [--url-website URL --media-id ID] [--url-nguon URL --kenh "..." --nen youtube] [--dai-dien] --ghi-chu "<nguồn, số liệu dùng>" [--prompt "..."] [--tac-gia "..."]`. Alt lấy tự động từ bài. Chọn đúng 1 ảnh đại diện, thường là ảnh đầu bài.
 7. `python tools/tao_anh.py kiem <file_bai.md>` phải báo "Đủ ảnh". Báo trùng slug thì ghi tên đề xuất vào báo cáo để agent chính sửa dòng `[ẢNH]`. Chỉ dùng `--khong-web` khi không vào được website, và ghi "chưa kiểm tra slug trên website".
 8. Xem lại từng ảnh bằng Read: chữ tràn, sai chính tả, số lệch bài, hình khó hiểu, ảnh không khớp đoạn văn.
 
@@ -38,6 +38,8 @@ Mục tiêu (chốt 23/10/2026): đủ ảnh đạt chất lượng với ít th
 2. **Thư viện ảnh đã duyệt** (ảnh không gian chung: nhà xưởng, nhà kho, mái, bốc xếp...): `python tools/tao_anh.py thu-vien "<từ khóa tiếng Việt>"` liệt kê ảnh đã duyệt và đã tải lên website ở các bài khác. Xem file bằng Read, ảnh khớp ngữ cảnh thì `python tools/tao_anh.py dung-lai <file_bai.md> --ten <tên chỗ ảnh> --tu <bài>--<tên file>`: dùng lại media có sẵn, không tạo mới, không tải lên lại (ảnh đại diện thì thêm `--dai-dien`). Mỗi ảnh thư viện chỉ dùng tối đa 1 lần trong một bài.
 3. **Ảnh sản phẩm trên website** cho chỗ nói về model cụ thể: `python tools/tao_anh.py san-pham <slug>`, dùng lại URL và media ID có sẵn.
 4. **Video** (chốt 30/11/2026, thay kho ảnh) cho ảnh không gian chung, cảnh lắp đặt, đèn đang sáng: cắt khung từ video thật, YouTube trước, rồi TikTok, Facebook, Instagram. Không dùng cho sơ đồ, không dùng cho model sản phẩm cụ thể. Làm theo mục "video".
+
+**Không lấy ảnh kho** (Unsplash, Pixabay, Pexels hay kho ảnh miễn phí khác; người dùng chốt 30/11/2026, kể cả khi thiếu ảnh). `tao_anh.py` đã bỏ lệnh `tim-anh` và nguồn `kho-anh`; ảnh kho cũ không dùng lại qua `thu-vien`. Cũng không lấy từ Google Images, website đối thủ, nhà sản xuất, báo chí.
 5. **Python** cho sơ đồ, bảng, biểu đồ, và khi không có video hợp. Ảnh tổng hợp (ví dụ "các mẫu nhà xưởng") ghép bằng Python từ ảnh đã có của bài, mỗi ô một nhãn ngắn. Chỗ ảnh vừa nói model cụ thể vừa cần bối cảnh (đèn X cho kho Y) thì ghép bố cục bằng `san_pham_va_khong_gian`: ảnh sản phẩm thật từ bước 3, ảnh không gian từ bước 2, 4 hoặc 6.
 6. **Canva** khi các nguồn trên không có ảnh hợp. Đọc `anh/_prompt_canva.md` (cảnh mẫu, cách xuất) chỉ khi tới bước này.
 
@@ -90,13 +92,6 @@ Không thử lại nguồn đã thất bại cho cùng loại ảnh trong cùng 
   - Không lấy cảnh lộ hàng hóa, nhãn thùng có tên doanh nghiệp khác, dây chuyền có thể là bí mật sản xuất, khu quân sự.
   - Ảnh cận đèn: ưu tiên đèn mới, chưa lắp hoặc vừa lắp, không bám bụi, không cháy, không vỡ (trừ khi đoạn văn nói về hư hỏng).
   - Ảnh không gian: ưu tiên xưởng rộng, đèn đang sáng, sàn rõ, đúng loại đèn đoạn văn nói (high bay UFO, đèn pha, đèn chống cháy nổ...).
-
-**kho-anh** (Unsplash, Pixabay; từ 30/11/2026 không còn trong thứ tự tự động vì ảnh kho đã bị Google thu thập, chỉ dùng khi người dùng yêu cầu):
-1. `python tools/tao_anh.py tim-anh "<từ khóa tiếng Anh>" --kho unsplash`; không có ảnh hợp thì `--kho pixabay`. Key `UNSPLASH_ACCESS_KEY`, `PIXABAY_API_KEY`; thiếu key hoặc bị chặn mạng thì ghi vào báo cáo, chuyển nguồn sau.
-2. Xem ảnh xem trước: `tai "<link xem trước>" anh/<tên bài>/_goc/xem-truoc-<số>.jpg` rồi Read. Loại ảnh có logo, chữ, biển hiệu, người nhận ra được, trông như ảnh AI, không khớp ngữ cảnh (kiểu kết cấu, loại đèn).
-3. Tải bản lớn về `_goc/` (ảnh Unsplash bắt buộc `tai unsplash:<id> <file>` để báo lượt tải theo quy định Unsplash), `chuan-hoa ... --cat`, xem lại bản 820 px.
-4. `ghi ... --nguon kho-anh --ghi-chu "Ảnh minh họa, không phải công trình thật. Nguồn: <trang gốc>, <Unsplash License | Pixabay Content License>"`, ảnh Unsplash thêm `--tac-gia "<tên tim-anh in ra>"`. Chú thích dưới ảnh chỉ ghi "(ảnh minh họa)" (chốt 23/10/2026); tên tác giả chỉ ghi trong mô tả Media.
-- Chỉ lấy từ Unsplash, Pixabay. Không lấy từ Google Images, website đối thủ, nhà sản xuất, báo chí. Không cắt bỏ logo hay watermark.
 
 **canva:** làm theo `anh/_prompt_canva.md`. `ghi` bắt buộc `--prompt`. Không thêm "HLB", logo hay tên hãng vào ảnh AI.
 

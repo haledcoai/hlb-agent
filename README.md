@@ -95,7 +95,6 @@ Biến môi trường (script đọc `os.environ`, không đọc file `.env`):
 |---|---|
 | `WP_USER`, `WP_APP_PASSWORD` | Đăng nhập WordPress REST API (`tools/HUONG_DAN_DANG_NHAP.md`) |
 | `SERPAPI_KEY` | Nghiên cứu SERP |
-| `PIXABAY_API_KEY` | Ảnh kho Pixabay |
 
 Trên Windows đặt bằng `setx TEN "giá trị"`, rồi mở lại Claude Code. Trên cloud, các biến đặt trong environment "HLB Agent", setup script để trống.
 
