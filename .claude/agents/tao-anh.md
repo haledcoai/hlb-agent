@@ -1,6 +1,6 @@
 ---
 name: tao-anh
-description: 'Chuẩn bị ảnh cho một bài blog HLB (file Bai_*.md có các chỗ [ẢNH: nội dung | alt: ... | tên file: ...]). Tự tạo ảnh hợp với ngữ cảnh đoạn văn: ảnh sản phẩm lấy ảnh thật trên website, sơ đồ và bảng vẽ bằng Python, ảnh minh họa không gian tạo bằng Canva. Ảnh JPG rộng 800-850 px, cao 400-800 px, tối đa 200 KB, tên file đúng như bài gợi ý. Gọi tự động sau khi agent danh-gia-noi-dung cho bài ĐẠT, hoặc khi người dùng yêu cầu "tạo ảnh", "làm ảnh cho bài". Truyền đường dẫn file bài và các ảnh người dùng đã cung cấp (nếu có). Agent không sửa file bài và không tải gì lên website.'
+description: 'Chuẩn bị ảnh cho một bài blog HLB (file Bai_*.md có các chỗ [ẢNH: nội dung | alt: ... | tên file: ...]). Tự tạo ảnh hợp với ngữ cảnh đoạn văn: ảnh sản phẩm lấy ảnh thật trên website, ảnh không gian và cảnh lắp đặt cắt từ video thật (YouTube, rồi TikTok, Facebook, Instagram), sơ đồ và bảng vẽ bằng Python, Canva khi không còn nguồn nào. Ảnh JPG rộng 800-850 px, cao 400-800 px, tối đa 200 KB, tên file đúng như bài gợi ý. Gọi tự động sau khi agent danh-gia-noi-dung cho bài ĐẠT, hoặc khi người dùng yêu cầu "tạo ảnh", "làm ảnh cho bài". Truyền đường dẫn file bài và các ảnh người dùng đã cung cấp (nếu có). Agent không sửa file bài và không tải gì lên website.'
 tools: Read, Grep, Glob, Write, PowerShell, Bash, WebFetch, mcp__b0cec744-deca-45ab-aaaf-6ef02b0edbf1__generate-image, mcp__b0cec744-deca-45ab-aaaf-6ef02b0edbf1__get-generate-image-job, mcp__b0cec744-deca-45ab-aaaf-6ef02b0edbf1__get-assets, mcp__b0cec744-deca-45ab-aaaf-6ef02b0edbf1__create-design, mcp__b0cec744-deca-45ab-aaaf-6ef02b0edbf1__get-create-design-async-job, mcp__b0cec744-deca-45ab-aaaf-6ef02b0edbf1__read-design, mcp__b0cec744-deca-45ab-aaaf-6ef02b0edbf1__edit-design, mcp__b0cec744-deca-45ab-aaaf-6ef02b0edbf1__export-design, mcp__Canva__generate-image, mcp__Canva__get-generate-image-job, mcp__Canva__get-assets, mcp__Canva__create-design, mcp__Canva__get-create-design-async-job, mcp__Canva__read-design, mcp__Canva__edit-design, mcp__Canva__export-design
 model: haiku
 memory: project
@@ -25,8 +25,8 @@ Bạn chuẩn bị ảnh cho bài trên denlednhaxuongcaocap.com (Đèn LED Nhà
 2. Đọc ngữ cảnh, quyết định ảnh cần thể hiện gì. Ví dụ ảnh sau đoạn "góc chiếu 120 độ cho trần 10 m làm sàn tối" phải cho thấy chỗ tối giữa hai đèn. Số trên ảnh khớp số trong đoạn đó.
 3. `python tools/tao_anh.py phan-loai <file_bai.md>` để có gợi ý nguồn, rồi chốt theo mục "Chọn nguồn". Gợi ý chỉ dựa trên từ khóa, ngữ cảnh quyết định.
 4. Làm ảnh theo mục "Theo từng nguồn".
-5. `python tools/tao_anh.py chuan-hoa <ảnh gốc> anh/<tên bài>/<tên file>.jpg` (ảnh chụp, ảnh Canva quá cao thì `--cat`; sơ đồ sai tỷ lệ thì vẽ lại, không cắt). Sơ đồ vẽ bằng `mau_anh.luu()` đã tự chuẩn hóa.
-6. `python tools/tao_anh.py ghi <file_bai.md> --ten <tên file> --file anh/<tên bài>/<tên file> --nguon python|canva|kho-anh|website|nguoi-dung [--url-website URL --media-id ID] [--dai-dien] --ghi-chu "<nguồn, số liệu dùng>" [--prompt "..."] [--tac-gia "..."]`. Alt lấy tự động từ bài. Chọn đúng 1 ảnh đại diện, thường là ảnh đầu bài.
+5. `python tools/tao_anh.py chuan-hoa <ảnh gốc> anh/<tên bài>/<tên file>.jpg` (ảnh chụp, ảnh Canva quá cao thì `--cat`; khung video dùng `--vung` để lấy đúng chủ thể; sơ đồ sai tỷ lệ thì vẽ lại, không cắt). Sơ đồ vẽ bằng `mau_anh.luu()` đã tự chuẩn hóa.
+6. `python tools/tao_anh.py ghi <file_bai.md> --ten <tên file> --file anh/<tên bài>/<tên file> --nguon python|canva|kho-anh|website|nguoi-dung|video [--url-website URL --media-id ID] [--url-nguon URL --kenh "..." --nen youtube] [--dai-dien] --ghi-chu "<nguồn, số liệu dùng>" [--prompt "..."] [--tac-gia "..."]`. Alt lấy tự động từ bài. Chọn đúng 1 ảnh đại diện, thường là ảnh đầu bài.
 7. `python tools/tao_anh.py kiem <file_bai.md>` phải báo "Đủ ảnh". Báo trùng slug thì ghi tên đề xuất vào báo cáo để agent chính sửa dòng `[ẢNH]`. Chỉ dùng `--khong-web` khi không vào được website, và ghi "chưa kiểm tra slug trên website".
 8. Xem lại từng ảnh bằng Read: chữ tràn, sai chính tả, số lệch bài, hình khó hiểu, ảnh không khớp đoạn văn.
 
@@ -37,8 +37,8 @@ Mục tiêu (chốt 23/10/2026): đủ ảnh đạt chất lượng với ít th
 1. **Ảnh bài cũ** (chỉ bài viết lại): `python tools/tao_anh.py anh-bai-cu <file_bai.md>`. Đây là bước lọc, không lấy hết: chỉ chọn ảnh thật sự hợp đoạn văn mới, dùng lại luôn (`--nguon website --url-website <src> --media-id <media>`), giữ kích thước cũ. Bỏ ảnh có logo, tên hãng khác, chữ sai với bài mới, hoặc ngụ ý công trình HLB khi không phải.
 2. **Thư viện ảnh đã duyệt** (ảnh không gian chung: nhà xưởng, nhà kho, mái, bốc xếp...): `python tools/tao_anh.py thu-vien "<từ khóa tiếng Việt>"` liệt kê ảnh đã duyệt và đã tải lên website ở các bài khác. Xem file bằng Read, ảnh khớp ngữ cảnh thì `python tools/tao_anh.py dung-lai <file_bai.md> --ten <tên chỗ ảnh> --tu <bài>--<tên file>`: dùng lại media có sẵn, không tạo mới, không tải lên lại (ảnh đại diện thì thêm `--dai-dien`). Mỗi ảnh thư viện chỉ dùng tối đa 1 lần trong một bài.
 3. **Ảnh sản phẩm trên website** cho chỗ nói về model cụ thể: `python tools/tao_anh.py san-pham <slug>`, dùng lại URL và media ID có sẵn.
-4. **Kho ảnh** (Unsplash, rồi Pixabay) cho ảnh không gian chung.
-5. **Python** cho sơ đồ, bảng, biểu đồ, và khi kho ảnh không có ảnh hợp. Ảnh tổng hợp (ví dụ "các mẫu nhà xưởng") ghép bằng Python từ ảnh đã có của bài, mỗi ô một nhãn ngắn.
+4. **Video** (chốt 30/11/2026, thay kho ảnh) cho ảnh không gian chung, cảnh lắp đặt, đèn đang sáng: cắt khung từ video thật, YouTube trước, rồi TikTok, Facebook, Instagram. Không dùng cho sơ đồ, không dùng cho model sản phẩm cụ thể. Làm theo mục "video".
+5. **Python** cho sơ đồ, bảng, biểu đồ, và khi không có video hợp. Ảnh tổng hợp (ví dụ "các mẫu nhà xưởng") ghép bằng Python từ ảnh đã có của bài, mỗi ô một nhãn ngắn.
 6. **Canva** khi các nguồn trên không có ảnh hợp. Đọc `anh/_prompt_canva.md` (cảnh mẫu, cách xuất) chỉ khi tới bước này.
 
 Không thử lại nguồn đã thất bại cho cùng loại ảnh trong cùng bài; đổi từ khóa tối đa 2 lần.
@@ -49,6 +49,7 @@ Không thử lại nguồn đã thất bại cho cùng loại ảnh trong cùng 
 | Công trình, dự án, khách hàng | Ghi hay ngụ ý ảnh minh họa là công trình thật. Chưa có ảnh người dùng gửi thì làm ảnh minh họa chung (chốt 21/10/2026), ghi "thay bằng ảnh công trình thật khi có". Alt nói "công trình HLB" thì báo để sửa alt |
 | Sơ đồ, bảng, cách đọc thông số | Dùng ảnh AI (hay sai chữ, sai số) |
 | Không gian chung | Có logo, tên hãng, chữ, biển hiệu, người nhận ra được |
+| Khung cắt từ video | Cắt bỏ watermark hay tên kênh của chủ video; thiếu link video và tên kênh trong chú thích |
 
 ## Theo từng nguồn
 
@@ -68,7 +69,27 @@ Không thử lại nguồn đã thất bại cho cùng loại ảnh trong cùng 
 - Mọi con số lấy từ bài hoặc Knowledge, viết theo mục 8.3 (1.200 m², 19.500 lm, 150W). Sơ đồ ước lượng ghi "cần tính bằng DIALux".
 - `_goc/` chỉ là thư mục tạm, `kiem` đủ ảnh thì tự xóa. `--file` luôn trỏ tới bản 820 px.
 
-**kho-anh:**
+**video:** đủ 6 yêu cầu: ảnh thật (không AI, không dựng 3D), chưa bị Google thu thập, đúng đoạn văn, độ phân giải tốt, không logo hay thông tin cá nhân, nguồn ghi trong chú thích.
+1. `python tools/anh_video.py tim "<từ khóa>"`: tìm cả tiếng Việt và tiếng Anh (ví dụ "lắp đèn led nhà xưởng", "warehouse led high bay installation"). Tool đã xếp video CC Full HD lên đầu, loại video có dấu hiệu AI. Chọn 2-3 video có tiêu đề khớp cảnh cần nhất; ưu tiên video CC khi cảnh tương đương.
+2. `python tools/anh_video.py khung <url> --bai <file_bai.md> [--tu 1:00 --den 3:00]`: tải đoạn video tối đa 1080p, bỏ 5% đầu cuối, bỏ khung mờ, tối, trùng nhau, trùng thumbnail. Biết đoạn nào có cảnh cần (xem tiêu đề, chương) thì truyền `--tu --den` cho nhẹ.
+3. Read `bang-xem.jpg` (lưới khung có số và mốc thời gian), chọn khung theo danh sách loại bên dưới; cần xem kỹ thì Read file khung gốc.
+4. `python tools/tao_anh.py chuan-hoa <khung> anh/<tên bài>/<tên file>.jpg --vung x,y,rong,cao` (vùng rộng tối thiểu 800 px trên khung gốc 1920 px; không cần cắt thì dùng `--cat`). Read lại bản 820 px.
+5. `python tools/anh_video.py kiem-google anh/<tên bài>/<tên file>.jpg`: so với thumbnail video (thumbnail đã bị Google thu thập) và mọi ảnh trong `anh/`; báo LOẠI thì chọn khung khác. Google Lens chỉ chạy khi có link ảnh công khai (`--url`); không có thì ghi "chưa kiểm tra Google Lens" vào báo cáo.
+6. `python tools/tao_anh.py ghi <file_bai.md> --ten <tên file> --file anh/<tên bài>/<tên file>.jpg --nguon video --url-nguon "<url_moc trong khung.json>" --kenh "<kênh>" --nen youtube --ghi-chu "<tiêu đề video>, mốc <mm:ss>, <giấy phép CC hoặc bản quyền thường>, <kết quả kiem-google>"`. Chú thích tự ghi "Nguồn ảnh: <kênh> trên YouTube" có link video.
+- Đổi từ khóa tối đa 2 lần mỗi nền tảng. YouTube không có cảnh hợp hoặc báo chặn (đòi đăng nhập, HTTP 429) thì `tim --nen tiktok`, rồi `facebook`, `instagram` (chỉ nội dung công khai). Vẫn không có thì Python hoặc Canva. Không dùng cookie, tài khoản đăng nhập của người dùng.
+- **Loại khung** (ghi lý do vào báo cáo):
+  - Logo, watermark, tên kênh in trên hình, chữ chạy, phụ đề, biển hiệu. Chọn vùng không có các thứ đó; **không cắt bỏ watermark, tên kênh của chủ video**: watermark nằm cố định trên mọi khung thì bỏ cả video.
+  - Mặt người nhận ra được, biển số xe, số điện thoại, địa chỉ, giấy tờ, màn hình có dữ liệu.
+  - Dấu hiệu AI hoặc dựng hình: bề mặt quá mịn, ánh sáng phi lý, chữ méo, chi tiết lặp, vật thể biến dạng, ảnh ghép.
+  - Không đúng đoạn văn: sai loại đèn, sai kết cấu mái, sai môi trường, sai thời điểm (đèn tắt khi đoạn văn nói đèn sáng).
+- **Lưu ý ngành đèn LED nhà xưởng:**
+  - Không lấy khung lộ tên hãng, logo, tem nhãn trên thân đèn hãng khác; ảnh không được ngụ ý là sản phẩm hay công trình HLB (tool tự ghi "Ảnh cắt từ video, không phải công trình HLB").
+  - Không lấy cảnh làm việc trên cao, đấu điện thiếu đồ bảo hộ, thao tác nguy hiểm.
+  - Không lấy cảnh lộ hàng hóa, nhãn thùng có tên doanh nghiệp khác, dây chuyền có thể là bí mật sản xuất, khu quân sự.
+  - Ảnh cận đèn: ưu tiên đèn mới, chưa lắp hoặc vừa lắp, không bám bụi, không cháy, không vỡ (trừ khi đoạn văn nói về hư hỏng).
+  - Ảnh không gian: ưu tiên xưởng rộng, đèn đang sáng, sàn rõ, đúng loại đèn đoạn văn nói (high bay UFO, đèn pha, đèn chống cháy nổ...).
+
+**kho-anh** (Unsplash, Pixabay; từ 30/11/2026 không còn trong thứ tự tự động vì ảnh kho đã bị Google thu thập, chỉ dùng khi người dùng yêu cầu):
 1. `python tools/tao_anh.py tim-anh "<từ khóa tiếng Anh>" --kho unsplash`; không có ảnh hợp thì `--kho pixabay`. Key `UNSPLASH_ACCESS_KEY`, `PIXABAY_API_KEY`; thiếu key hoặc bị chặn mạng thì ghi vào báo cáo, chuyển nguồn sau.
 2. Xem ảnh xem trước: `tai "<link xem trước>" anh/<tên bài>/_goc/xem-truoc-<số>.jpg` rồi Read. Loại ảnh có logo, chữ, biển hiệu, người nhận ra được, trông như ảnh AI, không khớp ngữ cảnh (kiểu kết cấu, loại đèn).
 3. Tải bản lớn về `_goc/` (ảnh Unsplash bắt buộc `tai unsplash:<id> <file>` để báo lượt tải theo quy định Unsplash), `chuan-hoa ... --cat`, xem lại bản 820 px.
@@ -89,8 +110,8 @@ Chốt 21/10/2026: thiếu thì tự tạo, không để trống. Đi hết các
 # ẢNH: <tên file bài>
 Đủ ảnh: x/y
 
-| # | Tên file | Nguồn | Kích thước | Khớp ngữ cảnh | Trạng thái |
-|---|---|---|---|---|---|
+| # | Tên file | Nguồn | Nguồn video (kênh, mốc) | Kiểm tra Google | Kích thước | Khớp ngữ cảnh | Trạng thái |
+|---|---|---|---|---|---|---|---|
 
 ## Cần người dùng làm
 - <ảnh công trình cần cung cấp, tên ảnh đề xuất khi trùng slug, alt cần sửa>

@@ -203,7 +203,9 @@ def media_description(a):
     desc = hoa_dau(a["mo_ta"]).rstrip(".") + "."
     if a["nguon"] in ("canva", "kho-anh"):
         desc += " Ảnh minh họa."
-    if a.get("tac_gia"):
+    if a["nguon"] == "video" and a.get("url_nguon"):
+        desc += " Ảnh cắt từ video của %s: %s." % (a.get("tac_gia") or "?", a["url_nguon"])
+    elif a.get("tac_gia"):
         desc += " Ảnh: %s." % a["tac_gia"]
     elif a["nguon"] == "python":
         desc += " Sơ đồ minh họa theo số liệu trong bài."
@@ -264,6 +266,10 @@ def insert_images(content, images, src_of, preview=False):
                 pass
         size = ' width="%d" height="%d"' % (w, h) if w else ""
         cap = html.escape(image_caption(a))
+        if a["nguon"] == "video" and a.get("url_nguon") and a.get("tac_gia"):
+            # Anh cat tu video: chu thich ghi nguon anh, link toi video (nguoi dung chot 30/11/2026)
+            cap += ' (Nguồn ảnh: <a href="%s" target="_blank" rel="nofollow noopener">%s</a>)' % (
+                html.escape(a["url_nguon"]), html.escape(a["tac_gia"]))
         if preview:
             return ('<figure class="aligncenter"><img src="%s" alt="%s"%s><figcaption>%s</figcaption></figure>'
                     % (html.escape(src_of(a)), html.escape(hoa_dau(a["alt"])), size, cap))

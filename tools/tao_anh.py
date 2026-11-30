@@ -9,10 +9,13 @@ Cach dung:
   python tools/tao_anh.py tim-anh "<tu khoa tieng Anh>" [--kho pixabay|pexels|unsplash] [--so 8]
                                                                  # tim anh kho mien phi (key: PIXABAY_API_KEY, PEXELS_API_KEY, UNSPLASH_ACCESS_KEY)
   python tools/tao_anh.py tai <url> <file_ra>                    # tai mot anh ve may
-  python tools/tao_anh.py chuan-hoa <file_vao> <file_ra.jpg> [--cat]
-  python tools/tao_anh.py ghi <file_bai.md> --ten <ten file trong [ANH]> --file <anh.jpg> --nguon python|canva|website|nguoi-dung
+  python tools/tao_anh.py chuan-hoa <file_vao> <file_ra.jpg> [--cat] [--vung x,y,rong,cao]
+                                                                 # --vung: cat vung (px tren anh goc) truoc khi doi ve 820 px
+  python tools/tao_anh.py ghi <file_bai.md> --ten <ten file trong [ANH]> --file <anh.jpg> --nguon python|canva|website|nguoi-dung|video
                          [--url-website URL] [--media-id ID] [--dai-dien] [--ghi-chu "..."] [--prompt "..."] [--tac-gia "..."]
+                         [--url-nguon <link video co moc thoi gian> --kenh "<ten kenh>" --nen youtube|tiktok|facebook|instagram]
                                                                  # anh canva bat buoc --prompt (prompt da dung)
+                                                                 # anh video bat buoc --url-nguon, --kenh, --nen (tools/anh_video.py)
                                                                  # anh Unsplash bat buoc --tac-gia (ten tac gia, hien trong chu thich)
   python tools/tao_anh.py thu-vien "<tu khoa tieng Viet>"           # anh da duyet, da tai len o bai khac, dung lai duoc
   python tools/tao_anh.py dung-lai <file_bai.md> --ten <ten> --tu <bai>--<ten file> [--dai-dien]  # dung lai media co san, khong tai lai
@@ -44,7 +47,9 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://denlednhaxuongcaocap.com"
 IMAGE = re.compile(r"\[ẢNH:([^\]]*)\]")
-NGUON = ("python", "canva", "kho-anh", "website", "nguoi-dung")
+NGUON = ("python", "canva", "kho-anh", "website", "nguoi-dung", "video")
+# Anh cat tu video (tools/anh_video.py, chot 30/11/2026): chu thich ghi nguon anh (kenh, nen tang, link video)
+NEN = {"youtube": "YouTube", "tiktok": "TikTok", "facebook": "Facebook", "instagram": "Instagram"}
 # Kho anh mien phi cho dung thuong mai, duoc sua anh, khong bat buoc ghi ten tac gia
 GIAY_PHEP = {"pixabay": "Pixabay Content License", "pexels": "Pexels License", "unsplash": "Unsplash License"}
 RONG, MIN_RONG, MAX_RONG = 820, 800, 850
@@ -57,8 +62,8 @@ ALT_CONG_TRINH = re.compile(r"công trình (của |do )?hlb|dự án (của |do 
 GOI_Y = (("nguoi-dung", re.compile(r"công trình|dự án|thực tế|khách hàng|lắp đặt tại|đội thi công", re.I)),
          ("python", re.compile(r"sơ đồ|bảng|biểu đồ|cách đọc|minh họa (ý nghĩa|cách)|so sánh|các bước|quy trình|mặt cắt|"
                                r"góc chiếu|thông số|công thức|lux|infographic", re.I)),
-         # Anh khong gian chung: thu vien da duyet, roi kho anh (Unsplash, Pixabay), Canva sau cung (tao-anh.md, chot 23/10/2026)
-         ("thu-vien, kho-anh", re.compile(r"toàn cảnh|không gian|nhà xưởng|nhà kho|kho hàng|xưởng|nhà máy", re.I)))
+         # Anh khong gian chung: thu vien da duyet, roi khung video (anh_video.py, chot 30/11/2026), Canva sau cung
+         ("thu-vien, video", re.compile(r"toàn cảnh|không gian|nhà xưởng|nhà kho|kho hàng|xưởng|nhà máy", re.I)))
 
 
 TEN_HOP_LE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*\.jpg$")
@@ -236,7 +241,7 @@ def phan_loai(args):
         if khop:
             nguon, ly_do = "website", "có model %s trong CSV" % ", ".join(sorted({x[2] for x in khop}))
         else:
-            nguon, ly_do = "thu-vien, kho-anh", "không khớp mẫu nào, mặc định ảnh không gian chung"
+            nguon, ly_do = "thu-vien, video", "không khớp mẫu nào, mặc định ảnh không gian chung"
             for n, mau in GOI_Y:
                 m = mau.search(chu)
                 if m:
@@ -367,6 +372,14 @@ def chuan_hoa(args):
     if not args.out.lower().endswith(".jpg"):
         sys.exit("File ra phải có đuôi .jpg")
     img = Image.open(args.src).convert("RGB")
+    if args.vung:
+        try:
+            x, y, w, h = (int(v) for v in args.vung.split(","))
+        except ValueError:
+            sys.exit("--vung phải là x,y,rong,cao (số nguyên, px trên ảnh gốc)")
+        if x < 0 or y < 0 or x + w > img.width or y + h > img.height:
+            sys.exit("Vùng cắt %s vượt ảnh gốc %d x %d" % (args.vung, img.width, img.height))
+        img = img.crop((x, y, x + w, y + h))
     if img.width < MIN_RONG:
         sys.exit("Ảnh gốc rộng %d px, nhỏ hơn %d px. Không phóng to ảnh nhỏ, cần ảnh gốc lớn hơn." % (img.width, MIN_RONG))
     img = img.resize((RONG, round(img.height * RONG / img.width)), Image.LANCZOS)
@@ -408,6 +421,12 @@ def ghi(args):
         sys.exit("Ảnh Unsplash phải ghi --tac-gia (tên tác giả lệnh tim-anh in ra); chú thích ảnh sẽ ghi \"Ảnh: <tác giả> trên Unsplash\"")
     if args.nguon in ("canva", "kho-anh") and "minh họa" not in ghi_chu.lower():
         ghi_chu = ("Ảnh minh họa, không phải công trình thật. " + ghi_chu).strip()
+    if args.nguon == "video":
+        if not (args.url_nguon and args.url_nguon.startswith("https://") and args.kenh and args.nen):
+            sys.exit("Ảnh video phải có --url-nguon (link https tới video, kèm mốc thời gian), --kenh, --nen")
+        args.tac_gia = "%s trên %s" % (args.kenh.strip(), NEN[args.nen])
+        if "cắt từ video" not in ghi_chu.lower():
+            ghi_chu = ("Ảnh cắt từ video, không phải công trình HLB. " + ghi_chu).strip()
     if args.nguon != "website" and os.path.basename(path) != args.ten:
         sys.exit("Tên file ảnh phải đúng như gợi ý trong bài: %s (đang là %s)" % (args.ten, os.path.basename(path)))
     m = doc_manifest(args.article)
@@ -428,6 +447,7 @@ def ghi(args):
         "prompt": args.prompt or "",
         "tac_gia": ("%s trên Unsplash" % args.tac_gia) if args.tac_gia and GIAY_PHEP["unsplash"] in ghi_chu
                    else (args.tac_gia or ""),
+        "url_nguon": args.url_nguon or "",
         "trang_thai": "cho_duyet",
     })
     os.makedirs(thu_muc(args.article), exist_ok=True)
@@ -461,7 +481,7 @@ def thu_vien(args):
             m = json.load(f)
         bai = os.path.basename(os.path.dirname(mf))
         for a in m.get("anh", []):
-            if a.get("trang_thai") != "duyet" or a["nguon"] not in ("kho-anh", "canva", "nguoi-dung") \
+            if a.get("trang_thai") != "duyet" or a["nguon"] not in ("kho-anh", "canva", "nguoi-dung", "video") \
                     or not (a.get("media_id") and a.get("url_da_tai")) or a.get("dung_lai_tu"):
                 continue
             chu = " ".join((a["ten"], a.get("mo_ta", ""), a.get("alt", ""), a.get("prompt", ""))).lower()
@@ -496,7 +516,7 @@ def dung_lai(args):
         for a in m["anh"]:
             a["dai_dien"] = False
     moi = {k: goc.get(k) for k in ("file", "nguon", "media_id", "url_da_tai", "sha_da_tai", "chu_thich_da_ghi",
-                                   "ghi_chu", "prompt", "tac_gia")}
+                                   "ghi_chu", "prompt", "tac_gia", "url_nguon")}
     moi.update(ten=args.ten, alt=cho[args.ten]["alt"], mo_ta=cho[args.ten]["mo_ta"], url_website=None,
                dai_dien=bool(args.dai_dien), dung_lai_tu=args.tu, trang_thai="cho_duyet")
     m["anh"].append(moi)
@@ -555,6 +575,9 @@ def kiem(args):
                            % (c["ten"], ALT_CONG_TRINH.search(a["alt"]).group(0)))
             if "minh họa" not in a.get("ghi_chu", "").lower():
                 loi.append("%s là ảnh %s nhưng ghi chú chưa ghi \"ảnh minh họa\"" % (c["ten"], a["nguon"]))
+        if a["nguon"] == "video" and not (a.get("url_nguon") and a.get("tac_gia")):
+            loi.append("%s là ảnh cắt từ video nhưng thiếu link video hoặc tên kênh (ghi lại với --url-nguon, --kenh, --nen)"
+                       % c["ten"])
         if a["nguon"] == "website" and not a.get("url_website"):
             loi.append("%s nguồn website nhưng thiếu url_website" % c["ten"])
     if sum(1 for a in m.values() if a.get("dai_dien")) > 1:
@@ -598,12 +621,16 @@ def main():
     p = sub.add_parser("tai"); p.add_argument("url"); p.add_argument("out"); p.set_defaults(func=tai)
     p = sub.add_parser("chuan-hoa"); p.add_argument("src"); p.add_argument("out")
     p.add_argument("--cat", action="store_true", help="cat giua khi anh qua cao (chi dung cho anh chup)")
+    p.add_argument("--vung", help="x,y,rong,cao: cat vung tren anh goc truoc khi doi kich thuoc (khung video)")
     p.set_defaults(func=chuan_hoa)
     p = sub.add_parser("ghi"); p.add_argument("article"); p.add_argument("--ten", required=True)
     p.add_argument("--file", required=True); p.add_argument("--nguon", required=True, choices=NGUON)
     p.add_argument("--url-website"); p.add_argument("--media-id", type=int)
     p.add_argument("--dai-dien", action="store_true"); p.add_argument("--ghi-chu"); p.add_argument("--prompt")
     p.add_argument("--tac-gia", help="ten tac gia anh kho-anh (bat buoc voi Unsplash)")
+    p.add_argument("--url-nguon", help="anh video: link video co moc thoi gian")
+    p.add_argument("--kenh", help="anh video: ten kenh, tai khoan dang video")
+    p.add_argument("--nen", choices=tuple(NEN), help="anh video: nen tang")
     p.set_defaults(func=ghi)
     p = sub.add_parser("thu-vien"); p.add_argument("tu_khoa"); p.add_argument("--so", type=int, default=6)
     p.set_defaults(func=thu_vien)
