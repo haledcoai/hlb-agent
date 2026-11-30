@@ -8,6 +8,8 @@ Mau co san:
   bieu_do_cot(nhan, gia_tri, don_vi, ...)        so sanh dien nang, chi phi, lumen
   mat_cat_lap_dat(chieu_cao, goc_chieu, khoang_cach, ...)  chieu cao treo, goc chieu, vung sang tren san
   cac_buoc(buoc, ...)                            quy trinh 3-6 buoc, buoc co rui ro co canh bao an toan
+  san_pham_va_khong_gian(anh_sp, anh_nen, ...)   ghep bo cuc: anh san pham that + anh khong gian, co nhan,
+                                                 khong ghep nhu that (khong dat den vao canh)
 
 luu(fig, thu_muc, ten_file) tu kiem tra chu tren hinh (de nhau, tran khung, nho hon 13 px khi hien thi
 o 820 px, co em dash/en dash). Co loi thi khong luu va bao loi de ve lai. Qua kiem tra thi luu PNG dpi 200
@@ -356,3 +358,116 @@ def cac_buoc(buoc, tieu_de_anh, phu_de=None, canh_bao=(), ghi_chu=None):
     tieu_de(fig, tieu_de_anh, phu_de)
     chan_trang(fig, ghi_chu)
     return fig
+
+
+# ---------- Ghep bo cuc san pham va khong gian ----------
+
+def _doc_anh(duong_dan, ty_le=None):
+    """Doc anh RGB. ty_le (rong/cao) thi cat giua cho vua o (anh khong gian, lap day o)."""
+    from PIL import Image
+    im = Image.open(duong_dan).convert("RGB")
+    if ty_le:
+        w, h = im.size
+        if w / h > ty_le:
+            nw = int(h * ty_le)
+            im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+        else:
+            nh = int(w / ty_le)
+            im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+    return im
+
+
+def _cat_vien_trang(im, le=0.04):
+    """Bo vien trang quanh anh san pham (anh website nen trang), chua le nho."""
+    from PIL import ImageChops, ImageOps
+    xam = ImageOps.grayscale(im).point(lambda v: 255 if v < 240 else 0)
+    hop = xam.getbbox()
+    if not hop:
+        return im
+    pad = int(max(hop[2] - hop[0], hop[3] - hop[1]) * le)
+    w, h = im.size
+    return im.crop((max(0, hop[0] - pad), max(0, hop[1] - pad), min(w, hop[2] + pad), min(h, hop[3] + pad)))
+
+
+def _chu_vua(ax, x, y, chu, rong_in, co, **kw):
+    """Viet chu canh giua tai (x, y), tu xuong dong cho toi khi khong rong qua rong_in."""
+    fig = ax.figure
+    so = max(6, int(rong_in * 72 / (co * 0.52)))
+    while True:
+        t = ax.text(x, y, "\n".join(textwrap.wrap(chu, so)) or chu, ha="center", va="center", fontsize=co, **kw)
+        fig.canvas.draw()
+        if t.get_window_extent().width <= rong_in * fig.dpi or so <= 6:
+            return t
+        t.remove()
+        so -= 2
+
+
+def _dat_anh(fig, im, x, y, rong, cao, vua=False):
+    """Dat anh vao o (inch). vua=True giu nguyen ca anh (anh san pham), canh giua trong o."""
+    fh = fig.get_figheight()
+    ax = fig.add_axes([x / RONG_IN, y / fh, rong / RONG_IN, cao / fh])
+    ax.imshow(im)
+    ax.set_aspect("equal" if vua else "auto")
+    ax.axis("off")
+    return ax
+
+
+def san_pham_va_khong_gian(anh_sp, anh_nen, ten_sp, tieu_de_anh, phu_de=None, nhan_nen=None,
+                           bo_cuc="doi", ghi_chu=None):
+    """Ghep bo cuc anh san pham that (anh website, nen trang) voi anh khong gian (thu vien, khung video, Canva).
+    Hai anh luon tach o ro rang, co nhan; khong dat den vao canh cho giong anh lap that.
+    bo_cuc="doi": san pham trai, khong gian phai.  bo_cuc="goc": khong gian ca khung, o san pham goc phai duoi.
+    ten_sp: ten model dung nhu trang san pham. nhan_nen: mo ta ngan khong gian (vd "Kho hóa chất trần cao").
+    Mac dinh khong ghi chu tren anh (nguoi dung chot 30/11/2026); "anh ghep bo cuc" ghi o --ghi-chu khi tao_anh.py ghi."""
+    if bo_cuc not in ("doi", "goc"):
+        raise SystemExit("bo_cuc chỉ nhận \"doi\" hoặc \"goc\"")
+    tren = 1.15 if phu_de else 0.85
+    duoi = 0.5 if ghi_chu else 0.25
+    sp = _cat_vien_trang(_doc_anh(anh_sp))
+    if bo_cuc == "doi":
+        o_cao = 2.9
+        fig = hinh(tren + o_cao + 0.45 + duoi)
+        ax, h = _truc_nen(fig)
+        y = duoi + 0.45
+        rong_sp, x_nen = 2.75, 3.3
+        rong_nen = RONG_IN - 0.3 - x_nen
+        ax.add_patch(FancyBboxPatch((0.3, y), rong_sp, o_cao, boxstyle="round,pad=0,rounding_size=0.06",
+                                    fc="white", ec="#d5dbe3", lw=1.2))
+        _dat_anh(fig, sp, 0.4, y + 0.1, rong_sp - 0.2, o_cao - 0.2, vua=True)
+        _dat_anh(fig, _doc_anh(anh_nen, rong_nen / o_cao), x_nen, y, rong_nen, o_cao)
+        _chu_vua(ax, 0.3 + rong_sp / 2, y - 0.24, ten_sp, rong_sp, 11, weight="bold", color=NAVY)
+        if nhan_nen:
+            _chu_vua(ax, x_nen + rong_nen / 2, y - 0.24, nhan_nen, rong_nen, 11, color=GRAY)
+    else:
+        o_cao = 4.0
+        fig = hinh(tren + o_cao + duoi)
+        ax, h = _truc_nen(fig)
+        y, rong_nen = duoi, RONG_IN - 0.6
+        _dat_anh(fig, _doc_anh(anh_nen, rong_nen / o_cao), 0.3, y, rong_nen, o_cao)
+        c, chan = 2.3, 0.55
+        cx, cy = RONG_IN - 0.3 - 0.15 - c, y + 0.15
+        the = fig.add_axes([0, 0, 1, 1], zorder=5)
+        the.set_xlim(0, RONG_IN)
+        the.set_ylim(0, h)
+        the.axis("off")
+        cao_sp = min(c - 0.2, (c - 0.2) * sp.size[1] / sp.size[0]) + 0.2
+        the.add_patch(FancyBboxPatch((cx, cy), c, cao_sp + chan, boxstyle="round,pad=0,rounding_size=0.05",
+                                     fc="white", ec=NAVY, lw=1.4))
+        a = _dat_anh(fig, sp, cx + 0.1, cy + chan, c - 0.2, cao_sp - 0.1, vua=True)
+        a.set_zorder(6)
+        _chu_vua(the, cx + c / 2, cy + chan / 2, ten_sp, c - 0.2, 10, weight="bold", color=NAVY)
+        if nhan_nen:
+            the.text(0.45, y + o_cao - 0.25, nhan_nen, va="center", fontsize=10.5, weight="bold", color=NAVY,
+                     bbox=dict(boxstyle="round,pad=0.3", fc="white", ec="none", alpha=0.9))
+    tieu_de(fig, tieu_de_anh, phu_de)
+    chan_trang(fig, ghi_chu)
+    return fig
+
+
+def _truc_nen(fig):
+    h = fig.get_figheight()
+    ax = fig.add_axes([0, 0, 1, 1])
+    ax.set_xlim(0, RONG_IN)
+    ax.set_ylim(0, h)
+    ax.axis("off")
+    return ax, h

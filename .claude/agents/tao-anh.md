@@ -38,14 +38,15 @@ Mục tiêu (chốt 23/10/2026): đủ ảnh đạt chất lượng với ít th
 2. **Thư viện ảnh đã duyệt** (ảnh không gian chung: nhà xưởng, nhà kho, mái, bốc xếp...): `python tools/tao_anh.py thu-vien "<từ khóa tiếng Việt>"` liệt kê ảnh đã duyệt và đã tải lên website ở các bài khác. Xem file bằng Read, ảnh khớp ngữ cảnh thì `python tools/tao_anh.py dung-lai <file_bai.md> --ten <tên chỗ ảnh> --tu <bài>--<tên file>`: dùng lại media có sẵn, không tạo mới, không tải lên lại (ảnh đại diện thì thêm `--dai-dien`). Mỗi ảnh thư viện chỉ dùng tối đa 1 lần trong một bài.
 3. **Ảnh sản phẩm trên website** cho chỗ nói về model cụ thể: `python tools/tao_anh.py san-pham <slug>`, dùng lại URL và media ID có sẵn.
 4. **Video** (chốt 30/11/2026, thay kho ảnh) cho ảnh không gian chung, cảnh lắp đặt, đèn đang sáng: cắt khung từ video thật, YouTube trước, rồi TikTok, Facebook, Instagram. Không dùng cho sơ đồ, không dùng cho model sản phẩm cụ thể. Làm theo mục "video".
-5. **Python** cho sơ đồ, bảng, biểu đồ, và khi không có video hợp. Ảnh tổng hợp (ví dụ "các mẫu nhà xưởng") ghép bằng Python từ ảnh đã có của bài, mỗi ô một nhãn ngắn.
+5. **Python** cho sơ đồ, bảng, biểu đồ, và khi không có video hợp. Ảnh tổng hợp (ví dụ "các mẫu nhà xưởng") ghép bằng Python từ ảnh đã có của bài, mỗi ô một nhãn ngắn. Chỗ ảnh vừa nói model cụ thể vừa cần bối cảnh (đèn X cho kho Y) thì ghép bố cục bằng `san_pham_va_khong_gian`: ảnh sản phẩm thật từ bước 3, ảnh không gian từ bước 2, 4 hoặc 6.
 6. **Canva** khi các nguồn trên không có ảnh hợp. Đọc `anh/_prompt_canva.md` (cảnh mẫu, cách xuất) chỉ khi tới bước này.
 
 Không thử lại nguồn đã thất bại cho cùng loại ảnh trong cùng bài; đổi từ khóa tối đa 2 lần.
 
 | Loại ảnh | Không được |
 |---|---|
-| Sản phẩm có model cụ thể | Tạo bằng AI. Không có ảnh của model đó thì dùng ảnh model cùng dòng, ghi rõ trong `--ghi-chu` |
+| Sản phẩm có model cụ thể | Tạo bằng AI, kể cả nhờ Canva hay AI ghép sản phẩm vào cảnh. Không có ảnh của model đó thì dùng ảnh model cùng dòng, ghi rõ trong `--ghi-chu` |
+| Ghép sản phẩm với không gian | Ghép như thật (đặt đèn lên trần, thêm bóng đổ) vì ngụ ý đã lắp ở công trình đó. Chỉ ghép bố cục, hai ảnh tách ô rõ (chốt 30/11/2026) |
 | Công trình, dự án, khách hàng | Ghi hay ngụ ý ảnh minh họa là công trình thật. Chưa có ảnh người dùng gửi thì làm ảnh minh họa chung (chốt 21/10/2026), ghi "thay bằng ảnh công trình thật khi có". Alt nói "công trình HLB" thì báo để sửa alt |
 | Sơ đồ, bảng, cách đọc thông số | Dùng ảnh AI (hay sai chữ, sai số) |
 | Không gian chung | Có logo, tên hãng, chữ, biển hiệu, người nhận ra được |
@@ -63,6 +64,7 @@ Không thử lại nguồn đã thất bại cho cùng loại ảnh trong cùng 
 | `bieu_do_cot(nhan, gia_tri, don_vi, tieu_de, noi_bat=...)` | Điện năng, chi phí, lumen giữa các phương án |
 | `mat_cat_lap_dat(chieu_cao, goc_chieu, khoang_cach, tieu_de)` | Chiều cao treo, góc chiếu, vùng sáng và tối trên sàn |
 | `cac_buoc(buoc, tieu_de, canh_bao=(...))` | Quy trình 3-6 bước; bước có rủi ro điện, trên cao ghi trong `canh_bao` |
+| `san_pham_va_khong_gian(anh_sp, anh_nen, ten_sp, tieu_de, nhan_nen=..., bo_cuc="doi"\|"goc")` | Model cụ thể đặt cạnh không gian dùng nó. `doi`: sản phẩm trái, không gian phải; `goc`: không gian cả khung, ô sản phẩm góc phải dưới. `ten_sp` đúng tên trên trang sản phẩm; `nhan_nen` tả đúng cái thấy trong ảnh nền (không ghi "có kệ" khi ảnh không có kệ). Trên ảnh không có dòng chú thích (chốt 30/11/2026). `ghi` bằng `--nguon python`, `--ghi-chu` mở đầu "Ảnh ghép bố cục, không phải ảnh lắp đặt thực tế" rồi nêu nguồn cả hai ảnh (media ID, link video) |
 
 - `luu(fig, OUT, "<tên file>.jpg")` tự kiểm tra chữ (đè, tràn, dưới 13 px, em dash/en dash), lỗi thì không lưu: rút gọn chữ rồi chạy lại. Qua thì tự chuẩn hóa về JPG 820 px.
 - Dạng chưa có mẫu: vẽ bằng matplotlib với `hinh()`, `tieu_de()`, `chan_trang()`, `luu()` của `mau_anh.py`. Dạng dùng lại được thì báo để thêm mẫu.
