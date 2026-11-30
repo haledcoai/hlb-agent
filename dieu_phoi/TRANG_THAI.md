@@ -23,7 +23,7 @@ Quy trình mỗi lượt (không nhắn chat, mỗi lượt một phiên mới, 
 
 ## Trạng thái từ khóa trên bảng
 
-**26/11/2026 người dùng chốt: xóa sạch dữ liệu cũ trên bảng mới, từ nay chỉ làm việc mới trên bảng mới.** Bảng mới không còn từ khóa nào. 11 từ khóa dưới đây có dấu `da_xoa/<id>` trên bảng (để `doi_chieu_bang.py` không nạp lại bài lên bảng). File bài, `nghien_cuu/`, `anh/`, `.danh_gia/` trên repo và bản nháp WordPress giữ nguyên. Bảng dưới chỉ để tra lại; muốn làm tiếp từ khóa nào thì người dùng nạp lại trên bảng.
+**26/11/2026 người dùng chốt: xóa sạch dữ liệu cũ trên bảng mới, từ nay chỉ làm việc mới trên bảng mới.** Bảng mới không còn từ khóa nào. 11 từ khóa dưới đây có dấu `da_xoa/<id>` trên bảng (để `doi_chieu_bang.py` không nạp lại bài lên bảng). **30/11/2026 người dùng chốt xóa dữ liệu bài blog cũ trên repo** (để làm lại Agent viết nội dung): đã xóa 4 file `Bai_*.md` và `nghien_cuu/Bai_*`; bản nháp WordPress, Trang nháp, file `DM_*` giữ nguyên. Phiếu chấm của bài blog trong `.danh_gia/` còn lại (hook chặn agent xóa). Các file nêu trong bảng dưới có thể không còn. Bảng dưới chỉ để tra lại; muốn làm tiếp từ khóa nào thì người dùng nạp lại trên bảng.
 
 | Từ khóa (lưu trữ) | Dừng ở | File, ghi chú |
 |---|---|---|
