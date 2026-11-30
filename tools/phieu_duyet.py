@@ -43,6 +43,9 @@ import subprocess
 import unicodedata
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import duong_dan  # noqa: E402
+
 NGUONG = 95
 THANG_CHAM = "v3"  # v1: nguong 80 (21/10/2026), v2: nguong 95, diem cho nguoi dung, v3: checklist_cham_bai.md, cham khat khe (27/10/2026)
 MAX_CHO_TRONG = 5  # qua so cho [CAN BO SUNG] nay thi khong tu dang nhap, cho nguoi dung bo sung du lieu
@@ -357,6 +360,7 @@ def dem_cho_trong(article):
 
 
 def kiem(article):
+    article = duong_dan.tim_bai(article)
     """Tra ve danh sach ly do chua duoc dang. Rong = duoc dang."""
     if not os.path.isfile(article):
         return ["Không thấy file bài %s" % article]
@@ -669,6 +673,8 @@ def main():
     for _sp in sub.choices.values():  # lenh con khong ke thua allow_abbrev: chan viet tat --pos, --bo...
         _sp.allow_abbrev = False
     args = ap.parse_args()
+    if getattr(args, "article", None):
+        args.article = duong_dan.tim_bai(args.article)
     args.func(args)
 
 

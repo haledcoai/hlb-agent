@@ -17,6 +17,8 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import duong_dan  # noqa: E402
 DUNG = ("tam_dung", "dang_dung", "bo_qua")  # tạm dừng từng bài (bo_qua là tên cũ của tam_dung)
 # Noi dung danh muc da ghi len website: Trang nhap da vao Thung rac, khong doi chieu nhap nua (DIEU_PHOI muc 3c)
 DM_DA_AP_DUNG = ("cho_ap_dung", "dang_ap_dung", "cho_dan_khoi_tren", "cho_kiem_trang", "da_ap_dung")
@@ -69,7 +71,7 @@ def main():
                       "\"Lượt trước bị ngắt, làm tiếp từ <tien_do>\" (DIEU_PHOI mục 4 bước 2)" % (rid, r["trang_thai"]))
         if not fb or r.get("trang_thai") in DUNG:
             continue
-        path = os.path.join(ROOT, fb)
+        path = duong_dan.tim_bai(os.path.join(ROOT, fb))
         viec = []
         if not os.path.isfile(path):
             viec.append("không thấy file %s trên repo" % fb)
@@ -137,7 +139,7 @@ def main():
                         % ("Trang nháp" if loai == "pages" else "bản nháp", x["draft_id"], loai, x["draft_id"]))
         print("- da_xoa/%s (%s): %s; xong thì trang_thai da_xu_ly (DIEU_PHOI mục 3b)"
               % (xid, x.get("tu_khoa"), ", ".join(viec) or "không còn việc"))
-    for path in sorted(glob.glob(os.path.join(ROOT, "Bai_*.md")) + glob.glob(os.path.join(ROOT, "DM_*.md"))):
+    for path in duong_dan.tat_ca_bai():
         if os.path.basename(path) not in co_tren_bang:
             lech += 1
             print("- %s: có trên repo, không có dòng tu_khoa trên bảng. Nạp lên bảng (DIEU_PHOI mục 2) để duyệt và theo dõi"

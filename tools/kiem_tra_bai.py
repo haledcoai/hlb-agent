@@ -29,6 +29,7 @@ import sys
 import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import duong_dan  # noqa: E402
 import nghien_cuu  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -1062,6 +1063,7 @@ def main():
         return tra(args.tra, csv_path)
     if not args.article:
         ap.error("cần file bài")
+    args.article = duong_dan.tim_bai(args.article)
     global MANG
     MANG = not args.khong_mang
 
@@ -1106,7 +1108,7 @@ def main():
     check_chep_bai(rep, args.article, b)
     check_quy_tac(rep)
 
-    csv_path = args.csv or tim_csv(os.path.dirname(os.path.abspath(args.article)))
+    csv_path = args.csv or tim_csv(ROOT)
     if csv_path:
         check_against_csv(rep, b, load_csv(csv_path), os.path.basename(csv_path), " ".join(l for _, l in c))
     else:

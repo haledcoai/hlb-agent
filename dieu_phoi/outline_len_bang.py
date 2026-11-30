@@ -20,6 +20,11 @@ import re
 import sys
 import unicodedata
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "tools"))
+import duong_dan  # noqa: E402
+
+GOC = pathlib.Path(duong_dan.ROOT)
+
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
 
@@ -38,7 +43,7 @@ if not a.kiem and not a.ra:
 p = pathlib.Path(a.file)
 la_dm = p.name.startswith("DM_")
 kiem_outline = (a.ket_luan or ("VIET_DANH_MUC" if la_dm else "VIET_BLOG")) in CO_OUTLINE
-thu_muc = p.parent / "nghien_cuu" / p.stem
+thu_muc = GOC / "nghien_cuu" / p.stem
 f_serp = thu_muc / "serp_bao_cao.md"
 f_outline = thu_muc / "outline_de_xuat.md"
 

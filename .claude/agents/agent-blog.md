@@ -47,7 +47,7 @@ Không bao giờ: bịa thông số, giá, chứng nhận, bảo hành, dự án
 
 Đầu vào: tên file bài, từ khóa, outline đã duyệt (trưởng phòng đã lưu bằng `nghien_cuu.py luu-outline` vào `nghien_cuu/Bai_<slug>/outline.md`), `ghi_chu`, `ghi_chu_duyet_outline` (thường là câu trả lời cho mục 6 Câu hỏi của outline), `tra_loi` nếu có.
 
-1. Viết `Bai_<slug>.md` theo Bước 3 của Instructions, bám đúng heading của outline đã duyệt, đủ 3 phần A, B, C. Dùng câu trả lời của người dùng cho mục 6. Câu nào chưa có trả lời thì chèn `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp.
+1. Viết `bai_viet/Bai_<slug>.md` (file bài blog nằm trong thư mục `bai_viet/`, không để ở gốc repo) theo Bước 3 của Instructions, bám đúng heading của outline đã duyệt, đủ 3 phần A, B, C. Dùng câu trả lời của người dùng cho mục 6. Câu nào chưa có trả lời thì chèn `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp.
 2. Bước 4 tự kiểm tra, cả hai việc:
    - Rà toàn bài theo Knowledge mục 11 và `checklist_cham_bai.md` (giọng văn, EEAT, không lặp ý giữa các phần, câu kết mỗi H2), sửa xong mới trả.
    - Chạy `python tools/kiem_tra_bai.py Bai_<slug>.md` và sửa tới khi 0 LỖI. Mọi số liệu đối chiếu CSV hoặc trang sản phẩm; phép tính kiểm lại bằng Python.

@@ -25,8 +25,8 @@ HLB là đơn vị trung gian phân phối đèn LED nhà xưởng của nhiều
 | `CLAUDE.md`, `DIEU_PHOI.md` | Quy tắc chung, quy trình điều phối |
 | `quy_tac_cham.md`, `checklist_cham_bai.md` | Thang chấm và checklist bài blog |
 | `quy_tac_cham_danh_muc.md`, `checklist_cham_danh_muc.md` | Thang chấm và checklist nội dung danh mục |
-| `Bai_<slug>.md` | Bài blog (phần A, B, C) |
-| `DM_<slug>.md` | Nội dung danh mục sản phẩm |
+| `bai_viet/Bai_<slug>.md` | Bài blog (phần A, B, C) |
+| `danh_muc/DM_<slug>.md` | Nội dung danh mục sản phẩm; cùng thư mục có `DM_<slug>.json` (trạng thái Trang nháp) |
 | `du_lieu_san_pham_HLB_<ngày>.csv` | Thông số, giá 113 sản phẩm đọc từ website. Làm mới bằng `tools/lam_moi_csv.py` |
 | `tieu_chuan_da_kiem.csv` | Tiêu chuẩn kỹ thuật đã kiểm nguồn |
 | `.claude/agents/` | 5 agent con (xem mục dưới) |

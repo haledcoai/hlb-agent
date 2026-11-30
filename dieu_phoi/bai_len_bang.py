@@ -14,12 +14,17 @@ import json
 import pathlib
 import sys
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent / "tools"))
+import duong_dan  # noqa: E402
+
+GOC = pathlib.Path(duong_dan.ROOT)
+
 ap = argparse.ArgumentParser(allow_abbrev=False)
 ap.add_argument("file")
 ap.add_argument("--thay-doi", default="")
 a = ap.parse_args()
 
-p = pathlib.Path(a.file)
+p = pathlib.Path(duong_dan.tim_bai(a.file))
 lines = p.read_text(encoding="utf-8").splitlines()
 start = end = None
 for i, line in enumerate(lines):
@@ -47,7 +52,7 @@ if loai == "danh_muc":
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
         if len(cells) >= 2:
             a_rows[cells[0]] = cells[1]
-    dm_json = p.parent / "nghien_cuu" / p.stem / "danh_muc.json"
+    dm_json = GOC / "nghien_cuu" / p.stem / "danh_muc.json"
     if dm_json.exists():
         tieu_de = "Danh mục: " + json.loads(dm_json.read_text(encoding="utf-8")).get("ten", "")
     if tieu_de in ("", "Danh mục: "):
@@ -56,7 +61,7 @@ if loai == "danh_muc":
     body = [nhan.get(line.strip(), line) for line in body]
 
 sha = hashlib.sha256(p.read_bytes()).hexdigest()
-phieu = p.parent / ".danh_gia" / (p.stem + ".json")
+phieu = GOC / ".danh_gia" / (p.stem + ".json")
 if not phieu.exists():
     sys.exit("Chưa có phiếu duyệt cho %s: chấm bài trước khi đưa lên bảng" % p.name)
 pd = json.loads(phieu.read_text(encoding="utf-8"))

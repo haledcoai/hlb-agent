@@ -25,6 +25,8 @@ ap.add_argument("--tai-san", help="JSON ket qua tai anh len trang: {ten: {url, a
 ap.add_argument("--out", help="thu muc ghi file JSON tung dong")
 ap.add_argument("--tren-bang", help="thu muc ArtifactData list collection anh: bo qua anh da co dong tren bang")
 a = ap.parse_args()
+import duong_dan  # noqa: E402
+a.article = duong_dan.tim_bai(a.article)
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")
 

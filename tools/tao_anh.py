@@ -41,6 +41,9 @@ import sys
 import urllib.parse
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import duong_dan  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://denlednhaxuongcaocap.com"
 IMAGE = re.compile(r"\[ẢNH:([^\]]*)\]")
@@ -583,6 +586,8 @@ def main():
     for _sp in sub.choices.values():  # lenh con khong ke thua allow_abbrev: chan viet tat --pos, --bo...
         _sp.allow_abbrev = False
     args = ap.parse_args()
+    if getattr(args, "article", None):
+        args.article = duong_dan.tim_bai(args.article)
     args.func(args)
 
 

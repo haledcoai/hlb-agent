@@ -382,6 +382,9 @@ def main():
     ap.add_argument("--bo-qua-phieu", action="store_true",
                     help="chi nguoi dung tu chay: dang du bai chua co phieu DAT (agent khong duoc dung)")
     args = ap.parse_args()
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import duong_dan
+    args.article = duong_dan.tim_bai(args.article)
 
     if args.post and not args.bo_qua_phieu:
         # Kiem tra ngay trong script, khong chi dua vao hook PreToolUse: phien cloud co the khong nap hook

@@ -17,7 +17,7 @@ Dùng chung với Agent Blog, giữ nguyên: bốn quy tắc cốt lõi, giọng
 | Độ dài | Đủ trả lời intent | Khối trên 80-150 từ, khối dưới ngắn hơn bài blog, không lan man |
 | Thông số | CSV và trang sản phẩm | Chỉ sản phẩm đang bán trong chính danh mục |
 | Đưa lên web | Bản nháp bài viết | Chỉ Trang nháp, kể cả sau khi duyệt. Agent không ghi vào danh mục (người dùng chốt 26/11/2026) |
-| File | `Bai_<slug>.md` | `DM_<slug danh mục>.md` |
+| File | `bai_viet/Bai_<slug>.md` | `danh_muc/DM_<slug danh mục>.md` |
 
 ## 2. Quy trình
 
@@ -59,7 +59,7 @@ Báo 5 mục như Instructions Bước 1 (intent, định dạng, gộp/tách, t
 ### Bước 3: Viết
 
 - Lưu outline đã duyệt: `python tools/nghien_cuu.py luu-outline DM_<slug>.md --tu <file>` (heading khối dưới phải đúng outline).
-- Viết file `DM_<slug>.md` theo mục 3. Chỉ dùng số liệu trong `san_pham.md`, Knowledge mục 1 và người dùng trả lời. Chỗ thiếu để `[CẦN BỔ SUNG: ...]`.
+- Viết file `danh_muc/DM_<slug>.md` theo mục 3. Chỉ dùng số liệu trong `san_pham.md`, Knowledge mục 1 và người dùng trả lời. Chỗ thiếu để `[CẦN BỔ SUNG: ...]`.
 - **Khối trên:** 80-150 từ, 1-2 đoạn, không heading. Đoạn đầu là sapo: **từ khóa chính ở câu đầu tiên**, 2,5-3 dòng, nêu khái quát danh mục. Nói danh mục có những dòng đèn nào (theo hãng, kiểu đèn), hợp với xưởng nào, một câu mời gọi báo giá có hotline 0967569588. Không kể lịch sử công ty, không giới thiệu chung về đèn LED.
 - **Khối dưới:** mở bằng 1-2 câu dẫn, rồi các H2 theo outline. Phương án hợp trường hợp phổ biến nói trước. Bảng so sánh dùng đúng sản phẩm đang bán trong danh mục, ô không có dữ liệu ghi "không công bố". Giá ghi "giá tham khảo tại thời điểm [ngày]" (hãng khác theo Instructions mục 6).
 - Phần giải thích dài (cách tính số đèn, tiêu chuẩn độ rọi) tóm 1-2 câu rồi link sang bài blog, không chép lại bài blog.

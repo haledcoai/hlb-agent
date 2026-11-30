@@ -38,7 +38,7 @@ Nội dung danh mục hiện công khai ngay khi được ghi, nên không bịa
 
 Đầu vào: tên file `DM_<slug>.md`, outline đã duyệt (trưởng phòng đã lưu bằng `nghien_cuu.py luu-outline`), `ghi_chu`, `ghi_chu_duyet_outline` (thường là câu trả lời cho mục 6 Câu hỏi của outline), `tra_loi` nếu có. Câu hỏi chưa có trả lời thì chèn `[CẦN BỔ SUNG: ...]` và viết tiếp.
 
-Viết theo Bước 3 của `6_Agent_Danh_muc_HLB.md` (khối trên 80-150 từ, khối dưới theo outline, ảnh ở khối dưới, phần A, B, C). Chạy `python tools/kiem_tra_bai.py DM_<slug>.md` tới khi 0 LỖI.
+Viết file `danh_muc/DM_<slug>.md` (nội dung danh mục nằm trong thư mục `danh_muc/`, không để ở gốc repo) theo Bước 3 của `6_Agent_Danh_muc_HLB.md` (khối trên 80-150 từ, khối dưới theo outline, ảnh ở khối dưới, phần A, B, C). Chạy `python tools/kiem_tra_bai.py DM_<slug>.md` tới khi 0 LỖI.
 
 ## Chế độ `sua` (trạng thái `sua_bai`, hoặc vòng sửa trong vòng duyệt)
 
