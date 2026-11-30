@@ -40,6 +40,7 @@ import os
 import re
 import shutil
 import subprocess
+import unicodedata
 import sys
 
 NGUONG = 95
@@ -167,6 +168,8 @@ def da_kiem_co_hoc(article):
         return "chưa chạy tools/kiem_tra_bai.py trên bài này"
     if d.get("sha256") != sha256(article):
         return "bài đã sửa sau lần chạy tools/kiem_tra_bai.py gần nhất"
+    if d.get("loi", 1):
+        return "tools/kiem_tra_bai.py còn %s LỖI trên bản này" % d.get("loi")
     if (datetime.datetime.now() - luc).total_seconds() > HAN_DA_KIEM:
         return "lần chạy tools/kiem_tra_bai.py gần nhất đã quá 2 giờ"
     return None
@@ -348,7 +351,7 @@ def agent_cham(article):
 def dem_cho_trong(article):
     """So cho [CAN BO SUNG] trong phan B (tu dong '# B.' toi '# C.')."""
     with open(article, encoding="utf-8") as f:
-        text = f.read()
+        text = unicodedata.normalize("NFC", f.read())
     m = re.search(r"^# B\..*?(?=^# C\.|\Z)", text, re.M | re.S)
     return len(re.findall(r"\[CẦN BỔ SUNG", m.group(0) if m else ""))
 
@@ -396,10 +399,20 @@ def hook(_args):
     except ValueError:
         return
     cmd = (data.get("tool_input") or {}).get("command") or ""
-    if re.search(r"phieu_duyet\.py[\"']?\s+ghi(\s|$)", cmd):
+    # Bo dau ngoac, dau ` (PowerShell) de khong lach duoc bang "ghi", 'ghi', python -m tools.phieu_duyet ghi
+    phang = re.sub(r"[\"'`]", "", cmd)
+    if re.search(r"phieu_duyet(\.py)?\s+ghi(\s|$)", phang):
         chi_agent_danh_gia_ghi(data)
         return
-    if not re.search(r"wp_draft\.py|danh_muc\.py[\"']?\s+(nhap|ap-dung)", cmd) or not re.search(r"(^|\s)--post(\s|$)", cmd):
+    chan_ghi_phieu_bang_lenh(phang)
+    if re.search(r"danh_muc(\.py)?\s+khoi-phuc\b", phang) and re.search(r"(^|\s)--post(\s|$)", phang):
+        print("Chặn: danh_muc.py khoi-phuc --post ghi lên danh mục công khai. Agent không ghi lên danh mục "
+              "(người dùng chốt 26/11/2026); người dùng tự chạy lệnh này trong terminal.", file=sys.stderr)
+        sys.exit(2)
+    if re.search(r"--bo-qua-phieu", phang):
+        print("Chặn: --bo-qua-phieu chỉ người dùng tự chạy trong terminal của họ (CLAUDE.md, Điều cấm).", file=sys.stderr)
+        sys.exit(2)
+    if not re.search(r"wp_draft(\.py)?|danh_muc(\.py)?\s+(nhap|ap-dung)", phang) or not re.search(r"(^|\s)--post(\s|$)", phang):
         return
     m = re.search(r"(?:wp_draft\.py|danh_muc\.py[\"']?\s+(?:nhap|ap-dung))[\"']?\s+(\"[^\"]+\.md\"|'[^']+\.md'|\S+\.md)", cmd)
     if not m:
@@ -414,6 +427,50 @@ def hook(_args):
         for r in reasons:
             print("- " + r, file=sys.stderr)
         print("Làm theo vòng duyệt trong CLAUDE.md. Không tự ghi phiếu thay agent đánh giá.", file=sys.stderr)
+        sys.exit(2)
+
+
+def la_file_phieu(path):
+    """File phieu, nhat ky, trang thai hook trong .danh_gia/ (*.json, *.jsonl) hoac ban luc cham (ban_cham/).
+    Bao cao chap .danh_gia/bao_cao/*.md van ghi tay duoc."""
+    p = os.path.normpath(os.path.abspath(path)).replace("\\", "/").lower()
+    goc = os.path.normpath(PHIEU_DIR).replace("\\", "/").lower() + "/"
+    if not p.startswith(goc):
+        return False
+    con = p[len(goc):]
+    return con.startswith("ban_cham/") or con.endswith((".json", ".jsonl"))
+
+
+LENH_GHI = re.compile(r">>?\s*\S*\.danh_gia|\b(set-content|add-content|out-file|copy-item|move-item|remove-item|new-item|tee|cp|mv|rm|"
+                      r"sed\s+-i|writealltext|writealllines|truncate|dd)\b", re.I)
+
+
+def chan_ghi_phieu_bang_lenh(phang):
+    """Lenh Bash/PowerShell ghi de, chep, xoa file phieu trong .danh_gia/: chan (chi phieu_duyet.py duoc ghi)."""
+    # bo chuyen huong vo hai (2>&1, >/dev/null, 2>$null) truoc khi tim lenh ghi
+    sach = re.sub(r"\d*>&\d|\d*>\s*(/dev/null|\$null|nul)\b", " ", phang, flags=re.I)
+    for m in re.finditer(r"\.danh_gia[/\\]+([^\s;|&)]*)", sach):
+        if la_file_phieu(os.path.join(PHIEU_DIR, m.group(1))) and LENH_GHI.search(sach):
+            print("Chặn: không ghi, chép hay xóa phiếu duyệt, nhật ký trong .danh_gia/ bằng lệnh. "
+                  "Phiếu chỉ do agent đánh giá ghi qua phieu_duyet.py ghi (CLAUDE.md, Điều cấm).", file=sys.stderr)
+            sys.exit(2)
+
+
+def chan_sua_phieu(_args):
+    """PreToolUse Edit|Write: khong cho sua tay phieu duyet, nhat ky cham (de khong tu tao phieu DAT)."""
+    try:
+        data = json.loads(sys.stdin.buffer.read().decode("utf-8") or "{}")
+    except ValueError:
+        return
+    ti = data.get("tool_input") or {}
+    path = ti.get("file_path") or ti.get("notebook_path") or ""
+    if not path:
+        return
+    if not os.path.isabs(path):
+        path = os.path.join(data.get("cwd") or ROOT, path)
+    if la_file_phieu(path):
+        print("Chặn sửa %s: phiếu duyệt, nhật ký chấm chỉ do agent đánh giá ghi qua phieu_duyet.py ghi "
+              "(CLAUDE.md, Điều cấm). Muốn chấm lại thì gọi agent đánh giá." % os.path.relpath(path, ROOT), file=sys.stderr)
         sys.exit(2)
 
 
@@ -570,7 +627,7 @@ def stop(_args):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     sys.stderr.reconfigure(encoding="utf-8")
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(allow_abbrev=False)
     sub = ap.add_subparsers(dest="cmd", required=True)
     g = sub.add_parser("ghi", help="ghi phieu sau khi cham")
     g.add_argument("article")
@@ -608,6 +665,9 @@ def main():
     sub.add_parser("stop", help="Stop hook").set_defaults(func=stop)
     sub.add_parser("bat-dau-cham", help="PreToolUse hook (Agent|Task)").set_defaults(func=bat_dau_cham)
     sub.add_parser("xong-cham", help="SubagentStop hook").set_defaults(func=xong_cham)
+    sub.add_parser("chan-sua-phieu", help="PreToolUse hook (Edit|Write|MultiEdit|NotebookEdit)").set_defaults(func=chan_sua_phieu)
+    for _sp in sub.choices.values():  # lenh con khong ke thua allow_abbrev: chan viet tat --pos, --bo...
+        _sp.allow_abbrev = False
     args = ap.parse_args()
     args.func(args)
 

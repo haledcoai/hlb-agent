@@ -445,7 +445,7 @@ def lens_qua_wordpress(path, loai):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(allow_abbrev=False)
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("tim"); p.add_argument("tu_khoa")
     p.add_argument("--nen", choices=("youtube", "tiktok", "facebook", "instagram"), default="youtube")
@@ -457,6 +457,8 @@ def main():
     p = sub.add_parser("kiem-google"); p.add_argument("file"); p.add_argument("--url"); p.add_argument("--video")
     p.add_argument("--wp", action="store_true", help="tai tam len Media WordPress de chay Google Lens, xoa ngay sau do")
     p.set_defaults(func=kiem_google)
+    for _sp in sub.choices.values():  # lenh con khong ke thua allow_abbrev: chan viet tat --pos, --bo...
+        _sp.allow_abbrev = False
     args = ap.parse_args()
     args.func(args)
 

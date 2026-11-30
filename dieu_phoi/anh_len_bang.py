@@ -17,7 +17,7 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
 import tao_anh  # noqa: E402
 
-ap = argparse.ArgumentParser()
+ap = argparse.ArgumentParser(allow_abbrev=False)
 ap.add_argument("article")
 ap.add_argument("--tai-san", help="JSON ket qua tai anh len trang: {ten: {url, asset_id}}")
 ap.add_argument("--out", help="thu muc ghi file JSON tung dong")

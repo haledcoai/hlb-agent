@@ -164,7 +164,8 @@ def short(text, n=70):
 
 def parse(path):
     with open(path, encoding="utf-8") as f:
-        lines = f.read().splitlines()
+        # NFC: chu dang to hop (NFD, thuong gap khi dan tu web, macOS) lam regex tu cam, [CAN BO SUNG] khong khop
+        lines = unicodedata.normalize("NFC", f.read()).splitlines()
     sections, current = {}, None
     for no, line in enumerate(lines, 1):
         m = re.match(r"^# ([ABC])\.", line)
@@ -1043,7 +1044,7 @@ def ghi_da_kiem(article, n_err):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(allow_abbrev=False)
     ap.add_argument("article", nargs="?")
     ap.add_argument("--csv", help="file CSV san pham (mac dinh: file du_lieu_san_pham_*.csv moi nhat)")
     ap.add_argument("--gon", action="store_true", help="chi in LOI, CANH BAO va dong tom tat")
@@ -1076,6 +1077,13 @@ def main():
     global LOAI_BO
     LOAI_BO = doc_loai_bo(args.article)
     rep = Report()
+    with open(args.article, encoding="utf-8") as f:
+        goc = f.read()
+    if unicodedata.normalize("NFC", goc) != goc:
+        dong = next(i for i, l in enumerate(goc.splitlines(), 1) if unicodedata.normalize("NFC", l) != l)
+        rep.error(dong, "File có chữ tiếng Việt dạng tổ hợp (NFD), từ dòng này. Chuẩn hóa cả file về NFC "
+                        "(python -c \"import unicodedata,sys;p=sys.argv[1];t=open(p,encoding='utf-8').read();"
+                        "open(p,'w',encoding='utf-8',newline='\\n').write(unicodedata.normalize('NFC',t))\" <file>)")
     seo = seo_fields(a)
     if DM:
         LINK_DM = seo.get("Link danh mục", (None, ""))[1].strip("` ")

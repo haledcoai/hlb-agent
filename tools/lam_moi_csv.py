@@ -134,7 +134,7 @@ def khac_biet(old_rows, new_rows):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(allow_abbrev=False)
     ap.add_argument("--xem", action="store_true", help="chi in khac biet, khong ghi file")
     args = ap.parse_args()
 

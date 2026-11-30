@@ -316,7 +316,7 @@ def xem(args):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(allow_abbrev=False)
     sub = ap.add_subparsers(dest="lenh", required=True)
     p = sub.add_parser("luu-outline")
     p.add_argument("bai")
@@ -332,6 +332,8 @@ def main():
     p.add_argument("--luu", action="store_true", help="tải và lưu văn bản các bài blog trong top")
     p = sub.add_parser("xem")
     p.add_argument("bai")
+    for _sp in sub.choices.values():  # lenh con khong ke thua allow_abbrev: chan viet tat --pos, --bo...
+        _sp.allow_abbrev = False
     args = ap.parse_args()
     {"luu-outline": luu_outline, "luu-serp": luu_serp, "serp": serp, "xem": xem}[args.lenh](args)
 

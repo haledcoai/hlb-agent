@@ -671,8 +671,12 @@ def cmd_khoi_phuc(args):
     ban = doc_json(path)
     print("Khôi phục %s từ %s (lưu lúc %s)" % (c["slug"], os.path.relpath(path, ROOT), ban["luc"]))
     if not args.post:
-        print("Chạy thử, chưa ghi gì. Thêm --post để khôi phục.")
+        print("Chạy thử, chưa ghi gì. Thêm --post để khôi phục (chỉ người dùng tự chạy trong terminal).")
         return
+    # Nguoi dung chot 26/11/2026: Agent khong ghi len danh muc. Khoi phuc cung la ghi len danh muc cong khai,
+    # nen --post chi chay trong terminal cua nguoi dung (hook chan lenh nay trong phien Claude).
+    if not os.path.abspath(path).startswith(os.path.abspath(SAO_LUU) + os.sep):
+        sys.exit("Chỉ khôi phục từ file trong danh_muc/sao_luu/.")
     auth = wp_draft.credentials()
     sao_luu(c, auth)  # luu ca ban hien tai truoc khi ghi lai, de khoi phuc nham van quay lai duoc
     wp_draft.call("POST", "/wp/v2/product_cat/%d" % c["id"], {"description": ban["description"]}, auth=auth)
@@ -685,7 +689,7 @@ def cmd_khoi_phuc(args):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     sys.stderr.reconfigure(encoding="utf-8")
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(allow_abbrev=False)
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("ds").set_defaults(func=cmd_ds)
     t = sub.add_parser("tim")
@@ -717,6 +721,8 @@ def main():
     r.add_argument("--ban", help="file sao luu cu the (mac dinh: ban moi nhat)")
     r.add_argument("--post", action="store_true")
     r.set_defaults(func=cmd_khoi_phuc)
+    for _sp in sub.choices.values():  # lenh con khong ke thua allow_abbrev: chan viet tat --pos, --bo...
+        _sp.allow_abbrev = False
     args = ap.parse_args()
     args.func(args)
 

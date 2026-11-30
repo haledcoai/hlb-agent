@@ -609,7 +609,7 @@ def don_goc(article, m):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(allow_abbrev=False)
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("liet-ke"); p.add_argument("article"); p.set_defaults(func=liet_ke)
     p = sub.add_parser("phan-loai"); p.add_argument("article"); p.set_defaults(func=phan_loai)
@@ -643,6 +643,8 @@ def main():
     p = sub.add_parser("duyet"); p.add_argument("article"); p.add_argument("--ten", required=True)
     p.add_argument("--trang-thai", required=True, choices=("duyet", "lam_lai", "loai_bo", "cho_duyet")); p.add_argument("--ghi-chu")
     p.set_defaults(func=duyet)
+    for _sp in sub.choices.values():  # lenh con khong ke thua allow_abbrev: chan viet tat --pos, --bo...
+        _sp.allow_abbrev = False
     args = ap.parse_args()
     args.func(args)
 

@@ -370,7 +370,7 @@ def fill_rank_math(post_id, seo, auth):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(allow_abbrev=False)
     ap.add_argument("article")
     group = ap.add_mutually_exclusive_group(required=True)
     group.add_argument("--new", action="store_true", help="chu de moi")
