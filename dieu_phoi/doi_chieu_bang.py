@@ -37,8 +37,12 @@ def gio(iso):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    if len(sys.argv) != 2:
+    sys.stderr.reconfigure(encoding="utf-8")
+    if len(sys.argv) != 2 or sys.argv[1].startswith("-"):
         sys.exit(__doc__)
+    if not os.path.isdir(sys.argv[1]) or not os.path.isdir(os.path.join(sys.argv[1], "tu_khoa")) and not os.path.isdir(os.path.join(sys.argv[1], "da_xoa")):
+        # Thu muc export loi hoac rong: khong bao "moi bai chua co dong tren bang" (de Agent khong nap trung)
+        sys.exit("Không thấy dữ liệu bảng trong %s (cần thư mục tu_khoa/ hoặc da_xoa/ từ ArtifactData list). Kiểm tra lại out_dir." % sys.argv[1])
     goc = sys.argv[1]
     rows = {os.path.splitext(os.path.basename(p))[0]: doc(p) for p in glob.glob(os.path.join(goc, "tu_khoa", "*.json"))}
     bai_viet = {os.path.splitext(os.path.basename(p))[0]: doc(p) for p in glob.glob(os.path.join(goc, "bai_viet", "*.json"))}
@@ -57,6 +61,12 @@ def main():
                 print("- %s: dang_dung quá 1 giờ, Agent không xác nhận dừng: chuyển tam_dung, truoc_khi_dung là trạng thái chờ"
                       " tương ứng (DIEU_PHOI mục 3b)" % rid)
             continue
+        if r.get("trang_thai", "").startswith("dang_"):
+            t = gio(r.get("khoa_luc") or r.get("cap_nhat"))
+            if t and t.tzinfo and bay_gio - t > datetime.timedelta(hours=1):
+                lech += 1
+                print("- %s: %s có khoa_luc quá 1 giờ, lượt trước bị ngắt: đưa về trạng thái chờ tương ứng, ghi lịch sử "
+                      "\"Lượt trước bị ngắt, làm tiếp từ <tien_do>\" (DIEU_PHOI mục 4 bước 2)" % (rid, r["trang_thai"]))
         if not fb or r.get("trang_thai") in DUNG:
             continue
         path = os.path.join(ROOT, fb)
@@ -122,7 +132,9 @@ def main():
         if x.get("anh"):
             viec.append("xóa %d tài sản ảnh trên bảng (Artifact delete, path là asset_id)" % len([a for a in x["anh"] if a.get("asset_id")]))
         if x.get("xoa_nhap") and x.get("draft_id"):
-            viec.append("chuyển bản nháp WP %s vào Thùng rác (DELETE không force)" % x["draft_id"])
+            loai = "pages" if str(x.get("file_bai", "")).startswith("DM_") else "posts"
+            viec.append("chuyển %s WP %s vào Thùng rác: DELETE /wp-json/wp/v2/%s/%s không force"
+                        % ("Trang nháp" if loai == "pages" else "bản nháp", x["draft_id"], loai, x["draft_id"]))
         print("- da_xoa/%s (%s): %s; xong thì trang_thai da_xu_ly (DIEU_PHOI mục 3b)"
               % (xid, x.get("tu_khoa"), ", ".join(viec) or "không còn việc"))
     for path in sorted(glob.glob(os.path.join(ROOT, "Bai_*.md")) + glob.glob(os.path.join(ROOT, "DM_*.md"))):

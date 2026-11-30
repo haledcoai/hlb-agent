@@ -73,8 +73,12 @@ out = {
     "thay_doi": a.thay_doi,
     "ghi_chu": ghi_chu,
     "sha": sha,
+    # So cho [ANH] trong bai: bang dung de biet bai danh muc co buoc lam anh hay duyet thang o Trang nhap
+    "so_anh": sum(1 for l in body if l.strip().startswith("[ẢNH")),
     "diem": pd.get("diem_tinh"),
     "ket_luan": pd.get("ket_luan"),
     "cap_nhat": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
 }
+sys.stdout.reconfigure(encoding="utf-8")
+sys.stderr.reconfigure(encoding="utf-8")
 json.dump(out, sys.stdout, ensure_ascii=False)

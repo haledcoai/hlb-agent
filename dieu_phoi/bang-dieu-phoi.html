@@ -330,8 +330,8 @@ const STAGES = [
   { k: 4, t: "Duyệt bài", who: "you" },
   { k: 5, t: "Tạo ảnh", who: "agent" },
   { k: 6, t: "Duyệt ảnh", who: "you" },
-  { k: 7, t: "Hoàn thiện nháp, cập nhật danh mục", who: "agent" },
-  { k: 8, t: "Sẵn sàng đăng, đã cập nhật", who: "done" }
+  { k: 7, t: "Hoàn thiện nháp", who: "agent" },
+  { k: 8, t: "Sẵn sàng đăng, đã duyệt", who: "done" }
 ];
 const ST = {
   moi:              { t: "Chờ nghiên cứu", c: "agent", s: 1 },
@@ -370,7 +370,10 @@ const isOff = r => OFF.includes(r.trang_thai);
 const CHO = { dang_nghien_cuu: r => r.outline ? "sua_outline" : "moi", dang_viet: r => r.gop_y_bai || (r.gop_y_muc || []).length ? "sua_bai" : "cho_viet",
   dang_tao_anh: () => "cho_tao_anh", dang_hoan_thien: () => "cho_hoan_thien", dang_ap_dung: () => "cho_ap_dung" };
 const choCua = (r, t) => (CHO[t] ? CHO[t](r) : ST[t] && !OFF.includes(t) ? t : "moi");
-const ketDung = r => r.trang_thai === "dang_dung" && Date.now() - new Date(r.cap_nhat || 0) > 3600e3;
+// Cùng mốc với doi_chieu_bang.py: khoa_luc trước, không có thì cap_nhat
+const ketDung = r => r.trang_thai === "dang_dung" && Date.now() - (Date.parse(r.khoa_luc || r.cap_nhat || "") || 0) > 3600e3;
+// Agent đang làm (dang_*) mà khóa quá 1 giờ: lượt trước bị ngắt, cho gọi lại để lượt mới đưa về trạng thái chờ và làm tiếp
+const ketChay = r => !!(ST[r.trang_thai] || {}).run && Date.now() - (Date.parse(r.khoa_luc || r.cap_nhat || "") || 0) > 3600e3;
 
 let db = null, mcp = null, rows = [], cfg = {}, filter = "you", stageSel = 0, selId = null, readOnly = false, xoaId = null;
 const drafts = {}; let editOutline = false;
@@ -411,7 +414,8 @@ function renderFilters() {
 }
 
 function renderList() {
-  const shown = rows.filter(inFilter).sort((a, b) => (b.cap_nhat || "").localeCompare(a.cap_nhat || ""));
+  // So theo thời điểm, không so chuỗi: bảng ghi giờ UTC (Z), Agent ghi +07:00
+  const shown = rows.filter(inFilter).sort((a, b) => ms(b.cap_nhat) - ms(a.cap_nhat));
   if (!rows.length) { $("#list").innerHTML = `<div class="empty">Chưa có từ khóa nào. Mở "Nạp từ khóa" ở trên, dán nhóm từ khóa rồi bấm Nạp và giao Agent.</div>`; return; }
   if (!shown.length) { $("#list").innerHTML = `<div class="empty">Không có từ khóa nào ở mục này.</div>`; return; }
   $("#list").innerHTML = shown.map(r => {
@@ -460,10 +464,12 @@ function baiHtml(r, canNote) {
 }
 
 function watchBai() {
-  if (!db || baiFor === selId) return;
-  if (baiUnsub) { try { baiUnsub(); } catch (e) {} baiUnsub = null; }
-  baiFor = selId;
+  // Khóa theo cả file_bai: từ khóa mới chưa có file, Agent ghi file_bai sau thì phải đăng ký lại
   const r = rows.find(x => x.id === selId);
+  const key = selId ? selId + "|" + ((r && r.file_bai) || "") : null;
+  if (!db || baiFor === key) return;
+  if (baiUnsub) { try { baiUnsub(); } catch (e) {} baiUnsub = null; }
+  baiFor = key;
   if (!r || !r.file_bai) return;
   const id = selId;
   baiUnsub = db.doc("bai_viet/" + id).onSnapshot(d => { bai[id] = d.exists === false ? null : (d.data() || null); if (selId === id) renderDetail(); },
@@ -495,8 +501,11 @@ const ngayGio = iso => new Date(ms(iso)).toDateString() === new Date().toDateStr
 const goiLuc = r => r.goi_agent_luc || r.cap_nhat;
 const daNhan = r => ms(r.agent_nhan_luc) >= ms(goiLuc(r)) && !!r.agent_nhan_luc;
 const treNhan = r => !daNhan(r) && Date.now() - ms(goiLuc(r)) > hanNhan(r);
+// Agent đã nhận nhưng hết suất, ghi "làm ở lượt sau". Lịch không có cron (lượt 8:04 đã tắt) nên phải gọi lại mới có lượt sau
+const choLuotSau = r => daNhan(r) && /lượt sau/i.test(r.tien_do || "") && Date.now() - ms(r.agent_nhan_luc) > 30 * 60e3;
 function nhanHtml(r) {
   const td = r.tien_do ? `<span class="l2">${esc(r.tien_do)}</span>` : "";
+  if (choLuotSau(r)) return `<div class="stt"><span class="l1 warn">Agent đã nhận lúc ${ngayGio(r.agent_nhan_luc)} nhưng xếp hàng cho lượt sau.</span>${td}<span class="l2">Không có lượt chạy định kỳ, bấm Gọi lại Agent để mở lượt mới làm việc này.</span></div>`;
   if (daNhan(r)) return `<div class="stt"><span class="l1 ok">Agent đã nhận việc lúc ${ngayGio(r.agent_nhan_luc)}</span>${td}</div>`;
   const goi = `Đã gửi lệnh cho Agent lúc ${ngayGio(goiLuc(r))}.`;
   if (cfg.tam_dung_tat_ca) return `<div class="stt"><span class="l1">${goi}</span><span class="l2">Agent đang tạm dừng toàn bộ nên chưa nhận việc. Bỏ tạm dừng ở đầu trang để Agent làm.</span></div>`;
@@ -504,9 +513,10 @@ function nhanHtml(r) {
   const cho = r.goi_agent_kq === "ngay" ? "Agent đã được gọi chạy ngay, sẽ xác nhận nhận việc trong vài phút." : "Chưa gọi được Agent ngay. Nếu quá 1 giờ chưa thấy xác nhận, nút Gọi lại Agent sẽ hiện.";
   return `<div class="stt"><span class="l1">${goi} Chờ Agent xác nhận.</span><span class="l2">${cho}</span></div>`;
 }
-// Nút Gọi lại Agent: chỉ hiện khi Agent chưa nhận việc quá hạn (10 phút nếu đã gọi được ngay, 65 phút nếu chưa)
+// Nút Gọi lại Agent: hiện khi Agent chưa nhận việc quá hạn (10 phút nếu đã gọi được ngay, 65 phút nếu chưa),
+// khi Agent xếp việc cho "lượt sau" quá 30 phút, hoặc khi đang làm mà khóa quá 1 giờ (lượt bị ngắt)
 function runBtn(r, dis, dangLam) {
-  if (dangLam || !treNhan(r)) return "";
+  if (dangLam ? !ketChay(r) : !(treNhan(r) || choLuotSau(r))) return "";
   return `<button class="btn main" type="button" data-run ${dis}>Gọi lại Agent</button>`;
 }
 const tenBai = r => (r.file_bai || "").replace(/\.md$/, "");
@@ -517,6 +527,15 @@ const AP_DUNG_BOX = (r, dis) => `<div class="panel act box">
       <h3>Duyệt nội dung danh mục</h3>
       <p class="hint">Bấm duyệt là chốt bài. Nội dung chỉ nằm ở${LINK_NHAP(r)}, trạng thái nháp nên khách không thấy. Agent không ghi gì lên danh mục; khi muốn đưa lên, bạn tự chép từ Trang nháp vào danh mục trong wp-admin.</p>
       <div class="actions"><button class="btn ok" type="button" data-act="ap_dung" ${dis}>Duyệt, giữ ở Trang nháp</button>${DUNG_BTN(dis)}</div><div class="msg err" data-err hidden></div></div>`;
+
+// Số chỗ [ẢNH] của bài: bai_len_bang.py ghi so_anh, bài đưa lên trước đó thì đếm trong nội dung
+const soAnhBai = r => { const b = bai[r.id]; if (!b) return 0; if (typeof b.so_anh === "number") return b.so_anh; return (String(b.noi_dung || "").match(/^\s*\[ẢNH/gm) || []).length; };
+// Trạng thái đã xong (da_duyet_nhap, da_ap_dung, san_sang_dang): vẫn mở lại góp ý được, tạm dừng rồi xóa được
+const MO_LAI = (r, dis, note) => `<details class="sec"><summary>Mở lại để sửa bài</summary>
+      <label for="note-${esc(r.id)}">Góp ý cho Agent</label>
+      <textarea id="note-${esc(r.id)}" data-note="${esc(r.id)}" placeholder="Ví dụ: cập nhật giá model mới; rút khối trên còn 3 câu" ${dis}>${esc(note)}</textarea>
+      <div class="actions"><button class="btn redo" type="button" data-act="gop_y_bai" ${dis}>Gửi góp ý, sửa bài</button></div></details>
+    <div class="actions">${DUNG_BTN(dis)}</div><p class="hint">Muốn xóa từ khóa: bấm Tạm dừng rồi Xóa từ khóa.</p><div class="msg err" data-err hidden></div>`;
 
 function dungHtml(r, dis) {
   const ve = choCua(r, r.truoc_khi_dung || r.truoc_khi_bo || "moi"), veT = (ST[ve] || ST.moi).t;
@@ -542,7 +561,7 @@ function actionHtml(r) {
   if (t === "dang_dung" && !ketDung(r)) return `<div class="panel"><div class="working"><span class="dot"></span>Đang dừng: Agent làm xong bước nhỏ đang chạy, lưu lại rồi dừng, thường vài phút.</div>
     <div class="actions" style="margin-top:10px"><button class="btn main" type="button" data-act="huy_dung" ${dis}>Không dừng nữa</button></div><div class="msg err" data-err hidden></div></div>`;
   if (isOff(r)) return dungHtml(r, dis);
-  if (st(r).run) return `<div class="panel"><div class="stt"><span class="l1 working"><span class="dot"></span>Agent đang làm bước này${r.khoa_luc ? `, đã nhận lúc ${ngayGio(r.khoa_luc)}` : ""}</span><span class="l2">${r.tien_do ? esc(r.tien_do) + ". " : ""}Trang tự cập nhật khi xong.</span></div>
+  if (st(r).run) return `<div class="panel"><div class="stt"><span class="l1 working ${ketChay(r) ? "warn" : ""}"><span class="dot"></span>Agent đang làm bước này${r.khoa_luc ? `, đã nhận lúc ${ngayGio(r.khoa_luc)}` : ""}</span><span class="l2">${r.tien_do ? esc(r.tien_do) + ". " : ""}${ketChay(r) ? "Quá 1 giờ không thấy cập nhật, có thể lượt chạy đã bị ngắt. Bấm Gọi lại Agent để lượt mới làm tiếp từ chỗ dở." : "Trang tự cập nhật khi xong."}</span></div>
     <div class="actions">${runBtn(r, dis, true)}${DUNG_BTN(dis)}</div><div class="msg info" data-info hidden></div><div class="msg err" data-err hidden></div></div>`;
   const anhBox = anhTienDo(r);
   if (["moi", "sua_outline", "cho_viet", "sua_bai", "cho_tao_anh", "cho_hoan_thien", "cho_ap_dung", "cho_kiem_trang"].includes(t))
@@ -551,14 +570,16 @@ function actionHtml(r) {
       <h3>Duyệt outline</h3>
       <label for="note-${esc(r.id)}">Góp ý cho Agent</label>
       <textarea id="note-${esc(r.id)}" data-note="${esc(r.id)}" placeholder="Ví dụ: bỏ H2 về lịch sử đèn LED, thêm phần so sánh theo chiều cao trần 8 m và 12 m" ${dis}>${esc(note)}</textarea>
-      ${editOutline ? `<label for="ol-${esc(r.id)}">Outline (sửa trực tiếp, bấm Duyệt để dùng bản này)</label><textarea class="big" id="ol-${esc(r.id)}" data-ol="${esc(r.id)}" ${dis}>${esc(r.outline || "")}</textarea>` : ""}
+      ${editOutline ? `<label for="ol-${esc(r.id)}">Outline (sửa trực tiếp, bấm Duyệt để dùng bản này)</label><textarea class="big" id="ol-${esc(r.id)}" data-ol="${esc(r.id)}" ${dis}>${esc(drafts["ol:" + r.id] ?? r.outline ?? "")}</textarea>` : ""}
       <div class="actions">
         <button class="btn ok" type="button" data-act="duyet_outline" ${dis}>Duyệt outline, cho viết bài</button>
         <button class="btn redo" type="button" data-act="gop_y_outline" ${dis}>Gửi góp ý, làm lại outline</button>
         <button class="btn ghost" type="button" data-act="sua_tay" ${dis}>${editOutline ? "Thôi sửa trực tiếp" : "Sửa outline trực tiếp"}</button>
         <button class="btn stop" type="button" data-act="dung" ${dis}>Tạm dừng</button>
       </div><div class="msg err" data-err hidden></div></div>`;
-  if (t === "cho_duyet_bai" && laDm(r) && !(r.anh_tong > 0)) return `<div class="panel act box">
+  // Bài danh mục: chưa tải xong bài thì chưa biết có [ẢNH] không, chưa hiện nút duyệt để khỏi bấm nhầm luồng
+  if (t === "cho_duyet_bai" && laDm(r) && !(r.anh_tong > 0) && r.file_bai && bai[r.id] === undefined) return `<div class="panel"><p class="hint">Đang tải bài để biết bài có ảnh hay không...</p></div>`;
+  if (t === "cho_duyet_bai" && laDm(r) && !(r.anh_tong > 0) && !soAnhBai(r)) return `<div class="panel act box">
       <h3>Duyệt nội dung danh mục</h3>
       <p class="hint">Đọc bài ngay bên dưới, góp ý thẳng vào từng mục. Chưa ưng thì gửi góp ý, Agent sửa và chấm lại.</p>
       <label for="note-${esc(r.id)}">Nhận xét, góp ý thêm</label>
@@ -571,8 +592,8 @@ function actionHtml(r) {
       <p class="hint">Agent đã ghi khối dưới, SEO title, meta description. Khối trên lưới sản phẩm nằm ở ô riêng của theme, chưa ghi được qua API. Chép đoạn HTML dưới đây, mở danh mục trong wp-admin (Sản phẩm, Danh mục), dán vào ô mô tả phía trên (chế độ Văn bản/Text), lưu lại rồi bấm "Đã dán khối trên".</p>
       <textarea class="big" readonly id="kt-${esc(r.id)}" aria-label="HTML khối trên">${esc(kt)}</textarea>
       <div class="actions"><button class="btn main" type="button" data-copy="kt-${esc(r.id)}">Chép HTML</button><button class="btn ok" type="button" data-act="da_dan" ${dis}>Đã dán khối trên</button></div><div class="msg err" data-err hidden></div></div>`; }
-  if (t === "da_duyet_nhap") return `<div class="panel"><p>Đã duyệt. Nội dung nằm ở${LINK_NHAP(r)}, khách chưa thấy. Agent không ghi lên danh mục; bạn tự chép vào danh mục trong wp-admin khi muốn đưa lên.</p></div>`;
-  if (t === "da_ap_dung") return `<div class="panel"><p>Đã cập nhật lên danh mục${r.ap_dung && r.ap_dung.luc ? ` lúc ${fmt(r.ap_dung.luc)}` : ""}.${r.link_danh_muc ? ` <a href="${esc(r.link_danh_muc)}" target="_blank" rel="noopener">Mở trang danh mục</a>.` : ""} Bản cũ lưu ở <code>${esc((r.ap_dung && r.ap_dung.sao_luu) || "danh_muc/sao_luu/")}</code>; muốn khôi phục thì nhắn trong chat.</p></div>`;
+  if (t === "da_duyet_nhap") return `<div class="panel"><p>Đã duyệt. Nội dung nằm ở${LINK_NHAP(r)}, khách chưa thấy. Agent không ghi lên danh mục; bạn tự chép vào danh mục trong wp-admin khi muốn đưa lên.</p>${MO_LAI(r, dis, note)}</div>`;
+  if (t === "da_ap_dung") return `<div class="panel"><p>Đã cập nhật lên danh mục${r.ap_dung && r.ap_dung.luc ? ` lúc ${fmt(r.ap_dung.luc)}` : ""}.${r.link_danh_muc ? ` <a href="${esc(r.link_danh_muc)}" target="_blank" rel="noopener">Mở trang danh mục</a>.` : ""} Bản cũ lưu ở <code>${esc((r.ap_dung && r.ap_dung.sao_luu) || "danh_muc/sao_luu/")}</code>; muốn khôi phục thì nhắn trong chat.</p>${MO_LAI(r, dis, note)}</div>`;
   if (t === "cho_duyet_bai") return `<div class="panel act box">
       <h3>Duyệt bài</h3>
       <p class="hint">Đọc bài ngay bên dưới, góp ý thẳng vào từng mục. Ô này dành cho nhận xét chung và trả lời câu hỏi của Agent theo số.</p>
@@ -600,7 +621,7 @@ function actionHtml(r) {
         <button class="btn ok" type="button" data-act="tra_loi" ${dis}>Gửi trả lời, cho Agent làm tiếp</button>
         <button class="btn stop" type="button" data-act="dung" ${dis}>Tạm dừng</button>
       </div><div class="msg err" data-err hidden></div></div>`;
-  if (t === "san_sang_dang") return `<div class="panel"><p>Bản nháp đã đủ bài và ảnh. Mở wp-admin, xóa khối GHI CHÚ BIÊN TẬP rồi tự bấm đăng.</p><div class="actions">${DUNG_BTN(dis)}</div><div class="msg err" data-err hidden></div></div>`;
+  if (t === "san_sang_dang") return `<div class="panel"><p>Bản nháp đã đủ bài và ảnh. Mở wp-admin, xóa khối GHI CHÚ BIÊN TẬP rồi tự bấm đăng.</p>${MO_LAI(r, dis, note)}</div>`;
   return "";
 }
 
@@ -707,7 +728,7 @@ function renderAgent() {
     anh: `<div class="actions"><button class="btn redo" type="button" data-go="anh">Mở tab Kiểm duyệt hình ảnh</button></div>`
   };
   const feed = rows.flatMap(r => (Array.isArray(r.lich_su) ? r.lich_su : []).map(h => ({ ...h, kw: r.tu_khoa, id: r.id })))
-    .sort((a, b) => (b.luc || "").localeCompare(a.luc || "")).slice(0, 15);
+    .sort((a, b) => ms(b.luc) - ms(a.luc)).slice(0, 15);
   $("#pane-agent").innerHTML = `
     <div class="bar"><h2>5 Agent con</h2><span class="side">Quy tắc từng Agent giữ nguyên trong các file bên dưới.</span></div>
     <div class="agents">${AGENTS.map(a => `<article class="acard">
@@ -756,15 +777,15 @@ function renderAnh() {
       </div></article>`;
   };
   const req = b => {
-    const items = yeuCau.filter(r => r.bai === b).sort((x, y) => (x.tao_luc || "").localeCompare(y.tao_luc || ""));
+    const items = yeuCau.filter(r => r.bai === b).sort((x, y) => ms(x.tao_luc) - ms(y.tao_luc));
     const cho = items.some(r => r.trang_thai !== "da_xu_ly");
     return `<details class="req"${cho ? " open" : ""}><summary>Yêu cầu thêm ảnh${items.length ? ` (${items.length})` : ""}</summary>
       <p class="hint">Ghi tên file hoặc mô tả ảnh còn thiếu. Agent tạo ảnh rồi đưa lên đây để bạn duyệt.</p>
       ${items.length ? `<ul>${items.map(r => `<li><span class="pill ${r.trang_thai === "da_xu_ly" ? "done" : "you"}">${r.trang_thai === "da_xu_ly" ? "Đã tạo" : "Chờ tạo"}</span>
         <span class="txt">${esc(r.noi_dung)}${r.ghi_chu ? ` (${esc(r.ghi_chu)})` : ""}${r.phan_hoi ? `<br><small>${esc(r.phan_hoi)}</small>` : ""}</span>
         ${r.trang_thai !== "da_xu_ly" && !readOnly ? `<button class="btn ghost" type="button" data-rdel="${esc(r.id)}">Xóa</button>` : ""}</li>`).join("")}</ul>` : ""}
-      ${readOnly ? "" : `<form data-rbai="${esc(b)}"><input type="text" name="noi_dung" required aria-label="Ảnh cần thêm" placeholder="Tên file hoặc mô tả ảnh">
-        <input type="text" name="ghi_chu" aria-label="Ghi chú vị trí" placeholder="Đặt ở đoạn nào, cần thể hiện gì (không bắt buộc)">
+      ${readOnly ? "" : `<form data-rbai="${esc(b)}"><input type="text" name="noi_dung" id="yc-noi-${esc(b)}" required aria-label="Ảnh cần thêm" placeholder="Tên file hoặc mô tả ảnh" value="${esc(drafts["yc:" + b + ":noi_dung"] ?? "")}">
+        <input type="text" name="ghi_chu" id="yc-ghi-${esc(b)}" aria-label="Ghi chú vị trí" placeholder="Đặt ở đoạn nào, cần thể hiện gì (không bắt buộc)" value="${esc(drafts["yc:" + b + ":ghi_chu"] ?? "")}">
         <div class="actions"><button class="btn ok" type="submit">Gửi yêu cầu</button></div></form>`}</details>`;
   };
   $("#pane-anh").innerHTML = `
@@ -813,7 +834,12 @@ function showPane(k) {
   render();
 }
 
+// Đang gõ tiếng Việt (bộ gõ Telex/VNI đang ghép chữ) thì hoãn vẽ lại, vẽ khi ghép xong, để không cắt ngang chữ đang gõ
+let dangGhep = false, choVe = false;
+document.addEventListener("compositionstart", () => { dangGhep = true; });
+document.addEventListener("compositionend", () => { dangGhep = false; if (choVe) { choVe = false; render(); } });
 function render() {
+  if (dangGhep) { choVe = true; return; }
   const a = document.activeElement, aid = a && a.id, pos = a && a.selectionStart;
   watchBai(); renderStages(); renderFilters(); renderList(); renderDetail();
   if (pane === "agent") renderAgent(); else if (pane === "anh") renderAnh(); else if (pane === "cham") renderCham();
@@ -852,9 +878,21 @@ async function act(r, kind, btn) {
   const need = ["gop_y_outline", "tra_loi"].concat(muc.length ? [] : ["gop_y_bai"]);
   if (need.includes(kind) && !note) { showErr("Ghi nội dung góp ý hoặc trả lời để Agent biết cần làm gì."); noteEl && noteEl.focus(); return; }
   if (kind === "sua_tay") { editOutline = !editOutline; renderDetail(); return; }
-  const lich = Array.isArray(r.lich_su) ? r.lich_su.slice(-60) : [];
   const upd = { cap_nhat: now() };
   let viec = "", queue = false;
+  if (["dung", "huy_dung", "tiep_tuc", "duyet_outline", "gop_y_outline", "duyet_bai", "gop_y_bai", "ap_dung", "da_dan", "anh_xong", "tra_loi"].includes(kind)) {
+    // Kho dữ liệu không có transaction: đọc lại bản mới nhất ngay trước khi ghi, để không ghi đè lich_su Agent vừa thêm
+    // và không đổi trạng thái theo bản cũ (ví dụ Agent vừa chuyển tam_dung mà mình bấm "Không dừng nữa")
+    try {
+      const d = await db.doc("tu_khoa/" + r.id).get();
+      if (d.exists === false) { showErr("Từ khóa này không còn trên bảng."); return; }
+      const moi = d.data() || {};
+      if (moi.trang_thai !== r.trang_thai) { showErr(`Agent vừa đổi trạng thái sang "${(ST[moi.trang_thai] || {}).t || moi.trang_thai}". Xem lại rồi bấm lại.`); return; }
+      r = { ...r, ...moi };
+    } catch (e) { showErr("Chưa đọc được dữ liệu mới nhất, thử lại sau ít giây."); return; }
+  }
+  // Lịch sử chỉ thêm vào cuối (DIEU_PHOI mục 2), không cắt bớt dòng cũ
+  const lich = Array.isArray(r.lich_su) ? r.lich_su : [];
   if (kind === "duyet_outline") {
     const olEl = document.querySelector(`[data-ol="${CSS.escape(r.id)}"]`);
     if (olEl && olEl.value.trim() !== (r.outline || "").trim()) { upd.outline = olEl.value; viec = "Duyệt outline (đã sửa trực tiếp)"; } else viec = "Duyệt outline";
@@ -883,7 +921,7 @@ async function act(r, kind, btn) {
   btn.disabled = true;
   try {
     await db.doc("tu_khoa/" + r.id).update(upd);
-    delete drafts[r.id]; Object.keys(drafts).filter(k => k.startsWith(r.id + "#")).forEach(k => delete drafts[k]); editOutline = false;
+    delete drafts[r.id]; delete drafts["ol:" + r.id]; Object.keys(drafts).filter(k => k.startsWith(r.id + "#")).forEach(k => delete drafts[k]); editOutline = false;
     if (queue) { const m = await fireAgent(`Bảng điều phối: ${viec.split(":")[0]} cho từ khóa "${r.tu_khoa}" (${r.id}).`); flash(m); ghiKetQuaGoi([r.id]); }
   } catch (e) {
     btn.disabled = false;
@@ -894,9 +932,13 @@ async function act(r, kind, btn) {
 function flash(m) { $("#runInfo").textContent = m; }
 async function ghiKetQuaGoi(ids) { for (const id of ids) { try { await db.doc("tu_khoa/" + id).update({ goi_agent_kq: fireOk ? "ngay" : "dinh_ky" }); } catch (e) {} } }
 async function goiLai(r, b) {
-  const t = now(), lich = Array.isArray(r.lich_su) ? r.lich_su.slice(-60) : [];
+  const t = now();
   b.disabled = true;
-  try { await db.doc("tu_khoa/" + r.id).update({ goi_agent_luc: t, cap_nhat: t, lich_su: [...lich, { luc: t, ai: "ban", viec: "Bấm Gọi lại Agent" }] }); } catch (e) {}
+  try {
+    const d = await db.doc("tu_khoa/" + r.id).get(), moi = (d.data && d.data()) || r;  // bản mới nhất, không ghi đè lich_su Agent vừa thêm
+    const lich = Array.isArray(moi.lich_su) ? moi.lich_su : [];
+    await db.doc("tu_khoa/" + r.id).update({ goi_agent_luc: t, cap_nhat: t, lich_su: [...lich, { luc: t, ai: "ban", viec: "Bấm Gọi lại Agent" }] });
+  } catch (e) {}
   flash(await fireAgent(`Bảng điều phối: bạn gọi lại Agent cho từ khóa "${r.tu_khoa}" (${r.id}).`));
   ghiKetQuaGoi([r.id]); b.disabled = false;
 }
@@ -909,8 +951,12 @@ async function xoaTuKhoa(r, btn, showErr) {
   const xoaNhap = !!(document.getElementById("xoaNhap") || {}).checked;
   btn.disabled = true;
   try {
+    // Xóa dở rồi bấm lại: giữ danh sách ảnh của lần trước (các dòng anh đó đã bị xóa khỏi bảng), để Agent vẫn xóa được tài sản ảnh
+    let anhCu = [];
+    try { const d = await db.doc("da_xoa/" + r.id).get(); if (d.exists !== false) anhCu = ((d.data() || {}).anh) || []; } catch (e) {}
+    const dsAnh = [...anhCu, ...rsAnh.map(a => ({ id: a.id, ten: a.ten || "", asset_id: a.asset_id || "" }))].filter((a, i, ds) => ds.findIndex(x => x.id === a.id) === i);
     await db.doc("da_xoa/" + r.id).set({ tu_khoa: r.tu_khoa, file_bai: r.file_bai || "", draft_id: r.draft_id || "", thu_nghiem: !!r.thu_nghiem,
-      xoa_nhap: xoaNhap && !!r.draft_id && !r.thu_nghiem, anh: rsAnh.map(a => ({ id: a.id, ten: a.ten || "", asset_id: a.asset_id || "" })).slice(0, 200),
+      xoa_nhap: xoaNhap && !!r.draft_id && !r.thu_nghiem, anh: dsAnh.slice(0, 200),
       trang_thai: "cho_xu_ly", luc: now() });
     for (const a of rsAnh) await db.doc("anh/" + a.id).delete();
     for (const y of rsYc) await db.doc("yeu_cau/" + y.id).delete();
@@ -929,12 +975,21 @@ async function datDungTatCa(bat, btn) {
   btn.disabled = true;
   try {
     await db.doc("cau_hinh/chung").update({ tam_dung_tat_ca: bat, tam_dung_luc: now() });
-    if (!bat) flash(await fireAgent("Bảng điều phối: bạn cho Agent chạy lại."));
+    if (!bat) {
+      flash(await fireAgent("Bảng điều phối: bạn cho Agent chạy lại."));
+      // Tính lại mốc chờ xác nhận cho các việc đang xếp hàng, để bảng không báo ngay "chưa xác nhận sau hơn 1 giờ"
+      const t = now(), cho = rows.filter(r => cls(r) === "agent" && !st(r).run && !daNhan(r)).map(r => r.id);
+      for (const id of cho) { try { await db.doc("tu_khoa/" + id).update({ goi_agent_luc: t }); } catch (e) {} }
+      ghiKetQuaGoi(cho);
+    }
   } catch (e) { flash(e && e.code === "permission_denied" ? "Bạn chỉ có quyền xem trang này." : "Chưa lưu được, thử lại sau ít giây."); }
   btn.disabled = false;
 }
 
-document.addEventListener("input", e => { const d = e.target.dataset || {}; if (d.note) drafts[d.note] = e.target.value; if (d.anote) drafts["anh:" + d.anote] = e.target.value; if (d.muc) { drafts[d.muc] = e.target.value; e.target.closest(".mgy")?.classList.toggle("has", !!e.target.value); } });
+document.addEventListener("input", e => { const d = e.target.dataset || {}; if (d.note) drafts[d.note] = e.target.value;
+  // Giữ chữ đang soạn khi bảng vẽ lại (Agent vừa ghi tien_do, ảnh mới...): outline sửa trực tiếp, form yêu cầu thêm ảnh
+  if (d.ol) drafts["ol:" + d.ol] = e.target.value;
+  { const f = e.target.closest && e.target.closest("form[data-rbai]"); if (f && e.target.name) drafts["yc:" + f.dataset.rbai + ":" + e.target.name] = e.target.value; } if (d.anote) drafts["anh:" + d.anote] = e.target.value; if (d.muc) { drafts[d.muc] = e.target.value; e.target.closest(".mgy")?.classList.toggle("has", !!e.target.value); } });
 
 document.addEventListener("click", async e => {
   const b = e.target.closest("button"); if (!b) return;
@@ -980,7 +1035,8 @@ document.addEventListener("submit", async e => {
   e.preventDefault(); if (!db) return;
   const noi = f.noi_dung.value.trim(); if (!noi) return;
   const btn = f.querySelector("button"); btn.disabled = true;
-  try { await db.collection("yeu_cau").add({ bai: f.dataset.rbai, noi_dung: noi, ghi_chu: f.ghi_chu.value.trim(), trang_thai: "moi", tao_luc: now() }); f.reset(); }
+  try { await db.collection("yeu_cau").add({ bai: f.dataset.rbai, noi_dung: noi, ghi_chu: f.ghi_chu.value.trim(), trang_thai: "moi", tao_luc: now() }); f.reset();
+    delete drafts["yc:" + f.dataset.rbai + ":noi_dung"]; delete drafts["yc:" + f.dataset.rbai + ":ghi_chu"]; }
   catch (err) { btn.disabled = false; }
 });
 
@@ -1031,11 +1087,11 @@ $("#addForm").addEventListener("submit", async e => {
 
 { const h = (location.hash || "").slice(1); if (["agent", "anh", "cham"].includes(h)) showPane(h); else render(); }
 (async () => {
-  db = await claude.use("db");
+  try { db = await claude.use("db"); } catch (e) { db = null; }
   if (!db) { $("#list").innerHTML = `<div class="empty">Không mở được dữ liệu. Đăng nhập claude.ai rồi mở lại trang.</div>`; return; }
-  const user = await claude.use("user");
-  if (user && (await user.can("data.write")) === false) readOnly = true;
-  claude.use("mcp").then(m => { mcp = m; });
+  // Lỗi ở quyền người xem hay kết nối gọi Agent không được làm đứng trang: vẫn đăng ký dữ liệu bên dưới
+  try { const user = await claude.use("user"); if (user && (await user.can("data.write")) === false) readOnly = true; } catch (e) {}
+  claude.use("mcp").then(m => { mcp = m; }).catch(() => { mcp = null; });
   db.collection("tu_khoa").onSnapshot(s => { rows = s.docs.map(d => ({ id: d.id, ...d.data() })); if (!selId) { const f = rows.find(r => cls(r) === "you"); if (f) selId = f.id; } render(); },
     () => { $("#list").innerHTML = `<div class="empty">Mất kết nối dữ liệu. Tải lại trang.</div>`; });
   db.doc("cau_hinh/chung").onSnapshot(d => { cfg = d.data() || {}; render(); }, () => {});
