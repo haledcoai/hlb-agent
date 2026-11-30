@@ -9,9 +9,10 @@ Cach dung:
   python tools/anh_video.py khung <url | file video> --bai <file_bai.md> [--tu 0:30 --den 3:00] [--so 24]
         # tai doan video (toi da 1080p, chi hinh), cat khung, bo khung mo, toi, trung nhau, trung thumbnail,
         # bo 5% dau va cuoi video; xuat bang-xem.jpg (luoi khung co so va moc thoi gian) va khung.json
-  python tools/anh_video.py kiem-google <file_anh.jpg> [--url <link anh cong khai>] [--video <id>]
+  python tools/anh_video.py kiem-google <file_anh.jpg> [--wp | --url <link anh cong khai>] [--video <id>]
         # so voi thumbnail video va moi anh trong anh/*/ (khong dung lai mot khung cho bai khac);
-        # co --url thi kiem tra them bang Google Lens (SerpApi): Google da co anh nay thi bao LOAI
+        # --wp: tai tam len Media WordPress (ten kiem-lens-<ma>.jpg), chay Google Lens, xoa han media tam ngay;
+        # --url: Google Lens tren link co san. Google da co anh nay o trang khac thi bao LOAI
 
 Khung luu o anh/<ten bai>/_goc/video-<id>/ (tao_anh.py kiem tu xoa _goc/ khi du anh).
 Sau khi chon khung: tao_anh.py chuan-hoa <khung> anh/<bai>/<ten>.jpg [--vung x,y,rong,cao],
@@ -381,25 +382,12 @@ def kiem_google(args):
     for t in glob.glob(os.path.join(thu_muc, "_goc", "video-%s" % (args.video or "*"), "thumbnail.jpg")):
         if khoang_cach(h, dhash(t)) <= 10:
             loai.append("giống thumbnail video %s" % os.path.relpath(t, ROOT))
-    # 3. Google Lens (can link anh cong khai)
+    # 3. Google Lens (can link anh cong khai): --url, hoac --wp tai tam len Media WordPress roi xoa ngay (chot 30/11/2026)
     lens = "chưa kiểm tra Google Lens (không có link ảnh công khai)"
     if args.url:
-        key = os.environ.get("SERPAPI_KEY")
-        if not key:
-            sys.exit("Thiếu biến môi trường SERPAPI_KEY")
-        q = urllib.parse.urlencode({"engine": "google_lens", "url": args.url, "type": "exact_matches", "api_key": key})
-        with urllib.request.urlopen(urllib.request.Request("https://serpapi.com/search.json?" + q,
-                                                           headers={"User-Agent": "HLB-anh/1.0"}), timeout=90) as r:
-            data = json.loads(r.read())
-        if data.get("error") and "hasn't returned any results" not in data["error"]:
-            lens = "Google Lens lỗi: %s" % data["error"]
-        else:
-            trung = [x.get("link") for x in data.get("exact_matches", []) if args.url not in (x.get("link") or "")]
-            if trung:
-                loai.append("Google đã có ảnh này (%d trang): %s" % (len(trung), ", ".join(trung[:3])))
-                lens = "Google Lens: có %d trang trùng" % len(trung)
-            else:
-                lens = "Google Lens: không thấy trang nào có ảnh này"
+        lens = google_lens(args.url, loai)
+    elif args.wp and not loai:  # da trung anh co san thi khong can tai len
+        lens = lens_qua_wordpress(path, loai)
     if loai:
         print("LOẠI: %s" % args.file)
         for x in loai:
@@ -407,6 +395,52 @@ def kiem_google(args):
         print(lens)
         sys.exit(1)
     print("ĐẠT: %s không trùng ảnh đã có, không trùng thumbnail. %s" % (args.file, lens))
+
+
+def google_lens(url, loai, bo_qua=()):
+    """Tim anh tren Google Lens (SerpApi). Trang trung (tru chinh link anh va cac ten mien bo_qua) them vao loai."""
+    key = os.environ.get("SERPAPI_KEY")
+    if not key:
+        sys.exit("Thiếu biến môi trường SERPAPI_KEY")
+    q = urllib.parse.urlencode({"engine": "google_lens", "url": url, "type": "exact_matches", "api_key": key})
+    with urllib.request.urlopen(urllib.request.Request("https://serpapi.com/search.json?" + q,
+                                                       headers={"User-Agent": "HLB-anh/1.0"}), timeout=90) as r:
+        data = json.loads(r.read())
+    if data.get("error") and "hasn't returned any results" not in data["error"]:
+        return "Google Lens lỗi: %s" % data["error"]
+    trung = [x.get("link") or "" for x in data.get("exact_matches", [])]
+    trung = [l for l in trung if url not in l and not any(d in l for d in bo_qua)]
+    if trung:
+        loai.append("Google đã có ảnh này (%d trang): %s" % (len(trung), ", ".join(trung[:3])))
+        return "Google Lens: có %d trang trùng" % len(trung)
+    return "Google Lens: không thấy trang nào có ảnh này"
+
+
+def lens_qua_wordpress(path, loai):
+    """Tai anh len Media WordPress voi ten tam (khong chiem ten file that, tranh trung slug khi dang that),
+    chay Google Lens tren link cong khai, roi xoa han media tam du ket qua the nao."""
+    import shutil
+    import tempfile
+    import uuid
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import wp_draft
+    auth = wp_draft.credentials()
+    tmp_dir = tempfile.mkdtemp()
+    tam = os.path.join(tmp_dir, "kiem-lens-%s.jpg" % uuid.uuid4().hex[:12])
+    shutil.copyfile(path, tam)
+    media_id = None
+    try:
+        media_id, url = wp_draft.upload_media(tam, "", "Ảnh tạm kiểm tra Google Lens, tự xóa", "", auth)
+        return google_lens(url, loai, bo_qua=(urllib.parse.urlparse(wp_draft.API).netloc,))
+    finally:
+        shutil.rmtree(tmp_dir, ignore_errors=True)
+        if media_id:
+            try:
+                wp_draft.call("DELETE", "/wp/v2/media/%d?force=true" % media_id, auth=auth)
+                print("Đã xóa media tạm %d trên WordPress" % media_id)
+            except Exception as e:
+                print("CẢNH BÁO: chưa xóa được media tạm %d trên WordPress (%s). Báo người dùng xóa trong Media."
+                      % (media_id, e))
 
 
 def main():
@@ -421,6 +455,7 @@ def main():
     p.add_argument("--so", type=int, default=24); p.add_argument("--giu-video", action="store_true")
     p.set_defaults(func=khung)
     p = sub.add_parser("kiem-google"); p.add_argument("file"); p.add_argument("--url"); p.add_argument("--video")
+    p.add_argument("--wp", action="store_true", help="tai tam len Media WordPress de chay Google Lens, xoa ngay sau do")
     p.set_defaults(func=kiem_google)
     args = ap.parse_args()
     args.func(args)
