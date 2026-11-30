@@ -1,6 +1,6 @@
 # Agent điều phối HLB
 
-Cập nhật: 31/10/2026. File này là quy trình cho phiên Claude chạy theo lịch (hoặc khi bảng gọi Agent lúc người dùng thao tác) trên trang **Bảng điều phối HLB**: https://claude.ai/artifact/57apPM1U3HKFqe2PVvFsXM
+Cập nhật: 30/11/2026. File này là quy trình cho phiên Claude chạy theo lịch (hoặc khi bảng gọi Agent lúc người dùng thao tác) trên trang **Bảng điều phối HLB**: https://claude.ai/artifact/57apPM1U3HKFqe2PVvFsXM
 
 **Từ 28/10/2026 mỗi lượt chạy là một phiên mới.** Đọc `dieu_phoi/TRANG_THAI.md` (quyết định đã chốt, trạng thái từ khóa, việc còn chờ) ngay sau file này. Phiên mới không nhắn được vào chat: báo người dùng qua bảng.
 
@@ -10,7 +10,7 @@ Cập nhật: 31/10/2026. File này là quy trình cho phiên Claude chạy theo
 
 Agent điều phối không có quy tắc nội dung riêng. Nó chỉ đọc bảng, gọi đúng Agent cho từng bước và ghi kết quả về bảng. Quy tắc của từng Agent giữ nguyên.
 
-**Mô hình phòng ban (người dùng chốt 28/10/2026).** Người dùng chỉ giao việc qua Bảng điều phối. Agent điều phối là trưởng phòng: đọc bảng, giao việc cho Agent con, kiểm tra kết quả, ghi bảng, commit, đăng bản nháp. Trưởng phòng **không tự nghiên cứu, viết hay sửa bài**; mọi việc nội dung giao cho Agent con bằng công cụ Agent:
+**Mô hình phòng ban (người dùng chốt 28/10/2026).** Người dùng giao việc qua Bảng điều phối, hoặc gõ thẳng trong chat Claude Code khi ngồi ở máy (người dùng chốt 30/11/2026, cả hai đường đều phải chạy ngay). Agent điều phối là trưởng phòng: đọc bảng, giao việc cho Agent con, kiểm tra kết quả bằng script, ghi bảng, commit, đăng bản nháp. Trưởng phòng **không tự nghiên cứu, viết hay sửa bài**; mọi việc nội dung giao cho Agent con bằng công cụ Agent:
 
 | Nhân viên (sub agent) | Việc | Gọi khi |
 |---|---|---|
@@ -19,13 +19,20 @@ Agent điều phối không có quy tắc nội dung riêng. Nó chỉ đọc b�
 | `danh-gia-noi-dung`, `danh-gia-danh-muc` | Chấm, ghi phiếu | Sau mỗi lần viết hoặc sửa |
 | `tao-anh` | Ảnh | `cho_tao_anh`, ảnh `lam_lai`, yêu cầu ảnh `moi` |
 
+**Nhanh và ít token (người dùng chốt 30/11/2026):**
+- Agent điều phối chạy model `sonnet` (trước đó Opus): việc của nó là giao việc, chạy script, ghi bảng, không cần model đắt.
+- **Không đọc lại việc của Agent con.** Trưởng phòng không mở file bài, outline, báo cáo chấm để xem lại. Chỉ đọc dòng `KẾT LUẬN` trong báo cáo của Agent con và kết quả script (`kiem_tra_bai.py`, `outline_len_bang.py`, `bai_len_bang.py`, `phieu_duyet.py`). Báo cáo chấm thì truyền đường dẫn cho Agent con chế độ `sua`, không đọc. Chỉ mở file khi script báo LỖI hoặc Agent con trả `CHUA_XONG`.
+- **Chạy song song:** mỗi đợt giao tối đa 3 từ khóa cùng lúc, mỗi từ khóa một Agent con riêng (nhiều lời gọi Agent trong cùng một tin nhắn). Từ khóa chờ người dùng duyệt không chặn từ khóa khác.
+- **Tối đa 2 vòng chấm**, vòng 2 chỉ chấm phần đã sửa (CLAUDE.md, Vòng duyệt tự động).
+- Giữ 3 điểm duyệt riêng của người dùng: duyệt outline, duyệt bài, duyệt ảnh.
+
 Cách giao: mỗi việc một lần gọi, truyền đủ dữ liệu từ dòng `tu_khoa` (từ khóa chính, phụ, `id_bai_cu`, `ghi_chu`, góp ý, outline đã duyệt, đường dẫn báo cáo chấm, số vòng). Agent con trả báo cáo có dòng `KẾT LUẬN`; trưởng phòng đọc kết luận, ghi bảng, commit file Agent con báo đã tạo. Vòng duyệt CLAUDE.md giữ nguyên, chỉ khác bước 3 "Tự sửa" giao cho `agent-blog`/`agent-danh-muc` chế độ `sua`; mục "Bác bỏ" trong báo cáo thì trưởng phòng ghi `phieu_duyet.py bac-bo`. Sub agent không gọi được sub agent khác, nên mọi lần gọi chấm, tạo ảnh đều do trưởng phòng. Phiên không có sub agent theo tên thì gọi `general-purpose` và yêu cầu đọc, làm đúng `.claude/agents/<tên>.md`.
 
 Quy tắc của từng Agent:
 
 | Bước | Agent và quy tắc |
 |---|---|
-| Agent Blog: nghiên cứu SERP, outline, viết bài blog | `1_Project_Instructions_Auto_Blog_HLB.md` + `2_Knowledge_Du_lieu_tham_chieu_HLB.md` + CSV sản phẩm |
+| Agent Blog: nghiên cứu SERP, outline, viết bài blog | `.claude/agents/agent-blog.md` (quy tắc luôn nhớ) + `quy_tac_blog/nghien_cuu.md`, `viet.md`, `sua.md` theo bước + Knowledge + `tools/loc_san_pham.py` |
 | Agent Danh mục: viết lại nội dung danh mục sản phẩm đã có (từ 27/10/2026) | `6_Agent_Danh_muc_HLB.md` + Knowledge + `tools/danh_muc.py`; luồng trên bảng ở mục 3c |
 | Chấm và vòng sửa | `CLAUDE.md` mục "Vòng duyệt tự động", sub agent `danh-gia-noi-dung` (bài blog), `danh-gia-danh-muc` (nội dung danh mục), `tools/kiem_tra_bai.py`, `tools/phieu_duyet.py` |
 | Đăng bản nháp | `tools/wp_draft.py`, Project Instructions mục 10, `quy_trinh/dang_ban_nhap.md` |
@@ -36,7 +43,7 @@ Quy tắc của từng Agent:
 ## 1. Quyết định người dùng đã giao cho bảng điều phối (22/10/2026)
 
 - Duyệt SERP và outline gộp làm một lần trên bảng. Riêng khi SERP cho thấy trùng bài cũ, nên làm trang sản phẩm, hoặc ngoài phạm vi chiếu sáng nhà xưởng: dừng ở SERP, chuyển `can_xu_ly`. Từ khóa danh mục có danh mục khớp trên website thì không dừng, chuyển sang Agent Danh mục (mục 3c, người dùng chốt 27/10/2026).
-- Người dùng bấm "Duyệt outline" là đồng ý cho viết bài và **đăng bản nháp** khi bài có phiếu ĐẠT. Không cần hỏi lại trước `--post`. Bài chưa ĐẠT sau 3 vòng thì không đăng, chuyển `can_xu_ly`.
+- Người dùng bấm "Duyệt outline" là đồng ý cho viết bài và **đăng bản nháp** khi bài có phiếu ĐẠT. Không cần hỏi lại trước `--post`. Bài chưa ĐẠT sau 2 vòng thì không đăng, chuyển `can_xu_ly`.
 - Người dùng bấm "Duyệt bài" thì mới tạo ảnh. Ảnh duyệt ở tab Kiểm duyệt hình ảnh trên chính bảng này.
 - Bước 7 "Hoàn thiện bản nháp": đẩy lại bản nháp kèm ảnh đã duyệt, kiểm tra lần cuối, chuyển `san_sang_dang`. Không bao giờ đăng công khai.
 
@@ -93,7 +100,7 @@ Người dùng đẩy trạng thái bằng nút trên bảng. Agent chỉ nhận
 |---|---|---|---|
 | `moi` | `dang_nghien_cuu` | Giao `agent-blog` chế độ `nghien-cuu` (`agent-danh-muc` với từ khóa danh mục): Bước 1 SERP (5 mục; có `id_bai_cu` thì đọc bài gốc và chia ý Giữ/Bỏ theo Instructions Bước 1, ghi vào `serp`; lưu văn bản bài top bằng `tools/nghien_cuu.py luu-serp`, commit `nghien_cuu/`) rồi Bước 2 outline (9 mục). Đưa lên bảng bằng script, không đọc rồi chép tay (người dùng chốt 30/11/2026): `python dieu_phoi/outline_len_bang.py <bài> --ra <file JSON> --ket-luan <KẾT LUẬN của Agent con>` rồi `ArtifactData update` với `file_path` (kèm `if_version`). Script báo LỖI (thiếu mục, H1 hoặc SEO title sai độ dài, số link nội bộ sai, link haledco.com) thì giao lại Agent con chế độ `nghien-cuu` kèm danh sách LỖI, chỉ sửa outline; lần hai vẫn LỖI thì `can_xu_ly` (`quay_ve: "moi"`), ghi các LỖI vào `ly_do` | `cho_duyet_outline`; hoặc `can_xu_ly` (`quay_ve: "moi"`) nếu SERP khuyên không viết blog, trùng, ngoài phạm vi |
 | `sua_outline` | `dang_nghien_cuu` | Giao Agent con chế độ `nghien-cuu` kèm `gop_y_outline`: làm lại outline, giữ SERP trừ khi góp ý yêu cầu. Đưa lên bảng bằng `outline_len_bang.py` như dòng `moi` | `cho_duyet_outline` |
-| `cho_viet` | `dang_viet` | Trước khi viết: `ArtifactData get` từ khóa với `out_dir`, chạy `python tools/nghien_cuu.py luu-outline Bai_<slug>.md --tu <file JSON>` (lưu đúng `outline` người dùng đã duyệt). Giao `agent-blog` chế độ `viet` (Bước 3 theo đúng `outline` trên bảng, có thể người dùng đã sửa, Bước 4 tự kiểm tra), truyền kèm `ghi_chu`, `ghi_chu_duyet_outline` (thường là câu trả lời cho mục 6 Câu hỏi của outline) và `tra_loi` nếu có, rồi vòng duyệt CLAUDE.md, sửa giao chế độ `sua` (tối đa 3 vòng). ĐẠT thì làm đủ mục 3a | `cho_duyet_bai`; hoặc `can_xu_ly` (`quay_ve: "sua_bai"`) nếu hết 3 vòng chưa ĐẠT |
+| `cho_viet` | `dang_viet` | Trước khi viết: `ArtifactData get` từ khóa với `out_dir`, chạy `python tools/nghien_cuu.py luu-outline Bai_<slug>.md --tu <file JSON>` (lưu đúng `outline` người dùng đã duyệt). Giao `agent-blog` chế độ `viet` (Bước 3 theo đúng `outline` trên bảng, có thể người dùng đã sửa, Bước 4 tự kiểm tra), truyền kèm `ghi_chu`, `ghi_chu_duyet_outline` (thường là câu trả lời cho mục 6 Câu hỏi của outline) và `tra_loi` nếu có, rồi vòng duyệt CLAUDE.md, sửa giao chế độ `sua` (tối đa 2 vòng). ĐẠT thì làm đủ mục 3a | `cho_duyet_bai`; hoặc `can_xu_ly` (`quay_ve: "sua_bai"`) nếu hết 2 vòng chưa ĐẠT |
 | `sua_bai` | `dang_viet` | Giao `agent-blog` chế độ `sua`: sửa theo `gop_y_muc` (chỉ sửa đúng các mục được góp ý, giữ nguyên chữ các mục khác), `gop_y_bai` và `tra_loi` nếu có. Agent con báo đã đổi heading theo góp ý thì lưu lại outline bằng `nghien_cuu.py luu-outline --ly-do "<góp ý ngày ...>"` rồi chạy lại `kiem_tra_bai.py`. Chấm lại theo CLAUDE.md. ĐẠT thì làm đủ mục 3a với `--draft-id <draft_id>`, `thay_doi` liệt kê từng mục đã sửa | `cho_duyet_bai` |
 | `cho_tao_anh` | `dang_tao_anh` | Gọi `tao-anh`, kiểm đủ ảnh, đưa lên tab Kiểm duyệt hình ảnh của bảng (`quy_trinh/anh.md`) | `cho_duyet_anh`, ghi `anh_tong`, `anh_duyet: 0` |
 | `cho_hoan_thien` | `dang_hoan_thien` | Đọc collection `anh`, `yeu_cau` trên bảng, xử lý như "xử lý ảnh đã duyệt". Ảnh `loai_bo` (người dùng bấm "Loại bỏ ảnh"): chép về `anh.json`, không tạo ảnh thay thế, không sửa file bài, nháp tự bỏ chỗ ảnh đó (`quy_trinh/anh.md`, mục "Ảnh người dùng loại bỏ"). Còn ảnh `lam_lai` hoặc yêu cầu mới: làm lại, quay về `cho_duyet_anh`. Đủ ảnh duyệt: `--post --draft-id <draft_id>` để chèn ảnh, kiểm tra thẻ ảnh, alt, link, Rank Math | `san_sang_dang` |
@@ -118,7 +125,7 @@ Người dùng đẩy trạng thái bằng nút trên bảng. Agent chỉ nhận
 
 **Không ghi lên danh mục (người dùng chốt 26/11/2026).** Nội dung danh mục sau khi duyệt chỉ nằm ở Trang nháp. Trên bảng, bài danh mục không có ảnh thì ở `cho_duyet_bai` hiện nút "Duyệt, giữ ở Trang nháp" thay cho "Duyệt bài"; bài đang ở `san_sang_ap_dung` (cũ) cũng hiện nút này. Bấm thì bảng đặt `da_duyet_nhap`, không giao việc cho Agent. `danh_muc.py ap-dung --post` đã tắt; người dùng tự chép từ Trang nháp vào danh mục trong wp-admin. `danh_muc.py khoi-phuc` chỉ chạy khi người dùng yêu cầu trong chat.
 
-Giới hạn mỗi lượt: việc danh mục tính chung suất với blog (nghiên cứu, viết).
+Chạy song song: việc danh mục tính chung suất 3 từ khóa mỗi đợt với blog (mục 4 bước 5).
 
 ### 3b. Tạm dừng, tiếp tục, xóa (người dùng chốt 27/10/2026)
 
@@ -168,6 +175,8 @@ Khi người dùng trả lời ở `can_xu_ly`, bảng đã tự đưa từ khó
 
 **Từ 09/11/2026 lịch 8:04 đã tắt (người dùng chốt), mục (b) dưới đây tạm không chạy; việc dở chờ lần người dùng thao tác trên bảng.**
 
+**Đưa từ khóa vào là làm ngay (người dùng chốt 30/11/2026).** Lượt chạy không để việc "làm ở lượt sau" nữa: làm theo đợt, mỗi đợt tối đa 3 từ khóa song song (bước 5), xong đợt thì đọc lại bảng và làm đợt tiếp, tới khi không còn từ khóa nào chờ Agent mới kết thúc (bước 8). Từ khóa người dùng nạp thêm trong lúc lượt đang chạy cũng được nhận ở đợt kế tiếp, không phải chờ lượt mới. Ngồi ở máy thì người dùng có thể gõ từ khóa thẳng trong chat: phiên chat làm trưởng phòng theo đúng file này, vẫn ghi `khoa_luc` và kết quả lên bảng.
+
 **Khi nào có lượt chạy (người dùng chốt 28/10/2026, để bớt tốn token):** không chạy hằng giờ nữa. Lượt chạy chỉ đến từ (a) bảng gọi khi người dùng thao tác (nạp từ khóa, duyệt, góp ý, Tiếp tục, Gọi lại Agent), (b) một lượt dự phòng 8:04 sáng mỗi ngày (bắt lượt bị ngắt, việc còn lại vì hết suất, việc bảng gọi không được). Từ 05/11/2026 lượt còn việc không tự gọi lượt sau (bước 8). Lượt không có việc chỉ đọc `cau_hinh/chung` và bảng rồi dừng, không đọc các file quy tắc dài.
 
 **Lượt 8:04 chỉ làm khi còn việc dở (người dùng chốt 31/10/2026).** Lịch không tự bỏ qua được lượt chạy, nên lượt 8:04 vẫn mở phiên nhưng kết thúc ngay sau bước 0, 1 nếu không có việc: không lấy repo, không chạy `doi_chieu_bang.py`, không kiểm tra môi trường. "Có việc" là một trong hai: (1) `cau_hinh/chung.dang_do` còn (lượt trước bị ngắt giữa chừng, ví dụ Claude hết token), (2) có từ khóa chờ Agent hoặc `dang_*`, ảnh `lam_lai`, yêu cầu ảnh `moi`, `da_xoa` `cho_xu_ly` (thường là việc bảng gọi Agent không được). Mọi từ khóa đều tạm dừng hoặc chờ người dùng (`can_xu_ly`, `cho_duyet_*`, `san_sang_*`, `da_duyet_nhap`, `da_ap_dung`) thì không có việc. Lệch giữa bảng và repo do thread khác sửa bài thì thread đó tự đồng bộ (CLAUDE.md), lượt có việc vẫn chạy `doi_chieu_bang.py` ở bước 2.
@@ -187,12 +196,12 @@ Khi người dùng trả lời ở `can_xu_ly`, bảng đã tự đưa từ khó
    - **Ảnh bị yêu cầu làm lại** (người dùng chốt 23/10/2026): `list` collection `anh` và `yeu_cau`. Ảnh `loai_bo` không phải việc riêng: chỉ chép về `anh.json` khi bài tới lượt hoàn thiện, không gọi `tao-anh`. Ảnh `lam_lai` hoặc yêu cầu `moi` thì làm ngay trong lượt này, dù từ khóa đang ở `cho_duyet_anh` hay trạng thái nào (trừ khi từ khóa đang tạm dừng), không chờ người dùng bấm "Đã duyệt ảnh xong". Gọi `tao-anh` cho đúng ảnh đó kèm `ghi_chu` của người dùng, rồi đưa lên bảng như `quy_trinh/anh.md` mục "Đưa ảnh lên trang" (ảnh làm lại). Nút "Làm lại" trên bảng gọi Agent chạy ngay; nếu không gọi được thì lượt định kỳ kế tiếp làm.
    - Việc dở làm trước mọi việc mới ở bước 3.
 3. Chọn việc theo thứ tự: `cho_ap_dung`, `cho_kiem_trang` (cũ, chỉ chuyển `da_duyet_nhap`), `cho_hoan_thien`, `sua_bai`, `sua_outline`, `cho_tao_anh`, `cho_viet`, `moi` (việc gần xong và việc người dùng vừa góp ý làm trước). Cùng loại thì `cap_nhat` cũ trước.
-3a. **Xác nhận nhận việc (bắt buộc, người dùng chốt 28/10/2026):** sau khi chọn việc, mọi dòng đang chờ Agent (kể cả dòng không làm trong lượt này vì hết suất) có `goi_agent_luc` (không có thì `cap_nhat`) muộn hơn `agent_nhan_luc` thì `update` `agent_nhan_luc` là giờ hiện tại và `tien_do` một câu, ví dụ "Đã nhận, làm trong lượt này" hoặc "Đã nhận, xếp hàng thứ 2, làm ở lượt sau". Dòng chuyển sang `can_xu_ly` cũng ghi `agent_nhan_luc`. Không làm bước này thì bảng báo người dùng là Agent chưa nhận lệnh.
+3a. **Xác nhận nhận việc (bắt buộc, người dùng chốt 28/10/2026):** sau khi chọn việc, mọi dòng đang chờ Agent (kể cả dòng không làm trong lượt này vì hết suất) có `goi_agent_luc` (không có thì `cap_nhat`) muộn hơn `agent_nhan_luc` thì `update` `agent_nhan_luc` là giờ hiện tại và `tien_do` một câu, ví dụ "Đã nhận, làm trong lượt này" hoặc "Đã nhận, xếp hàng thứ 4, làm ở đợt sau trong lượt này". Dòng chuyển sang `can_xu_ly` cũng ghi `agent_nhan_luc`. Không làm bước này thì bảng báo người dùng là Agent chưa nhận lệnh.
 4. Với mỗi việc: `update` trạng thái `dang_*`, `khoa_luc`, `agent_nhan_luc`, `tien_do` (kèm `if_version`; lỗi phiên bản thì bỏ qua từ khóa đó). Trong lúc làm, kiểm tra trạng thái ở từng điểm kiểm tra mục 3b. Làm xong ghi kết quả, trạng thái kết thúc, thêm một dòng `lich_su`, xóa `khoa_luc`.
-5. Giới hạn mỗi lượt: tối đa 3 việc nghiên cứu (`moi`, `sua_outline`) và 1 việc viết bài (`cho_viet`, `sua_bai`), không giới hạn việc ngắn. Còn việc thì để lượt sau làm (bước 8). Bài đang tạm dừng không tính suất; một bài dừng giữa chừng thì suất đó dùng cho bài kế tiếp trong hàng chờ. Bài vừa bấm Tiếp tục vào lại hàng chờ như bài khác, không chen ngang bài đang chạy.
+5. **Chạy song song theo đợt (người dùng chốt 30/11/2026, thay giới hạn "3 nghiên cứu, 1 viết bài mỗi lượt"):** mỗi đợt lấy tối đa 3 từ khóa đầu hàng chờ (nghiên cứu, viết, sửa, ảnh tính chung), giao Agent con cho cả 3 trong cùng một tin nhắn để chạy song song. Từ khóa nào xong bước của mình (tới trạng thái chờ người dùng) thì nhường suất cho từ khóa kế tiếp. Không giới hạn việc ngắn. Bài đang tạm dừng hoặc chờ người dùng duyệt không giữ suất. Bài vừa bấm Tiếp tục vào lại hàng chờ như bài khác, không chen ngang bài đang chạy.
 6. Lỗi không tự xử lý được (mạng, đăng nhập WordPress, thiếu dữ liệu bắt buộc): chuyển `can_xu_ly`, `ly_do` nói rõ lỗi gì và người dùng cần làm gì, `quay_ve` là trạng thái chờ trước đó.
 7. **Lưu sau từng bước, không đợi cuối lượt**: viết xong bài, chấm xong một vòng, tạo xong mỗi ảnh đều commit và push ngay, đồng thời ghi `tien_do` trên bảng nói rõ bước vừa xong và bước kế tiếp. Lượt bị ngắt bất kỳ lúc nào thì lượt sau vẫn biết làm tiếp từ đâu (bước 1a, 2).
-8. **Không tự gọi lượt kế tiếp (người dùng chốt 05/11/2026):** mỗi lượt chạy làm hệ thống đăng một dòng "Routine: Điều phối HLB (phiên riêng)" vào project chat, nên lượt không gọi `fire_trigger`. Cuối lượt chỉ xóa `dang_do` (bước 1a). Từ khóa còn chờ vì hết suất giữ trạng thái chờ, `tien_do` ghi "Đã nhận, làm ở lượt sau"; lượt dự phòng 8:04 hoặc lần người dùng thao tác kế tiếp trên bảng làm tiếp. Bỏ cơ chế tự gọi thêm ở PR #34.
+8. **Làm hết việc rồi mới kết thúc, không tự gọi lượt kế tiếp.** Xong một đợt thì `list` lại `tu_khoa`, `anh`, `yeu_cau`; còn từ khóa chờ Agent thì làm đợt tiếp (người dùng chốt 30/11/2026: đưa từ khóa vào là làm ngay, không để "làm ở lượt sau"). Lượt vẫn không gọi `fire_trigger` (người dùng chốt 05/11/2026, mỗi lượt đăng một dòng vào project chat). Hết việc thì xóa `dang_do` (bước 1a) và kết thúc. Lượt bị ngắt giữa chừng (hết token, lỗi phiên) thì bảng hiện nút "Gọi lại Agent" (mục 2, `goi_agent_kq`), lượt mới làm tiếp từ `dang_do`.
 
 ## 5. Ranh giới
 

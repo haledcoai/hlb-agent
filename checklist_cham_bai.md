@@ -6,7 +6,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 
 ## Cách dùng
 
-- Rà đủ mọi mục ở mỗi lần chấm, kể cả vòng 2, 3 và khi chấm lại sau góp ý của người dùng. Không bỏ mục nào vì "vòng trước đã đạt".
+- Vòng 1 rà đủ mọi mục. Vòng 2 và lần chấm lại sau góp ý của người dùng chỉ rà các mục liên quan tới phần đã sửa (người dùng chốt 30/11/2026, tối đa 2 vòng). Agent Blog cũng tự rà checklist này trước khi nộp bài.
 - Mỗi mục nhận một trong bốn kết quả:
   - **Đạt**
   - **Chưa đạt**: phải thành một vấn đề ở mục 1, 2 hoặc 2b của báo cáo, ghi kèm mã mục (ví dụ "D4").

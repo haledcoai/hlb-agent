@@ -618,7 +618,7 @@ def stop(_args):
             "decision": "block",
             "reason": "Bài vừa sửa chưa được chấm lại (chưa có phiếu duyệt khớp nội dung): %s. "
                       "Chạy vòng duyệt trong CLAUDE.md: gọi agent đánh giá (danh-gia-noi-dung cho Bai_*.md, danh-gia-danh-muc cho DM_*.md, agent ghi phiếu), "
-                      "chưa đạt 95 thì tự sửa và chấm lại, tối đa 3 vòng, rồi mới kết thúc lượt. "
+                      "chưa đạt 95 thì tự sửa và chấm lại, tối đa 2 vòng, rồi mới kết thúc lượt. "
                       "Nếu người dùng chỉ hỏi chuyện khác, vẫn chấm lại bài vừa sửa trước." % ", ".join(chua),
         }, ensure_ascii=False))
     elif bo_qua:

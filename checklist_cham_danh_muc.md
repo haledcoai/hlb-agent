@@ -6,7 +6,7 @@ Phần lớn các mục lấy từ quy tắc đã có. Số trong ngoặc là m�
 
 ## Cách dùng
 
-- Rà đủ mọi mục ở mỗi lần chấm, kể cả vòng 2, 3 và khi chấm lại sau góp ý của người dùng.
+- Vòng 1 rà đủ mọi mục. Vòng 2 và lần chấm lại sau góp ý của người dùng chỉ rà các mục liên quan tới phần đã sửa (người dùng chốt 30/11/2026, tối đa 2 vòng).
 - Mỗi mục nhận một trong bốn kết quả:
   - **Đạt**
   - **Chưa đạt**: thành một vấn đề ở mục 1, 2 hoặc 2b của báo cáo, kèm mã mục (ví dụ "K3").

@@ -1,6 +1,6 @@
 # Dự án AI Agent viết bài cho denlednhaxuongcaocap.com
 
-Quy trình viết bài, giọng văn và quy tắc dữ liệu nằm ở `1_Project_Instructions_Auto_Blog_HLB.md` và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Trạng thái từng từ khóa nằm trên Bảng điều phối và `dieu_phoi/TRANG_THAI.md`; danh sách file, chi tiết việc dở và lịch sử nằm ở `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md`. Đọc file 1, file 2 trước khi làm việc với bài viết. Thông tin công ty và chính sách (bảo hành, đổi trả, giao hàng) chỉ ghi ở file 2 mục 1, 1.1; file khác trỏ về đó, không chép lại.
+Quy trình viết bài, giọng văn và quy tắc dữ liệu nằm ở `1_Project_Instructions_Auto_Blog_HLB.md` (file gốc ngắn, trỏ tới 3 file theo bước trong `quy_tac_blog/`: `nghien_cuu.md`, `viet.md`, `sua.md`, người dùng chốt 30/11/2026) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Dữ liệu sản phẩm lọc bằng `python tools/loc_san_pham.py "<từ khóa>"`, không đọc cả file CSV. Trạng thái từng từ khóa nằm trên Bảng điều phối và `dieu_phoi/TRANG_THAI.md`; danh sách file, chi tiết việc dở và lịch sử nằm ở `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md`. Đọc file 1, file 2 trước khi làm việc với bài viết. Thông tin công ty và chính sách (bảo hành, đổi trả, giao hàng) chỉ ghi ở file 2 mục 1, 1.1; file khác trỏ về đó, không chép lại.
 
 **Một nguồn quy tắc (người dùng chốt 26/10/2026):** file `1_Project_Instructions_Auto_Blog_HLB.md` trên repo là bản gốc. Project settings chỉ giữ bản ngắn trỏ về file này. Đổi quy tắc thì sửa file repo (và `quy_tac_cham.md` nếu quy tắc chấm đổi), không sửa Project settings.
 
@@ -8,7 +8,7 @@ Quy trình viết bài, giọng văn và quy tắc dữ liệu nằm ở `1_Proj
 
 ## Đọc thêm khi cần
 
-- Nhận một nhóm từ khóa (một bài; dòng đầu là từ khóa chính, các dòng sau là phụ): `1_Project_Instructions_Auto_Blog_HLB.md` mục 3, Nhóm từ khóa.
+- Nhận một nhóm từ khóa (một bài; dòng đầu là từ khóa chính, các dòng sau là phụ): `quy_tac_blog/nghien_cuu.md` mục 3, Nhóm từ khóa.
 - Nội dung danh mục sản phẩm (`DM_*.md`, Trang nháp, ghi lên danh mục): `6_Agent_Danh_muc_HLB.md`.
 - Cài đặt máy Windows, giờ Việt Nam, biến môi trường: `quy_trinh/chay_tren_may.md`.
 - Kết thúc vòng duyệt (ghi nhật ký, cập nhật Lịch sử chấm, chạy `doi_chieu_bang.py`), đổi thang chấm, gặp hook nhắc, lệnh cho agent đánh giá: `quy_trinh/nhat_ky_cham_va_bang.md`.
@@ -36,20 +36,20 @@ Mỗi khi viết xong một bài mới hoặc sửa một file bài (`Bai_*.md`)
 2. **Đọc kết luận** ở đầu báo cáo:
    - **ĐẠT** (điểm tính ngưỡng từ 95, không còn lỗi bắt buộc): dừng vòng, gọi agent `tao-anh` (`quy_trinh/anh.md`), rồi báo người dùng.
    - **CẦN SỬA** hoặc **KHÔNG ĐẠT**: sang bước 3.
-3. **Tự sửa** file bài theo báo cáo (phiên Agent điều phối giao bước này cho `agent-blog` hoặc `agent-danh-muc` chế độ `sua`, người dùng chốt 28/10/2026; trưởng phòng vẫn ghi `bac-bo` và chạy lại `kiem_tra_bai.py` để kiểm):
+3. **Tự sửa** file bài theo báo cáo (phiên Agent điều phối giao bước này cho `agent-blog` hoặc `agent-danh-muc` chế độ `sua`, người dùng chốt 28/10/2026, truyền đường dẫn báo cáo; trưởng phòng không đọc lại bài hay báo cáo, chỉ ghi `bac-bo` theo mục "Bác bỏ" Agent con trả về và chạy lại `kiem_tra_bai.py` để kiểm, người dùng chốt 30/11/2026):
    - Sửa hết mục 1 (lỗi bắt buộc) và mục 2 (nên sửa).
    - Không tự sửa mục 2b (cần người dùng quyết định). Gom lại để hỏi ở bước 5.
    - Mỗi điểm sửa phải đúng nguồn: số liệu mới thì kiểm tra lại CSV hoặc trang sản phẩm, phép tính mới thì tính lại bằng Python. Không bịa để lấy điểm.
    - Nếu thấy agent đánh giá nhận định sai (đối chiếu nguồn thấy khác), không sửa theo; ghi vào nhật ký bằng `python tools/phieu_duyet.py bac-bo <file_bai.md> --vong <n> --nhan <nhãn agent đã dùng cho vấn đề đó> --ly-do "<nguồn nói gì>"`, rồi báo người dùng. Gợi ý sửa của vòng trước mà vòng sau bị chấm là lỗi cũng ghi như vậy.
    - Chạy `python tools/kiem_tra_bai.py <file_bai.md>` cho tới khi 0 lỗi.
-4. **Chấm lại:** quay về bước 1 với số vòng tăng thêm 1. **Tối đa 3 vòng chấm.**
-5. **Dừng và báo người dùng** khi bài ĐẠT, hoặc hết 3 vòng mà vẫn chưa đạt, hoặc chỉ còn các điểm ở mục 2b. Trước khi báo, cập nhật Lịch sử chấm và đồng bộ Bảng điều phối theo `quy_trinh/nhat_ky_cham_va_bang.md`. Báo gồm:
+4. **Chấm lại:** quay về bước 1 với số vòng tăng thêm 1. **Tối đa 2 vòng chấm** (người dùng chốt 30/11/2026, trước đó 3 vòng).
+5. **Dừng và báo người dùng** khi bài ĐẠT, hoặc hết 2 vòng mà vẫn chưa đạt, hoặc chỉ còn các điểm ở mục 2b. Trước khi báo, cập nhật Lịch sử chấm và đồng bộ Bảng điều phối theo `quy_trinh/nhat_ky_cham_va_bang.md`. Báo gồm:
    - Điểm từng vòng.
    - Những gì đã sửa.
    - Những điểm agent đánh giá nói sai và đã bỏ qua.
    - Câu hỏi cho người dùng (mục 2b), đánh số để trả lời một lần.
 
-**Luôn chấm đủ cả bài** (người dùng chốt 26/10/2026): mỗi lần bài bị sửa, kể cả vòng 2, 3 và sửa theo góp ý người dùng, agent đánh giá chấm lại toàn bài theo đủ 6 tiêu chí. Từ vòng 2, agent còn đối chiếu với lần chấm trước (`phieu_duyet.py lan-truoc`, `phieu_duyet.py khac`) để giữ điểm nhất quán: ghi rõ từng vấn đề cũ đã sửa hay chưa, và vấn đề nào mới thấy ở phần không đổi.
+**Vòng 2 chỉ chấm phần đã sửa** (người dùng chốt 30/11/2026, thay quy tắc "luôn chấm đủ cả bài" 26/10/2026): vòng 1 và lần chấm đầu sau góp ý người dùng chấm toàn bài theo đủ tiêu chí. Từ vòng 2, agent đánh giá dùng `phieu_duyet.py lan-truoc` và `phieu_duyet.py khac` để chỉ chấm lại các mục đã đổi và kiểm từng vấn đề cũ (đã sửa, sửa chưa đủ, chưa sửa); tiêu chí không bị ảnh hưởng giữ điểm vòng trước. Heading đổi (`khac` báo "phải chấm đủ") thì chấm đủ cả bài. Agent viết tự rà `checklist_cham_bai.md` trước khi nộp để bài qua trong 1-2 vòng.
 
 Chỉ chấm, không tự sửa, khi người dùng chỉ yêu cầu "đánh giá" hoặc "chấm" một bài.
 
@@ -57,7 +57,7 @@ Chỉ chấm, không tự sửa, khi người dùng chỉ yêu cầu "đánh gi�
 
 ## Agent điều phối và Agent con (người dùng chốt 28/10/2026)
 
-Mô hình phòng ban: người dùng giao việc qua Bảng điều phối, Agent điều phối là trưởng phòng, giao việc cho Agent con và không tự viết bài. Agent con: `agent-blog` (nghiên cứu, viết, sửa bài blog), `agent-danh-muc` (nghiên cứu, viết, sửa nội dung danh mục), `danh-gia-noi-dung`, `danh-gia-danh-muc` (chấm), `tao-anh` (ảnh). Mỗi Agent con khai báo `model:` (viết, chấm blog: `sonnet`; chấm danh mục: `opus` vì nội dung danh mục lên công khai ngay; tạo ảnh: `haiku`) và `memory: project` (ghi nhớ ở `.claude/agent-memory/<tên>/`, trưởng phòng commit cùng việc của lượt) trong frontmatter, người dùng chốt 09/11/2026. Chi tiết ở `DIEU_PHOI.md` đầu file. Khi người dùng giao việc viết bài trực tiếp trong thread chat, phiên chat cũng đóng vai trưởng phòng và giao cho Agent con như trên.
+Mô hình phòng ban: người dùng giao việc qua Bảng điều phối hoặc gõ thẳng trong chat Claude Code trên máy (người dùng chốt 30/11/2026, cả hai đường đều phải chạy ngay), Agent điều phối là trưởng phòng, giao việc cho Agent con và không tự viết bài. Agent con: `agent-blog` (nghiên cứu, viết, sửa bài blog), `agent-danh-muc` (nghiên cứu, viết, sửa nội dung danh mục), `danh-gia-noi-dung`, `danh-gia-danh-muc` (chấm), `tao-anh` (ảnh). Mỗi Agent con khai báo `model:` (viết, chấm blog: `sonnet`; chấm danh mục: `opus` vì nội dung danh mục lên công khai ngay; tạo ảnh: `haiku`) và `memory: project` (ghi nhớ ở `.claude/agent-memory/<tên>/`, trưởng phòng commit cùng việc của lượt) trong frontmatter, người dùng chốt 09/11/2026. Agent điều phối chạy model `sonnet` (người dùng chốt 30/11/2026, trước đó Opus): nó chỉ giao việc, chạy script, ghi bảng, không đọc lại việc của Agent con. Mỗi lượt giao tối đa 3 từ khóa chạy song song. Chi tiết ở `DIEU_PHOI.md` đầu file. Khi người dùng giao việc viết bài trực tiếp trong thread chat, phiên chat cũng đóng vai trưởng phòng và giao cho Agent con như trên.
 
 **Khi không gọi được sub agent theo tên** (phiên thread trên cloud có thể không nạp `.claude/agents/`, danh sách agent không có `danh-gia-noi-dung`, `danh-gia-danh-muc`, `tao-anh`, `agent-blog`, `agent-danh-muc`): gọi agent `general-purpose`, trong lời gọi yêu cầu agent đọc và làm đúng theo file `.claude/agents/<tên>.md`, kèm các thông tin cần truyền như thường, và truyền tham số `model` đúng như dòng `model:` trong file agent đó (để giữ mức tiết kiệm token). Ghi trong báo cáo cho người dùng là đã dùng cách này.
 

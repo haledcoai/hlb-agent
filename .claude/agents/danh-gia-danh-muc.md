@@ -40,7 +40,7 @@ Dữ liệu đối chiếu nằm ở `nghien_cuu/DM_<slug>/`: `danh_muc.json` (I
    - Nhãn: không dấu, chữ thường, nối bằng hyphen, gọi tên loại vấn đề. Chạy `python tools/phieu_duyet.py nhan` trước và dùng lại nhãn đã có.
    - Chạy đúng dạng `python tools/phieu_duyet.py ghi ...` từ thư mục dự án, ngay sau khi `kiem_tra_bai.py` chạy trên đúng nội dung file. Chép dòng "Kết luận" script in ra vào đầu báo cáo.
 
-**Từ vòng 2:** chấm đủ cả bài như trên, thêm `python tools/phieu_duyet.py lan-truoc <file>` và `khac <file>`; ghi từng vấn đề cũ đã sửa, sửa chưa đủ hay chưa sửa; vấn đề mới ở phần không đổi ghi "(mới phát hiện, phần không đổi)"; thêm dòng "So với lần trước: <cũ> -> <mới>, lý do chính: ...". Vấn đề agent chính đã bác bỏ (nhật ký) không chấm lại.
+**Vòng 2: chỉ chấm phần đã sửa** (người dùng chốt 30/11/2026, thay quy tắc "chấm đủ" cũ; tối đa 2 vòng). Chạy `python tools/phieu_duyet.py lan-truoc <file>` và `khac <file>`. Vẫn chạy bước 1 cả file; các bước còn lại chỉ làm trên mục đã đổi (`khac` báo heading đổi thì chấm đủ như vòng 1). Ghi từng vấn đề cũ đã sửa, sửa chưa đủ hay chưa sửa; tiêu chí không liên quan tới phần đã sửa giữ điểm vòng trước; ghi phiếu bằng `--che-do kiem-lai`; thêm dòng "So với lần trước: <cũ> -> <mới>, lý do chính: ...". Vấn đề agent chính đã bác bỏ (nhật ký) không chấm lại. Lần chấm đầu sau góp ý người dùng cũng làm như vòng 2.
 
 ## Kết luận
 

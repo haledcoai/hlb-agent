@@ -12,7 +12,7 @@ Phạm vi: chỉ chấm bài blog `Bai_*.md` (bài mới và bài viết lại).
 
 ## Nguồn quy tắc
 
-Chuẩn chấm là `1_Project_Instructions_Auto_Blog_HLB.md` (Instructions) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge); hai file khác nhau thì theo Instructions. Không tự đặt thêm quy tắc.
+Chuẩn chấm là `1_Project_Instructions_Auto_Blog_HLB.md` (Instructions, từ 30/11/2026 là file gốc ngắn trỏ tới `quy_tac_blog/nghien_cuu.md`, `viet.md`, `sua.md`; số mục giữ như cũ) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge); hai file khác nhau thì theo Instructions. Không tự đặt thêm quy tắc.
 
 Để tiết kiệm token, **đọc `quy_tac_cham.md`** (bản rút gọn của hai file trên, khoảng 10 KB) thay cho hai file gốc:
 - `kiem_tra_bai.py` báo "quy_tac_cham.md làm từ bản Instructions/Knowledge cũ" thì lần này đọc hai file gốc.
@@ -37,13 +37,15 @@ Dữ liệu sản phẩm: file `du_lieu_san_pham_HLB_*.csv` mới nhất. Không
    Lệnh chỉ chạy khi `kiem_tra_bai.py` đã chạy trên đúng nội dung bài trong 2 giờ gần nhất. Chạy đúng dạng `python tools/phieu_duyet.py ghi ...` từ thư mục dự án, không thêm `cd` hay `&&` phía trước.
    Script tự tính kết luận, lưu mã kiểm tra nội dung file và thêm một dòng vào nhật ký chấm `.danh_gia/nhat_ky.jsonl`. Hook chặn đăng bản nháp nếu không có phiếu ĐẠT khớp nội dung hiện tại. Chép dòng "Kết luận" script in ra vào đầu báo cáo.
 
-## Từ vòng 2: chấm đủ và đối chiếu lần trước
+## Vòng 2: chỉ chấm phần đã sửa
 
-Người dùng chốt 26/10/2026: mỗi lần chấm luôn chấm đủ cả bài theo bước 1-6, không chấm riêng phần đã sửa. Từ vòng 2 (hoặc khi bài đã có phiếu và vừa sửa theo góp ý người dùng), làm thêm:
-1. `python tools/phieu_duyet.py lan-truoc <bài>`: điểm 6 tiêu chí và vấn đề lần trước. `python tools/phieu_duyet.py khac <bài>`: các mục đã sửa.
-2. Với từng vấn đề lần trước: ghi đã sửa, sửa chưa đủ, hay chưa sửa. Vấn đề agent chính đã bác bỏ (xem nhật ký) thì không chấm lại.
-3. Giữ nhất quán: điểm của phần không đổi chỉ thay đổi khi có lý do cụ thể. Vấn đề mới thấy ở phần không đổi vẫn ghi, kèm chữ "(mới phát hiện, phần không đổi)", để người dùng biết điểm đổi do lần chấm này soi kỹ hơn chứ không phải do bài xấu đi.
-4. Báo cáo thêm mục "Vấn đề lần trước" (mỗi vấn đề một dòng) và một dòng "So với lần trước: <điểm cũ> -> <điểm mới>, lý do chính: ...".
+Người dùng chốt 30/11/2026 (thay quy tắc "luôn chấm đủ" 26/10/2026): tối đa 2 vòng chấm; vòng 1 chấm đủ cả bài theo bước 1-6, vòng 2 chỉ chấm phần đã sửa để bớt thời gian và token. Lần chấm đầu sau góp ý người dùng (bài đã có phiếu ĐẠT rồi sửa theo góp ý) cũng chỉ chấm phần đã sửa. Ở vòng 2:
+1. `python tools/phieu_duyet.py lan-truoc <bài>`: điểm 6 tiêu chí và vấn đề lần trước. `python tools/phieu_duyet.py khac <bài>`: các mục đã sửa. `khac` báo "heading đã đổi, phải chấm đủ" thì chấm đủ cả bài như vòng 1.
+2. Vẫn chạy bước 1 (`kiem_tra_bai.py` cả bài, máy chạy nhanh). Bước 2-4 chỉ làm trên các mục `khac` báo đã đổi: đọc lại mục đó, rà các mã checklist liên quan, đối chiếu số liệu và tính lại phép tính mới.
+3. Với từng vấn đề lần trước: ghi đã sửa, sửa chưa đủ, hay chưa sửa. Vấn đề agent chính đã bác bỏ (xem nhật ký) thì không chấm lại.
+4. Điểm: tiêu chí không liên quan tới phần đã sửa giữ nguyên điểm vòng trước; chỉ chỉnh tiêu chí có vấn đề được sửa hoặc có vấn đề mới trong phần đã sửa. Không soi lại phần không đổi.
+5. Ghi phiếu bằng `--che-do kiem-lai` thay cho `--che-do du`.
+6. Báo cáo thêm mục "Vấn đề lần trước" (mỗi vấn đề một dòng) và một dòng "So với lần trước: <điểm cũ> -> <điểm mới>, lý do chính: ...".
 
 ## Thang chấm (tổng 100 điểm)
 

@@ -493,8 +493,9 @@ function anhTienDo(r) {
 
 const DUNG_BTN = dis => `<button class="btn stop" type="button" data-act="dung" ${dis}>Tạm dừng</button>`;
 // Nhận việc: bảng ghi goi_agent_luc (và goi_agent_kq) mỗi lần giao việc cho Agent; Agent ghi agent_nhan_luc khi đọc thấy việc
-// Gọi chạy ngay thì Agent phải xác nhận trong 10 phút; gọi không được thì nút sáng lại sau 65 phút để gọi lại
-const hanNhan = r => (r.goi_agent_kq === "ngay" ? 10 : 65) * 60e3;
+// Gọi chạy ngay thì Agent phải xác nhận trong 10 phút; gọi không được thì nút Gọi lại sáng ngay
+// (người dùng chốt 30/11/2026: đưa từ khóa vào là Agent làm luôn, gọi hỏng thì báo ngay, không chờ 65 phút)
+const hanNhan = r => (r.goi_agent_kq === "dinh_ky" ? 0 : 10 * 60e3);
 const ms = iso => { const t = Date.parse(iso || ""); return isNaN(t) ? 0 : t; };
 const hm = iso => new Date(iso).toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit", timeZone: "Asia/Ho_Chi_Minh" });
 const ngayGio = iso => new Date(ms(iso)).toDateString() === new Date().toDateString() ? hm(iso) : fmt(iso);
@@ -509,11 +510,12 @@ function nhanHtml(r) {
   if (daNhan(r)) return `<div class="stt"><span class="l1 ok">Agent đã nhận việc lúc ${ngayGio(r.agent_nhan_luc)}</span>${td}</div>`;
   const goi = `Đã gửi lệnh cho Agent lúc ${ngayGio(goiLuc(r))}.`;
   if (cfg.tam_dung_tat_ca) return `<div class="stt"><span class="l1">${goi}</span><span class="l2">Agent đang tạm dừng toàn bộ nên chưa nhận việc. Bỏ tạm dừng ở đầu trang để Agent làm.</span></div>`;
-  if (treNhan(r)) return `<div class="stt"><span class="l1 warn">${goi} Agent chưa xác nhận nhận việc sau hơn ${r.goi_agent_kq === "ngay" ? "10 phút" : "1 giờ"}.</span><span class="l2">Bấm Gọi lại Agent.</span></div>`;
-  const cho = r.goi_agent_kq === "ngay" ? "Agent đã được gọi chạy ngay, sẽ xác nhận nhận việc trong vài phút." : "Chưa gọi được Agent ngay. Nếu quá 1 giờ chưa thấy xác nhận, nút Gọi lại Agent sẽ hiện.";
+  if (r.goi_agent_kq === "dinh_ky") return `<div class="stt"><span class="l1 warn">${goi} Không gọi được Agent.</span><span class="l2">${r.goi_agent_loi ? esc(r.goi_agent_loi) + " " : ""}Việc đã lưu trên bảng. Bấm Gọi lại Agent để thử lại.</span></div>`;
+  if (treNhan(r)) return `<div class="stt"><span class="l1 warn">${goi} Agent chưa xác nhận nhận việc sau hơn 10 phút.</span><span class="l2">Bấm Gọi lại Agent.</span></div>`;
+  const cho = r.goi_agent_kq === "ngay" ? "Agent đã được gọi chạy ngay, sẽ xác nhận nhận việc trong vài phút." : "Đang gọi Agent.";
   return `<div class="stt"><span class="l1">${goi} Chờ Agent xác nhận.</span><span class="l2">${cho}</span></div>`;
 }
-// Nút Gọi lại Agent: hiện khi Agent chưa nhận việc quá hạn (10 phút nếu đã gọi được ngay, 65 phút nếu chưa),
+// Nút Gọi lại Agent: hiện khi Agent chưa nhận việc quá hạn (10 phút nếu đã gọi được ngay, ngay lập tức nếu gọi hỏng),
 // khi Agent xếp việc cho "lượt sau" quá 30 phút, hoặc khi đang làm mà khóa quá 1 giờ (lượt bị ngắt)
 function runBtn(r, dis, dangLam) {
   if (dangLam ? !ketChay(r) : !(treNhan(r) || choLuotSau(r))) return "";
@@ -851,21 +853,28 @@ function render() {
   $("#pauseBar").hidden = !tat; $("#pauseAll").hidden = tat; $("#pauseAll").disabled = readOnly; $("#resumeAll").disabled = readOnly;
 }
 
-let fireOk = false;
+let fireOk = false, fireLoi = "";
+const ngu = ms => new Promise(res => setTimeout(res, ms));
 async function fireAgent(reason) {
-  fireOk = false;
+  fireOk = false; fireLoi = "";
   if (cfg.tam_dung_tat_ca) return "Agent đang tạm dừng toàn bộ. Việc này sẽ được nhận khi bạn cho Agent chạy lại.";
-  if (!cfg.trigger_id || !mcp) return "Chưa có lịch điều phối để gọi Agent.";
-  try {
-    // Lịch mở phiên mới mỗi lượt không nhận lời nhắn kèm: gọi không kèm text, Agent tự đọc bảng để biết việc
-    await mcp.callTool("Claude Code Remote", "fire_trigger", { trigger_id: cfg.trigger_id });
-    fireOk = true;
-    return "Đã gọi Agent chạy ngay.";
-  } catch (e) {
-    if (e && (e.code === "approval_required" || e.code === "not_in_manifest")) return "Chưa được phép gọi Agent. Việc đã lưu trên bảng, bấm Gọi lại Agent ở bài đó để thử lại.";
-    if (e && (e.code === "server_not_connected" || e.code === "needs_reauth")) return "Kết nối Claude Code Remote chưa sẵn sàng. Việc đã lưu trên bảng, bấm Gọi lại Agent ở bài đó để thử lại.";
-    return "Không gọi được Agent. Việc đã lưu trên bảng, bấm Gọi lại Agent ở bài đó để thử lại.";
+  if (!mcp) { try { mcp = await claude.use("mcp"); } catch (e) { mcp = null; } }
+  if (!cfg.trigger_id || !mcp) { fireLoi = !cfg.trigger_id ? "Bảng chưa có lịch điều phối (trigger_id)." : "Bảng chưa có quyền gọi Agent."; return fireLoi + " Việc đã lưu trên bảng."; }
+  // Gọi hỏng thì tự thử lại một lần sau 3 giây (người dùng chốt 30/11/2026: đưa từ khóa vào là Agent làm luôn)
+  for (let lan = 1; lan <= 2; lan++) {
+    try {
+      // Lịch mở phiên mới mỗi lượt không nhận lời nhắn kèm: gọi không kèm text, Agent tự đọc bảng để biết việc
+      await mcp.callTool("Claude Code Remote", "fire_trigger", { trigger_id: cfg.trigger_id });
+      fireOk = true;
+      return "Đã gọi Agent chạy ngay.";
+    } catch (e) {
+      if (e && (e.code === "approval_required" || e.code === "not_in_manifest")) fireLoi = "Chưa được phép gọi Agent.";
+      else if (e && (e.code === "server_not_connected" || e.code === "needs_reauth")) fireLoi = "Kết nối Claude Code Remote chưa sẵn sàng.";
+      else fireLoi = "Lỗi khi gọi Agent" + (e && e.code ? " (" + e.code + ")" : "") + ".";
+      if (lan === 1) await ngu(3000);
+    }
   }
+  return fireLoi + " Việc đã lưu trên bảng, bấm Gọi lại Agent ở bài đó để thử lại.";
 }
 
 async function act(r, kind, btn) {
@@ -916,7 +925,7 @@ async function act(r, kind, btn) {
   else if (kind === "xoa_han") { await xoaTuKhoa(r, btn, showErr); return; }
   else return;
   if (note) viec += ": " + note.slice(0, 300);
-  if (queue) upd.goi_agent_luc = upd.cap_nhat;
+  if (queue) { upd.goi_agent_luc = upd.cap_nhat; upd.goi_agent_kq = null; upd.goi_agent_loi = null; }
   upd.lich_su = [...lich, { luc: upd.cap_nhat, ai: "ban", viec }];
   btn.disabled = true;
   try {
@@ -930,14 +939,14 @@ async function act(r, kind, btn) {
 }
 
 function flash(m) { $("#runInfo").textContent = m; }
-async function ghiKetQuaGoi(ids) { for (const id of ids) { try { await db.doc("tu_khoa/" + id).update({ goi_agent_kq: fireOk ? "ngay" : "dinh_ky" }); } catch (e) {} } }
+async function ghiKetQuaGoi(ids) { for (const id of ids) { try { await db.doc("tu_khoa/" + id).update({ goi_agent_kq: fireOk ? "ngay" : "dinh_ky", goi_agent_loi: fireOk ? null : fireLoi }); } catch (e) {} } }
 async function goiLai(r, b) {
   const t = now();
   b.disabled = true;
   try {
     const d = await db.doc("tu_khoa/" + r.id).get(), moi = (d.data && d.data()) || r;  // bản mới nhất, không ghi đè lich_su Agent vừa thêm
     const lich = Array.isArray(moi.lich_su) ? moi.lich_su : [];
-    await db.doc("tu_khoa/" + r.id).update({ goi_agent_luc: t, cap_nhat: t, lich_su: [...lich, { luc: t, ai: "ban", viec: "Bấm Gọi lại Agent" }] });
+    await db.doc("tu_khoa/" + r.id).update({ goi_agent_luc: t, cap_nhat: t, goi_agent_kq: null, goi_agent_loi: null, lich_su: [...lich, { luc: t, ai: "ban", viec: "Bấm Gọi lại Agent" }] });
   } catch (e) {}
   flash(await fireAgent(`Bảng điều phối: bạn gọi lại Agent cho từ khóa "${r.tu_khoa}" (${r.id}).`));
   ghiKetQuaGoi([r.id]); b.disabled = false;

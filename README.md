@@ -57,7 +57,7 @@ Mỗi agent có `memory: project`, ghi nhớ ở `.claude/agent-memory/<tên>/`.
 
 1. Người dùng nạp nhóm từ khóa trên bảng. Một nhóm là một bài, dòng đầu là từ khóa chính, các dòng sau là từ khóa phụ.
 2. Agent nghiên cứu SERP, lập outline. Người dùng duyệt SERP và outline một lần trên bảng. Bấm "Duyệt outline" là đồng ý viết và đăng bản nháp khi bài ĐẠT.
-3. Agent viết bài, rồi chạy vòng duyệt tự động: chấm, sửa, chấm lại, tối đa 3 vòng (`CLAUDE.md` mục Vòng duyệt tự động).
+3. Agent viết bài, rồi chạy vòng duyệt tự động: chấm, sửa, chấm lại phần đã sửa, tối đa 2 vòng (`CLAUDE.md` mục Vòng duyệt tự động).
 4. Bài ĐẠT thì đẩy bản nháp lên WordPress. Nội dung danh mục lên Trang nháp để xem trước.
 5. Người dùng bấm "Duyệt bài" thì agent tạo ảnh, đưa lên tab Kiểm duyệt hình ảnh.
 6. Ảnh duyệt xong, agent chèn ảnh vào bản nháp, kiểm lần cuối, chuyển `san_sang_dang`. Người dùng tự đăng.

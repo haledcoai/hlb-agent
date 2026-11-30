@@ -34,7 +34,9 @@ import nghien_cuu  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUY_TAC = os.path.join(ROOT, "quy_tac_cham.md")
-NGUON_QUY_TAC = ("1_Project_Instructions_Auto_Blog_HLB.md", "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
+# Tu 30/11/2026 Instructions tach thanh file goc ngan + quy_tac_blog/ (nghien_cuu, viet, sua)
+NGUON_QUY_TAC = ("1_Project_Instructions_Auto_Blog_HLB.md", "quy_tac_blog/nghien_cuu.md", "quy_tac_blog/viet.md",
+                 "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
 QUY_TAC_DM = os.path.join(ROOT, "quy_tac_cham_danh_muc.md")
 NGUON_QUY_TAC_DM = ("6_Agent_Danh_muc_HLB.md", "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
 DA_KIEM = os.path.join(ROOT, ".danh_gia", "_da_kiem.json")
