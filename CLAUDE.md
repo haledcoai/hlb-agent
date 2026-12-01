@@ -12,7 +12,7 @@ Quy trình viết bài, giọng văn và quy tắc dữ liệu nằm ở `1_Proj
 - Nội dung danh mục sản phẩm (`DM_*.md`, Trang nháp, ghi lên danh mục): `6_Agent_Danh_muc_HLB.md`.
 - Cài đặt máy Windows, giờ Việt Nam, biến môi trường: `quy_trinh/chay_tren_may.md`.
 - Kết thúc vòng duyệt (ghi nhật ký, cập nhật Lịch sử chấm, chạy `doi_chieu_bang.py`), đổi thang chấm, gặp hook nhắc, lệnh cho agent đánh giá: `quy_trinh/nhat_ky_cham_va_bang.md`.
-- Đặt `[ẢNH]`, gọi `tao-anh`, đưa ảnh lên bảng, xử lý ảnh đã duyệt: `quy_trinh/anh.md`.
+- Đặt `[ẢNH]` trong bài: Knowledge mục 9.5. Gọi `tao-anh`, đưa ảnh lên bảng, xử lý ảnh đã duyệt: `quy_trinh/anh.md`.
 - Sắp chạy `wp_draft.py --post`: `quy_trinh/dang_ban_nhap.md`.
 - Lượt Agent điều phối: `DIEU_PHOI.md`. Lịch sử thay đổi quy tắc: `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md` mục 8.
 

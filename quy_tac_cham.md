@@ -1,7 +1,7 @@
 # QUY TẮC CHẤM BÀI HLB (BẢN RÚT GỌN CHO AGENT ĐÁNH GIÁ)
 
 Phiên bản: 28/10/2026. Rút từ `1_Project_Instructions_Auto_Blog_HLB.md` (Instructions; từ 30/11/2026 gồm file gốc ngắn và `quy_tac_blog/nghien_cuu.md`, `viet.md`, số mục giữ như cũ) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
-Mã nguồn: 1_Project_Instructions_Auto_Blog_HLB.md 3dd6047f989b; quy_tac_blog/nghien_cuu.md f1677f9c473f; quy_tac_blog/viet.md 1dadfae3ee39; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 8c53a4b40022
+Mã nguồn: 1_Project_Instructions_Auto_Blog_HLB.md 3dd6047f989b; quy_tac_blog/nghien_cuu.md 1025fd86c39e; quy_tac_blog/viet.md 463ba3dae278; 2_Knowledge_Du_lieu_tham_chieu_HLB.md ca826642f66d
 
 Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "quy_tac_cham.md làm từ bản Instructions/Knowledge cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
@@ -74,6 +74,6 @@ Ai sửa Instructions hoặc Knowledge thì sửa luôn file này nếu quy tắ
 - Một H1 dài 55-65 ký tự, không nhảy cấp, H4 chỉ khi H3 có từ 2 ý con, heading cụ thể.
 - Link nội bộ 3-5 (1-3 về danh mục), link ngoài 0-3 tới nguồn có thẩm quyền. Anchor mô tả đúng trang đích, đặt trong câu có ngữ cảnh, một URL một lần. URL chưa kiểm tra dùng `[LINK: ...]`.
 - SEO title 55-65 ký tự; meta 150-155 ký tự, từ khóa chính trong 30 ký tự đầu, không lặp quá 2 lần, theo 5W1H hợp intent, có từ gợi hành động; slug không dấu, 3-6 từ, không năm (từ khóa chính trên 6 từ: slug lấy 3-6 từ lõi của từ khóa, đúng thứ tự); excerpt dưới 200 ký tự, không trùng meta; tag 3-5.
-- Ảnh: H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh (trừ FAQ, kết bài, và mục có ảnh người dùng đã bấm "Loại bỏ ảnh": `trang_thai: "loai_bo"` trong `anh/<bài>/anh.json`, không trừ điểm, không đề nghị thêm ảnh); ảnh hướng dẫn ở trên hoặc cạnh đoạn mô tả, ảnh chứng minh kết quả sau đoạn. `[ẢNH: chú thích | alt | tên file]`, alt dưới 125 ký tự, tên file .jpg không trùng slug bài hoặc slug đã có trên website, mô tả khớp đoạn chứa ảnh.
+- Ảnh: H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh (trừ FAQ, kết bài, và mục có ảnh người dùng đã bấm "Loại bỏ ảnh": `trang_thai: "loai_bo"` trong `anh/<bài>/anh.json`, không trừ điểm, không đề nghị thêm ảnh); ảnh hướng dẫn ở trên hoặc cạnh đoạn mô tả, ảnh chứng minh kết quả sau đoạn. `[ẢNH: nội dung ảnh | alt | tên file]`, viết hoa chữ đầu, alt dưới 125 ký tự, tên file .jpg không trùng slug bài hoặc slug đã có trên website, mô tả khớp đoạn chứa ảnh. Nội dung và alt trong `[ẢNH]` là gợi ý cho `tao-anh`; alt, chú thích trên website do `tao-anh` viết theo ảnh thật (01/12/2026).
 - FAQ 3-5 câu, trước kết bài, mỗi câu trả lời 40-80 từ, trả lời thẳng ở câu đầu, không lặp thân bài.
 - Phần C: placeholder còn lại kèm vị trí, nguồn (URL, ngày), link chưa xác minh, đề xuất link từ bài cũ, ảnh, schema, chênh lệch trên website, điểm cần người dùng quyết, (bài viết lại) ý bài gốc đã bỏ và lý do.

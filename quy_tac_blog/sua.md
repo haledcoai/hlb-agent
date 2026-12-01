@@ -1,6 +1,6 @@
 # Quy tắc Agent Blog: bước sửa bài
 
-Tách ngày 30/11/2026 (người dùng chốt: mỗi bước một file). Dùng khi sửa `Bai_<slug>.md` theo báo cáo chấm hoặc theo góp ý của người dùng. Chỉ đọc thêm mục nào của `quy_tac_blog/viet.md` hoặc Knowledge mà điểm cần sửa nhắc tới, không đọc lại cả bộ quy tắc.
+Dùng khi sửa `Bai_<slug>.md` theo báo cáo chấm hoặc theo góp ý của người dùng. Chỉ đọc thêm mục nào của `quy_tac_blog/viet.md` hoặc Knowledge mà điểm cần sửa nhắc tới, không đọc lại cả bộ quy tắc.
 
 ## Sửa theo báo cáo chấm
 
@@ -14,6 +14,10 @@ Tách ngày 30/11/2026 (người dùng chốt: mỗi bước một file). Dùng 
 
 - Sửa đúng phạm vi góp ý (`gop_y_muc` từng mục, `gop_y_bai`, `tra_loi`), giữ nguyên chữ các mục không được góp ý, giữ outline.
 - Góp ý yêu cầu đổi heading thì vẫn sửa, ghi từng heading cũ và mới vào báo cáo. `kiem_tra_bai.py` báo LỖI lệch outline cho tới khi trưởng phòng lưu lại outline bằng `nghien_cuu.py luu-outline --ly-do`: LỖI này không tính. Không tự đổi heading về như cũ.
+
+## Ảnh
+
+Giữ nguyên dòng `[ẢNH]` của ảnh người dùng đã loại bỏ (`trang_thai: "loai_bo"` trong `anh/<bài>/anh.json`), không đổi tên file của dòng đó (`quy_trinh/anh.md`, mục "Ảnh người dùng loại bỏ").
 
 ## Kết thúc
 

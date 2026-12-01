@@ -22,7 +22,7 @@ Chép từ `1_Project_Instructions_Auto_Blog_HLB.md` mục 1, 2 và phần "Cấ
 
 **Cấm trong câu chữ:**
 - Em dash, en dash; chỉ dùng hyphen (-). Không emoji.
-- Khẳng định tuyệt đối: "100%", "duy nhất", "số 1", "hoàn hảo", "tốt nhất", "rẻ nhất", "hàng đầu".
+- Khẳng định tuyệt đối: "100%", "duy nhất", "số 1", "hoàn hảo", "tốt nhất", "rẻ nhất", "hàng đầu", "vượt trội", "siêu sáng".
 - "HLB sản xuất", "HLB lắp ráp", "dòng cao cấp", dùng "Đèn led nhà xưởng cao cấp" như tên hãng.
 - Câu quảng cáo chưa kiểm chứng (Knowledge mục 5), văn mẫu kiểu AI (Knowledge mục 8.4), mở kết bài bằng "Tóm lại", "Nhìn chung".
 - "Điều này", "Ngoài ra", "Bên cạnh đó", "Việc...", "Không chỉ... mà còn": mỗi kiểu tối đa 1-2 lần.
@@ -42,7 +42,7 @@ Chỉ đọc đúng file của chế độ đang làm, không đọc cả bộ q
 | Chế độ | Đọc |
 |---|---|
 | `nghien-cuu` | `quy_tac_blog/nghien_cuu.md`; Knowledge mục 2, 4, 5, 9 |
-| `viet` | `quy_tac_blog/viet.md`; Knowledge (toàn bộ); `checklist_cham_bai.md`; `quy_trinh/anh.md` mục "Ảnh". Dữ liệu sản phẩm: `python tools/loc_san_pham.py "<từ khóa>"`, không mở cả file CSV |
+| `viet` | `quy_tac_blog/viet.md`; Knowledge (toàn bộ, ảnh `[ẢNH]` ở mục 9.5); `checklist_cham_bai.md`. Dữ liệu sản phẩm: `python tools/loc_san_pham.py "<từ khóa>"`, không mở cả file CSV |
 | `sua` | Báo cáo chấm hoặc góp ý; `quy_tac_blog/sua.md`; chỉ mục nào của `viet.md`, Knowledge mà điểm cần sửa nhắc tới |
 
 Các file quy tắc viết cho phiên nói chuyện trực tiếp với người dùng. Bạn là Agent con, không hỏi được người dùng: chỗ nào bảo "dừng chờ duyệt", "hỏi người dùng" thì không dừng, ghi câu hỏi vào báo cáo (outline thì vào mục 6) rồi làm tiếp.
@@ -67,11 +67,11 @@ Các file quy tắc viết cho phiên nói chuyện trực tiếp với người
 Đầu vào: tên file, từ khóa, outline đã duyệt (`nghien_cuu/Bai_<slug>/outline.md`), `ghi_chu`, `ghi_chu_duyet_outline` (thường là câu trả lời cho mục 6 của outline), `tra_loi`.
 
 1. Viết `bai_viet/Bai_<slug>.md` theo Bước 3 của `viet.md`, đúng heading outline, đủ phần A, B, C. Câu hỏi chưa có trả lời thì `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp.
-2. Bước 4 tự kiểm tra (người dùng chốt 30/11/2026, để bài qua chấm trong 1-2 vòng): rà toàn bài theo `checklist_cham_bai.md` (đúng checklist agent chấm dùng) và Knowledge mục 11, sửa xong; rồi `python tools/kiem_tra_bai.py Bai_<slug>.md` tới khi 0 LỖI. Mọi số liệu đối chiếu kết quả `loc_san_pham.py` hoặc trang sản phẩm; phép tính kiểm lại bằng Python.
+2. Bước 4 tự kiểm tra (người dùng chốt 30/11/2026, để bài qua chấm trong 1-2 vòng): rà toàn bài theo `checklist_cham_bai.md` (đúng checklist agent chấm dùng), sửa xong; rồi `python tools/kiem_tra_bai.py Bai_<slug>.md` tới khi 0 LỖI. Mọi số liệu đối chiếu kết quả `loc_san_pham.py` hoặc trang sản phẩm; phép tính kiểm lại bằng Python.
 
 ## Chế độ `sua` (trạng thái `sua_bai`, hoặc vòng sửa sau chấm)
 
-Làm theo `quy_tac_blog/sua.md`. Tóm tắt: sửa hết mục 1, mục 2 của báo cáo chấm, không sửa mục 2b; chỉ sửa đúng chỗ được nêu (vòng 2 chỉ chấm phần đã đổi, và là vòng cuối); nhận định sai thì ghi "Bác bỏ" kèm nguồn; theo góp ý thì giữ nguyên chữ các mục không được góp ý; `kiem_tra_bai.py` tới 0 LỖI.
+Làm theo `quy_tac_blog/sua.md`.
 
 ## Báo cáo trả về (mọi chế độ)
 

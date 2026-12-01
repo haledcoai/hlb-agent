@@ -1,6 +1,6 @@
 # TỔNG HỢP DỰ ÁN AI AGENT VIẾT BÀI CHO DENLEDNHAXUONGCAOCAP.COM
 
-Cập nhật: 04/11/2026. File này tóm tắt các quyết định, trạng thái và việc còn dở, để tiếp tục ở phiên làm việc khác mà không cần đọc lại toàn bộ cuộc trò chuyện.
+Cập nhật: 01/12/2026 (thêm mục 9, lưu trữ từ TRANG_THAI). File này tóm tắt các quyết định, trạng thái và việc còn dở, để tiếp tục ở phiên làm việc khác mà không cần đọc lại toàn bộ cuộc trò chuyện.
 
 ## 1. Mục tiêu
 
@@ -51,7 +51,7 @@ Không chép lại ở đây để tránh lệch. Nguồn duy nhất:
 
 ## 4. Trạng thái công việc
 
-Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://claude.ai/artifact/57apPM1U3HKFqe2PVvFsXM) và `dieu_phoi/TRANG_THAI.md`. Mục 5 dưới đây chỉ giữ chi tiết để tra cứu.
+Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://claude.ai/artifact/57apPM1U3HKFqe2PVvFsXM) và `dieu_phoi/TRANG_THAI.md`. Mục 5 dưới đây chỉ giữ chi tiết để tra cứu; từ khóa cũ, lịch cũ, thay đổi bảng chuyển từ TRANG_THAI nằm ở mục 9.
 
 ## 5. Việc còn dở (chi tiết tra cứu)
 
@@ -143,3 +143,12 @@ python tools/wp_draft.py Bai_cach-chon-den-led-nha-xuong.md --update 2323 --post
 - **Làm lại Agent cho nhanh, ít token (30/11/2026, người dùng chốt qua phỏng vấn):** (1) đưa từ khóa vào là Agent làm ngay, qua Bảng điều phối hoặc chat trên máy; bảng gọi hỏng thì tự thử lại một lần, báo lỗi và hiện nút Gọi lại Agent ngay (trước đó chờ 65 phút); lượt chạy làm theo đợt tới hết việc, không để "làm ở lượt sau". (2) Agent điều phối không đọc lại việc của Agent con, chỉ đọc KẾT LUẬN và kết quả script. (3) Giữ 3 lần duyệt riêng: outline, bài, ảnh. (4) Agent viết tự rà `checklist_cham_bai.md`; tối đa 2 vòng chấm, vòng 2 chỉ chấm phần đã sửa. (5) Quy tắc sắp 3 tầng: luôn nhớ trong `.claude/agents/agent-blog.md`, theo bước ở `quy_tac_blog/`, kiểm bằng `kiem_tra_bai.py`; CSV lọc bằng `tools/loc_san_pham.py`. Làm agent-blog trước, chạy ổn thì làm `agent-danh-muc` và hai agent chấm. (6) Agent điều phối dùng sonnet: lịch cloud vốn đã sonnet, phiên chat trên máy đặt mặc định `"model": "sonnet"` trong `.claude/settings.json` (trước đó Opus). (7) Mỗi đợt tối đa 3 từ khóa chạy song song.
 - **Nguồn ảnh, alt và chú thích (01/12/2026, người dùng chốt):** (1) ảnh người dùng gửi sẽ lấy từ folder Google Drive, người dùng cấp sau. (2) Ảnh bài cũ trên website đã chọn lọc, chỉ cần hợp đoạn văn mới, bỏ điều kiện loại logo, chữ, công trình HLB. (3) Thư viện ảnh đã duyệt chuyển xuống sau video, tối đa 1 ảnh mỗi bài. (4) Khung video: logo hãng sản xuất trên thân đèn chỉ giữ khi là hãng HLB đang bán hoặc đoạn văn đang viết về sản phẩm của hãng đó (ví dụ MPE, Duhal), đoạn chung chung mà logo hãng HLB không bán thì loại; chữ, logo, số điện thoại của đại lý, nhà phân phối, bên kinh doanh khác thì loại. (5) Bỏ ghi "ảnh minh họa" cho ảnh Canva (`wp_draft.py` thôi thêm vào chú thích và mô tả Media; `kiem` bỏ kiểm alt "công trình HLB"). (6) `tao-anh` tự viết alt, chú thích, mô tả Media theo ảnh thật và ngữ cảnh đoạn văn: `tao_anh.py ghi` và `dung-lai` bắt buộc `--alt`, `--chu-thich`; `anh.json` thêm `chu_thich`, `mo_ta_media`; ảnh cũ chưa có thì `wp_draft.py` lấy mô tả trong `[ẢNH]`.
 - **Mẫu ghép nhiều model (01/12/2026, người dùng chốt):** thêm `mau_anh.luoi_san_pham`: lưới 2-9 ảnh sản phẩm thật từ website, tự làm trắng nền, cắt viền, có hoặc không nhãn model, tiêu đề, khung ô. `tao-anh` dùng cho chỗ ảnh nói về nhiều model thay vì Canva.
+
+## 9. Việc còn chờ người dùng
+
+Lịch cũ, từ khóa cũ, lịch sử bảng và phần lịch sử bỏ khỏi DIEU_PHOI nằm ở `dieu_phoi/luu_tru.md` (chỉ để tra lại).
+
+
+- Bảng hỏi thông tin cố định: nhóm 2 còn chờ (lỗi NSX có mất phí, ai chịu ship/tháo lắp bảo hành); nhóm 3-8 chưa trả lời.
+- Phát hiện website cần người dùng sửa: BUFO1-200, BUFO3-200 ghi IP40; 4 model 150W hãng khác chung 16.500 lm; Philips ghi chung "BH 24 tháng"; trang bảo hành thiếu số ngày đổi trả; danh mục Điện Quang 150W trống.
+- Agent Danh mục (PR #16) chưa chạy thử với danh mục thật.

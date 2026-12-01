@@ -16,7 +16,8 @@ Khi file này và Instructions khác nhau, làm theo Instructions. Khi file này
 8. Quy tắc viết chi tiết
 9. Chuẩn SEO on-page
 10. Đầu ra
-11. Checklist tự kiểm tra (Bước 4)
+
+Checklist tự kiểm tra (Bước 4) nằm ở `checklist_cham_bai.md`.
 
 ---
 
@@ -27,7 +28,7 @@ Khi file này và Instructions khác nhau, làm theo Instructions. Khi file này
 **Được dùng ngay:**
 - Tên: Đèn LED Nhà Xưởng HLB (gọi tắt HLB), website denlednhaxuongcaocap.com.
 - Pháp nhân: trực thuộc Công ty TNHH Công nghệ và Xúc tiến Thương mại HALEDCO.
-- **Vai trò (người dùng chốt 23/10/2026, thay bản 21/10):** **HLB phân phối đèn LED của nhiều thương hiệu, gồm HALEDCO, Philips, Rạng Đông, Điện Quang.** **HALEDCO là đơn vị sản xuất và phân phối đèn LED** (người dùng nhắc lại 26/10/2026), và là một trong các thương hiệu HLB phân phối. Viết "đèn HALEDCO", "đèn do HALEDCO sản xuất" cho sản phẩm thương hiệu HALEDCO là đúng. Người sản xuất là HALEDCO, không phải HLB: không viết "HLB sản xuất", "HLB lắp ráp", "nhà máy của chúng tôi". Không dùng khái niệm "dòng cao cấp", "dòng đèn cao cấp HLB" (người dùng chốt 11/11/2026). Website ghi "Hãng sản xuất: Đèn led nhà xưởng cao cấp" cho 85 model BUFO1-4, B1-B11, B8 DX: đây không phải tên thương hiệu, không chép vào bài. Các model này của nhiều hãng: gọi theo tên dòng (BUFO, B-series, B8 DX) và không gán hãng sản xuất.
+- **Vai trò (người dùng chốt 23/10/2026):** **HLB phân phối đèn LED của nhiều thương hiệu, gồm HALEDCO, Philips, Rạng Đông, Điện Quang.** **HALEDCO là đơn vị sản xuất và phân phối đèn LED** (người dùng nhắc lại 26/10/2026), và là một trong các thương hiệu HLB phân phối. Viết "đèn HALEDCO", "đèn do HALEDCO sản xuất" cho sản phẩm thương hiệu HALEDCO là đúng. Người sản xuất là HALEDCO, không phải HLB: không viết "HLB sản xuất", "HLB lắp ráp", "nhà máy của chúng tôi". Không dùng khái niệm "dòng cao cấp", "dòng đèn cao cấp HLB" (người dùng chốt 11/11/2026). Website ghi "Hãng sản xuất: Đèn led nhà xưởng cao cấp" cho 85 model BUFO1-4, B1-B11, B8 DX: đây không phải tên thương hiệu, không chép vào bài. Các model này của nhiều hãng: gọi theo tên dòng (BUFO, B-series, B8 DX) và không gán hãng sản xuất.
 - Văn phòng: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Hà Nội. Trụ sở chính: Số 42 Phùng Hưng, Phường Sơn Tây, Thành phố Hà Nội. Bán hàng và giao hàng toàn quốc, hàng vận chuyển trực tiếp từ kho Hà Nội (người dùng xác nhận 11/11/2026; không viết có kho hoặc văn phòng phía Nam).
 - **Liên hệ (người dùng xác nhận 21/10/2026):**
   - Hotline bán hàng, ưu tiên dùng trong bài và CTA: 0967569588 (có Zalo cùng số).
@@ -37,10 +38,8 @@ Khi file này và Instructions khác nhau, làm theo Instructions. Khi file này
 - **Bảo hành (người dùng xác nhận 21/10/2026):**
   - Dòng BUFO, B-series, B8 DX: 2 năm, bảo hành linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành.
   - Đèn thương hiệu HALEDCO: 2 năm (người dùng xác nhận 26/10/2026).
-  - Các hãng khác thường bảo hành 2 năm (người dùng 26/10/2026). Chi tiết theo chính sách của từng hãng, xem mục 1.1: Rạng Đông, Điện Quang 24 tháng; Philips theo từng model. Viết chung "các hãng thường bảo hành 2 năm" được, nhưng không gán 24 tháng cho một model Philips khi chưa tra.
+  - Các hãng khác (Philips, Rạng Đông, Điện Quang) thường bảo hành 2 năm (người dùng 26/10/2026), chi tiết theo chính sách của từng hãng ở mục 1.1: Rạng Đông, Điện Quang 24 tháng; Philips theo từng model. Viết chung "các hãng thường bảo hành 2 năm" được, nhưng không gán 24 tháng cho một model Philips khi chưa tra. Không dùng dòng "Bảo hành 24 tháng" trên trang sản phẩm của các hãng này.
   - Mức lỗi khi chấm (26/10/2026): sai thời hạn bảo hành là lỗi bắt buộc; thêm điều kiện không có trong nguồn (ví dụ "do nhà sản xuất") là nên sửa.
-  - Philips, Rạng Đông, Điện Quang: theo chính sách của từng hãng, xem mục 1.1. Không dùng dòng "Bảo hành 24 tháng" trên trang sản phẩm của các hãng này.
-  - Hỗ trợ kỹ thuật và bảo hành: 02437 918 122.
 - **Đổi trả và giao hàng:** xem mục 1.1.
 - **Chiết khấu:** được nhắc "có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu". Không nêu mức cụ thể.
 - **Dịch vụ (người dùng xác nhận 11/11/2026):** gửi hàng mẫu miễn phí cho dự án; có khảo sát tại công trình. HLB **không nhận lắp đặt**: bài chỉ nói khảo sát công trình và bán đèn, không nhắc dịch vụ lắp đặt, không viết "HLB lắp đặt", "thi công trọn gói". Hướng dẫn kỹ thuật lắp đặt cho khách tự làm vẫn viết được.
@@ -343,14 +342,14 @@ Không dùng em dash, en dash cho khoảng giá trị. Chỉ dùng hyphen (-).
 - Thân bài: "đóng vai trò quan trọng", "không thể phủ nhận", "có thể nói", "đáng chú ý là", "một cách hiệu quả", "đáp ứng mọi nhu cầu", "giải pháp tối ưu", "lựa chọn hàng đầu", "mang lại hiệu quả vượt trội", "nâng tầm", "trải nghiệm tuyệt vời", "xu hướng tất yếu", "chìa khóa", "bí quyết", "khám phá", "tất tần tật".
 - Kết bài: "Tóm lại", "Nhìn chung", "Như vậy có thể thấy", "Hy vọng bài viết đã giúp bạn", "Đừng ngần ngại liên hệ". Kết bài vẫn tóm tắt, đánh giá cả bài (người dùng chốt 28/10/2026), nhưng vào thẳng các điểm chính, không mở bằng các cụm này.
 - Câu kết mỗi H2 dẫn sang H2 sau phải có thông tin, không dùng "Hãy cùng tìm hiểu ở phần tiếp theo", "Vậy ... là gì? Cùng xem ngay".
-- Từ tuyệt đối: "hoàn hảo", "vượt trội", "tốt nhất", "rẻ nhất", "HOT nhất", "số 1", "duy nhất", "100%", "siêu sáng".
+- Từ tuyệt đối: danh sách ở `quy_tac_blog/viet.md` mục 5, "Cấm".
 - Diễn đạt dịch gượng: "rửa sáng bề mặt", "chiếu sáng mạnh mẽ".
 
 **Thay bằng:** vào thẳng ý, nêu số liệu hoặc tình huống cụ thể. Ví dụ:
 - Thay "Đèn LED nhà xưởng đóng vai trò quan trọng trong sản xuất" bằng "Xưởng thiếu sáng làm công nhân dễ thao tác sai và mỏi mắt khi làm ca đêm."
 - Thay "tiết kiệm điện vượt trội" bằng con số tính được ở ví dụ 8.2.
 
-**Câu nối:** "Điều này", "Ngoài ra", "Bên cạnh đó", "Việc...", "Không chỉ... mà còn" mỗi kiểu tối đa 1-2 lần trong bài. Quan hệ từ (nhưng, tuy nhiên, mặc dù, vì vậy, trong khi, dựa theo...) nên dùng để nối mạch, đa dạng, không dồn một kiểu (Instructions mục 4).
+**Câu nối và quan hệ từ:** giới hạn số lần theo `quy_tac_blog/viet.md` mục 5 "Cấm", cách dùng quan hệ từ theo mục 4.
 
 ### 8.5 Bài toplist, bài so sánh, bài báo giá
 
@@ -465,7 +464,7 @@ Anchor text:
 - Link đã xác minh viết dạng `[anchor](URL)`. Chưa xác minh dùng `[LINK: tên trang]`.
 - Ảnh: `[ẢNH: nội dung ảnh | alt: ... | tên file: ...]`.
 - Dữ liệu thiếu: `[CẦN BỔ SUNG: ...]`. Thông tin chưa chắc: `[CẦN KIỂM TRA: ...]`.
-- Khi người dùng yêu cầu HTML: chỉ dùng thẻ h2, h3, h4, p, ul, ol, li, table, thead, tbody, tr, th, td, strong, a, img. Không style inline, không class, trừ ảnh: mỗi ảnh căn giữa và có chú thích hiển thị bên dưới, theo kiểu các bài cũ trên website: `[caption id="attachment_<ID>" align="aligncenter" width="<rộng>"]<img class="size-full wp-image-<ID>" ...> <chú thích>[/caption]` (người dùng chốt 21/10/2026). Chú thích lấy từ phần mô tả trong `[ẢNH: mô tả | ...]`, nên viết mô tả như một câu chú thích cho người đọc. Ảnh tạo bằng AI có thêm "(ảnh minh họa)". `wp_draft.py` tự tạo khi đăng. Website chạy WordPress, CMS tự tạo H1 từ tiêu đề nên bỏ H1 khỏi HTML.
+- Khi người dùng yêu cầu HTML: chỉ dùng thẻ h2, h3, h4, p, ul, ol, li, table, thead, tbody, tr, th, td, strong, a, img. Không style inline, không class, trừ ảnh: mỗi ảnh căn giữa và có chú thích hiển thị bên dưới, theo kiểu các bài cũ trên website: `[caption id="attachment_<ID>" align="aligncenter" width="<rộng>"]<img class="size-full wp-image-<ID>" ...> <chú thích>[/caption]` (người dùng chốt 21/10/2026). Chú thích do `tao-anh` viết theo ảnh thật, không tự thêm "(ảnh minh họa)" (mục 9.5). `wp_draft.py` tự tạo khi đăng. Website chạy WordPress, CMS tự tạo H1 từ tiêu đề nên bỏ H1 khỏi HTML.
 
 ### Phần C. Ghi chú cho người duyệt
 
@@ -479,53 +478,3 @@ Chỉ ghi mục có nội dung:
 7. Chênh lệch phát hiện giữa các trang trên website (thông số, giá, lỗi gõ).
 8. Điểm cần người dùng quyết định.
 9. Viết lại bài cũ: ý của bài gốc đã bỏ đi và lý do (sai, lỗi thời, ngoài phạm vi), theo Instructions Bước 1. Người dùng duyệt danh sách này trước khi chép sang bài gốc.
-
----
-
-## 11. Checklist tự kiểm tra (Bước 4)
-
-Rà toàn bài trước khi trả. Không in checklist ra, chỉ báo những điểm còn cần người dùng xử lý.
-
-**Cấu trúc**
-- [ ] Heading khớp 100% outline đã chốt, đúng thứ tự, đúng cấp.
-- [ ] Mỗi phần đúng phạm vi, không trùng ý giữa các phần.
-- [ ] Người đọc có câu trả lời chính trong 2-3 đoạn đầu.
-- [ ] Sapo 2,5-3 dòng, từ khóa chính ở câu đầu tiên, nêu khái quát cả bài, không giới thiệu chung về đèn LED hay về công ty.
-- [ ] Mỗi H2 (trừ FAQ, kết bài) có câu kết dẫn sang H2 sau.
-- [ ] Kết bài tóm tắt, đánh giá cả bài, có từ khóa chính, có CTA.
-- [ ] Ảnh: H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh, đặt đúng vị trí theo vai trò ảnh.
-
-**Dữ liệu**
-- [ ] Mọi thông số và giá có nguồn: trang sản phẩm, website hãng, hoặc người dùng cung cấp. Phần C có URL và ngày.
-- [ ] Thông số model không bị áp cho cả dòng hoặc cả mức công suất.
-- [ ] Không có thông số suy ra rồi trình bày như thông số công bố.
-- [ ] Giá có ghi "giá tham khảo" và thời điểm.
-- [ ] Không có câu nào lấy từ danh sách mục 5.
-- [ ] Ví dụ tính toán ghi đủ giả định, đã tính lại bằng công cụ, làm tròn lên.
-- [ ] Mã tiêu chuẩn đúng hoặc đã đánh dấu `[CẦN KIỂM TRA]`.
-- [ ] Thông tin HLB chỉ dùng những gì được phép ở mục 1.
-
-**Thương hiệu**
-- [ ] Không có câu nào nói xấu, hạ thấp thương hiệu nào.
-- [ ] So sánh dùng cùng bộ tiêu chí, cùng mức công suất, có nguồn.
-- [ ] Kết luận dạng "chọn A khi..., chọn B khi...", không có hãng thắng chung cuộc.
-- [ ] Không có link tới haledco.com, website hãng đèn hoặc cửa hàng khác.
-
-**Giọng văn**
-- [ ] Không có em dash, en dash. Không có emoji.
-- [ ] Không có cụm văn mẫu ở 8.4, không có từ tuyệt đối, kể cả trong tiêu đề.
-- [ ] Câu nối lặp không quá 1-2 lần mỗi kiểu.
-- [ ] Thuật ngữ thống nhất theo mục 7, thuật ngữ kỹ thuật được giải thích ở lần đầu.
-- [ ] Xưng "chúng tôi" hoặc "HLB", gọi người đọc là "bạn".
-- [ ] Bài lắp đặt, đấu nối có lưu ý an toàn điện và làm việc trên cao đúng ở bước có rủi ro.
-- [ ] Câu khoảng 20 từ, đoạn 2,5-3 dòng (không quá 4 dòng). Liệt kê dùng gạch đầu dòng, ý chính in đậm. Bảng tối đa 5 cột.
-
-**SEO**
-- [ ] Từ khóa chính có ở SEO title, H1, câu đầu sapo, 100 chữ đầu, ít nhất một H2, meta description (phần đầu), slug, kết bài.
-- [ ] Link nội bộ 3-5 (1-3 về danh mục), link ngoài 0-3. Anchor mô tả đúng trang đích, không lặp URL.
-- [ ] H1 và SEO title 55-65 ký tự, meta description 150-155 ký tự, có từ gợi hành động (đã đếm bằng công cụ).
-- [ ] Ảnh có alt text, FAQ không lặp thân bài.
-
-**Đầu ra**
-- [ ] Đủ phần A, B, C.
-- [ ] Phần C liệt kê đủ placeholder, nguồn và ngày truy cập.

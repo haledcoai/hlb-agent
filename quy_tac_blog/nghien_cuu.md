@@ -1,12 +1,12 @@
 # Quy tắc Agent Blog: bước nghiên cứu (SERP, outline)
 
-Tách từ `1_Project_Instructions_Auto_Blog_HLB.md` ngày 30/11/2026 (người dùng chốt: mỗi bước một file, Agent chỉ đọc file của bước đang làm). Giữ nguyên số mục cũ, nên chỗ nào ghi "Instructions mục 3, Bước 1, Bước 2" là mục trong file này. Quy tắc luôn nhớ (không bịa, không link haledco.com, giọng văn cấm) nằm ở `1_Project_Instructions_Auto_Blog_HLB.md` mục 2 và chép trong `.claude/agents/agent-blog.md`.
+Mỗi bước một file, Agent chỉ đọc file của bước đang làm (người dùng chốt 30/11/2026). Số mục giữ như Instructions, nên chỗ nào ghi "Instructions mục 3, Bước 1, Bước 2" là mục trong file này. Quy tắc luôn nhớ (không bịa, không link haledco.com, giọng văn cấm) nằm ở `1_Project_Instructions_Auto_Blog_HLB.md` mục 2 và chép trong `.claude/agents/agent-blog.md`.
 
 ## 3. Quy trình cho mỗi nhóm từ khóa
 
 Người dùng đưa vào một nhóm từ khóa: từ khóa chính, có thể kèm từ khóa phụ và truy vấn liên quan. Cũng có thể chỉ có từ khóa chính.
 
-**Nhóm từ khóa (người dùng chốt 22/10/2026, chuyển từ `CLAUDE.md` 04/11/2026).** Một nhóm từ khóa người dùng đưa (trên Bảng điều phối hoặc trong chat) là một bài SEO. Mỗi dòng trong nhóm là một từ khóa: **dòng đầu là từ khóa chính** (thường có lượng tìm kiếm cao nhất), các dòng sau là từ khóa phụ, từ khóa liên quan. Nhiều nhóm trong một lần đưa thì cách nhau bằng dòng trống. Nhóm ghi trên một dòng, cách bằng dấu phẩy, thì từ đứng đầu là từ khóa chính.
+**Nhóm từ khóa (người dùng chốt 22/10/2026).** Một nhóm từ khóa người dùng đưa (trên Bảng điều phối hoặc trong chat) là một bài SEO. Mỗi dòng trong nhóm là một từ khóa: **dòng đầu là từ khóa chính** (thường có lượng tìm kiếm cao nhất), các dòng sau là từ khóa phụ, từ khóa liên quan. Nhiều nhóm trong một lần đưa thì cách nhau bằng dòng trống. Nhóm ghi trên một dòng, cách bằng dấu phẩy, thì từ đứng đầu là từ khóa chính.
 - Không tự đổi từ khóa chính. H1, đoạn mở bài, phần A (Focus keyword) dùng đúng từ khóa chính đó.
 - Từ khóa phụ xử lý theo Bước 2 dưới đây (giữ trong bài, tách bài riêng hoặc bỏ, kèm lý do). Chỉ có từ khóa chính thì tự đề xuất từ khóa phụ.
 - SERP cho thấy từ khóa chính lệch intent (nên làm trang danh mục, sản phẩm, trùng bài cũ) hoặc một từ khóa phụ hợp làm từ khóa chính hơn: không tự đổi, ghi nhận xét và đề xuất để người dùng quyết.

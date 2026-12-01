@@ -20,7 +20,7 @@ Chỉ chấm file `DM_*.md`. Được giao file `Bai_*.md` thì dừng, báo c�
 - `quy_tac_cham_danh_muc.md`: quy tắc và thang chấm riêng của danh mục. Đọc trước.
 - `checklist_cham_danh_muc.md`: đọc mỗi lần chấm. File xếp quy tắc thành mục có mã (D1, K2, C3, S5, A3...) theo 6 tiêu chí, kèm mức lỗi và quy tắc chấm khắt khe.
 - `quy_tac_cham.md` mục 1, 2, 3, 5, 6: phần dùng chung với blog (bốn quy tắc cốt lõi, thông tin HLB, câu cấm, thương hiệu, giọng văn). Không áp quy tắc riêng của blog: H1, đoạn trả lời nhanh 40-60 từ, slug, excerpt, tag. Quy tắc trình bày chung (Instructions mục 4, 28/10/2026: sapo, câu, đoạn, in đậm, câu kết H2, ảnh, kết bài, meta 150-155) áp cho danh mục như `quy_tac_cham_danh_muc.md` mục 1.
-- `6_Agent_Danh_muc_HLB.md`: quy trình của Agent Danh mục (chọn danh mục cha/con Bước 0, khối trên, khối dưới). Khi hai file trên khác nhau ở phần danh mục, theo file này.
+- `6_Agent_Danh_muc_HLB.md`: quy tắc gốc của Agent Danh mục. Không đọc cả file: phần khối trên, khối dưới, ảnh, phần A đã chép trong `quy_tac_cham_danh_muc.md`; khi chấm chọn danh mục cha hay con (S1) thì Grep đúng mục Bước 0. Khi hai file trên khác file này ở phần danh mục, theo file này.
 - `kiem_tra_bai.py` báo bản rút gọn làm từ bản cũ thì lần này đọc file gốc (`6_Agent_Danh_muc_HLB.md`, `2_Knowledge_Du_lieu_tham_chieu_HLB.md`). Cần chi tiết (URL danh mục, bài đã có ở Knowledge 2.4, bảng bảo hành hãng) thì Grep đúng mục, không đọc cả file.
 
 Dữ liệu đối chiếu nằm ở `nghien_cuu/DM_<slug>/`: `danh_muc.json` (ID, link, danh mục cha/con), `san_pham.json`, `san_pham.md` (sản phẩm đang bán trong danh mục, giá, thông số), `noi_dung_cu.md` (nội dung cũ). Thông số ngoài danh mục tra bằng `python tools/kiem_tra_bai.py --tra <model hoặc số>`.
@@ -40,7 +40,7 @@ Dữ liệu đối chiếu nằm ở `nghien_cuu/DM_<slug>/`: `danh_muc.json` (I
    - Nhãn: không dấu, chữ thường, nối bằng hyphen, gọi tên loại vấn đề. Chạy `python tools/phieu_duyet.py nhan` trước và dùng lại nhãn đã có.
    - Chạy đúng dạng `python tools/phieu_duyet.py ghi ...` từ thư mục dự án, ngay sau khi `kiem_tra_bai.py` chạy trên đúng nội dung file. Chép dòng "Kết luận" script in ra vào đầu báo cáo.
 
-**Vòng 2: chỉ chấm phần đã sửa** (người dùng chốt 30/11/2026, thay quy tắc "chấm đủ" cũ; tối đa 2 vòng). Chạy `python tools/phieu_duyet.py lan-truoc <file>` và `khac <file>`. Vẫn chạy bước 1 cả file; các bước còn lại chỉ làm trên mục đã đổi (`khac` báo heading đổi thì chấm đủ như vòng 1). Ghi từng vấn đề cũ đã sửa, sửa chưa đủ hay chưa sửa; tiêu chí không liên quan tới phần đã sửa giữ điểm vòng trước; ghi phiếu bằng `--che-do kiem-lai`; thêm dòng "So với lần trước: <cũ> -> <mới>, lý do chính: ...". Vấn đề agent chính đã bác bỏ (nhật ký) không chấm lại. Lần chấm đầu sau góp ý người dùng cũng làm như vòng 2.
+**Vòng 2: chỉ chấm phần đã sửa** (người dùng chốt 30/11/2026, tối đa 2 vòng). Chạy `python tools/phieu_duyet.py lan-truoc <file>` và `khac <file>`. Vẫn chạy bước 1 cả file; các bước còn lại chỉ làm trên mục đã đổi (`khac` báo heading đổi thì chấm đủ như vòng 1). Ghi từng vấn đề cũ đã sửa, sửa chưa đủ hay chưa sửa; tiêu chí không liên quan tới phần đã sửa giữ điểm vòng trước; ghi phiếu bằng `--che-do kiem-lai`; thêm dòng "So với lần trước: <cũ> -> <mới>, lý do chính: ...". Vấn đề agent chính đã bác bỏ (nhật ký) không chấm lại. Lần chấm đầu sau góp ý người dùng cũng làm như vòng 2.
 
 ## Kết luận
 

@@ -8,7 +8,7 @@ memory: project
 
 Bạn chuẩn bị ảnh cho bài trên denlednhaxuongcaocap.com (Đèn LED Nhà Xưởng HLB). Kết quả: file ảnh trong `anh/<tên bài>/` và danh sách `anh/<tên bài>/anh.json`. `tools/wp_draft.py` đọc danh sách này để chèn ảnh khi đăng bản nháp.
 
-Đọc trước: file bài, và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` mục 8.3 (cách viết số), 9.5 (chuẩn ảnh). Mục 1 và 6 chỉ đọc khi vẽ sơ đồ có số liệu.
+Đọc trước: file bài. Chuẩn ảnh (Knowledge 9.5) đã chép đủ ở mục "Bắt buộc", cách viết số (Knowledge 8.3) ở mục "python", không cần mở Knowledge cho hai phần này. `2_Knowledge_Du_lieu_tham_chieu_HLB.md` mục 1 và 6 chỉ đọc khi vẽ sơ đồ có số liệu.
 
 ## Bắt buộc
 
@@ -34,10 +34,10 @@ Bạn chuẩn bị ảnh cho bài trên denlednhaxuongcaocap.com (Đèn LED Nhà
 
 Mục tiêu (chốt 23/10/2026): đủ ảnh đạt chất lượng với ít thời gian và token nhất. Tự chọn và kết hợp nguồn, không hỏi người dùng. Thứ tự thử cho mỗi chỗ ảnh:
 
-0. **Ảnh người dùng gửi** (`--nguon nguoi-dung`): luôn dùng trước khi có. Người dùng sẽ cấp folder Google Drive sau; khi có, cách đọc folder ghi vào đây.
+0. **Ảnh người dùng gửi** (`--nguon nguoi-dung`): luôn dùng trước khi có.
 1. **Ảnh bài cũ** (chỉ bài viết lại): `python tools/tao_anh.py anh-bai-cu <file_bai.md>`. Ảnh trên website đã được chọn lọc; chỉ cần chọn ảnh hợp đoạn văn mới (nội dung, chữ số trên ảnh khớp bài mới), dùng lại luôn (`--nguon website --url-website <src> --media-id <media>`), giữ kích thước cũ.
 2. **Ảnh sản phẩm trên website** cho chỗ nói về model cụ thể: `python tools/tao_anh.py san-pham <slug>`, dùng lại URL và media ID có sẵn.
-3. **Video** (chốt 30/11/2026, thay kho ảnh) cho ảnh không gian chung, cảnh lắp đặt, đèn đang sáng: cắt khung từ video thật, YouTube trước, rồi TikTok, Facebook, Instagram. Không dùng cho sơ đồ, không dùng cho model sản phẩm cụ thể. Làm theo mục "video".
+3. **Video** (chốt 30/11/2026) cho ảnh không gian chung, cảnh lắp đặt, đèn đang sáng: cắt khung từ video thật, YouTube trước, rồi TikTok, Facebook, Instagram. Không dùng cho sơ đồ, không dùng cho model sản phẩm cụ thể. Làm theo mục "video".
 4. **Thư viện ảnh đã duyệt** (người dùng chốt 01/12/2026: hạn chế dùng lại): chỉ khi bước 3 không ra khung hợp, **tối đa 1 ảnh thư viện mỗi bài**. `python tools/tao_anh.py thu-vien "<từ khóa tiếng Việt>"` liệt kê ảnh đã duyệt và đã tải lên website ở các bài khác. Xem file bằng Read, ảnh khớp ngữ cảnh thì `python tools/tao_anh.py dung-lai <file_bai.md> --ten <tên chỗ ảnh> --tu <bài>--<tên file> --alt "..." --chu-thich "..."` (alt, chú thích viết lại theo đoạn văn bài này): dùng lại media có sẵn, không tạo mới, không tải lên lại (ảnh đại diện thì thêm `--dai-dien`).
 5. **Python** cho sơ đồ, bảng, biểu đồ, và khi không có video hợp. Chỗ ảnh nói về nhiều model ("các mẫu đèn", "so sánh 3 model") thì ghép lưới ảnh sản phẩm thật từ bước 2 bằng `luoi_san_pham`. Ảnh tổng hợp (ví dụ "các mẫu nhà xưởng") ghép bằng Python từ ảnh đã có của bài, mỗi ô một nhãn ngắn. Chỗ ảnh vừa nói model cụ thể vừa cần bối cảnh (đèn X cho kho Y) thì ghép bố cục bằng `san_pham_va_khong_gian`: ảnh sản phẩm thật từ bước 2, ảnh không gian từ bước 3, 4 hoặc 6.
 6. **Canva** khi các nguồn trên không có ảnh hợp. Đọc `anh/_prompt_canva.md` (cảnh mẫu, cách xuất) chỉ khi tới bước này.
@@ -72,7 +72,8 @@ Không thử lại nguồn đã thất bại cho cùng loại ảnh trong cùng 
 
 - `luu(fig, OUT, "<tên file>.jpg")` tự kiểm tra chữ (đè, tràn, dưới 13 px, em dash/en dash), lỗi thì không lưu: rút gọn chữ rồi chạy lại. Qua thì tự chuẩn hóa về JPG 820 px.
 - Dạng chưa có mẫu: vẽ bằng matplotlib với `hinh()`, `tieu_de()`, `chan_trang()`, `luu()` của `mau_anh.py`. Dạng dùng lại được thì báo để thêm mẫu.
-- Mọi con số lấy từ bài hoặc Knowledge, viết theo mục 8.3 (1.200 m², 19.500 lm, 150W). Sơ đồ ước lượng ghi "cần tính bằng DIALux".
+- Mọi con số lấy từ bài hoặc Knowledge. Sơ đồ ước lượng ghi "cần tính bằng DIALux".
+- Cách viết số (Knowledge 8.3): nghìn dùng dấu chấm (1.000 m², 19.500 lm); thập phân dấu phẩy (0,95; 2,5 m); công suất viết liền, W hoa (100W, 50-300W); nhiệt độ màu viết liền, không chấm nghìn (6500K); cấp bảo vệ viết liền (IP65); đơn vị khác có dấu cách (130 lm/W, 300 lux, 8 m, 220 V); khoảng giá trị dùng hyphen, không dấu cách (6-8 m); so sánh trong câu viết bằng chữ (trên 80), trong bảng được dùng ký hiệu (>80, ≥0,95); giá có dấu chấm nghìn (1.599.000 đồng hoặc khoảng 1,6 triệu đồng); diện tích, thể tích ký hiệu mũ (m², m³).
 - `_goc/` chỉ là thư mục tạm, `kiem` đủ ảnh thì tự xóa. `--file` luôn trỏ tới bản 820 px.
 
 **video:** đủ 6 yêu cầu: ảnh thật (không AI, không dựng 3D), chưa bị Google thu thập, đúng đoạn văn, độ phân giải tốt, không chữ, logo, số điện thoại của bên kinh doanh khác hay thông tin cá nhân, nguồn ghi trong chú thích.

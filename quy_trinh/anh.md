@@ -1,6 +1,6 @@
 # Ảnh và trang duyệt ảnh
 
-Đọc khi đặt `[ẢNH]` trong bài (Agent Blog, Agent Danh mục), khi gọi `tao-anh`, khi đưa ảnh lên Bảng điều phối hoặc xử lý ảnh người dùng đã duyệt.
+Việc của trưởng phòng. Agent viết đặt `[ẢNH]` theo Knowledge 9.5, không cần đọc file này. Đọc khi gọi `tao-anh`, khi đưa ảnh lên Bảng điều phối hoặc xử lý ảnh người dùng đã duyệt.
 
 ## Ảnh
 
@@ -9,7 +9,7 @@
 - Nguồn ảnh theo thứ tự trong agent `tao-anh` (mục "Chọn nguồn"). Từ 30/11/2026 (người dùng chốt) ảnh không gian, cảnh lắp đặt cắt từ video thật bằng `tools/anh_video.py` thay cho kho ảnh. Không lấy ảnh từ Unsplash, Pixabay hay kho ảnh miễn phí khác (người dùng chốt bỏ hẳn 30/11/2026); chú thích dưới ảnh ghi nguồn ảnh (kênh, link video), mô tả Media ghi thêm mốc thời gian. Thư viện ảnh đã duyệt chỉ dùng khi video không ra khung hợp, tối đa 1 ảnh mỗi bài (người dùng chốt 01/12/2026).
 - **Alt, chú thích, mô tả Media (người dùng chốt 01/12/2026):** `tao-anh` viết cho từng ảnh theo nội dung ảnh thật và ngữ cảnh đoạn văn (`tao_anh.py ghi --alt --chu-thich [--mo-ta-media]`), không lấy nguyên văn dòng `[ẢNH]`. Ảnh Canva không tự thêm "(ảnh minh họa)". Khung video: logo hãng sản xuất trên thân đèn chỉ giữ khi là hãng HLB đang bán hoặc đoạn văn đang viết về sản phẩm của hãng đó (ví dụ MPE, Duhal); chữ, logo, số điện thoại của đại lý, nhà phân phối, bên kinh doanh khác thì loại.
 - Chuẩn ảnh: JPG, rộng 800-850 px, cao 400-800 px, tối đa 200 KB (chốt 16/11/2026), tên file đúng như gợi ý trong `[ẢNH]`, nội dung khớp ngữ cảnh đoạn văn chứa ảnh.
-- **Tên ảnh không trùng slug (bắt buộc, chốt 22/10/2026):** khi đặt `[ẢNH]`, tên ảnh bỏ `.jpg` phải khác slug bài (kể cả khác mỗi hậu tố `-2`) và khác slug bài, trang, sản phẩm, danh mục, ảnh đã có trên website, vì WordPress có thể chuyển hướng link bài sang trang ảnh. Thêm từ mô tả nội dung ảnh. `tao_anh.py kiem` báo lỗi khi trùng; gặp lỗi này thì sửa tên trong dòng `[ẢNH]` của bài (bài sửa nên chấm lại như thường).
+- **Tên ảnh không trùng slug** (bắt buộc, chốt 22/10/2026, quy tắc ở Knowledge 9.5, kể cả khác mỗi hậu tố `-2`): `tao_anh.py kiem` báo lỗi khi trùng; gặp lỗi này thì sửa tên trong dòng `[ẢNH]` của bài (bài sửa nên chấm lại như thường).
 - Ảnh nằm ở `anh/<tên bài>/` và `anh.json`. Không chèn ảnh vào file bài `.md`. `wp_draft.py` tự chèn khi đăng bản nháp, nên phiếu duyệt không mất hiệu lực.
 - Ảnh tải lên thư viện Media của WordPress là công khai ngay, dù bài còn ở trạng thái nháp. `wp_draft.py` chỉ chèn ảnh có `trang_thai: "duyet"` trong `anh.json`; ảnh chưa duyệt được xử lý như ảnh thiếu.
 
