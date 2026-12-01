@@ -14,14 +14,14 @@
 
 # Đèn chống cháy nổ 40W: chọn loại nào, dùng cho khu vực nào
 
-Đèn chống cháy nổ 40W hợp với phòng nhỏ, hành lang, trạm bơm hay kho hóa chất trần thấp có khí, hơi hoặc bụi cháy. Có hai dạng: đèn thẳng 1,2 m kiểu tuýp cho dải dài, đèn tròn hoặc vuông nhỏ cho chiếu sáng điểm. Trước khi mua, bạn đối chiếu ký hiệu Ex trên nhãn với khu lắp.
+Đèn chống cháy nổ 40W hợp phòng nhỏ, hành lang, trạm bơm, kho hóa chất có trần khoảng 2,5-4 m và có khí, hơi hoặc bụi cháy. Có hai dạng: đèn thẳng 1,2 m cho dải dài, đèn tròn hoặc vuông nhỏ cho chiếu sáng điểm.
 
-Bốn điểm cần kiểm tra khi chọn:
+Cần kiểm tra bốn điểm:
 
-- **Ký hiệu Ex** phải khớp loại khí hoặc bụi và vùng nguy hiểm của khu.
-- **Cấp nhiệt độ T** phải thấp hơn nhiệt độ tự cháy của chất trong khu.
-- **Cấp bảo vệ IP và vật liệu vỏ** phải hợp môi trường ẩm, bụi hoặc hóa chất.
-- **Giấy chứng nhận chống nổ** phải ghi đúng model nhận về.
+- **Ký hiệu Ex** khớp loại khí hoặc bụi và vùng nguy hiểm.
+- **Cấp nhiệt độ T** (nhiệt độ bề mặt tối đa) thấp hơn nhiệt độ tự cháy của chất.
+- **Cấp IP và vật liệu vỏ** hợp môi trường.
+- **Giấy chứng nhận chống nổ** đúng model nhận về.
 
 ## Đèn chống cháy nổ 40W thường có những dạng nào
 
@@ -49,7 +49,7 @@ Khu lắp đèn chống nổ do phân loại vùng nguy hiểm quyết định, 
 
 ### Khu phù hợp: phòng sơn nhỏ, kho hóa chất nhỏ, phòng ắc quy, trạm bơm, hành lang có hơi dung môi
 
-Khi tư vấn cho các xưởng có khu pha sơn hay kho dung môi nhỏ, chúng tôi thường thấy 40W là mức vừa đủ. Các khu hay gặp gồm:
+Với các khu nhỏ dưới vài chục mét vuông, trần thấp, 40W thường là mức vừa đủ về độ sáng (kinh nghiệm phổ biến, cần tính lại theo mặt bằng). Các khu hay gặp gồm:
 
 - **Phòng sơn, pha sơn nhỏ:** diện tích vài chục mét vuông, hơi dung môi bay lên khi mở thùng.
 - **Kho hóa chất nhỏ:** trần thấp, có kệ, cần ánh sáng đủ đọc nhãn.
@@ -63,7 +63,7 @@ Khu không có khí, hơi hay bụi cháy thì không cần đèn chống nổ, 
 
 ### Khi nào 40W không đủ: trần cao, diện tích lớn, cần chuyển sang highbay chống cháy nổ 50W trở lên
 
-Đèn 40W treo cao thì ánh sáng loãng khi xuống tới sàn, độ rọi tụt rõ. Theo kinh nghiệm phổ biến, trần từ khoảng 5 m trở lên hoặc kho rộng nên chuyển sang công suất lớn hơn, không phải quy định. Cùng một kho, dùng nhiều đèn 40W tuy tăng số điểm đấu nối và số mối nối trong khu nguy hiểm, nhưng đỡ chói hơn đèn lớn treo thấp.
+Đèn 40W treo cao thì ánh sáng loãng khi xuống tới sàn, độ rọi tụt rõ. Theo kinh nghiệm phổ biến, trần khoảng 2,5-4 m hợp 40W; từ 5 m trở lên hoặc kho rộng thì cân nhắc công suất lớn hơn, đây không phải quy định. Cùng một kho, dùng nhiều đèn 40W sẽ tăng số điểm đấu nối và số mối nối trong khu nguy hiểm.
 
 Với trần cao, bạn xem bài [đèn LED highbay chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-chong-chay-no/) để chọn từ 50W trở lên. Vậy một phòng nhỏ cần mấy bộ 40W, ví dụ ngay sau đây trả lời.
 
@@ -74,9 +74,9 @@ Với trần cao, bạn xem bài [đèn LED highbay chống cháy nổ](https://
 Đây là ước tính để bạn hình dung, không thay cho tính bằng phần mềm. Giả định:
 
 - Phòng 6 x 8 m, diện tích 48 m², trần cao khoảng 3 m.
-- Độ rọi trung bình giả định 100 lux (mức thực tế bạn tra theo tiêu chuẩn của khu).
-- Quang thông một đèn 40W: ước tính 4.000 lm, tức 100 lm/W. Đây là ước tính, chưa phải số công bố của model nào.
-- Hệ số sử dụng UF = 0,8 và hệ số duy trì MF = 0,8. Phòng sơn nhiều hơi bám kính nên lấy MF thấp hơn, và số đèn tăng theo.
+- Độ rọi trung bình giả định 100 lux (lux là đơn vị đo mức sáng trên mặt sàn; mức thực tế bạn tra theo tiêu chuẩn của khu).
+- Quang thông (tổng ánh sáng đèn phát ra, đơn vị lm) một đèn 40W: ước tính 4.000 lm, tức 100 lm/W. Đây là ước tính, chưa phải số công bố của model nào.
+- Hệ số sử dụng UF = 0,8 (phần ánh sáng thực sự tới mặt sàn) và hệ số duy trì MF = 0,8 (độ sáng còn lại khi đèn và kính bám bụi dần). Phòng sơn nhiều hơi bám kính nên MF có thể thấp hơn 0,8 và số đèn tăng; ví dụ này giữ 0,8 để đơn giản.
 
 [CẦN BỔ SUNG: quang thông công bố của một model đèn chống cháy nổ 40W thật (tên model, nguồn) để thay giá trị ước tính 4.000 lm]
 
@@ -175,15 +175,17 @@ Một đèn 40W bật 12 giờ mỗi ngày, 30 ngày dùng 0,04 kW x 12 x 30 = 1
 
 ### Lắp đèn chống cháy nổ 40W ở độ cao bao nhiêu là hợp lý?
 
-Độ cao hợp lý phải theo độ rọi cần đạt tại sàn hoặc mặt làm việc. Theo kinh nghiệm phổ biến, mức 40W hợp trần thấp, khoảng 2,5-4 m, đây không phải quy định. Trần cao hơn thì độ rọi tụt và bạn nên cân nhắc công suất lớn hơn, như ở phần "Khi nào 40W không đủ".
+Độ cao hợp lý phải theo độ rọi cần đạt tại sàn hoặc mặt làm việc. Độ cao tác động tới số đèn qua hệ số sử dụng UF: treo càng cao, UF thường càng thấp. Trong ví dụ 6 x 8 m ở 100 lux, UF 0,8 cho 2 đèn. Nếu giả định treo cao làm UF còn 0,6 (số minh họa), N = 4.800 / (4.000 x 0,6 x 0,8) = 2,5, làm tròn lên thành 3 đèn.
+
+Theo kinh nghiệm phổ biến, 40W hợp trần khoảng 2,5-4 m, đây không phải quy định.
 
 ## Chọn đèn chống cháy nổ 40W theo từng trường hợp
 
 Phòng nhỏ trần thấp như phòng pha sơn, phòng ắc quy, buồng bơm hợp đèn tròn hoặc vuông nhỏ treo trần hay gắn tường. Hành lang dài, dãy kệ hóa chất hợp bộ đèn thẳng 1,2 m vì ánh sáng trải đều theo chiều dài. Phòng 6 x 8 m ở giả định 100 lux cần khoảng 2 bộ, và con số tăng khi độ rọi hoặc bụi bám tăng.
 
-Trần từ khoảng 5 m trở lên hoặc kho rộng thì chuyển sang công suất lớn hơn. Dù chọn dạng nào, bạn vẫn đối chiếu bốn điểm. Ký hiệu Ex khớp vùng nguy hiểm, cấp T thấp hơn nhiệt độ tự cháy, IP đủ cho môi trường và giấy chứng nhận đúng model. Đèn chống cháy nổ 40W không thay được đèn thường ở khu không có khí cháy, nên khu đó bạn dùng đèn LED nhà xưởng thông thường.
+Trần từ khoảng 5 m hoặc kho rộng thì cân nhắc công suất lớn hơn. Dù chọn dạng nào, bạn vẫn đối chiếu bốn điểm. Ký hiệu Ex khớp vùng nguy hiểm, cấp T thấp hơn nhiệt độ tự cháy, IP đủ cho môi trường và giấy chứng nhận đúng model. Đèn chống cháy nổ 40W không thay được đèn thường ở khu không có khí cháy, nên khu đó bạn dùng đèn LED nhà xưởng thông thường.
 
-Bạn gửi cho HLB loại khu vực (khí, hơi dung môi hay bụi), kích thước phòng và chiều cao lắp. Chúng tôi sẽ gợi ý dạng đèn, số lượng và cách bố trí. Bạn có thể gọi hoặc nhắn Zalo 0967569588 để được tư vấn.
+Bạn gửi cho HLB loại khu vực, kích thước phòng và chiều cao lắp qua Zalo 0967569588, chúng tôi sẽ gợi ý dạng đèn, số lượng và cách bố trí.
 
 # C. Ghi chú cho người duyệt
 

@@ -1618,5 +1618,85 @@
   "bai": "den-led-chong-chay-no-50w",
   "vong": 2,
   "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "tra-loi-nhanh-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "intent",
+  "mo_ta": "I3 dong 17: tra loi nhanh 62 tu theo script, thieu so kem dieu kien",
+  "ma": "L031",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "he-so-tinh-chua-hop-ly",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D4 dong 79: noi MF thap hon nhung tinh MF 0,8, mo ho",
+  "ma": "L031",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9 dong 66: nhieu den 40W do choi hon chua co nguon",
+  "ma": "L031",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "kinh-nghiem-hlb-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "eeat",
+  "mo_ta": "E4 dong 52: chung toi thuong thay 40W vua du, HLB chua co SP chong no",
+  "ma": "L031",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Chuyên môn và EEAT"
+ },
+ {
+  "nhan": "cta-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T7 dong 186: CTA 3 cau, can 1-2 cau",
+  "ma": "L031",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "thuat-ngu-chua-giai-thich",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G3 dong 77-79: lux, quang thong, UF, MF, cap T dung truoc khi giai thich",
+  "ma": "L031",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 moc tran 5 m lap o dong 66, 178, 184",
+  "ma": "L031",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "faq-lap-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S8 dong 176-178: FAQ do cao lap lai H3 khi nao 40W khong du",
+  "ma": "L031",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
  }
 ]
