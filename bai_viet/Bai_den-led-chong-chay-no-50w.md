@@ -22,7 +22,7 @@
 
 ### Highbay tròn treo trần: dùng cho kho, xưởng trần vừa
 
-Đây là dạng gặp nhiều nhất ở mức 50W. Thân đèn tròn, treo bằng móc hoặc bắt trần, chiếu thẳng xuống sàn nên phủ đều một vùng quanh đèn. Dạng này hợp kho hóa chất nhỏ, xưởng pha sơn hoặc khu đóng gói dung môi có trần vừa.
+Theo các trang bán hàng, đây là dạng được chào nhiều ở mức 50W. Thân đèn tròn, treo bằng móc hoặc bắt trần, chiếu thẳng xuống sàn nên phủ đều một vùng quanh đèn. Dạng này hợp kho hóa chất nhỏ, xưởng pha sơn hoặc khu đóng gói dung môi có trần vừa.
 
 Tuy nhiên, highbay tròn không hợp chỗ cần chiếu xa theo một hướng, ví dụ bồn bể ngoài trời. Trần quá thấp cũng không nên dùng, vì chùm sáng gần như chỉ tạo một vệt sáng chói dưới đèn. Khi gặp trần thấp, bạn nên xem dạng đèn tròn nhỏ ở phần sau.
 
@@ -48,11 +48,11 @@ Ba dạng này khác nhau ở vị trí lắp, còn việc chọn đúng khu và
 
 ## Đèn chống cháy nổ 50W dùng cho khu nào
 
-Khu lắp đèn chống nổ do phân loại vùng nguy hiểm quyết định, không phải do công suất. Phần này chỉ giúp bạn biết 50W hợp quy mô nào.
+Khu lắp đèn chống nổ do phân loại vùng nguy hiểm quyết định, không phải do công suất. Vùng nguy hiểm là cách chia khu theo mức thường xuyên có khí, hơi, bụi cháy (với khí gồm vùng 0, 1, 2). Phần này chỉ giúp bạn biết 50W hợp quy mô nào.
 
 ### Khu phù hợp và chiều cao lắp hợp lý
 
-Mức 50W hợp các khu nhỏ có khí, hơi hoặc bụi cháy. Ví dụ kho hóa chất, nhà máy sơn, khu xăng dầu, phòng pha chế, và cả trạm biến áp nếu thiết kế yêu cầu thiết bị chống nổ. Khi tư vấn cho kho nhỏ, chúng tôi hay gặp trần 4-6 m. Đây là mức quen dùng, không phải quy định.
+Mức 50W hợp các khu nhỏ có khí, hơi hoặc bụi cháy. Ví dụ kho hóa chất, nhà máy sơn, khu xăng dầu, phòng pha chế, và cả trạm biến áp nếu thiết kế yêu cầu thiết bị chống nổ. Với kho nhỏ, trần 4-6 m là mức quen dùng cho 50W, không phải quy định.
 
 Chiều cao lắp nên chọn theo độ rọi cần đạt tại sàn hoặc mặt làm việc. Độ rọi cho từng loại không gian bạn tra đúng bảng trong TCVN 7114-1:2008 và QCVN 22:2016/BYT. Đèn treo quá cao thì độ rọi sàn tụt, treo quá thấp thì chói và vùng sáng hẹp.
 
@@ -76,8 +76,8 @@ Còn bao nhiêu bộ 50W cho một kho cụ thể thì cần tính, như ví d�
 
 - Kho 8 x 12 m, diện tích 96 m², trần cao khoảng 5 m.
 - Độ rọi trung bình giả định 100 lux (mức thực tế bạn tra theo tiêu chuẩn ở trên).
-- Quang thông một đèn 50W: ước tính 4.500 lm, tức khoảng 90 lm/W. Đèn chống nổ có kính và vỏ dày nên thường kém đèn nhà xưởng thường.
-- Hệ số sử dụng UF = 0,8 và hệ số duy trì MF = 0,8.
+- Quang thông một đèn 50W: ước tính 4.500 lm, tức khoảng 90 lm/W. Đây là ước tính thấp hơn đèn nhà xưởng thường vì kính và vỏ dày.
+- Hệ số sử dụng UF = 0,8 và hệ số duy trì MF = 0,8. MF lấy 0,8 cho kho sạch. Kho nhiều bụi hoặc hơi bám kính nên lấy MF thấp hơn, và số đèn tăng theo.
 
 Cách tính theo công thức N = (E x S) / (Φ x UF x MF):
 
@@ -94,7 +94,7 @@ Bốn đèn đặt lưới 2 x 2, mỗi đèn phụ trách ô khoảng 4 x 6 m. 
 | 150 lux | 5 | 250W |
 | 200 lux | 7 | 350W |
 
-Nếu dùng đèn 100W (ước tính 9.000 lm theo cùng giả định), mức 100 lux cần 2 đèn. Nhiều xưởng chọn 4 đèn 50W thay vì 2 đèn 100W vì ánh sáng đều hơn và còn sáng khi một đèn hỏng.
+Nếu dùng đèn 100W (ước tính 9.000 lm theo cùng giả định), mức 100 lux cần 2 đèn. Bạn có thể chọn 4 đèn 50W thay vì 2 đèn 100W vì ánh sáng đều hơn và còn sáng khi một đèn hỏng.
 
 [CẦN BỔ SUNG: quang thông công bố của một model đèn chống cháy nổ 50W thật (tên model, nguồn) để thay giá trị ước tính 4.500 lm]
 
@@ -114,9 +114,9 @@ Ký hiệu Ex trên nhãn nói đèn được phép dùng ở đâu. Theo bộ t
 - **db:** kiểu bảo vệ, ở đây là vỏ chịu nổ. Ký hiệu khác như eb là tăng cường an toàn.
 - **IIC:** nhóm khí. IIA, IIB, IIC có mức nguy hiểm tăng dần, IIC gồm cả hydro và acetylene. Đèn IIC dùng được cho cả IIA, IIB, ngược lại thì không.
 - **T6:** cấp nhiệt độ, nghĩa là bề mặt đèn không vượt khoảng 85°C. T1 tới T6 là mức cao dần về độ an toàn.
-- **Gb:** mức bảo vệ thiết bị, dùng cho vùng khí 1. Với vùng bụi, nhãn có dạng Ex t IIIC Db.
+- **Gb:** mức bảo vệ thiết bị, dùng cho vùng khí 1 (nơi khí cháy có thể xuất hiện khi vận hành bình thường). Với vùng bụi, nhãn có dạng Ex t IIIC Db.
 
-Cấp T của đèn phải thấp hơn nhiệt độ tự cháy của chất trong khu. Hóa chất nào bạn cũng nên hỏi bộ phận an toàn nhiệt độ tự cháy và nhóm khí, rồi đối chiếu với nhãn. Phần tiêu chuẩn chi tiết bạn xem ở bài [LINK: tiêu chuẩn đèn chống cháy nổ].
+Nhiệt độ bề mặt tối đa của cấp T (T4 là 135°C, T6 là 85°C) phải thấp hơn nhiệt độ tự cháy của chất trong khu. Hóa chất nào bạn cũng nên hỏi bộ phận an toàn nhiệt độ tự cháy và nhóm khí, rồi đối chiếu với nhãn. Phần tiêu chuẩn chi tiết bạn xem ở bài [LINK: tiêu chuẩn đèn chống cháy nổ].
 
 [ẢNH: Nhãn đèn chống cháy nổ có ký hiệu Ex db IIC T6 Gb được chú thích từng phần (ảnh minh họa) | alt: Nhãn đèn chống cháy nổ có ký hiệu Ex db IIC T6 Gb chú thích từng phần | tên file: nhan-den-chong-no-ky-hieu-ex-db-iic-t6-gb-chu-thich.jpg]
 
@@ -124,7 +124,7 @@ Cấp T của đèn phải thấp hơn nhiệt độ tự cháy của chất tro
 
 Cấp bảo vệ IP là hai chữ số: số đầu là chống bụi, số sau là chống nước. IP66 là kín bụi và chịu tia nước mạnh. Đèn lắp ngoài trời hoặc khu rửa sàn nên có IP66 trở lên.
 
-Với vật liệu, đèn chống nổ thường dùng vỏ hợp kim nhôm, thép hoặc inox. Kho hóa chất có hơi axit, muối hay môi trường gần biển nên hỏi rõ lớp sơn hoặc vật liệu chịu ăn mòn của model. Chụp kính cần là kính cường lực, vì kính thường nứt sẽ phá mức chống nổ.
+Với vật liệu, đèn chống nổ thường dùng vỏ hợp kim nhôm, thép hoặc inox. Kho hóa chất có hơi axit, muối hay môi trường gần biển nên hỏi rõ lớp sơn hoặc vật liệu chịu ăn mòn của model. Chụp kính cần là kính cường lực, vì kính thường nứt sẽ phá mức chống nổ. Gioăng kín giữa kính và thân đèn giữ bụi, hơi nước không lọt vào trong, nên cần còn nguyên, không chai nứt.
 
 [ẢNH: Cấu tạo vỏ, kính và gioăng của đèn chống cháy nổ 50W (ảnh minh họa) | alt: Cấu tạo vỏ, kính cường lực và gioăng của đèn chống cháy nổ 50W | tên file: cau-tao-vo-kinh-gioang-den-chong-no-50w.jpg]
 
@@ -158,7 +158,7 @@ Có đúng đèn và đủ giấy tờ rồi, lỗi lắp đặt vẫn có thể
 Các lỗi dưới đây thường làm bộ đèn mất mức chống nổ dù đèn đúng chuẩn:
 
 - **Dùng đèn IP66 thường thay đèn chống nổ.** IP66 chỉ là chống bụi và nước, không chứng minh vỏ chịu được nổ bên trong.
-- **Sai cấp nhiệt độ.** Chọn đèn T4 cho khu có chất tự cháy ở nhiệt độ thấp hơn mức này.
+- **Sai cấp nhiệt độ.** Chọn đèn T4 (bề mặt tới 135°C) cho khu có chất tự cháy dưới mức đó.
 - **Đầu cáp và ống luồn dây không đạt chuẩn.** Đầu vào dây phải là loại chống nổ phù hợp, lắp kín, không để hở gioăng.
 - **Mở đèn khi còn điện trong khu nguy hiểm.** Phải ngắt nguồn, treo biển cảnh báo và chờ theo hướng dẫn của hãng trước khi mở nắp. Việc đấu nối và bảo trì nên do thợ điện có kinh nghiệm khu nguy hiểm làm.
 - **Siết thiếu bu lông hoặc làm xước mặt ghép chịu nổ.** Mặt ghép là nơi dập lửa, xước hay dính sơn làm giảm mức bảo vệ.
@@ -181,11 +181,11 @@ Một đèn 50W bật 12 giờ mỗi ngày, 30 ngày, dùng 0,05 kW x 12 x 30 = 
 
 ### Đèn chống cháy nổ khác đèn chống nước IP66 thường thế nào?
 
-Đèn IP66 chỉ ngăn bụi và nước vào bên trong. Đèn chống cháy nổ có thêm vỏ chịu nổ, cấp nhiệt độ bề mặt và giấy chứng nhận theo ký hiệu Ex. Nhờ vậy tia lửa hoặc nhiệt trong đèn không châm cháy khí bên ngoài. Hai tiêu chí này độc lập, nên đèn chống nổ thường kèm IP66 chứ IP66 không đồng nghĩa chống nổ.
+Đèn IP66 thường có vỏ chỉ để ngăn bụi và nước. Khi có hơi cháy lọt vào trong vỏ và gặp tia lửa của mạch điện, loại vỏ này không giữ được vụ nổ bên trong. Đèn chống cháy nổ dùng vỏ chịu nổ với mặt ghép dập lửa, nên ngọn lửa không lan ra khí bên ngoài. Vì vậy đèn chống nổ thường kèm IP66, còn IP66 không đồng nghĩa chống nổ.
 
 ### Lắp đèn chống cháy nổ 50W cao bao nhiêu là hợp lý?
 
-Với kho nhỏ, chúng tôi hay gặp trần 4-6 m dùng 50W. Mức này chỉ là kinh nghiệm phổ biến: chiều cao hợp lý phải theo độ rọi cần đạt tại sàn. Trần cao hơn 6 m thì cân nhắc mức 100W, trần thấp dưới khoảng 4 m cân nhắc 40W hoặc đèn tròn E27 để tránh chói.
+Chiều cao hợp lý phải theo độ rọi cần đạt tại sàn. Bạn xem ví dụ tính ở phần kho 8 x 12 m và mục chọn công suất ở trên để đối chiếu với trần của mình. Trần thấp quá thì cân nhắc đèn tròn E27 để tránh chói.
 
 ## Chọn đèn LED chống cháy nổ 50W theo từng trường hợp
 
@@ -193,7 +193,7 @@ Với kho nhỏ trần vừa 4-6 m có khí hoặc bụi cháy, đèn LED chốn
 
 Khu ngoài trời, bồn bể, nơi nạp xăng dầu hợp đèn pha IP66, đặt lệch tầm nhìn người vận hành. Phòng nhỏ, hành lang, trần thấp thì dùng đèn tròn đui E27 hoặc mức 40W.
 
-Dù chọn dạng nào, bạn vẫn đối chiếu bốn điểm. Ký hiệu Ex phải khớp vùng nguy hiểm, cấp T thấp hơn nhiệt độ tự cháy, IP đủ cho môi trường và giấy chứng nhận đúng model. Bạn có thể xem thêm [bảng báo giá đèn LED chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/bang-bao-gia-den-led-chong-chay-no/) để so mức giá các công suất.
+Dù chọn dạng nào, bạn vẫn đối chiếu bốn điểm. Ký hiệu Ex phải khớp vùng nguy hiểm, nhiệt độ bề mặt của cấp T thấp hơn nhiệt độ tự cháy, IP đủ cho môi trường và giấy chứng nhận đúng model. Bạn có thể xem thêm [bảng báo giá đèn LED chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/bang-bao-gia-den-led-chong-chay-no/) để so mức giá các công suất.
 
 Gửi cho HLB loại khu vực (khí, hơi hay bụi), kích thước và chiều cao lắp, chúng tôi sẽ gợi ý dạng đèn, số lượng và cách bố trí phù hợp. Bạn có thể gọi hoặc nhắn Zalo 0967569588 để được tư vấn.
 
@@ -205,7 +205,7 @@ Gửi cho HLB loại khu vực (khí, hơi hay bụi), kích thước và chiề
 - `[LINK]` 1 chỗ, ở H3 "Đọc ký hiệu Ex": `[LINK: tiêu chuẩn đèn chống cháy nổ]`, gợi ý /tu-van/tieu-chuan-den-chong-chay-no/ theo outline. URL này không nằm trong Knowledge mục 2.4 nên chưa xác minh, người duyệt điền hoặc bỏ.
 
 **2. Nguồn đã dùng**
-- Khu bán hàng trong SERP "đèn led chống cháy nổ 50w" (SerpApi, 28/10/2026): ý về ba dạng đèn 50W và dải E27 20-50W. Không chép câu, bảng, giá của trang nào.
+- Khu bán hàng trong SERP "đèn led chống cháy nổ 50w" (SerpApi, 28/10/2026 và 01/12/2026, đọc tiêu đề và đoạn trích): ý về ba dạng đèn 50W và dải E27 20-50W. Chưa lưu được văn bản trang top vì các trang bị chặn mạng ở phiên này. Không chép câu, bảng, giá của trang nào.
 - Ví dụ tính: công thức Knowledge 8.2, UF = MF = 0,8, tính lại bằng Python (9.600 / 2.880 = 3,33 thành 4 đèn; 150 lux thành 5 đèn; 200 lux thành 7 đèn; 100W ước tính 9.000 lm thành 2 đèn). Tiền điện: 0,05 x 12 x 30 = 18 kWh, 18 x 2.000 = 36.000 đồng (đơn giá giả định).
 - TCVN 7114-1:2008, QCVN 22:2016/BYT: mã đã kiểm trong `tieu_chuan_da_kiem.csv` (26/10/2026). Bài chỉ nêu mã, không nêu mức lux.
 - Không có thông số hoặc giá model chống cháy nổ nào trong CSV sản phẩm ngày 25/11/2026 (đã chạy `loc_san_pham.py`), nên bài không nêu giá và không nêu model.
