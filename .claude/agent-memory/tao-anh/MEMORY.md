@@ -1,0 +1,1 @@
+- [Môi trường video và Canva](moi-truong-video-canva.md) — yt-dlp cần cài, YouTube bị proxy chặn, Canva có thể thiếu trong phiên, chuyển sang Python
