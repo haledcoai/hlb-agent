@@ -9,7 +9,8 @@ Cach dung:
   python tools/tao_anh.py tai <url> <file_ra>                    # tai mot anh ve may
   python tools/tao_anh.py chuan-hoa <file_vao> <file_ra.jpg> [--cat] [--vung x,y,rong,cao]
                                                                  # --vung: cat vung (px tren anh goc) truoc khi doi ve 820 px
-  python tools/tao_anh.py ghi <file_bai.md> --ten <ten file trong [ANH]> --file <anh.jpg> --nguon python|canva|website|nguoi-dung|video
+  python tools/tao_anh.py ghi <file_bai.md> --ten <ten file trong [ANH]> --file <anh.jpg> --nguon python|canva|website|nguoi-dung|video|nha-san-xuat
+                         [--kieu so-do|ghep-anh-that]                 # bat buoc voi anh python
                          --alt "..." --chu-thich "..." [--mo-ta-media "..."]
                          [--url-website URL] [--media-id ID] [--dai-dien] [--ghi-chu "..."] [--prompt "..."] [--tac-gia "..."]
                                                                  # alt, chu thich, mo ta Media do agent viet theo noi dung anh that
@@ -51,7 +52,16 @@ import duong_dan  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://denlednhaxuongcaocap.com"
 IMAGE = re.compile(r"\[ẢNH:([^\]]*)\]")
-NGUON = ("python", "canva", "website", "nguoi-dung", "video")
+NGUON = ("python", "canva", "website", "nguoi-dung", "video", "nha-san-xuat")
+# Anh san pham tu trang chinh hang (nguoi dung chot 01/12/2026): duoc lay, cat ghep bo het logo, watermark, so dien thoai,
+# website cua ben trung gian (nha phan phoi, dai ly, cua hang). Logo chinh hang tren than den giu duoc. Bat buoc --url-nguon, --tac-gia (ten hang).
+# Python chi cho so do, bang, bieu do, nhan thong so (KIEU "so-do") hoac ghep tu anh that (KIEU "ghep-anh-that":
+# luoi_san_pham, san_pham_va_khong_gian). Khong ve Python thay anh san pham hay canh that (nguoi dung chot 01/12/2026).
+KIEU_PYTHON = ("so-do", "ghep-anh-that")
+# Cho anh noi ve san pham: goi y nguon nha-san-xuat khi website HLB khong co model
+SAN_PHAM = re.compile(r"model|mẫu đèn|HALEDCO|Rạng Đông|Philips|Điện Quang|Paragon|bóng|bộ đèn|máng đèn|đèn tròn|đèn thẳng|chụp|đầu cáp", re.I)
+CHO_SO_DO = re.compile(r"sơ đồ|bảng|biểu đồ|cách đọc|so sánh|các bước|quy trình|mặt cắt|góc chiếu|thông số|công thức|"
+                       r"lux|infographic|nhãn|ký hiệu|tính toán|bố trí", re.I)
 # Nguoi dung chot 30/11/2026: bo han lay anh kho (Unsplash, Pixabay, Pexels). Nguon "kho-anh" chi con o anh.json cu,
 # kiem va wp_draft.py van doc duoc; khong ghi anh kho moi, khong dung lai anh kho qua thu-vien.
 # Anh cat tu video (tools/anh_video.py, chot 30/11/2026): chu thich ghi nguon anh (kenh, nen tang, link video)
@@ -64,7 +74,7 @@ MAX_ALT = 125
 # Goi y nguon theo mo ta, thu tu uu tien tu tren xuong
 GOI_Y = (("nguoi-dung", re.compile(r"công trình|dự án|thực tế|khách hàng|lắp đặt tại|đội thi công", re.I)),
          ("python", re.compile(r"sơ đồ|bảng|biểu đồ|cách đọc|minh họa (ý nghĩa|cách)|so sánh|các bước|quy trình|mặt cắt|"
-                               r"góc chiếu|thông số|công thức|lux|infographic", re.I)),
+                               r"góc chiếu|thông số|công thức|lux|infographic|nhãn|ký hiệu", re.I)),
          # Anh khong gian chung: thu vien da duyet, roi khung video (anh_video.py, chot 30/11/2026), Canva sau cung
          ("thu-vien, video", re.compile(r"toàn cảnh|không gian|nhà xưởng|nhà kho|kho hàng|xưởng|nhà máy", re.I)))
 
@@ -243,6 +253,8 @@ def phan_loai(args):
         khop = [x for x in sp if re.search(r"(?<![\w-])%s(?![\w-])" % re.escape(x[2]), chu, re.I)]
         if khop:
             nguon, ly_do = "website", "có model %s trong CSV" % ", ".join(sorted({x[2] for x in khop}))
+        elif SAN_PHAM.search(chu) and not GOI_Y[1][1].search(chu):
+            nguon, ly_do = "nha-san-xuat", "nói về sản phẩm, website HLB không có: lấy ảnh trang hãng, cắt bỏ logo bên trung gian"
         else:
             nguon, ly_do = "thu-vien, video", "không khớp mẫu nào, mặc định ảnh không gian chung"
             for n, mau in GOI_Y:
@@ -374,6 +386,18 @@ def ghi(args):
         args.tac_gia = "%s trên %s" % (args.kenh.strip(), NEN[args.nen])
         if "cắt từ video" not in ghi_chu.lower():
             ghi_chu = ("Ảnh cắt từ video, không phải công trình HLB. " + ghi_chu).strip()
+    if args.nguon == "nha-san-xuat":
+        if not (args.url_nguon and args.url_nguon.startswith("https://") and args.tac_gia):
+            sys.exit("Ảnh trang nhà sản xuất phải có --url-nguon (link https trang sản phẩm của hãng) và --tac-gia (tên hãng)")
+        if "trung gian" not in ghi_chu.lower():
+            ghi_chu = ("Ảnh từ trang hãng %s, đã cắt bỏ logo, chữ của bên trung gian. " % args.tac_gia.strip() + ghi_chu).strip()
+    if args.nguon == "python":
+        if args.kieu not in KIEU_PYTHON:
+            sys.exit("Ảnh Python phải ghi --kieu so-do (sơ đồ, bảng, biểu đồ, nhãn thông số) hoặc --kieu ghep-anh-that "
+                     "(luoi_san_pham, san_pham_va_khong_gian từ ảnh thật). Không vẽ Python thay ảnh sản phẩm hay cảnh thật")
+        if args.kieu == "so-do" and not CHO_SO_DO.search(cho[args.ten]["mo_ta"] + " " + cho[args.ten]["alt"]):
+            sys.exit("Chỗ ảnh %s không phải sơ đồ, bảng, biểu đồ: cần ảnh thật (website, trang hãng, video, thư viện, "
+                     "ghép ảnh thật). Hết nguồn thì để trống, ghi vào \"Cần người dùng làm\"" % args.ten)
     if args.nguon != "website" and os.path.basename(path) != args.ten:
         sys.exit("Tên file ảnh phải đúng như gợi ý trong bài: %s (đang là %s)" % (args.ten, os.path.basename(path)))
     m = doc_manifest(args.article)
@@ -396,6 +420,7 @@ def ghi(args):
         "prompt": args.prompt or "",
         "tac_gia": args.tac_gia or "",
         "url_nguon": args.url_nguon or "",
+        "kieu": args.kieu or "",
         "trang_thai": "cho_duyet",
     })
     os.makedirs(thu_muc(args.article), exist_ok=True)
@@ -534,6 +559,11 @@ def kiem(args):
         if a["nguon"] == "video" and not (a.get("url_nguon") and a.get("tac_gia")):
             loi.append("%s là ảnh cắt từ video nhưng thiếu link video hoặc tên kênh (ghi lại với --url-nguon, --kenh, --nen)"
                        % c["ten"])
+        if a["nguon"] == "nha-san-xuat" and not (a.get("url_nguon") and a.get("tac_gia")):
+            loi.append("%s là ảnh trang nhà sản xuất nhưng thiếu link trang hãng hoặc tên hãng (--url-nguon, --tac-gia)" % c["ten"])
+        if a["nguon"] == "python" and a.get("kieu") != "ghep-anh-that" and not CHO_SO_DO.search(c["mo_ta"] + " " + c["alt"]):
+            loi.append("%s vẽ bằng Python nhưng chỗ ảnh này cần ảnh thật (sản phẩm, không gian). Lấy từ website, trang hãng, "
+                       "video, hoặc ghép ảnh thật; hết nguồn thì để trống và ghi \"Cần người dùng làm\"" % c["ten"])
         if a["nguon"] == "website" and not a.get("url_website"):
             loi.append("%s nguồn website nhưng thiếu url_website" % c["ten"])
     if sum(1 for a in m.values() if a.get("dai_dien")) > 1:
@@ -584,7 +614,8 @@ def main():
     p.add_argument("--mo-ta-media", help="mo ta trong thu vien Media; bo trong thi dung chu thich")
     p.add_argument("--dai-dien", action="store_true"); p.add_argument("--ghi-chu"); p.add_argument("--prompt")
     p.add_argument("--tac-gia", help="ten tac gia anh (nguoi-dung); anh video tu ghi tu --kenh, --nen")
-    p.add_argument("--url-nguon", help="anh video: link video co moc thoi gian")
+    p.add_argument("--url-nguon", help="anh video: link video co moc thoi gian; anh nha-san-xuat: link trang san pham cua hang")
+    p.add_argument("--kieu", choices=KIEU_PYTHON, help="anh python: so-do (so do, bang, bieu do) hoac ghep-anh-that")
     p.add_argument("--kenh", help="anh video: ten kenh, tai khoan dang video")
     p.add_argument("--nen", choices=tuple(NEN), help="anh video: nen tang")
     p.set_defaults(func=ghi)

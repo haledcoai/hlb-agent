@@ -63,7 +63,7 @@ Quy tắc trình bày dưới đây người dùng chốt ngày 28/10/2026, áp 
 - **Câu kết mỗi H2:** cuối mỗi H2 có 1 câu chốt ý của phần đó và gợi ra câu hỏi mà H2 tiếp theo trả lời, để mạch đọc lên xuống như hình sin, người đọc tò mò đọc tiếp. Câu này phải có thông tin, không dùng câu dẫn rỗng kiểu "Hãy cùng tìm hiểu ở phần tiếp theo" (Knowledge 8.4). Không áp cho FAQ và kết bài.
 
 ### Ảnh trong bài
-Số lượng (mỗi phần nội dung ít nhất 1 ảnh), vị trí theo vai trò ảnh, cách ghi `[ẢNH]`, alt, tên file: theo Knowledge 9.5.
+Số lượng (mỗi phần nội dung ít nhất 1 ảnh), vị trí theo vai trò ảnh, cách ghi `[ẢNH]`, alt, tên file: theo Knowledge 9.5. Chỉ đặt chỗ ảnh có thể là ảnh thật (sản phẩm, cảnh lắp đặt) hoặc sơ đồ, bảng có số trong bài; không đặt ảnh "trang kết quả Google", danh sách nguồn; ảnh đại diện là ảnh sản phẩm hoặc cảnh thật (người dùng chốt 01/12/2026).
 
 ### Đoạn trả lời nhanh, ví dụ tính toán, cách viết số
 Theo file Knowledge, mục 8.1, 8.2, 8.3.
