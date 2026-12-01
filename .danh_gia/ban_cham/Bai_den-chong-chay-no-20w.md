@@ -30,7 +30,7 @@ Ba trang không mở được là Paragon, Thiên Lộc và một trang cửa h�
 
 Đây là danh sách tổng hợp từ thị trường, để bạn so thông số, nhãn Ex và cách chọn trước khi hỏi giá. Nhờ vậy bạn biết mỗi con số đến từ trang nào và ô nào còn trống.
 
-[ẢNH: Trang kết quả tìm kiếm cho cụm đèn chống cháy nổ 20W với các trang sản phẩm đầu bảng | alt: Kết quả tìm kiếm Google cho cụm đèn chống cháy nổ 20W gồm các trang sản phẩm | tên file: ket-qua-tim-kiem-google-cum-den-chong-no-20w-ngay-01-12.jpg]
+[ẢNH: Ảnh ghép các mẫu đèn chống cháy nổ 20W thật gồm đèn thẳng, đèn tròn và bóng bulb trong chụp của các hãng trong bài | alt: Các mẫu đèn chống cháy nổ 20W gồm đèn thẳng, đèn tròn và bulb trong chụp | tên file: anh-ghep-cac-mau-den-chong-chay-no-20w-thang-tron-bulb.jpg]
 
 ## Bảng so sánh nhanh 6 đèn chống cháy nổ 20W
 
