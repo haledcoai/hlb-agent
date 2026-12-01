@@ -27,8 +27,8 @@ Quy trình mỗi lượt (không nhắn chat, mỗi lượt một phiên mới, 
 
 | Từ khóa (lưu trữ) | Dừng ở | File, ghi chú |
 |---|---|---|
-| cách chọn đèn LED nhà xưởng | `cho_duyet_bai` | `Bai_cach-chon-den-led-nha-xuong.md`, nháp WP 8514, vòng 3 = 99 ĐẠT. Người dùng nói bỏ qua nháp này (27/10) |
-| mẫu nhà xưởng 200m2 | `cho_duyet_bai` | `Bai_mau-nha-xuong-200m2.md`, nháp WP 8524, vòng 2 = 99 ĐẠT. Người dùng nói bỏ qua nháp này (27/10) |
+| cách chọn đèn LED nhà xưởng | `can_xu_ly` | 01/12 người dùng bấm Tiếp tục, Duyệt bài nhưng file bài đã xóa 30/11 (e66edd7); chờ chọn viết lại, khôi phục rồi sửa, hay khôi phục tạo ảnh ngay. Nháp WP 8514 |
+| mẫu nhà xưởng 200m2 | `can_xu_ly` | 01/12 người dùng bấm Tiếp tục, Duyệt bài nhưng file bài đã xóa 30/11 (e66edd7); chờ chọn viết lại, khôi phục rồi sửa, hay khôi phục tạo ảnh ngay. Nháp WP 8524 |
 | đèn chống cháy nổ 20w | `can_xu_ly` (tạm dừng) | Danh mục. Website chưa có danh mục. Từ 05/11 quy tắc mới: khi người dùng bấm Tiếp tục thì viết với danh mục đề xuất `den-chong-chay-no-20w`, đưa lên Trang nháp |
 | đèn chống cháy nổ 40w | `cho_duyet_outline` | Blog (người dùng chọn). `nghien_cuu/Bai_den-chong-chay-no-40w/`. SERP 9/9 là trang sản phẩm. Câu hỏi: cập nhật bài 7308 thay vì viết mới? HLB có báo giá đèn chống cháy nổ? model 40W? |
 | đèn led chống cháy nổ 50w | `cho_duyet_outline` | Blog. `nghien_cuu/Bai_den-led-chong-chay-no-50w/`. Trùng một phần bài 3821; đề xuất gộp với 40W; hỏi bài 3821 (HLEP4-50W, giá 1,55-3,05 triệu) còn đúng không |
