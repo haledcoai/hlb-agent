@@ -1,8 +1,10 @@
-# Prompt lịch "Điều phối HLB (phiên riêng)"
+# Prompt lịch "Điều phối HLB (bảng gọi)"
 
 **Cập nhật prompt 30/11/2026 (người dùng chốt):** chạy song song 3 từ khóa mỗi đợt, làm hết việc rồi mới kết thúc, không đọc lại việc Agent con, tối đa 2 vòng chấm. Model lịch là sonnet (đúng quyết định Agent điều phối dùng sonnet).
 
 **Sửa 01/12/2026 (lỗi không tự gọi Agent con):** (1) lịch gắn repo nguồn `haledcoai/hlb-agent` (tài khoản đã liên kết GitHub), phiên mở ra đã có repo và `.claude/agents/`, gọi được Agent con theo tên; trước đó lượt nào chưa `add_repo` được là dừng ngay, không làm bước nào. (2) Prompt bắt chờ Agent con xong rồi làm bước kế trong cùng lượt. (3) Bảng: `fire_trigger` hay báo `tool_error` dù lượt vẫn mở (phiên tạo sau 2-3 phút), bảng cũ tự gọi lại sau 3 giây và báo "Không gọi được", người dùng bấm Gọi lại nên mở trùng lượt. Nay `tool_error` ghi `goi_agent_kq: "chua_ro"`, không gọi lại tự động, chờ Agent xác nhận 10 phút.
+
+**Lịch hiện dùng từ 01/12/2026 14:35 (người dùng đồng ý tạo lại):** `trig_019cLWFmhUbwU8uuqKvz7Emw` "Điều phối HLB (bảng gọi)", tạo bằng `create_trigger` (created_via `meta_mcp`) từ lịch phụ một lần `trig_0164MHrWdgn1DUyJqaFN23Nf` (đã tắt). Không cron, mỗi lần gọi một phiên mới, tắt thông báo, env HLB-Agent, không gắn repo nguồn, model sonnet (đặt sau bằng `RemoteTrigger update`, vẫn giữ `meta_mcp`). `cau_hinh/chung.trigger_id` đã đổi sang lịch này. Sửa prompt: sửa phần Prompt dưới đây rồi `RemoteTrigger update` lịch này; không tạo lịch điều phối bằng `RemoteTrigger create` (bảng không gọi được). Lịch cũ `trig_01BhymF1u3wo9zf4mDy4c89n` không còn dùng.
 
 **Nguyên nhân thật bảng không gọi được Agent (tìm ra 01/12/2026 14:30 nhờ trường `goi_agent_chi_tiet`):** `fire_trigger` trả lỗi "this routine was created via http_api, not by an agent. Agents can only fire routines they created (via create_trigger)". Lịch `trig_01BhymF1u3wo9zf4mDy4c89n` tạo bằng API (RemoteTrigger) ngày 30/11 nên bảng không bao giờ gọi được; các lượt chạy trước đó đều do gọi thẳng `RemoteTrigger run`. Cách sửa: tạo lại lịch bằng `create_trigger` của connector Claude Code Remote (từ một phiên cloud, không phải phiên gắn máy), rồi đổi `cau_hinh/chung.trigger_id`.
 

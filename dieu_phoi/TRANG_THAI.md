@@ -4,7 +4,7 @@ Cập nhật: 01/12/2026 giờ VN. Mỗi lượt đọc file này sau `DIEU_PHOI
 
 ## Môi trường và lịch
 
-- Lịch đang dùng (30/11/2026): `trig_01BhymF1u3wo9zf4mDy4c89n` "Điều phối HLB (phiên riêng)", environment "HLB-Agent" (có `WP_USER`, `WP_APP_PASSWORD`, mạng tới website), **không cron**: chỉ chạy khi bảng gọi (`cau_hinh/chung.trigger_id`). Không có lượt định kỳ nào: việc dở chỉ được làm khi người dùng thao tác trên bảng hoặc bấm "Gọi lại Agent". Prompt: `dieu_phoi/prompt_lich_phien_rieng.md`.
+- Lịch đang dùng (01/12/2026, tạo bằng `create_trigger` để bảng gọi được): `trig_019cLWFmhUbwU8uuqKvz7Emw` "Điều phối HLB (bảng gọi)", model sonnet, environment "HLB-Agent" (có `WP_USER`, `WP_APP_PASSWORD`, mạng tới website), **không cron**: chỉ chạy khi bảng gọi (`cau_hinh/chung.trigger_id`). Không có lượt định kỳ nào: việc dở chỉ được làm khi người dùng thao tác trên bảng hoặc bấm "Gọi lại Agent". Prompt: `dieu_phoi/prompt_lich_phien_rieng.md`.
 - Bảng đang dùng: https://claude.ai/artifact/57apPM1U3HKFqe2PVvFsXM (từ 26/11/2026). Bảng cũ `3wRDGsubs7s2Kb75vpypmG` ở tổ chức Claude khác, không dùng. Sửa `dieu_phoi/bang-dieu-phoi.html` thì phải đăng lại bảng.
 
 ## Trạng thái từ khóa
