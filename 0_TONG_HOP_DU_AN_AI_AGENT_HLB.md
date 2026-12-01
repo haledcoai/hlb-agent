@@ -117,6 +117,7 @@ python tools/wp_draft.py Bai_cach-chon-den-led-nha-xuong.md --update 2323 --post
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026)
 
+- **Rà điều phối (01/12/2026, người dùng chốt):** trưởng phòng giao Agent con chạy nền, Agent con nào xong thì làm bước kế của từ khóa đó ngay (DIEU_PHOI mục 4 bước 5). Bảng chỉ coi `timeout` là `chua_ro`; `tool_error` có nội dung là lỗi thật (`dinh_ky`). `doi_chieu_bang.py` bỏ qua dòng `dang_*` còn khóa và dòng `can_xu_ly` thiếu file. Bỏ mã luồng ghi lên danh mục khỏi bảng và script; script ghi giờ Việt Nam. Lịch sử lịch điều phối chuyển sang `dieu_phoi/luu_tru.md` mục 9.3.
 - **Gọn quy tắc, giảm token (01/12/2026):** Agent điều phối thôi đọc file này mỗi lượt, chỉ mở khi cần tra. TRANG_THAI.md rút còn phần cần làm, lưu trữ chuyển sang `dieu_phoi/luu_tru.md`; DIEU_PHOI.md tách phần hiếm dùng ra `dieu_phoi/danh_muc.md`, `xoa.md`, `tam_dung.md`, `anh.md`, `loi_dang_nhap.md`; bỏ Knowledge mục 11 (trùng checklist_cham_bai.md); agent-danh-muc đọc theo chế độ.
 - **Chế độ chấm:** 22/10/2026 "chấm phần", 24/10 "kiểm lại", từ 26/10 luôn chấm đủ cả bài theo 6 tiêu chí, từ 30/11 tối đa 2 vòng và vòng 2 chỉ chấm phần đã sửa (`--che-do kiem-lai`).
 - **Trang theo dõi:** từ 22/10/2026 tab Lịch sử chấm điểm và tab Kiểm duyệt hình ảnh của Bảng điều phối HLB thay trang Lịch sử chấm bài HLB cũ (JVfjfAmGtDAtZr49TFodBc) và trang Duyệt ảnh HLB cũ (`anh/trang-duyet-anh.html`). Trang cũ không cập nhật nữa.

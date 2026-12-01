@@ -351,11 +351,11 @@ const ST = {
   // Nội dung danh mục (Agent Danh mục, DIEU_PHOI.md mục 3c): chỉ để ở Trang nháp, Agent không ghi lên danh mục (người dùng chốt 26/11/2026)
   san_sang_ap_dung: { t: "Chờ bạn duyệt nội dung (Trang nháp)", c: "you", s: 6 },
   da_duyet_nhap:    { t: "Đã duyệt, nằm ở Trang nháp", c: "done", s: 8 },
-  // Trạng thái cũ, không còn dùng: Agent không ghi lên danh mục nữa
-  cho_ap_dung:      { t: "Chờ cập nhật lên danh mục", c: "agent", s: 7 },
-  dang_ap_dung:     { t: "Đang cập nhật danh mục", c: "agent", s: 7, run: true },
-  cho_dan_khoi_tren:{ t: "Chờ bạn dán khối trên", c: "you", s: 7 },
-  cho_kiem_trang:   { t: "Chờ kiểm tra trang danh mục", c: "agent", s: 7 },
+  // Trạng thái cũ của luồng ghi lên danh mục (bỏ 26/11/2026): chỉ để hiện dòng cũ nếu còn, không có nút, Agent không nhận
+  cho_ap_dung:      { t: "Trạng thái cũ (ghi lên danh mục đã bỏ)", c: "you", s: 7 },
+  dang_ap_dung:     { t: "Trạng thái cũ (ghi lên danh mục đã bỏ)", c: "you", s: 7 },
+  cho_dan_khoi_tren:{ t: "Trạng thái cũ (ghi lên danh mục đã bỏ)", c: "you", s: 7 },
+  cho_kiem_trang:   { t: "Trạng thái cũ (ghi lên danh mục đã bỏ)", c: "you", s: 7 },
   da_ap_dung:       { t: "Đã cập nhật lên danh mục", c: "done", s: 8 },
   can_xu_ly:        { t: "Cần bạn xử lý", c: "stop", s: 0 },
   tam_dung:         { t: "Đã tạm dừng", c: "off", s: 0 },
@@ -368,7 +368,7 @@ const OFF = ["tam_dung", "dang_dung", "bo_qua"];
 const isOff = r => OFF.includes(r.trang_thai);
 // Trạng thái đang chạy dừng giữa chừng thì làm tiếp từ trạng thái chờ tương ứng, không làm lại từ đầu
 const CHO = { dang_nghien_cuu: r => r.outline ? "sua_outline" : "moi", dang_viet: r => r.gop_y_bai || (r.gop_y_muc || []).length ? "sua_bai" : "cho_viet",
-  dang_tao_anh: () => "cho_tao_anh", dang_hoan_thien: () => "cho_hoan_thien", dang_ap_dung: () => "cho_ap_dung" };
+  dang_tao_anh: () => "cho_tao_anh", dang_hoan_thien: () => "cho_hoan_thien" };
 const choCua = (r, t) => (CHO[t] ? CHO[t](r) : ST[t] && !OFF.includes(t) ? t : "moi");
 // Cùng mốc với doi_chieu_bang.py: khoa_luc trước, không có thì cap_nhat
 const ketDung = r => r.trang_thai === "dang_dung" && Date.now() - (Date.parse(r.khoa_luc || r.cap_nhat || "") || 0) > 3600e3;
@@ -566,7 +566,7 @@ function actionHtml(r) {
   if (st(r).run) return `<div class="panel"><div class="stt"><span class="l1 working ${ketChay(r) ? "warn" : ""}"><span class="dot"></span>Agent đang làm bước này${r.khoa_luc ? `, đã nhận lúc ${ngayGio(r.khoa_luc)}` : ""}</span><span class="l2">${r.tien_do ? esc(r.tien_do) + ". " : ""}${ketChay(r) ? "Quá 1 giờ không thấy cập nhật, có thể lượt chạy đã bị ngắt. Bấm Gọi lại Agent để lượt mới làm tiếp từ chỗ dở." : "Trang tự cập nhật khi xong."}</span></div>
     <div class="actions">${runBtn(r, dis, true)}${DUNG_BTN(dis)}</div><div class="msg info" data-info hidden></div><div class="msg err" data-err hidden></div></div>`;
   const anhBox = anhTienDo(r);
-  if (["moi", "sua_outline", "cho_viet", "sua_bai", "cho_tao_anh", "cho_hoan_thien", "cho_ap_dung", "cho_kiem_trang"].includes(t))
+  if (["moi", "sua_outline", "cho_viet", "sua_bai", "cho_tao_anh", "cho_hoan_thien"].includes(t))
     return `<div class="panel">${nhanHtml(r)}<div class="actions">${runBtn(r, dis, false)}${DUNG_BTN(dis)}</div><div class="msg info" data-info hidden></div>${anhBox}<div class="msg err" data-err hidden></div></div>`;
   if (t === "cho_duyet_outline") return `<div class="panel act box">
       <h3>Duyệt outline</h3>
@@ -589,11 +589,6 @@ function actionHtml(r) {
       <div class="actions"><button class="btn redo" type="button" data-act="gop_y_bai" ${dis}>Gửi góp ý, sửa bài</button></div><div class="msg err" data-err hidden></div></div>
     ${AP_DUNG_BOX(r, dis)}`;
   if (t === "san_sang_ap_dung") return AP_DUNG_BOX(r, dis);
-  if (t === "cho_dan_khoi_tren") { const kt = (r.ap_dung && r.ap_dung.khoi_tren_html) || ""; return `<div class="panel act box">
-      <h3>Dán khối trên vào danh mục</h3>
-      <p class="hint">Agent đã ghi khối dưới, SEO title, meta description. Khối trên lưới sản phẩm nằm ở ô riêng của theme, chưa ghi được qua API. Chép đoạn HTML dưới đây, mở danh mục trong wp-admin (Sản phẩm, Danh mục), dán vào ô mô tả phía trên (chế độ Văn bản/Text), lưu lại rồi bấm "Đã dán khối trên".</p>
-      <textarea class="big" readonly id="kt-${esc(r.id)}" aria-label="HTML khối trên">${esc(kt)}</textarea>
-      <div class="actions"><button class="btn main" type="button" data-copy="kt-${esc(r.id)}">Chép HTML</button><button class="btn ok" type="button" data-act="da_dan" ${dis}>Đã dán khối trên</button></div><div class="msg err" data-err hidden></div></div>`; }
   if (t === "da_duyet_nhap") return `<div class="panel"><p>Đã duyệt. Nội dung nằm ở${LINK_NHAP(r)}, khách chưa thấy. Agent không ghi lên danh mục; bạn tự chép vào danh mục trong wp-admin khi muốn đưa lên.</p>${MO_LAI(r, dis, note)}</div>`;
   if (t === "da_ap_dung") return `<div class="panel"><p>Đã cập nhật lên danh mục${r.ap_dung && r.ap_dung.luc ? ` lúc ${fmt(r.ap_dung.luc)}` : ""}.${r.link_danh_muc ? ` <a href="${esc(r.link_danh_muc)}" target="_blank" rel="noopener">Mở trang danh mục</a>.` : ""} Bản cũ lưu ở <code>${esc((r.ap_dung && r.ap_dung.sao_luu) || "danh_muc/sao_luu/")}</code>; muốn khôi phục thì nhắn trong chat.</p>${MO_LAI(r, dis, note)}</div>`;
   if (t === "cho_duyet_bai") return `<div class="panel act box">
@@ -713,9 +708,9 @@ function renderAgent() {
       + stat(by("cho_duyet_outline"), "Chờ bạn duyệt outline", true)
       + stat(by("cho_duyet_bai"), "Chờ bạn duyệt bài", true)
       + stat(nhap, "Bài có bản nháp"),
-    dm: stat(byDm("moi", "sua_outline", "cho_viet", "sua_bai", "cho_ap_dung", "cho_kiem_trang"), "Đang chờ Agent")
-      + stat(byDm("dang_nghien_cuu", "dang_viet", "dang_ap_dung"), "Đang làm")
-      + stat(byDm("cho_duyet_outline", "cho_duyet_bai", "san_sang_ap_dung", "cho_dan_khoi_tren"), "Chờ bạn", true)
+    dm: stat(byDm("moi", "sua_outline", "cho_viet", "sua_bai"), "Đang chờ Agent")
+      + stat(byDm("dang_nghien_cuu", "dang_viet"), "Đang làm")
+      + stat(byDm("cho_duyet_outline", "cho_duyet_bai", "san_sang_ap_dung"), "Chờ bạn", true)
       + stat(byDm("da_duyet_nhap", "da_ap_dung"), "Đã duyệt, ở Trang nháp"),
     cham: chamStats(false),
     chamdm: chamStats(true),
@@ -861,8 +856,10 @@ async function fireAgent(reason) {
   if (!mcp) { try { mcp = await claude.use("mcp"); } catch (e) { mcp = null; } }
   if (!cfg.trigger_id || !mcp) { fireLoi = !cfg.trigger_id ? "Bảng chưa có lịch điều phối (trigger_id)." : "Bảng chưa có quyền gọi Agent."; return fireLoi + " Việc đã lưu trên bảng."; }
   // Gọi hỏng thì tự thử lại một lần sau 3 giây (người dùng chốt 30/11/2026: đưa từ khóa vào là Agent làm luôn).
-  // Riêng lỗi tool_error (01/12/2026): fire_trigger hay báo lỗi này dù lượt vẫn mở sau 2-3 phút; thử lại hay bấm Gọi lại
-  // sẽ mở trùng lượt, nên không thử lại, ghi "chua_ro" và chờ Agent xác nhận như khi gọi được.
+  // Chỉ timeout (hoặc lỗi không có mã, không có nội dung) mới coi là "chua_ro": lệnh có thể đã tới, thử lại sẽ mở trùng lượt.
+  // tool_error có nội dung (ví dụ "created via http_api", sai trigger_id, thiếu quyền) là lỗi thật (01/12/2026):
+  // ghi dinh_ky, hiện nút Gọi lại ngay, kèm nội dung lỗi để người dùng thấy.
+  const noiDungLoi = e => { try { return e && e.result && Array.isArray(e.result.content) ? e.result.content.filter(c => c && c.type === "text" && c.text).map(c => c.text).join(" ") : ""; } catch (_) { return ""; } };
   for (let lan = 1; lan <= 2; lan++) {
     try {
       // Lịch mở phiên mới mỗi lượt không nhận lời nhắn kèm: gọi không kèm text, Agent tự đọc bảng để biết việc
@@ -873,8 +870,10 @@ async function fireAgent(reason) {
       try { console.warn("fire_trigger error", e); } catch (_) {}
       if (e && (e.code === "approval_required" || e.code === "not_in_manifest")) fireLoi = "Chưa được phép gọi Agent.";
       else if (e && (e.code === "server_not_connected" || e.code === "needs_reauth")) fireLoi = "Kết nối Claude Code Remote chưa sẵn sàng.";
-      else if (!e || !e.code || e.code === "tool_error" || e.code === "timeout") { fireChuaRo = true; try { let ct = e && e.result && Array.isArray(e.result.content) ? e.result.content.filter(c => c && c.type === "text" && c.text).map(c => c.text).join(" ") : ""; fireChiTiet = String(((e && e.code) || "khong_ma") + ": " + ((e && e.message) || "") + " " + ct).replace(/\s+/g, " ").trim().slice(0, 300); } catch (_) {} return "Đã gửi lệnh gọi Agent, chờ Agent xác nhận (thường 1-3 phút)."; }
-      else { let lyDo = ""; try { lyDo = String((e && e.message) || ""); if (!lyDo.trim() && e && e.result) { const ct = Array.isArray(e.result.content) ? e.result.content.filter(c => c && c.type === "text" && c.text).map(c => c.text).join(" ") : ""; lyDo = ct || JSON.stringify(e.result); } } catch (_) {} lyDo = String(lyDo || "").replace(/\s+/g, " ").trim(); if (lyDo.length > 200) lyDo = lyDo.slice(0, 200) + "..."; fireLoi = "Lỗi khi gọi Agent" + (e && e.code ? " (" + e.code + ")" : "") + (lyDo ? ": " + lyDo.replace(/[.\s]+$/, "") : "") + "."; }
+      else if (!e || e.code === "timeout" || (!e.code && !String(e.message || "").trim() && !noiDungLoi(e).trim())) { fireChuaRo = true; fireChiTiet = String(((e && e.code) || "khong_ma") + ": " + ((e && e.message) || "")).replace(/\s+/g, " ").trim().slice(0, 300); return "Đã gửi lệnh gọi Agent, chờ Agent xác nhận (thường 1-3 phút)."; }
+      else {
+        try { fireChiTiet = String(((e && e.code) || "khong_ma") + ": " + ((e && e.message) || "") + " " + noiDungLoi(e)).replace(/\s+/g, " ").trim().slice(0, 300); } catch (_) {}
+        if (/created via|not by an agent|can only fire/i.test(fireChiTiet || "")) { fireLoi = "Lịch điều phối không cho bảng gọi (lịch phải tạo bằng create_trigger). Báo Claude tạo lại lịch."; return fireLoi + " Việc đã lưu trên bảng."; } let lyDo = ""; try { lyDo = String((e && e.message) || ""); if (!lyDo.trim() && e && e.result) { const ct = Array.isArray(e.result.content) ? e.result.content.filter(c => c && c.type === "text" && c.text).map(c => c.text).join(" ") : ""; lyDo = ct || JSON.stringify(e.result); } } catch (_) {} lyDo = String(lyDo || "").replace(/\s+/g, " ").trim(); if (lyDo.length > 200) lyDo = lyDo.slice(0, 200) + "..."; fireLoi = "Lỗi khi gọi Agent" + (e && e.code ? " (" + e.code + ")" : "") + (lyDo ? ": " + lyDo.replace(/[.\s]+$/, "") : "") + "."; }
       if (lan === 1) await ngu(3000);
     }
   }
@@ -893,7 +892,7 @@ async function act(r, kind, btn) {
   if (kind === "sua_tay") { editOutline = !editOutline; renderDetail(); return; }
   const upd = { cap_nhat: now() };
   let viec = "", queue = false;
-  if (["dung", "huy_dung", "tiep_tuc", "duyet_outline", "gop_y_outline", "duyet_bai", "gop_y_bai", "ap_dung", "da_dan", "anh_xong", "tra_loi"].includes(kind)) {
+  if (["dung", "huy_dung", "tiep_tuc", "duyet_outline", "gop_y_outline", "duyet_bai", "gop_y_bai", "ap_dung", "anh_xong", "tra_loi"].includes(kind)) {
     // Kho dữ liệu không có transaction: đọc lại bản mới nhất ngay trước khi ghi, để không ghi đè lich_su Agent vừa thêm
     // và không đổi trạng thái theo bản cũ (ví dụ Agent vừa chuyển tam_dung mà mình bấm "Không dừng nữa")
     try {
@@ -914,7 +913,6 @@ async function act(r, kind, btn) {
   else if (kind === "duyet_bai") { upd.trang_thai = "cho_tao_anh"; upd.ghi_chu_duyet_bai = note; viec = "Duyệt bài"; queue = true; }
   else if (kind === "gop_y_bai") { upd.trang_thai = "sua_bai"; upd.gop_y_bai = note; upd.gop_y_muc = muc; viec = "Góp ý bài" + (muc.length ? ` (${muc.length} mục: ${muc.map(x => x.muc).join("; ")})` : ""); queue = true; }
   else if (kind === "ap_dung") { upd.trang_thai = "da_duyet_nhap"; upd.duyet_nhap_luc = upd.cap_nhat; upd.ghi_chu_duyet_bai = note; viec = "Duyệt nội dung danh mục, giữ ở Trang nháp"; }
-  else if (kind === "da_dan") { upd.trang_thai = "cho_kiem_trang"; viec = "Đã dán khối trên"; queue = true; }
   else if (kind === "anh_xong") { upd.trang_thai = "cho_hoan_thien"; viec = "Báo đã duyệt ảnh xong"; queue = true; }
   else if (kind === "tra_loi") { upd.trang_thai = r.quay_ve && ST[r.quay_ve] ? r.quay_ve : "moi"; upd.tra_loi = note; viec = "Trả lời câu hỏi của Agent"; queue = true; }
   else if (kind === "dung") {

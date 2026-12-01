@@ -13,5 +13,6 @@ out = {}
 for ten in ("cham", "van_de", "bac_bo", "tieu_chi"):
     f = goc / f"{ten}.json"
     out[ten] = json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
-out["cap_nhat"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+out["cap_nhat"] = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).isoformat(timespec="seconds")
+sys.stdout.reconfigure(encoding="utf-8")  # Windows mặc định cp1252, chữ Việt làm script lỗi
 json.dump(out, sys.stdout, ensure_ascii=False)

@@ -70,7 +70,7 @@ with open(a.article, encoding="utf-8") as f:
     tieu_de = next((l[2:].strip() for l in f.read().splitlines()
                     if l.startswith("# ") and not l.startswith(("# A.", "# B.", "# C."))), bai)
 os.makedirs(a.out, exist_ok=True)
-luc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+luc = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).isoformat(timespec="seconds")
 writes, thieu = [], []
 from PIL import Image  # noqa: E402
 

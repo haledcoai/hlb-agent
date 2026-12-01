@@ -82,7 +82,7 @@ out = {
     "so_anh": sum(1 for l in body if l.strip().startswith("[ẢNH")),
     "diem": pd.get("diem_tinh"),
     "ket_luan": pd.get("ket_luan"),
-    "cap_nhat": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    "cap_nhat": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).isoformat(timespec="seconds"),
 }
 sys.stdout.reconfigure(encoding="utf-8")
 sys.stderr.reconfigure(encoding="utf-8")

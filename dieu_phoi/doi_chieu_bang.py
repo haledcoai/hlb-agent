@@ -20,8 +20,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import duong_dan  # noqa: E402
 DUNG = ("tam_dung", "dang_dung", "bo_qua")  # tạm dừng từng bài (bo_qua là tên cũ của tam_dung)
-# Noi dung danh muc da ghi len website: Trang nhap da vao Thung rac, khong doi chieu nhap nua (DIEU_PHOI muc 3c)
-DM_DA_AP_DUNG = ("cho_ap_dung", "dang_ap_dung", "cho_dan_khoi_tren", "cho_kiem_trang", "da_ap_dung")
 
 
 def doc(path):
@@ -69,11 +67,18 @@ def main():
                 lech += 1
                 print("- %s: %s có khoa_luc quá 1 giờ, lượt trước bị ngắt: đưa về trạng thái chờ tương ứng, ghi lịch sử "
                       "\"Lượt trước bị ngắt, làm tiếp từ <tien_do>\" (DIEU_PHOI mục 4 bước 2)" % (rid, r["trang_thai"]))
+            else:
+                # Đang có lượt làm (khóa còn hạn): file bài có thể đang viết dở, không bảo chấm lại hay đẩy nháp
+                continue
         if not fb or r.get("trang_thai") in DUNG:
             continue
         path = duong_dan.tim_bai(os.path.join(ROOT, fb))
         viec = []
         if not os.path.isfile(path):
+            if r.get("trang_thai") == "can_xu_ly":
+                # Đang chờ người dùng trả lời (thường là chọn viết lại hay khôi phục bài): không phải việc của Agent
+                print("  (thông tin) %s: can_xu_ly, không thấy file %s trên repo" % (rid, fb))
+                continue
             viec.append("không thấy file %s trên repo" % fb)
         else:
             with open(path, "rb") as f:
@@ -91,16 +96,7 @@ def main():
                             % (dv[-1] if dv else "trống", phieu.get("vong"), phieu.get("diem_tinh")))
             dm = fb.startswith("DM_")
             lenh_nhap = "danh_muc.py nhap --post" if dm else "wp_draft.py --post --draft-id"
-            if dm and r.get("trang_thai") in DM_DA_AP_DUNG:
-                try:
-                    ap = doc(os.path.join(ROOT, "danh_muc", os.path.splitext(fb)[0] + ".json")).get("ap_dung") or {}
-                except OSError:
-                    ap = {}
-                if r.get("trang_thai") == "da_ap_dung" and ap.get("sha") and ap["sha"] != sha:
-                    viec.append("file sửa sau khi đã ghi lên danh mục: chấm lại, tạo Trang nháp mới, chờ người dùng duyệt áp dụng lại")
-                nk = None
-            else:
-                nk = r.get("nhap_khop")
+            nk = r.get("nhap_khop")
             if nk:
                 if nk.get("sha"):
                     nhap_cu = nk["sha"] != sha
@@ -113,7 +109,7 @@ def main():
                 if nhap_cu:
                     viec.append("bản nháp WP %s là bản cũ nhưng bảng ghi đã cập nhật: xóa nhap_khop, đẩy lại nháp (%s) khi phiếu ĐẠT"
                                 % (r.get("draft_id"), lenh_nhap))
-            elif r.get("draft_id") and khop and phieu.get("ket_luan") == "DAT" and not (dm and r.get("trang_thai") in DM_DA_AP_DUNG):
+            elif r.get("draft_id") and khop and phieu.get("ket_luan") == "DAT":
                 viec.append("phiếu ĐẠT nhưng bản nháp %s chưa cập nhật: đẩy lại nháp bằng %s (DIEU_PHOI mục 3a)"
                             % (r.get("draft_id"), lenh_nhap))
             bv = bai_viet.get(rid)
