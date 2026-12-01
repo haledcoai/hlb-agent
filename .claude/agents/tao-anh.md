@@ -52,7 +52,7 @@ Không thử lại nguồn đã thất bại cho cùng loại ảnh trong cùng 
 | Ghép sản phẩm với không gian | Ghép như thật (đặt đèn lên trần, thêm bóng đổ) vì ngụ ý đã lắp ở công trình đó. Chỉ ghép bố cục, hai ảnh tách ô rõ (chốt 30/11/2026) |
 | Công trình, dự án, khách hàng | Viết alt, chú thích gắn tên công trình, khách hàng, địa điểm mà ảnh không thể hiện. Chưa có ảnh người dùng gửi thì làm ảnh chung (chốt 21/10/2026), `--ghi-chu` ghi "thay bằng ảnh công trình thật khi có" |
 | Sơ đồ, bảng, cách đọc thông số | Dùng ảnh AI (hay sai chữ, sai số) |
-| Không gian chung | Có chữ, logo, số điện thoại, biển hiệu của đại lý, nhà phân phối, cửa hàng hay doanh nghiệp khác; người nhận ra được. Logo hãng sản xuất in trên thân đèn thì được (xem mục "video") |
+| Không gian chung | Có chữ, logo, số điện thoại, biển hiệu của đại lý, nhà phân phối, cửa hàng hay doanh nghiệp khác; người nhận ra được. Logo hãng sản xuất trên thân đèn xem mục "video", "Thương hiệu" |
 | Khung cắt từ video | Cắt bỏ watermark hay tên kênh của chủ video; thiếu link video và tên kênh trong chú thích |
 
 ## Theo từng nguồn
@@ -83,12 +83,12 @@ Không thử lại nguồn đã thất bại cho cùng loại ảnh trong cùng 
 6. `python tools/tao_anh.py ghi <file_bai.md> --ten <tên file> --file anh/<tên bài>/<tên file>.jpg --nguon video --alt "..." --chu-thich "..." --url-nguon "<url_moc trong khung.json>" --kenh "<kênh>" --nen youtube --ghi-chu "<tiêu đề video>, mốc <mm:ss>, <giấy phép CC hoặc bản quyền thường>, <kết quả kiem-google>"`. Khi đăng, sau chú thích agent viết tự thêm "(Nguồn ảnh: <kênh>)" có link video.
 - Đổi từ khóa tối đa 2 lần mỗi nền tảng. YouTube không có cảnh hợp hoặc báo chặn (đòi đăng nhập, HTTP 429) thì `tim --nen tiktok`, rồi `facebook`, `instagram` (chỉ nội dung công khai). Vẫn không có thì Python hoặc Canva. Không dùng cookie, tài khoản đăng nhập của người dùng.
 - **Loại khung** (ghi lý do vào báo cáo):
-  - Watermark, tên kênh in trên hình, chữ chạy, phụ đề, biển hiệu, chữ, logo, số điện thoại của bên kinh doanh khác (logo hãng sản xuất trên thân đèn thì được, xem "Lưu ý ngành"). Chọn vùng không có các thứ đó; **không cắt bỏ watermark, tên kênh của chủ video**: watermark nằm cố định trên mọi khung thì bỏ cả video.
+  - Watermark, tên kênh in trên hình, chữ chạy, phụ đề, biển hiệu, chữ, logo, số điện thoại của bên kinh doanh khác (logo hãng sản xuất trên thân đèn xem "Thương hiệu" ở "Lưu ý ngành"). Chọn vùng không có các thứ đó; **không cắt bỏ watermark, tên kênh của chủ video**: watermark nằm cố định trên mọi khung thì bỏ cả video.
   - Mặt người nhận ra được, biển số xe, số điện thoại, địa chỉ, giấy tờ, màn hình có dữ liệu.
   - Dấu hiệu AI hoặc dựng hình: bề mặt quá mịn, ánh sáng phi lý, chữ méo, chi tiết lặp, vật thể biến dạng, ảnh ghép.
   - Không đúng đoạn văn: sai loại đèn, sai kết cấu mái, sai môi trường, sai thời điểm (đèn tắt khi đoạn văn nói đèn sáng).
 - **Lưu ý ngành đèn LED nhà xưởng:**
-  - **Thương hiệu (người dùng chốt 01/12/2026):** logo, tên của hãng sản xuất đèn in trên thân đèn thì được (ví dụ đèn Rạng Đông có logo Rạng Đông). Loại khung có chữ, logo, số điện thoại, website, tên cửa hàng của bên kinh doanh khác: đại lý, nhà phân phối, đơn vị thi công, chủ kênh bán hàng. Alt, chú thích không gắn ảnh với HLB khi ảnh không phải của HLB.
+  - **Thương hiệu (người dùng chốt 01/12/2026):** logo, tên hãng sản xuất in trên thân đèn chỉ giữ khi (a) là hãng HLB đang bán (HALEDCO, Philips, Rạng Đông, Điện Quang; danh sách ở file Knowledge mục 2.2), hoặc (b) đoạn văn đang viết về sản phẩm của chính hãng đó (ví dụ đoạn nói về đèn MPE, Duhal thì giữ logo MPE, Duhal). Đoạn văn chung chung mà đèn mang logo hãng HLB không bán thì loại khung. Luôn loại khung có chữ, logo, số điện thoại, website, tên cửa hàng của bên kinh doanh khác: đại lý, nhà phân phối, đơn vị thi công, chủ kênh bán hàng. Alt, chú thích không gắn ảnh với HLB khi ảnh không phải của HLB.
   - Không lấy cảnh làm việc trên cao, đấu điện thiếu đồ bảo hộ, thao tác nguy hiểm.
   - Không lấy cảnh lộ hàng hóa, nhãn thùng có tên doanh nghiệp khác, dây chuyền có thể là bí mật sản xuất, khu quân sự.
   - Ảnh cận đèn: ưu tiên đèn mới, chưa lắp hoặc vừa lắp, không bám bụi, không cháy, không vỡ (trừ khi đoạn văn nói về hư hỏng).
