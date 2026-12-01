@@ -10,14 +10,18 @@
       "mo_ta_media": "",
       "mo_ta": "Ảnh ghép các mẫu đèn chống cháy nổ 20W thật gồm đèn thẳng, đèn tròn và bóng bulb trong chụp của các hãng trong bài",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8584,
       "dai_dien": true,
       "ghi_chu": "Ghép lưới 5 ảnh thật trang hãng: rangdong.com.vn (bo-den-led-chong-no-pr1927), haledco.com HLEP1-20 (kieu-dang), hasoco.vn (den-led-chong-chay-no-nha-xuong-20w), Paragon BCD200 (ảnh trên trang anlacphat.com, không logo, trang paragon.com.vn không có model), Zalaa (zalaa.vn). Không có Thiên Lộc vì ảnh hãng có watermark giữa thân.",
       "prompt": "",
       "tac_gia": "",
       "url_nguon": "",
       "kieu": "ghep-anh-that",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/anh-ghep-cac-mau-den-chong-chay-no-20w-thang-tron-bulb.jpg",
+      "sha_da_tai": "01a88d04055696e0b68163f47e8d20ee96051f1a848ed351b0ed7fc3d67477e6",
+      "chu_thich_da_ghi": "Năm mẫu trong bài: đèn thẳng Rạng Đông CN01, đèn tròn HALEDCO và Hasoco, bulb trong chụp Paragon và Zalaa"
     },
     {
       "ten": "ba-dang-den-chong-no-20w-thang-tron-bulb-trong-chup.jpg",
@@ -28,14 +32,18 @@
       "mo_ta_media": "",
       "mo_ta": "Ba dạng đèn chống nổ 20W gồm đèn thẳng, đèn tròn và bulb trong chụp đặt cạnh nhau",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8585,
       "dai_dien": false,
       "ghi_chu": "Ghép lưới 3 ảnh thật trang hãng: Rạng Đông, HALEDCO HLEP1-20, Zalaa. Bulb Zalaa là dòng ZXCC-Buld-E27 chung, không phải riêng bản 20W.",
       "prompt": "",
       "tac_gia": "",
       "url_nguon": "",
       "kieu": "ghep-anh-that",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/ba-dang-den-chong-no-20w-thang-tron-bulb-trong-chup.jpg",
+      "sha_da_tai": "2acc89ca3f6120932515a869116b88280849e04eeb6e4c6b205d73d736879c38",
+      "chu_thich_da_ghi": "Ba dạng đèn trong bài: thẳng, tròn và bulb đặt trong chụp"
     },
     {
       "ten": "bo-den-chong-no-thang-1m2-20w-lap-doc-hanh-lang-ky-thuat.jpg",
@@ -46,14 +54,18 @@
       "mo_ta_media": "",
       "mo_ta": "Bộ đèn chống nổ thẳng 1,2 m 20W lắp dọc hành lang phòng kỹ thuật",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8586,
       "dai_dien": false,
       "ghi_chu": "Ảnh sản phẩm trên trang hãng Rạng Đông (không logo trung gian), đặt trên nền trắng. Ảnh đúng dòng bộ đèn chống nổ CN01 trên trang, không phải ảnh hành lang lắp đặt thực tế.",
       "prompt": "",
       "tac_gia": "Rạng Đông",
       "url_nguon": "https://rangdong.com.vn/bo-den-led-chong-no-pr1927.html",
       "kieu": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bo-den-chong-no-thang-1m2-20w-lap-doc-hanh-lang-ky-thuat.jpg",
+      "sha_da_tai": "c9ca0080c0e9bc9ef19eaa6d20f182f1dcf15e0665e25ce6ac8ca94ea2848271",
+      "chu_thich_da_ghi": "Bộ đèn thẳng dài 1,2 m của Rạng Đông, hai đầu hộp nối, thân có lồng dây bảo vệ"
     },
     {
       "ten": "den-tron-chong-no-20w-treo-tran-chieu-diem-tram-bom.jpg",
@@ -64,14 +76,18 @@
       "mo_ta_media": "",
       "mo_ta": "Đèn chống nổ 20W dạng tròn treo trần chiếu điểm tại trạm bơm",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8587,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng HALEDCO, đã cắt bỏ logo, chữ của bên trung gian. Ảnh kieu-dang-cua-den-highbay-chong-chay-no-hlep1-20.jpg trên trang HALEDCO HLEP1-20, có watermark HALEDCO của chính hãng. Không phải ảnh trạm bơm.",
       "prompt": "",
       "tac_gia": "HALEDCO",
       "url_nguon": "https://haledco.com/den-led/den-led-chong-chay-no/hlep1-20w.html",
       "kieu": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-tron-chong-no-20w-treo-tran-chieu-diem-tram-bom.jpg",
+      "sha_da_tai": "1e0162d234ae80d8f0c8ae9aaa59a22827f051a343b6a63d0309fd99298bcda2",
+      "chu_thich_da_ghi": "Đèn tròn HALEDCO HLEP1-20w nhìn nghiêng: mặt chiếu tròn, giá treo và dây cáp vào thân"
     },
     {
       "ten": "khu-bon-chua-dau-nho-den-chong-no-20w-gan-tuong.jpg",
@@ -82,14 +98,18 @@
       "mo_ta_media": "",
       "mo_ta": "Khu bồn chứa dầu nhỏ có đèn chống cháy nổ 20W gắn tường",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8588,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Hasoco, đã cắt bỏ logo, chữ của bên trung gian. Ảnh den-led-chong-chay-no-20w.jpg trang Hasoco, không logo. Không phải ảnh khu bồn chứa dầu.",
       "prompt": "",
       "tac_gia": "Hasoco",
       "url_nguon": "https://hasoco.vn/den-led-chong-chay-no-nha-xuong-20w",
       "kieu": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/khu-bon-chua-dau-nho-den-chong-no-20w-gan-tuong.jpg",
+      "sha_da_tai": "42b2c682158c1ce03dbf2cd4b892e8e508fb78dc334abde69ac8609da9a41df3",
+      "chu_thich_da_ghi": "Mã Hasoco BAT95G-20 theo trang hãng, nhìn chính diện với quai treo chữ U"
     },
     {
       "ten": "den-phong-no-bong-bulb-20w-chup-vong-dem-moi-noi.jpg",
@@ -100,14 +120,18 @@
       "mo_ta_media": "",
       "mo_ta": "Đèn phòng nổ dùng bóng bulb 20W trong chụp có vòng đệm mối nối",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8589,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Paragon, đã cắt bỏ logo, chữ của bên trung gian. Trang paragon.com.vn không có BCD200. Ảnh lấy từ trang nhà phân phối Paragon An Lạc Phát (ảnh studio Paragon, không logo hay chữ của bên bán, đã cắt phần nền thừa). Cần người dùng xác nhận chấp nhận nguồn này.",
       "prompt": "",
       "tac_gia": "Paragon",
       "url_nguon": "https://anlacphat.com/den-chong-no-paragon-bcd200/",
       "kieu": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-phong-no-bong-bulb-20w-chup-vong-dem-moi-noi.jpg",
+      "sha_da_tai": "64e401f3baa91178704b6d86345d64df0ea8f5038d41a16ca57b4725597c803c",
+      "chu_thich_da_ghi": "Đèn phòng nổ Paragon BCD 200 nhìn thẳng: chụp kính trong lồng dây, đầu ren phía trên"
     },
     {
       "ten": "bong-bulb-e27-20w-dat-trong-chup-thep-kinh-chong-no.jpg",
@@ -118,14 +142,18 @@
       "mo_ta_media": "",
       "mo_ta": "Bóng bulb E27 20W đặt trong chụp thép kính chống nổ",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8590,
       "dai_dien": false,
       "ghi_chu": "Ảnh sản phẩm dòng ZXCC-Buld-E27 trang Zalaa, không logo trung gian; là ảnh chung cho cả dòng, không phải riêng bản 20W.",
       "prompt": "",
       "tac_gia": "Zalaa",
       "url_nguon": "https://www.zalaa.vn/den-chong-chay-no-buld-led-e27-20w-30w-40w-50w-60w-80w",
       "kieu": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bong-bulb-e27-20w-dat-trong-chup-thep-kinh-chong-no.jpg",
+      "sha_da_tai": "6d55a6c568571a09f5b673680a4d6dbb43fbb6bf42ef0f8f289f5cf359a58eb7",
+      "chu_thich_da_ghi": "Zalaa bán đèn phòng nổ dùng bóng bulb trong chụp kính, ảnh cho thấy ba cỡ chụp"
     },
     {
       "ten": "dau-cap-chong-no-lap-kin-dung-cach-tren-den-20w.jpg",
@@ -136,14 +164,18 @@
       "mo_ta_media": "",
       "mo_ta": "Đầu cáp chống nổ lắp kín đúng cách trên đèn 20W",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8591,
       "dai_dien": false,
       "ghi_chu": "Ghép 1 ảnh thật HALEDCO HLEP1-20 (trang haledco.com) và vùng phóng to cùng ảnh. Ảnh sản phẩm, không chứng minh mối lắp đúng chuẩn Ex.",
       "prompt": "",
       "tac_gia": "",
       "url_nguon": "",
       "kieu": "ghep-anh-that",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/dau-cap-chong-no-lap-kin-dung-cach-tren-den-20w.jpg",
+      "sha_da_tai": "50dcb6345944e1db8b83825c1f6b8f649e7bc96ca2cb830397db9e37741aaaf0",
+      "chu_thich_da_ghi": "Đầu cáp là chỗ dây vào thân đèn, nơi phải giữ kín; ảnh phóng to đầu cáp của HLEP1-20w"
     },
     {
       "ten": "bang-so-sanh-sau-den-chong-no-20w-theo-dang-quang-thong-ip.jpg",
@@ -154,14 +186,18 @@
       "mo_ta_media": "",
       "mo_ta": "Bảng so sánh sáu đèn chống cháy nổ 20W theo dạng đèn, quang thông, cấp bảo vệ, ký hiệu Ex",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8592,
       "dai_dien": false,
       "ghi_chu": "Bảng vẽ bằng Python từ bảng trong bài, số lấy từ trang nguồn đọc 01/12/2026 (ve_so_do.py).",
       "prompt": "",
       "tac_gia": "",
       "url_nguon": "",
       "kieu": "so-do",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bang-so-sanh-sau-den-chong-no-20w-theo-dang-quang-thong-ip.jpg",
+      "sha_da_tai": "806bb829cc9b1e2bf2b7423224c3f75dbbef33a7f31c4b9410898edb9e0dcd58",
+      "chu_thich_da_ghi": "Thông số công bố trên trang nguồn; ô chưa kiểm tra được ghi rõ, riêng Zalaa là số chung cả dòng"
     },
     {
       "ten": "nhan-den-chong-no-ky-hieu-ex-ip-chu-thich-tung-phan.jpg",
@@ -172,14 +208,18 @@
       "mo_ta_media": "",
       "mo_ta": "Nhãn đèn chống nổ có ký hiệu Ex và IP được chú thích từng phần",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8593,
       "dai_dien": false,
       "ghi_chu": "Sơ đồ vẽ bằng Python theo mục Đọc nhãn Ex và IP trong bài. Không tìm được ảnh nhãn thật có chú thích trên trang hãng (Hasoco chỉ có ảnh đồ họa chung Zone, T1-T6).",
       "prompt": "",
       "tac_gia": "",
       "url_nguon": "",
       "kieu": "so-do",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/nhan-den-chong-no-ky-hieu-ex-ip-chu-thich-tung-phan.jpg",
+      "sha_da_tai": "f0c7b327bf3d56255f45a1b69c69374435b4689158ad692ae07b0b1c1881d8f0",
+      "chu_thich_da_ghi": "Cách đọc từng phần của một nhãn Ex và IP ví dụ, không phải nhãn của model nào"
     },
     {
       "ten": "so-do-bo-tri-2-den-chong-no-20w-phong-4x6m.jpg",
@@ -190,14 +230,18 @@
       "mo_ta_media": "",
       "mo_ta": "Sơ đồ bố trí 2 đèn 20W trong phòng 4 x 6 m",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8594,
       "dai_dien": false,
       "ghi_chu": "Sơ đồ vẽ bằng Python từ ví dụ trong bài (2 đèn, phòng 24 m2).",
       "prompt": "",
       "tac_gia": "",
       "url_nguon": "",
       "kieu": "so-do",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-bo-tri-2-den-chong-no-20w-phong-4x6m.jpg",
+      "sha_da_tai": "0e43f538957b842c6364623dbd277402f9b8423317c7a715dae07f9b0d0ed2ef",
+      "chu_thich_da_ghi": "Mặt bằng ước lượng hai đèn 20W trong phòng 4 x 6 m; vị trí chính xác cần tính bằng DIALux"
     }
   ]
 }
