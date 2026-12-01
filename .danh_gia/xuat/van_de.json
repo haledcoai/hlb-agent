@@ -1508,5 +1508,115 @@
   "bai": "den-chong-chay-no-250w",
   "vong": 3,
   "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "kinh-nghiem-hlb-chua-co-nguon",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 55, 188: 'khi tu van cho kho nho, chung toi hay gap tran 4-6 m' la kinh nghiem HLB khong co nguon",
+  "ma": "L029",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "cap-t-dien-dat-mo-ho",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 119, 161, 196: 'cap T thap hon', 'muc nay' mo ho, de hieu nham T6 thap hon T4",
+  "ma": "L029",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "he-so-tinh-chua-hop-ly",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 80: MF 0,8 chua giai thich cho kho hoa chat, son co bui va hoi bam kinh",
+  "ma": "L029",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Dong 25, 79, 97: 'gap nhieu nhat', 'thuong kem den nha xuong', 'nhieu xuong chon' chua nguon",
+  "ma": "L029",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "thuat-ngu-chua-giai-thich",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Dong 51, 117: vung nguy hiem, vung khi 1 chua giai thich o lan dau",
+  "ma": "L029",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "faq-lap-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "FAQ 3 va 4 (dong 184, 188) lap y than bai dong 160, 55, 65",
+  "ma": "L029",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "anh-khong-khop-doan",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Dong 129: anh co gioang nhung doan H3 IP, vo, kinh khong noi gioang",
+  "ma": "L029",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "chua-luu-serp-khong-doi-chieu",
+  "muc": "nen_sua",
+  "tieu_chi": "eeat",
+  "mo_ta": "Chua luu SERP, E3 va D10 chua kiem tra duoc; ba y 'theo trang ban hang' chua doi chieu",
+  "ma": "L029",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Chuyên môn và EEAT"
+ },
+ {
+  "nhan": "thieu-du-lieu-hang-hlb",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Chua co model 50W that nen quang thong 4.500 lm la uoc tinh, cho tra loi cau 2, 3 outline",
+  "ma": "L029",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "chua-luu-serp-khong-doi-chieu",
+  "muc": "nen_sua",
+  "tieu_chi": "eeat",
+  "mo_ta": "Chua luu van ban SERP (proxy 403), ba y theo trang ban hang chua doi chieu duoc",
+  "ma": "L030",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 2,
+  "ten_tieu_chi": "Chuyên môn và EEAT"
+ },
+ {
+  "nhan": "thieu-du-lieu-hang-hlb",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Quang thong 4.500 lm uoc tinh, cho tra loi 3 cau hoi muc 6 outline",
+  "ma": "L030",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 2,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
  }
 ]
