@@ -273,10 +273,12 @@ def anh_12():
 
 if __name__ == "__main__":
     loi = []
-    for f in (anh_1, anh_2, anh_3, anh_4, anh_5, anh_6, anh_7, anh_8, anh_9, anh_10, anh_11, anh_12):
+    # 01/12/2026: chi con 3 so do, bang. Cac anh san pham, khong gian da thay bang anh that (ghep_anh_that.py);
+    # anh_1, 3-9, 12 la ban ve cu, khong chay lai (se ghi de anh that).
+    for f in (anh_2, anh_10, anh_11):
         try:
             f()
         except SystemExit as e:
             loi.append("%s: %s" % (f.__name__, e))
-    print("\n".join(loi) if loi else "Xong 12 anh.")
+    print("\n".join(loi) if loi else "Xong 3 so do.")
     plt.close("all")
