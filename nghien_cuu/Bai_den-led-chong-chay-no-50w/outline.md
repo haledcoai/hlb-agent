@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-01T01:15. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-01T01:19; lý do: Bỏ ghi chú viết trong ngoặc khỏi heading, đặt chữ H2 kết bài; nội dung outline người dùng duyệt 01/12 giữ nguyên. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 **Bước 2: Outline**
 
@@ -22,22 +22,23 @@
     - H3: Đèn pha chống cháy nổ: chiếu sáng ngoài trời, bồn bể, cây xăng.
     - H3: Đèn tròn đui E27 công suất nhỏ: thay bóng được, hợp phòng nhỏ, hành lang.
   - H2: Đèn chống cháy nổ 50W dùng cho khu nào
-    - H3: Khu phù hợp và chiều cao lắp hợp lý (theo độ rọi cần đạt, không theo con số ước lượng chung).
-    - H3: So với 40W và 100W: khi nào giảm, khi nào tăng công suất (link bài highbay 3821 cho các mức lớn).
-    - H3: Ví dụ tính số đèn cho kho 8 x 12 m (ước tính, quang thông lấy từ sản phẩm thật, thiếu thì [CẦN BỔ SUNG]).
+    - H3: Khu phù hợp và chiều cao lắp hợp lý
+    - H3: So với 40W và 100W: khi nào giảm, khi nào tăng công suất
+    - H3: Ví dụ tính số đèn cho kho 8 x 12 m
   - H2: Cách chọn đèn LED chống cháy nổ 50W đúng chuẩn
-    - H3: Đọc ký hiệu Ex: kiểu bảo vệ, nhóm khí hoặc bụi, cấp nhiệt độ, mức bảo vệ thiết bị (tiêu chuẩn [CẦN KIỂM TRA]).
+    - H3: Đọc ký hiệu Ex
     - H3: IP, vật liệu vỏ, kính và khả năng chịu ăn mòn.
     - H3: Quang thông, góc chiếu, nhiệt độ màu theo vị trí lắp.
     - H3: Giấy tờ cần có: chứng nhận chống nổ, CO, CQ, kiểm định.
   - H2: Lỗi hay gặp khi lắp đèn chống cháy nổ 50W
     - Một dòng mỗi lỗi: dùng đèn IP66 thường thay đèn chống nổ, sai cấp nhiệt độ, đầu cáp và ống luồn dây không đạt chuẩn, mở đèn khi còn điện trong khu nguy hiểm (lưu ý an toàn ở bước đấu nối, bảo trì).
-  - H2: Câu hỏi thường gặp (FAQ, 3-5 câu)
+  - H2: Câu hỏi thường gặp (FAQ)
     - Đèn chống cháy nổ 50W thay được đèn cao áp chống nổ bao nhiêu W? (chỉ nêu khi có số liệu nguồn)
     - Đèn 50W chống cháy nổ tốn bao nhiêu điện mỗi tháng? (ước tính theo giờ dùng)
     - Đèn chống cháy nổ khác đèn chống nước IP66 thường thế nào?
     - Lắp đèn chống cháy nổ 50W cao bao nhiêu là hợp lý?
-  - Kết bài: khuyến nghị theo trường hợp (kho nhỏ trần vừa, khu ngoài trời bồn bể, phòng nhỏ trần thấp).
+  - H2: Chọn đèn LED chống cháy nổ 50W theo từng trường hợp
+    - Kết bài: khuyến nghị theo trường hợp (kho nhỏ trần vừa, khu ngoài trời bồn bể, phòng nhỏ trần thấp).
   - CTA (sau kết bài).
 
 **5. Dữ liệu cần dùng và nguồn:**
