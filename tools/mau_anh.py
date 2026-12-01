@@ -10,6 +10,7 @@ Mau co san:
   cac_buoc(buoc, ...)                            quy trinh 3-6 buoc, buoc co rui ro co canh bao an toan
   san_pham_va_khong_gian(anh_sp, anh_nen, ...)   ghep bo cuc: anh san pham that + anh khong gian, co nhan,
                                                  khong ghep nhu that (khong dat den vao canh)
+  luoi_san_pham(anh, nhan=None, ...)             luoi 2-9 anh san pham that, co hoac khong nhan model
 
 luu(fig, thu_muc, ten_file) tu kiem tra chu tren hinh (de nhau, tran khung, nho hon 13 px khi hien thi
 o 820 px, co em dash/en dash). Co loi thi khong luu va bao loi de ve lai. Qua kiem tra thi luu PNG dpi 200
@@ -389,6 +390,19 @@ def _cat_vien_trang(im, le=0.04):
     return im.crop((max(0, hop[0] - pad), max(0, hop[1] - pad), min(w, hop[2] + pad), min(h, hop[3] + pad)))
 
 
+def _lam_trang_nen(im, sang=236):
+    """Nen gan trang noi lien vien anh (vd nen 252 cua anh B1-100 lech mau voi nen 255 cua luoi) to thanh trang
+    tinh, de cac o trong luoi ghep dong mau nen. Chi to vung noi voi vien, khong dong vao phan sang tren than den."""
+    from PIL import Image, ImageChops, ImageDraw, ImageOps
+    mat = ImageOps.grayscale(im).point(lambda v: 255 if v >= sang else 0)
+    w, h = im.size
+    for p in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1)):
+        if mat.getpixel(p) == 255:
+            ImageDraw.floodfill(mat, p, 128)
+    vung = mat.point(lambda v: 255 if v == 128 else 0)
+    return Image.composite(Image.new("RGB", im.size, "white"), im, vung)
+
+
 def _chu_vua(ax, x, y, chu, rong_in, co, **kw):
     """Viet chu canh giua tai (x, y), tu xuong dong cho toi khi khong rong qua rong_in."""
     fig = ax.figure
@@ -460,6 +474,46 @@ def san_pham_va_khong_gian(anh_sp, anh_nen, ten_sp, tieu_de_anh, phu_de=None, nh
             the.text(0.45, y + o_cao - 0.25, nhan_nen, va="center", fontsize=10.5, weight="bold", color=NAVY,
                      bbox=dict(boxstyle="round,pad=0.3", fc="white", ec="none", alpha=0.9))
     tieu_de(fig, tieu_de_anh, phu_de)
+    chan_trang(fig, ghi_chu)
+    return fig
+
+
+def luoi_san_pham(anh, nhan=None, tieu_de_anh=None, phu_de=None, so_cot=None, khung=False, ghi_chu=None):
+    """Ghep nhieu anh san pham that (anh website, nen trang) thanh luoi deu, nguoi dung chot 01/12/2026.
+    anh: 2-9 duong dan anh. nhan: ten model dung nhu trang san pham (cung so phan tu), None thi khong nhan.
+    so_cot: mac dinh 2 cho 2 hoac 4 anh, 3 cho con lai. Moi anh duoc cat vien trang, dat giua o, giu ty le.
+    khung=True: vien mo quanh tung o. Khong tieu de thi anh chi co luoi san pham nhu anh tong hop tren website."""
+    n = len(anh)
+    if not 2 <= n <= 9:
+        raise SystemExit("luoi_san_pham nhận 2-9 ảnh, đang có %d" % n)
+    if nhan is not None and len(nhan) != n:
+        raise SystemExit("Số nhãn (%d) khác số ảnh (%d)" % (len(nhan), n))
+    cot = so_cot or (2 if n in (2, 4) else 3)
+    hang = math.ceil(n / cot)
+    le, khe = 0.3, 0.2
+    tren = (1.15 if phu_de else 0.85) if tieu_de_anh else le
+    duoi = 0.5 if ghi_chu else le
+    cao_nhan = 0.42 if nhan else 0
+    rong_o = (RONG_IN - 2 * le - khe * (cot - 1)) / cot
+    phu = tren + duoi + khe * (hang - 1) + cao_nhan * hang
+    cao_o = min(rong_o * 0.8, (MAX_CAO_IN - phu) / hang)  # o hoi det, du cho 9 anh trong 800 px
+    cao_o = max(cao_o, (MIN_CAO_IN - phu) / hang)          # it anh thi keo cao cho du 400 px
+    fig = hinh(phu + cao_o * hang)
+    ax, h = _truc_nen(fig)
+    for i, duong_dan in enumerate(anh):
+        r, c = divmod(i, cot)
+        so_o_hang = min(cot, n - r * cot)  # hang cuoi thieu o thi can giua
+        x0 = le + (RONG_IN - 2 * le - (so_o_hang * rong_o + khe * (so_o_hang - 1))) / 2
+        x = x0 + c * (rong_o + khe)
+        y = h - tren - (r + 1) * (cao_o + cao_nhan) - r * khe + cao_nhan
+        if khung:
+            ax.add_patch(FancyBboxPatch((x, y - cao_nhan), rong_o, cao_o + cao_nhan,
+                                        boxstyle="round,pad=0,rounding_size=0.05", fc="white", ec="#d5dbe3", lw=1.0))
+        _dat_anh(fig, _cat_vien_trang(_lam_trang_nen(_doc_anh(duong_dan))), x + 0.08, y + 0.05, rong_o - 0.16, cao_o - 0.1, vua=True)
+        if nhan:
+            _chu_vua(ax, x + rong_o / 2, y - cao_nhan / 2, nhan[i], rong_o - 0.1, 10.5, weight="bold", color=NAVY)
+    if tieu_de_anh:
+        tieu_de(fig, tieu_de_anh, phu_de)
     chan_trang(fig, ghi_chu)
     return fig
 
