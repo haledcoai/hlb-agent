@@ -67,7 +67,7 @@ Phần lớn các mục lấy từ quy tắc đã có. Số trong ngoặc là m�
 | G1 | Không giới thiệu chung về đèn LED, không kể lịch sử công ty ở khối trên (3) | NS |
 | G2 | Không chép lại đoạn bài blog; giải thích dài chỉ tóm 1-2 câu rồi link (4) | NS |
 | G3 | Không lặp ý giữa khối trên, khối dưới, FAQ (3, 4) | NS |
-| G4 | (Leader Content) Mỗi câu có việc: không câu rỗng, câu lấp chỗ, câu dẫn dài trước khi vào ý; câu khoảng 20 từ, đoạn 2,5-3 dòng (không quá 4 dòng), quan hệ từ nối mạch; liệt kê dùng gạch đầu dòng, ý chính in đậm; khách lướt vẫn bắt được ý chính (Instructions 4) | NS |
+| G4 | (Leader Content) Mỗi câu có việc: không câu rỗng, câu lấp chỗ, câu dẫn dài trước khi vào ý; câu 15-30 từ, đoạn 2-4 câu, 2,5-3 dòng (không quá 4 dòng), quan hệ từ nối mạch; liệt kê dùng gạch đầu dòng, ý chính in đậm; khách lướt vẫn bắt được ý chính (Instructions 4) | NS |
 | G5 | Mỗi H2 khối dưới (trừ FAQ, kết) có câu kết chốt ý, dẫn sang H2 sau, có thông tin; kết khối dưới tóm tắt, đánh giá các lựa chọn theo trường hợp, có từ khóa chính (Instructions 4) | NS |
 | G6 | Ảnh khối dưới: H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh (trừ FAQ, kết), ảnh khớp đoạn, đúng vị trí theo vai trò; khối trên không có ảnh (Instructions 4) | NS |
 
@@ -79,7 +79,7 @@ Phần lớn các mục lấy từ quy tắc đã có. Số trong ngoặc là m�
 | T2 | Bảo hành đúng: HALEDCO và dòng BUFO, B-series, B8 DX 2 năm; hãng khác thường 2 năm; Philips theo từng model. Chính sách, dịch vụ chỉ dùng những gì được phép (QC2) | Sai thời hạn BB, thêm điều kiện ngoài nguồn NS |
 | T3 | So sánh hãng trong danh mục: cùng công suất, cùng tiêu chí, có nguồn; nêu cả giới hạn của HLB; kết "Chọn A khi..., chọn B khi..."; không hãng thắng chung cuộc, không nói xấu (QC5) | BB |
 | T4 | Không câu cấm, không em dash, en dash, emoji, từ tuyệt đối, cụm văn mẫu AI (QC3, QC6) | BB |
-| T5 | (Leader Content) Giọng người bán hàng có chuyên môn 7-10 năm: câu cụ thể, có số, có điều kiện; xưng "chúng tôi" hoặc "HLB", gọi khách là "bạn"; tiếng Việt đơn giản, không dịch gượng, không quảng cáo quá đà (QC6) | NS |
+| T5 | (Leader Content) Giọng người bán hàng có chuyên môn 7-10 năm: câu cụ thể, có số, có điều kiện; xưng "chúng tôi" hoặc "HLB", gọi khách là "bạn" ("khách hàng" khi nói chính sách, báo giá; dự án, đại lý gọi đích danh), không "quý khách", "mình", "HLB chúng tôi"; số liệu thay tính từ, lợi ích kèm lý do, cam kết kèm điều kiện, không từ làm yếu "khá tốt", "tương đối tốt" (bộ giọng văn 01/12/2026, Instructions mục 5); tiếng Việt đơn giản, không dịch gượng, không quảng cáo quá đà (QC6) | NS |
 | T6 | Thuật ngữ theo Knowledge mục 7, giải thích ngắn ở lần đầu, thống nhất cả trang (QC6) | NS |
 
 ## 6. Mời mua hàng (cta, 15 điểm)

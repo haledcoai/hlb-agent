@@ -50,14 +50,15 @@ Quy tắc trình bày dưới đây người dùng chốt ngày 28/10/2026, áp 
 - Nhấn đúng ý của tiêu đề, mạch lạc, xúc tích, nêu khái quát nội dung cả bài. Đây là đoạn quan trọng nhất, viết chỉn chu nhất.
 - Độ dài tốt nhất 2,5-3 dòng (khoảng 40-80 từ), không cần dài hơn.
 - Vào thẳng vấn đề người đọc đang gặp hoặc trả lời ngay câu hỏi chính. Không giới thiệu chung về đèn LED, không giới thiệu công ty, không mở bằng định nghĩa sách giáo khoa nếu người tìm không hỏi định nghĩa.
+- **Bộ giọng văn 01/12/2026:** sapo 2-4 câu, mở bằng một trong hai cách: câu hỏi nhu cầu của người đọc, hoặc câu trả lời ngắn (định nghĩa khi người tìm hỏi định nghĩa) cho từ khóa. Có ít nhất một thông tin cụ thể (con số, tiêu chuẩn, vật liệu, nơi ứng dụng). Câu cuối nói bài giúp người đọc được gì, bằng nội dung cụ thể ("... cách chọn công suất theo chiều cao lắp"), không dùng câu mẫu "Bài viết dưới đây sẽ giúp bạn" (Knowledge 8.4).
 - Đoạn trả lời nhanh (Knowledge 8.1) đặt ngay sau sapo, hoặc gộp với sapo khi sapo đã trả lời thẳng câu hỏi chính.
 - Nội dung danh mục: đoạn đầu của khối trên là sapo.
 
 ### Câu, đoạn và định dạng
-- **Câu:** không quá dài, tốt nhất khoảng 20 từ (có thể dài hoặc ngắn hơn tùy ngữ cảnh). Câu từ 35 từ trở lên thì ngắt.
-- **Đoạn:** tốt nhất 2,5-3 dòng (khoảng 50-70 từ), không để quá 4 dòng (khoảng 80 từ) mà không ngắt. Giữa các đoạn có khoảng cách.
+- **Câu:** câu khẳng định, tốt nhất 15-30 từ (01/12/2026). Câu từ 35 từ trở lên thì ngắt.
+- **Đoạn:** 2-4 câu, tốt nhất 2,5-3 dòng (khoảng 50-70 từ), không để quá 4 dòng (khoảng 80 từ) mà không ngắt. Giữa các đoạn có khoảng cách.
 - **Quan hệ từ** để các câu, đoạn nối mạch, người đọc muốn đọc tiếp: nhưng, tuy nhiên, mặc dù, vì vậy, trong khi, dựa theo, một số, không những... mà còn, không chỉ... mà còn. Dùng đa dạng, mỗi kiểu không lặp quá 2 lần trong bài (mục 5).
-- **Gạch đầu dòng** khi liệt kê từ 3 ý ngắn, thay cho đoạn chữ dài, để người đọc quét nhanh.
+- **Gạch đầu dòng** khi liệt kê từ 3 ý ngắn, thay cho đoạn chữ dài, để người đọc quét nhanh. Gạch đầu dòng mô tả nhiều mục thì viết **tên mục in đậm + dấu hai chấm**, rồi đến mô tả (01/12/2026).
 - **Bảng** khi so sánh từ 3 tiêu chí trở lên, tối đa 5 cột để đọc được trên điện thoại.
 - **In đậm** ý chính khi liệt kê hoặc cần nhấn mạnh (con số quan trọng, kết luận, lưu ý). Không in đậm dày đặc làm mất tác dụng.
 - **Câu kết mỗi H2:** cuối mỗi H2 có 1 câu chốt ý của phần đó và gợi ra câu hỏi mà H2 tiếp theo trả lời, để mạch đọc lên xuống như hình sin, người đọc tò mò đọc tiếp. Câu này phải có thông tin, không dùng câu dẫn rỗng kiểu "Hãy cùng tìm hiểu ở phần tiếp theo" (Knowledge 8.4). Không áp cho FAQ và kết bài.
@@ -70,17 +71,35 @@ Theo file Knowledge, mục 8.1, 8.2, 8.3.
 
 ### Kết bài
 - **Tóm tắt và đánh giá toàn bộ bài**: nêu lại các điểm chính, đưa đánh giá, khuyến nghị theo từng trường hợp ("Xưởng cao dưới 6 m nên..., xưởng cao 8-12 m nên..."). Không mở bằng "Tóm lại", "Nhìn chung" (Knowledge 8.4), không chép lại nguyên câu của thân bài.
+- Lời khuyên chính gói được trong 1-2 câu (01/12/2026), đặt ở đầu kết bài, rồi mới tới khuyến nghị theo từng trường hợp.
 - Ưu tiên có từ khóa chính trong kết bài.
-- Kèm **lời kêu gọi hành động** (CTA, Knowledge 8.6) ở cuối kết bài, mọi bài đều có.
+- Kèm **lời kêu gọi hành động** (CTA, Knowledge 8.6) ở cuối kết bài, mọi bài đều có. Dạng "Liên hệ HLB qua hotline 0967569588 để được tư vấn ..." kèm lợi ích cụ thể cho người liên hệ (báo giá theo số lượng, tính số đèn bằng DIALux, đèn mẫu cho dự án). Bài blog: CTA nhẹ, có thể dẫn sang trang danh mục liên quan. Nội dung danh mục: CTA rõ, kèm chính sách cho dự án, đại lý (Knowledge mục 1).
 - Kết bài đặt sau FAQ, là H2 cuối của bài.
 
 ## 5. Giọng văn
+
+Áp dụng chung cho bài blog và nội dung danh mục. Bộ giọng văn người dùng gửi 01/12/2026 được gộp vào mục này và mục 4 (bỏ phần thang 40 điểm vì giữ thang 100, bỏ yêu cầu khối dự án có tên, thống kê đơn hàng vì chưa có dữ liệu thật).
+
+### Chân dung giọng văn
+**Kỹ sư tư vấn:** nói bằng thông số và kinh nghiệm công trình, khuyên thật, chỉ chào bán ở cuối bài. Vai trò HLB vẫn là đơn vị phân phối (Knowledge mục 1), không viết như nhà sản xuất.
+
+| Trục | Vị trí của HLB |
+|---|---|
+| Trang trọng - Thân mật | Trung tính, hơi trang trọng. Không suồng sã, không văn hành chính. |
+| Kỹ thuật - Phổ thông | Dùng thuật ngữ chuyên ngành, giải thích ngắn khi xuất hiện lần đầu. |
+| Tư vấn - Bán hàng | Thân bài là tư vấn; giới thiệu sản phẩm, ưu đãi, lời kêu gọi dồn về cuối bài. |
+| Cảm xúc - Lý tính | Lý tính. Tính từ cảm xúc chỉ dùng khi mô tả hiệu ứng ánh sáng hoặc không gian. |
 
 ### Nguyên tắc
 - Tiếng Việt đơn giản, người ngoài ngành đọc vẫn hiểu. Tránh thuật ngữ khó và cách dịch gượng.
 - Văn phong như chuyên gia 7-10 năm kinh nghiệm chia sẻ, không giống AI. Ví dụ: "Nhiều nhà xưởng mái tôn cao 8-10 m chọn đèn góc chiếu 120 độ, kết quả là sàn sáng không đều, chỗ giữa hai đèn bị tối."
 - Chuyên nghiệp, đáng tin, không quảng cáo quá đà.
-- Xưng "chúng tôi" hoặc "HLB". Gọi người đọc là "bạn". Ở đoạn CTA có thể dùng "khách hàng".
+- **Xưng hô:** xưng "chúng tôi" hoặc "HLB" (viết hoa toàn bộ), người dùng giữ cả hai 01/12/2026. Gọi người đọc là "bạn" trong phần giải thích, hướng dẫn, FAQ; "khách hàng" khi nói về chính sách, báo giá, ưu đãi. Nói tới nhóm B2B thì gọi đích danh: dự án, đại lý, nhà phân phối, nhà thầu. Không dùng "quý khách", "mình", "HLB chúng tôi".
+- **Số liệu thay tính từ:** ưu tiên con số và đơn vị đo thay cho tính từ chung ("bền", "sáng", "chất lượng"). Nhắc tới chất lượng thì nêu căn cứ: tên hãng linh kiện, tiêu chuẩn, chứng nhận (theo nguồn ở mục 6). Đơn vị và cách viết số theo Knowledge 8.3.
+- **Lợi ích kèm lý do:** "tản nhiệt nhanh nhờ vỏ hợp kim nhôm", không chỉ "tản nhiệt tốt".
+- **Tư vấn trung thực:** dám khuyên người đọc chọn phương án an toàn hơn hoặc rẻ hơn khi đó là lựa chọn đúng. Cam kết luôn kèm điều kiện ("tùy model", "khi lắp đúng kỹ thuật"). Không chê đối thủ cụ thể, so sánh bằng tiêu chí kỹ thuật (mục 7).
+- **Từ khóa:** luân phiên từ khóa chính và các tên gọi khác khách hàng hay dùng để câu tự nhiên. Không lặp nguyên một cụm từ khóa quá 2 lần trong một đoạn.
+- **Một chỉ số, một con số:** cùng một chỉ số (tuổi thọ, hiệu suất, bảo hành) dùng một con số thống nhất trong bài và giữa các bài, theo nguồn ở mục 6.
 - Vai trò HLB, HALEDCO và cách gọi các dòng BUFO, B-series, B8 DX: theo file Knowledge mục 1 (không "HLB sản xuất", "HLB lắp ráp", "dòng cao cấp"). Không giới thiệu dài về HALEDCO, không link về haledco.com.
 - Thuật ngữ thống nhất cả bài theo file Knowledge, mục 7. Thuật ngữ kỹ thuật (IP, lm/W, Ra, PF) giải thích ngắn ở lần đầu xuất hiện.
 - Bài hướng dẫn lắp đặt, đấu nối, thay đèn trên cao: có lưu ý an toàn (ngắt nguồn, thiết bị bảo vệ, làm việc trên cao, việc nào cần thợ điện có chuyên môn), đặt đúng ở bước có rủi ro.
@@ -91,7 +110,11 @@ Theo file Knowledge, mục 8.1, 8.2, 8.3.
 - Không khẳng định tuyệt đối: "100%", "duy nhất", "số 1", "hoàn hảo", "tốt nhất", "rẻ nhất", "HOT nhất", "hàng đầu thị trường", "vượt trội", "siêu sáng". Áp dụng cho cả HLB lẫn thương hiệu khác, kể cả trong tiêu đề.
 - Không chép lại các câu quảng cáo chưa kiểm chứng đang có trên website (danh sách ở file Knowledge, mục 5).
 - Câu nối "Điều này", "Ngoài ra", "Bên cạnh đó", "Việc...", "Không chỉ... mà còn": mỗi kiểu tối đa 1-2 lần trong bài. Quan hệ từ nên dùng đa dạng (mục 4), không dồn vào một kiểu.
-- Không dùng cụm văn mẫu kiểu AI (file Knowledge, mục 8.4).
+- Không dùng cụm văn mẫu kiểu AI (file Knowledge, mục 8.4), kể cả câu mở sáo rỗng "Trong thời đại ngày nay...", "Không thể phủ nhận...".
+- Không mở câu trả lời FAQ bằng "Chắc chắn rồi!", "Có thể!". Câu hỏi có/không thì mở bằng "Có. ..." hoặc "Không. ..." rồi trả lời thẳng.
+- Không dùng từ làm yếu sản phẩm của mình: "khá tốt", "tương đối tốt", "tương đối bền". Nêu thông số đạt được. ("Độ ẩm tương đối" là thuật ngữ, được dùng.)
+- Không để tính từ quảng cáo đứng một mình: "cao cấp", "nổi trội", "chất lượng cao". Gắn với thông số hoặc căn cứ, hoặc bỏ.
+- Không lặp ký hiệu với chữ: "trên >35.000 giờ" viết "trên 35.000 giờ" (Knowledge 8.3).
 
 ## 6. Dữ liệu kỹ thuật và giá
 

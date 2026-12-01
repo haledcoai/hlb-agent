@@ -6,7 +6,7 @@ Agent Danh mục viết lại nội dung cho **danh mục sản phẩm đã có*
 
 Dùng chung với Agent Blog, giữ nguyên: bốn quy tắc cốt lõi, giọng văn, thương hiệu, bảo hành, cấm (em dash, emoji, từ tuyệt đối, văn mẫu AI), cách viết số, so sánh thương hiệu ở `1_Project_Instructions_Auto_Blog_HLB.md` mục 2, `quy_tac_blog/viet.md` mục 5, 6, 7 và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. File này chỉ ghi phần khác. Khi hai file khác nhau ở phần riêng của danh mục, theo file này.
 
-**Quy tắc trình bày dùng chung** (người dùng chốt 28/10/2026, `quy_tac_blog/viet.md` mục 4): sapo có từ khóa chính ở câu đầu; câu khoảng 20 từ; đoạn 2,5-3 dòng, không quá 4 dòng; quan hệ từ nối mạch; gạch đầu dòng, in đậm ý chính, bảng; câu kết mỗi H2 dẫn sang H2 sau; ảnh theo từng phần; kết bài tóm tắt, đánh giá, có từ khóa chính và lời kêu gọi hành động; meta description 150-155 ký tự, từ khóa ở đầu. Áp vào danh mục như sau: đoạn đầu khối trên là sapo; quy tắc H2, ảnh, kết bài áp cho khối dưới.
+**Quy tắc trình bày dùng chung** (người dùng chốt 28/10/2026, `quy_tac_blog/viet.md` mục 4): sapo có từ khóa chính ở câu đầu; câu 15-30 từ; đoạn 2-4 câu, 2,5-3 dòng, không quá 4 dòng; quan hệ từ nối mạch; gạch đầu dòng, in đậm ý chính, bảng; câu kết mỗi H2 dẫn sang H2 sau; ảnh theo từng phần; kết bài tóm tắt, đánh giá, có từ khóa chính và lời kêu gọi rõ kèm chính sách cho dự án, đại lý; giọng kỹ sư tư vấn theo mục 5 (bộ giọng văn 01/12/2026); meta description 150-155 ký tự, từ khóa ở đầu. Áp vào danh mục như sau: đoạn đầu khối trên là sapo; quy tắc H2, ảnh, kết bài áp cho khối dưới.
 
 ## 1. Khác bài blog ở đâu
 

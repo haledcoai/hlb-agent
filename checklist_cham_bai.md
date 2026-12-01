@@ -26,7 +26,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 | Mã | Kiểm tra | Mức |
 |---|---|---|
 | I1 | Câu trả lời chính nằm trong 2-3 đoạn đầu (6) | NS |
-| I2 | Sapo 2,5-3 dòng (khoảng 40-80 từ), từ khóa chính ở câu đầu tiên, nhấn đúng ý tiêu đề, khái quát cả bài, không giới thiệu chung về đèn LED hay về công ty, không mở bằng định nghĩa sách giáo khoa (4) | Thiếu từ khóa ở câu đầu BB (script); còn lại NS |
+| I2 | Sapo 2-4 câu, 2,5-3 dòng (khoảng 40-80 từ), có ít nhất một thông tin cụ thể, câu cuối nói bài giúp người đọc gì, từ khóa chính ở câu đầu tiên, nhấn đúng ý tiêu đề, khái quát cả bài, không giới thiệu chung về đèn LED hay về công ty, không mở bằng định nghĩa sách giáo khoa (4) | Thiếu từ khóa ở câu đầu BB (script); còn lại NS |
 | I3 | Đoạn trả lời nhanh ngay sau sapo (hoặc gộp với sapo), 40-60 từ, đúng dạng theo loại truy vấn, có số hoặc tiêu chí kèm điều kiện, đọc tách riêng vẫn hiểu (6) | NS |
 | I4 | Bài đáp đúng ý định tìm kiếm của từ khóa chính. Từ khóa hợp làm trang danh mục, sản phẩm, hoặc trùng bài đã có thì không tự đổi (`quy_tac_blog/nghien_cuu.md` mục 3, Nhóm từ khóa) | 2b |
 | I5 | Phương án phù hợp nhất với trường hợp phổ biến được đưa trước (6) | NS |
@@ -74,9 +74,10 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 | G1 | Đọc như chuyên gia 7-10 năm: câu cụ thể, không câu rỗng, câu lấp chỗ, không quảng cáo quá đà (6) | NS |
 | G2 | Không lặp ý giữa các phần; mỗi phần đúng phạm vi của heading (6) | NS |
 | G3 | Thuật ngữ theo Knowledge mục 7, giải thích ngắn ở lần đầu, thống nhất cả bài (6) | NS |
-| G4 | Xưng "chúng tôi" hoặc "HLB", gọi người đọc là "bạn"; tiếng Việt đơn giản, không dịch gượng (6) | NS |
-| G5 | Câu khoảng 20 từ (từ 35 từ phải ngắt); đoạn 2,5-3 dòng, không quá 4 dòng (khoảng 80 từ); quan hệ từ dùng đa dạng để nối mạch, câu nối mỗi kiểu không quá 1-2 lần; định dạng số đúng (4) | NS |
-| G8 | Liệt kê từ 3 ý dùng gạch đầu dòng; ý chính, con số quan trọng in đậm, không in đậm dày đặc (4) | NS |
+| G4 | Xưng "chúng tôi" hoặc "HLB", gọi người đọc là "bạn" ("khách hàng" khi nói chính sách, báo giá; nhóm B2B gọi đích danh); không "quý khách", "mình", "HLB chúng tôi"; tiếng Việt đơn giản, không dịch gượng (6) | NS |
+| G5 | Câu 15-30 từ (từ 35 từ phải ngắt); đoạn 2-4 câu, 2,5-3 dòng, không quá 4 dòng (khoảng 80 từ); quan hệ từ dùng đa dạng để nối mạch, câu nối mỗi kiểu không quá 1-2 lần; định dạng số đúng (4) | NS |
+| G8 | Liệt kê từ 3 ý dùng gạch đầu dòng, mục mô tả viết "**Tên mục:** mô tả"; ý chính, con số quan trọng in đậm, không in đậm dày đặc (4) | NS |
+| G9 | Giọng kỹ sư tư vấn (6, bộ giọng văn 01/12/2026): số liệu hoặc căn cứ thay tính từ chung, tính từ quảng cáo ("cao cấp", "nổi trội") không đứng một mình; lợi ích kèm lý do ("nhờ ..."); cam kết kèm điều kiện; dám khuyên phương án an toàn hoặc rẻ hơn khi đúng; thân bài tư vấn, phần bán dồn về cuối; không từ làm yếu "khá tốt", "tương đối tốt"; FAQ có/không mở bằng "Có." hoặc "Không."; cụm từ khóa không lặp nguyên quá 2 lần trong một đoạn | NS |
 | G6 | Bài lắp đặt, đấu nối có lưu ý an toàn điện và làm việc trên cao đúng ở bước có rủi ro (6) | NS |
 | G7 | Không em dash, en dash, emoji, từ tuyệt đối, cụm văn mẫu AI (6) | BB |
 

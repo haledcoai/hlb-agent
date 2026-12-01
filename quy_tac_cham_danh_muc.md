@@ -9,7 +9,7 @@ Ai sửa `6_Agent_Danh_muc_HLB.md` hoặc Knowledge thì sửa luôn file này n
 
 - Không có H1 (theme tự hiện tên danh mục). Phần B gồm `[KHỐI TRÊN]` rồi `[KHỐI DƯỚI]`, không có chữ trước `[KHỐI TRÊN]`.
 - Không có đoạn trả lời nhanh 40-60 từ. Khối trên làm vai trò trả lời nhanh, đoạn đầu khối trên là sapo.
-- Quy tắc trình bày chung (Instructions mục 4, người dùng chốt 28/10/2026) áp như blog: câu khoảng 20 từ, đoạn 2,5-3 dòng (không quá 4 dòng), quan hệ từ nối mạch, gạch đầu dòng, in đậm ý chính, câu kết mỗi H2 dẫn sang H2 sau, ảnh theo phần, kết có tóm tắt, đánh giá, từ khóa chính, CTA.
+- Quy tắc trình bày chung (Instructions mục 4, người dùng chốt 28/10/2026) áp như blog: câu 15-30 từ, đoạn 2-4 câu, 2,5-3 dòng (không quá 4 dòng), quan hệ từ nối mạch, gạch đầu dòng, in đậm ý chính, câu kết mỗi H2 dẫn sang H2 sau, ảnh theo phần, kết có tóm tắt, đánh giá, từ khóa chính, CTA.
 - Không có Slug, Excerpt, Tag, Category. Phần A có Danh mục, Term ID, Link danh mục (khớp `nghien_cuu/DM_<slug>/danh_muc.json`), Focus keyword, SEO title, Meta description.
 - Ảnh (28/10/2026): khối dưới, H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh, trừ FAQ và kết; khối trên không đặt ảnh.
 

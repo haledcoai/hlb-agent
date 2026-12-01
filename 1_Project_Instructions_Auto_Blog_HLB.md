@@ -2,7 +2,7 @@
 
 File này là quy tắc gốc của **Agent Blog** (trước 27/10/2026 gọi là "Agent viết bài"). Agent Blog chỉ viết bài blog trong mục Tư vấn.
 
-Phiên bản: 30/11/2026
+Phiên bản: 01/12/2026
 
 **Quy tắc sắp 3 tầng (người dùng chốt 30/11/2026)**, để Agent nhớ và làm đúng mà không phải đọc lại cả bộ quy tắc mỗi lần:
 1. **Luôn nhớ:** mục 1, 2 dưới đây và phần "Cấm" của mục 5, chép thẳng trong `.claude/agents/agent-blog.md` (được nạp tự động mỗi lần gọi). Đổi các quy tắc này thì sửa cả file này lẫn file agent.

@@ -71,6 +71,19 @@ AI_PHRASES = [
     "như vậy có thể thấy", "hy vọng bài viết", "đừng ngần ngại",
 ]
 
+# Bo giong van 01/12/2026 (quy_tac_blog/viet.md muc 5): LOI chan dang, CANH BAO de agent cham xem ngu canh
+GIONG_LOI = {
+    r"quý khách": "Không gọi \"quý khách\", dùng \"bạn\" hoặc \"khách hàng\"",
+    r"hlb chúng tôi": "Không viết \"HLB chúng tôi\", chọn \"HLB\" hoặc \"chúng tôi\"",
+    r"chắc chắn rồi": "Không mở câu trả lời bằng \"Chắc chắn rồi\", dùng \"Có. ...\" hoặc \"Không. ...\"",
+    r"trong thời đại ngày nay": "Câu mở sáo rỗng, vào thẳng nhu cầu hoặc định nghĩa",
+}
+GIONG_CANH_BAO = {
+    r"khá tốt|tương đối (tốt|bền|ổn|sáng|cao)": "Từ làm yếu sản phẩm, nêu thông số đạt được",
+    r"cao cấp|nổi trội": "Tính từ quảng cáo, gắn với thông số hoặc căn cứ, hoặc bỏ",
+    r"(trên|dưới|từ|hơn)\s*[<>≤≥]": "Lặp ký hiệu với chữ, viết \"trên 35.000 giờ\" (Knowledge 8.3)",
+}
+
 # Cau quang cao chua kiem chung tren website (Knowledge muc 5)
 UNVERIFIED = {
     r"70\s*%.{0,20}điện": "\"tiết kiệm 70% điện\" không nêu so với đèn nào",
@@ -213,6 +226,14 @@ def check_text(rep, lines):
             m = re.search(pat, text)
             if m:
                 rep.error(no, "Cụm văn mẫu kiểu AI \"%s\": %s" % (m.group(0).strip(" .!?"), short(line)))
+        for pat, why in GIONG_LOI.items():
+            m = re.search(pat, text)
+            if m:
+                rep.error(no, "Giọng văn \"%s\": %s" % (m.group(0), why))
+        for pat, why in GIONG_CANH_BAO.items():
+            m = re.search(pat, text)
+            if m:
+                rep.warn(no, "Giọng văn \"%s\": %s: %s" % (m.group(0), why, short(line)))
         for pat, why in UNVERIFIED.items():
             if re.search(pat, text):
                 rep.error(no, "Câu quảng cáo chưa kiểm chứng (Knowledge mục 5), %s" % why)
@@ -379,7 +400,7 @@ def check_trinh_bay(rep, body, kw):
             rep.warn(no, "Đoạn văn %d từ (quá 4 dòng), ngắt thành đoạn 2,5-3 dòng: %s" % (n, short(text)))
         dai += [(no, c) for c in cau(text) if len(c.split()) >= CAU_DAI]
     for no, c in dai[:8]:
-        rep.warn(no, "Câu %d từ, nên khoảng 20 từ, ngắt câu: %s" % (len(c.split()), short(c)))
+        rep.warn(no, "Câu %d từ, nên 15-30 từ, ngắt câu: %s" % (len(c.split()), short(c)))
     if len(dai) > 8:
         rep.warn(None, "Còn %d câu dài từ %d từ khác" % (len(dai) - 8, CAU_DAI))
     # In dam y chinh

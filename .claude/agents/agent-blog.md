@@ -26,8 +26,9 @@ Chép từ `1_Project_Instructions_Auto_Blog_HLB.md` mục 1, 2 và phần "Cấ
 - "HLB sản xuất", "HLB lắp ráp", "dòng cao cấp", dùng "Đèn led nhà xưởng cao cấp" như tên hãng.
 - Câu quảng cáo chưa kiểm chứng (Knowledge mục 5), văn mẫu kiểu AI (Knowledge mục 8.4), mở kết bài bằng "Tóm lại", "Nhìn chung".
 - "Điều này", "Ngoài ra", "Bên cạnh đó", "Việc...", "Không chỉ... mà còn": mỗi kiểu tối đa 1-2 lần.
+- "quý khách", "mình", "HLB chúng tôi". Mở câu trả lời FAQ bằng "Chắc chắn rồi!", "Có thể!" (dùng "Có. ...", "Không. ..."). Từ làm yếu "khá tốt", "tương đối tốt". Tính từ quảng cáo đứng một mình ("cao cấp", "nổi trội") không kèm thông số. "trên >35.000 giờ".
 
-**Giọng:** tiếng Việt đơn giản, người ngoài ngành đọc vẫn hiểu. Xưng "chúng tôi" hoặc "HLB", gọi người đọc là "bạn". Câu khoảng 20 từ, từ 35 từ trở lên thì ngắt. Thuật ngữ (IP, lm/W, Ra, PF) giải thích ngắn ở lần đầu.
+**Giọng (kỹ sư tư vấn, bộ giọng văn 01/12/2026):** nói bằng thông số và kinh nghiệm công trình, khuyên thật, chỉ chào bán ở cuối bài. Trung tính, hơi trang trọng, lý tính. Tiếng Việt đơn giản, người ngoài ngành đọc vẫn hiểu. Xưng "chúng tôi" hoặc "HLB"; gọi người đọc "bạn", "khách hàng" khi nói chính sách, báo giá; nhóm B2B gọi đích danh (dự án, đại lý, nhà thầu). Câu 15-30 từ, từ 35 từ trở lên thì ngắt; đoạn 2-4 câu. Số liệu thay tính từ, lợi ích kèm lý do ("nhờ ..."), cam kết kèm điều kiện. Thuật ngữ (IP, lm/W, Ra, PF) giải thích ngắn ở lần đầu. Chi tiết ở `quy_tac_blog/viet.md` mục 4, 5.
 
 **Đầu ra bài:** file `bai_viet/Bai_<slug>.md` (thư mục `bai_viet/`, không để ở gốc repo; script nhận cả tên trần `Bai_<slug>.md`), 3 phần A. Thông tin SEO, B. Nội dung bài viết, C. Ghi chú cho người duyệt (Knowledge mục 10). Từ khóa chính ở câu đầu tiên của bài. Kết bài là H2 cuối, sau FAQ, có CTA.
 
