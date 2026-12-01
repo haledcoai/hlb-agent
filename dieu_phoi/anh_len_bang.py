@@ -86,9 +86,10 @@ for x in ds:
         rong, cao = im.size
     so, muc = thu_tu[x["ten"]]
     doc = {"bai": bai, "tieu_de_bai": tieu_de, "ten": x["ten"], "thu_tu": so, "muc": muc, "alt": x["alt"],
-           "nguon": x["nguon"], "url": url, "asset_id": asset, "rong": rong, "cao": cao, "vong": 1,
+           "chu_thich": x.get("chu_thich", ""), "nguon": x["nguon"], "url": url, "asset_id": asset, "rong": rong, "cao": cao, "vong": 1,
            "trang_thai": "cho_duyet", "ghi_chu": "",
-           "ghi_chu_agent": ("Dùng lại ảnh đã duyệt %s. " % x["dung_lai_tu"] if x.get("dung_lai_tu") else "")
+           "ghi_chu_agent": ("Chú thích: %s. " % x["chu_thich"].rstrip(".") if x.get("chu_thich") else "")
+           + ("Dùng lại ảnh đã duyệt %s. " % x["dung_lai_tu"] if x.get("dung_lai_tu") else "")
            + x.get("ghi_chu", ""), "cap_nhat": luc}
     p = os.path.abspath(os.path.join(a.out, "%s--%s.json" % (bai, x["ten"])))
     with open(p, "w", encoding="utf-8", newline="\n") as f:

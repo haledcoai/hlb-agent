@@ -10,12 +10,16 @@ Cach dung:
   python tools/tao_anh.py chuan-hoa <file_vao> <file_ra.jpg> [--cat] [--vung x,y,rong,cao]
                                                                  # --vung: cat vung (px tren anh goc) truoc khi doi ve 820 px
   python tools/tao_anh.py ghi <file_bai.md> --ten <ten file trong [ANH]> --file <anh.jpg> --nguon python|canva|website|nguoi-dung|video
+                         --alt "..." --chu-thich "..." [--mo-ta-media "..."]
                          [--url-website URL] [--media-id ID] [--dai-dien] [--ghi-chu "..."] [--prompt "..."] [--tac-gia "..."]
+                                                                 # alt, chu thich, mo ta Media do agent viet theo noi dung anh that
+                                                                 # va ngu canh doan van (nguoi dung chot 01/12/2026)
                          [--url-nguon <link video co moc thoi gian> --kenh "<ten kenh>" --nen youtube|tiktok|facebook|instagram]
                                                                  # anh canva bat buoc --prompt (prompt da dung)
                                                                  # anh video bat buoc --url-nguon, --kenh, --nen (tools/anh_video.py)
   python tools/tao_anh.py thu-vien "<tu khoa tieng Viet>"           # anh da duyet, da tai len o bai khac, dung lai duoc
-  python tools/tao_anh.py dung-lai <file_bai.md> --ten <ten> --tu <bai>--<ten file> [--dai-dien]  # dung lai media co san, khong tai lai
+  python tools/tao_anh.py dung-lai <file_bai.md> --ten <ten> --tu <bai>--<ten file> --alt "..." --chu-thich "..." [--dai-dien]
+                                                                 # dung lai media co san, khong tai lai
   python tools/tao_anh.py kiem <file_bai.md> [--khong-web]       # du anh, dung chuan, alt hop le, ten anh khong trung slug
   python tools/tao_anh.py duyet <file_bai.md> --ten <ten file> --trang-thai duyet|lam_lai|loai_bo|cho_duyet [--ghi-chu "..."]
                                                                  # chep quyet dinh tu trang Duyet anh HLB vao anh.json
@@ -50,15 +54,13 @@ IMAGE = re.compile(r"\[ẢNH:([^\]]*)\]")
 NGUON = ("python", "canva", "website", "nguoi-dung", "video")
 # Nguoi dung chot 30/11/2026: bo han lay anh kho (Unsplash, Pixabay, Pexels). Nguon "kho-anh" chi con o anh.json cu,
 # kiem va wp_draft.py van doc duoc; khong ghi anh kho moi, khong dung lai anh kho qua thu-vien.
-NGUON_MINH_HOA = ("canva", "kho-anh")
 # Anh cat tu video (tools/anh_video.py, chot 30/11/2026): chu thich ghi nguon anh (kenh, nen tang, link video)
 NEN = {"youtube": "YouTube", "tiktok": "TikTok", "facebook": "Facebook", "instagram": "Instagram"}
 RONG, MIN_RONG, MAX_RONG = 820, 800, 850
 MIN_CAO, MAX_CAO = 400, 800
 MAX_KB = 200  # nguoi dung chot 16/11/2026
 GACH = re.compile("[\u2013\u2014]")
-# Alt cua anh minh hoa AI khong duoc ngu y la cong trinh that
-ALT_CONG_TRINH = re.compile(r"công trình (của |do )?hlb|dự án (của |do )?hlb|công trình thực tế|dự án thực tế|khách hàng", re.I)
+MAX_ALT = 125
 # Goi y nguon theo mo ta, thu tu uu tien tu tren xuong
 GOI_Y = (("nguoi-dung", re.compile(r"công trình|dự án|thực tế|khách hàng|lắp đặt tại|đội thi công", re.I)),
          ("python", re.compile(r"sơ đồ|bảng|biểu đồ|cách đọc|minh họa (ý nghĩa|cách)|so sánh|các bước|quy trình|mặt cắt|"
@@ -253,7 +255,7 @@ def phan_loai(args):
             slug = url.rstrip("/").split("/")[-1]
             print("   sản phẩm: %s, lấy ảnh: python tools/tao_anh.py san-pham %s" % (ten, slug))
         if nguon == "nguoi-dung":
-            print("   chưa có ảnh của người dùng thì tạo ảnh minh họa Canva, ghi rõ \"ảnh minh họa\"")
+            print("   chưa có ảnh của người dùng thì làm ảnh theo thứ tự nguồn, Canva sau cùng")
     print("\nĐây chỉ là gợi ý theo từ khóa. Đọc ngữ cảnh đoạn văn (lệnh liet-ke) trước khi chốt nguồn.")
 
 
@@ -362,9 +364,10 @@ def ghi(args):
         sys.exit("Không thấy file ảnh %s" % args.file)
     if args.nguon == "canva" and not args.prompt:
         sys.exit("Ảnh Canva phải ghi --prompt (prompt đã dùng), để làm lại đúng ý khi bị trả về")
+    kiem_chu(args)
     ghi_chu = args.ghi_chu or ""
-    if args.nguon == "canva" and "minh họa" not in ghi_chu.lower():
-        ghi_chu = ("Ảnh minh họa, không phải công trình thật. " + ghi_chu).strip()
+    if args.nguon == "canva" and "canva" not in ghi_chu.lower():  # ghi chu noi bo cho nguoi duyet, khong len website
+        ghi_chu = ("Ảnh tạo bằng AI (Canva). " + ghi_chu).strip()
     if args.nguon == "video":
         if not (args.url_nguon and args.url_nguon.startswith("https://") and args.kenh and args.nen):
             sys.exit("Ảnh video phải có --url-nguon (link https tới video, kèm mốc thời gian), --kenh, --nen")
@@ -382,7 +385,9 @@ def ghi(args):
         "ten": args.ten,
         "file": os.path.relpath(path, ROOT).replace("\\", "/"),
         "nguon": args.nguon,
-        "alt": cho[args.ten]["alt"],
+        "alt": args.alt.strip(),
+        "chu_thich": args.chu_thich.strip(),
+        "mo_ta_media": (args.mo_ta_media or "").strip(),
         "mo_ta": cho[args.ten]["mo_ta"],
         "url_website": args.url_website,
         "media_id": args.media_id,
@@ -397,6 +402,18 @@ def ghi(args):
     with open(manifest_path(args.article), "w", encoding="utf-8") as f:
         json.dump(m, f, ensure_ascii=False, indent=2)
     print("Đã ghi ảnh %s (%s) vào %s" % (args.ten, args.nguon, manifest_path(args.article)))
+
+
+def kiem_chu(args):
+    """Alt, chu thich, mo ta Media do agent viet theo noi dung anh that va ngu canh doan van (chot 01/12/2026)."""
+    for ten, gia_tri in (("--alt", args.alt), ("--chu-thich", args.chu_thich),
+                         ("--mo-ta-media", getattr(args, "mo_ta_media", None))):
+        if gia_tri and GACH.search(gia_tri):
+            sys.exit("%s có em dash hoặc en dash, chỉ dùng hyphen" % ten)
+    if not args.alt.strip() or len(args.alt.strip()) > MAX_ALT:
+        sys.exit("--alt trống hoặc quá %d ký tự" % MAX_ALT)
+    if not args.chu_thich.strip():
+        sys.exit("--chu-thich trống")
 
 
 def duyet(args):
@@ -445,6 +462,7 @@ def dung_lai(args):
     cho = {c["ten"]: c for c in doc_cho_anh(args.article)}
     if args.ten not in cho:
         sys.exit("Bài không có chỗ [ẢNH] với tên file %s. Các tên có: %s" % (args.ten, ", ".join(cho)))
+    kiem_chu(args)
     bai, _, ten = args.tu.partition("--")
     mf = os.path.join(ROOT, "anh", bai, "anh.json")
     if not os.path.isfile(mf):
@@ -460,7 +478,8 @@ def dung_lai(args):
             a["dai_dien"] = False
     moi = {k: goc.get(k) for k in ("file", "nguon", "media_id", "url_da_tai", "sha_da_tai", "chu_thich_da_ghi",
                                    "ghi_chu", "prompt", "tac_gia", "url_nguon")}
-    moi.update(ten=args.ten, alt=cho[args.ten]["alt"], mo_ta=cho[args.ten]["mo_ta"], url_website=None,
+    moi.update(ten=args.ten, alt=args.alt.strip(), chu_thich=args.chu_thich.strip(), mo_ta_media="",
+               mo_ta=cho[args.ten]["mo_ta"], url_website=None,
                dai_dien=bool(args.dai_dien), dung_lai_tu=args.tu, trang_thai="cho_duyet")
     m["anh"].append(moi)
     os.makedirs(thu_muc(args.article), exist_ok=True)
@@ -508,16 +527,10 @@ def kiem(args):
             loi.append("Mất file %s" % a["file"])
         elif a["nguon"] != "website":
             loi += ["%s: %s" % (a["file"], x) for x in loi_chuan(f)]
-        if not a["alt"] or len(a["alt"]) > 125:
-            loi.append("Alt của %s trống hoặc quá 125 ký tự" % c["ten"])
-        if GACH.search(a["alt"]):
-            loi.append("Alt của %s có em dash hoặc en dash, chỉ dùng hyphen" % c["ten"])
-        if a["nguon"] in NGUON_MINH_HOA:
-            if ALT_CONG_TRINH.search(a["alt"]):
-                loi.append("Alt của %s ngụ ý công trình thật (\"%s\") nhưng ảnh là minh họa AI. Báo để sửa alt trong bài"
-                           % (c["ten"], ALT_CONG_TRINH.search(a["alt"]).group(0)))
-            if "minh họa" not in a.get("ghi_chu", "").lower():
-                loi.append("%s là ảnh %s nhưng ghi chú chưa ghi \"ảnh minh họa\"" % (c["ten"], a["nguon"]))
+        if not a["alt"] or len(a["alt"]) > MAX_ALT:
+            loi.append("Alt của %s trống hoặc quá %d ký tự" % (c["ten"], MAX_ALT))
+        if GACH.search(a["alt"] + a.get("chu_thich", "") + a.get("mo_ta_media", "")):
+            loi.append("Alt, chú thích hoặc mô tả Media của %s có em dash hoặc en dash, chỉ dùng hyphen" % c["ten"])
         if a["nguon"] == "video" and not (a.get("url_nguon") and a.get("tac_gia")):
             loi.append("%s là ảnh cắt từ video nhưng thiếu link video hoặc tên kênh (ghi lại với --url-nguon, --kenh, --nen)"
                        % c["ten"])
@@ -566,6 +579,9 @@ def main():
     p = sub.add_parser("ghi"); p.add_argument("article"); p.add_argument("--ten", required=True)
     p.add_argument("--file", required=True); p.add_argument("--nguon", required=True, choices=NGUON)
     p.add_argument("--url-website"); p.add_argument("--media-id", type=int)
+    p.add_argument("--alt", required=True, help="alt theo noi dung anh that va doan van, toi da 125 ky tu")
+    p.add_argument("--chu-thich", required=True, help="chu thich hien duoi anh, dung noi dung anh va ngu canh doan van")
+    p.add_argument("--mo-ta-media", help="mo ta trong thu vien Media; bo trong thi dung chu thich")
     p.add_argument("--dai-dien", action="store_true"); p.add_argument("--ghi-chu"); p.add_argument("--prompt")
     p.add_argument("--tac-gia", help="ten tac gia anh (nguoi-dung); anh video tu ghi tu --kenh, --nen")
     p.add_argument("--url-nguon", help="anh video: link video co moc thoi gian")
@@ -576,6 +592,8 @@ def main():
     p.set_defaults(func=thu_vien)
     p = sub.add_parser("dung-lai"); p.add_argument("article"); p.add_argument("--ten", required=True)
     p.add_argument("--tu", required=True, help="<bai>--<ten file> lay tu lenh thu-vien")
+    p.add_argument("--alt", required=True, help="alt theo noi dung anh va doan van cua bai nay")
+    p.add_argument("--chu-thich", required=True, help="chu thich theo ngu canh doan van cua bai nay")
     p.add_argument("--dai-dien", action="store_true", help="dat lam anh dai dien"); p.set_defaults(func=dung_lai)
     p = sub.add_parser("kiem"); p.add_argument("article")
     p.add_argument("--khong-web", action="store_true", help="bo qua so ten anh voi slug tren website (khi khong co mang)")

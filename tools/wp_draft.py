@@ -199,10 +199,9 @@ def hoa_dau(text):
 
 
 def media_description(a):
-    """Mo ta anh trong thu vien Media: noi dung anh theo [ANH], ghi ro anh minh hoa neu tao bang AI."""
-    desc = hoa_dau(a["mo_ta"]).rstrip(".") + "."
-    if a["nguon"] in ("canva", "kho-anh"):
-        desc += " Ảnh minh họa."
+    """Mo ta anh trong thu vien Media: tao_anh ghi theo noi dung anh that va ngu canh doan van (chot 01/12/2026);
+    anh.json cu chua co thi lay chu thich, roi mo ta trong [ANH]. Khong tu them "anh minh hoa" cho anh Canva."""
+    desc = hoa_dau(a.get("mo_ta_media") or a.get("chu_thich") or a["mo_ta"]).rstrip(".") + "."
     if a["nguon"] == "video" and a.get("url_nguon"):
         desc += " Ảnh cắt từ video của %s: %s." % (a.get("tac_gia") or "?", a["url_nguon"])
     elif a.get("tac_gia"):
@@ -245,10 +244,9 @@ def mark_images(body_lines, images):
 
 
 def image_caption(a):
-    """Chu thich hien duoi anh: noi dung anh theo [ANH]; anh tao bang AI ghi ro la anh minh hoa."""
-    cap = hoa_dau(a["mo_ta"]).rstrip(".")
-    # Ten tac gia anh kho (Unsplash) chi ghi trong mo ta Media, chu thich chi ghi "anh minh hoa" (nguoi dung chot 23/10/2026)
-    return cap + " (ảnh minh họa)" if a["nguon"] in ("canva", "kho-anh") else cap
+    """Chu thich hien duoi anh: tao_anh ghi theo noi dung anh that va ngu canh doan van (chot 01/12/2026, bo hau to
+    "(anh minh hoa)" cua anh Canva); anh.json cu chua co chu_thich thi lay mo ta trong [ANH]."""
+    return hoa_dau(a.get("chu_thich") or a["mo_ta"]).rstrip(".")
 
 
 def insert_images(content, images, src_of, preview=False):
