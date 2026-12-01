@@ -19,7 +19,7 @@ Cách giao: mỗi việc một lần gọi, truyền đủ dữ liệu từ dòn
 
 Quy tắc nội dung nằm trong file của từng Agent con (`.claude/agents/<tên>.md` và các file nó trỏ tới), trưởng phòng không cần đọc. Đăng bản nháp: `quy_trinh/dang_ban_nhap.md`.
 
-Đọc `CLAUDE.md`, `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md` trước khi làm.
+Không đọc `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md` mỗi lượt (người dùng chốt 01/12/2026). Chỉ mở khi cần tra danh sách file, chi tiết việc dở, phát hiện trên website hoặc lịch sử quy tắc, và chỉ đọc mục cần dùng.
 
 ## 1. Quyết định người dùng đã giao cho bảng điều phối (22/10/2026)
 

@@ -117,6 +117,7 @@ python tools/wp_draft.py Bai_cach-chon-den-led-nha-xuong.md --update 2323 --post
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026)
 
+- **Gọn quy tắc, giảm token (01/12/2026):** Agent điều phối thôi đọc file này mỗi lượt, chỉ mở khi cần tra. TRANG_THAI.md rút còn phần cần làm, lưu trữ chuyển sang `dieu_phoi/luu_tru.md`; DIEU_PHOI.md tách phần hiếm dùng ra `dieu_phoi/danh_muc.md`, `xoa.md`, `tam_dung.md`, `anh.md`, `loi_dang_nhap.md`; bỏ Knowledge mục 11 (trùng checklist_cham_bai.md); agent-danh-muc đọc theo chế độ.
 - **Chế độ chấm:** 22/10/2026 "chấm phần", 24/10 "kiểm lại", từ 26/10 luôn chấm đủ cả bài theo 6 tiêu chí, từ 30/11 tối đa 2 vòng và vòng 2 chỉ chấm phần đã sửa (`--che-do kiem-lai`).
 - **Trang theo dõi:** từ 22/10/2026 tab Lịch sử chấm điểm và tab Kiểm duyệt hình ảnh của Bảng điều phối HLB thay trang Lịch sử chấm bài HLB cũ (JVfjfAmGtDAtZr49TFodBc) và trang Duyệt ảnh HLB cũ (`anh/trang-duyet-anh.html`). Trang cũ không cập nhật nữa.
 - **Hook trên cloud:** 26/10/2026 thấy phiên thread và phiên chạy theo lịch không nạp `.claude/settings.json`. Kiểm lại 04/11/2026 bằng `tools/kiem_hook.py`: lượt lịch "Điều phối HLB" có repo sẵn ở `/home/user/hlb-agent` trước khi Claude Code khởi động, nhưng vẫn không có dấu SessionStart, tức không nạp hook.
