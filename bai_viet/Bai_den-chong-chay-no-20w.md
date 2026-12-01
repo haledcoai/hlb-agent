@@ -16,7 +16,7 @@
 
 Đèn chống cháy nổ 20W hợp chiếu sáng điểm và phòng nhỏ, nhưng khi tìm trên Google bạn chủ yếu gặp trang bán hàng, ít có bài so sánh. Chúng tôi gom 6 model đang xuất hiện ở đầu kết quả ngày 01/12/2026, ghi thông số có trên trang nguồn và nói rõ chỗ chưa kiểm tra được. Số thứ tự chỉ để đánh mục, không phải xếp hạng.
 
-Trước khi xét model nào, bạn kiểm bốn điểm. Nhãn Ex khớp vùng nguy hiểm, cấp nhiệt độ T thấp hơn nhiệt độ tự cháy của chất, cấp IP hợp môi trường, giấy chứng nhận chống nổ đúng model. Ở độ rọi giả định 100 lux, một đèn 20W phủ khoảng 13-17 m² (ước tính).
+Trước khi xét model nào, bạn kiểm bốn điểm. Nhãn Ex khớp vùng nguy hiểm, cấp nhiệt độ T thấp hơn nhiệt độ tự cháy của chất, cấp IP hợp môi trường, giấy chứng nhận chống nổ đúng model. Ở độ rọi giả định 100 lux, một đèn 20W phủ khoảng 12,8-16,6 m² (ước tính).
 
 ## Cách chúng tôi lập danh sách đèn chống cháy nổ 20W
 
@@ -24,32 +24,28 @@ Chúng tôi lấy 8 kết quả đầu của Google Việt Nam cho cụm "đèn 
 
 Danh sách gồm đèn thẳng, đèn tròn và bóng bulb, nên "đèn led chống cháy nổ 20w" ở đây là nhóm khá rộng, gồm nhiều dạng khác nhau.
 
-Chỉ thông số có trên trang nguồn mới được ghi vào bài. Chúng tôi đọc trực tiếp trang của Rạng Đông và của HALEDCO.
+Chỉ thông số có trên trang nguồn mới được ghi vào bài. Trong 8 trang, chúng tôi mới mở và đọc được 2 trang: trang của Rạng Đông và trang của HALEDCO.
 
-Bốn trang còn lại (Hasoco, Paragon, Zalaa, Thiên Lộc) không mở được. Với các trang này, chúng tôi chỉ dùng đoạn mô tả hiển thị trên Google và ghi "chưa kiểm tra được" ở ô thiếu, không đoán thay. Bài không nêu giá vì giá trên các trang bán thay đổi theo thời điểm.
+Sáu trang còn lại không mở được: Hasoco, Paragon, Zalaa, Thiên Lộc và hai trang cửa hàng Rạng Đông (rangdongstore, shoprangdong). Với các trang này, chúng tôi chỉ dùng đoạn mô tả hiển thị trên Google và ghi "chưa kiểm tra được" ở ô thiếu, không đoán thay. Bài không nêu giá vì giá trên các trang bán thay đổi theo thời điểm.
 
 Cần nói rõ để tránh hiểu nhầm. HLB phân phối đèn của HALEDCO và Rạng Đông, nhưng website HLB chưa niêm yết đèn chống cháy nổ 20W. Vì vậy đây là danh sách tổng hợp từ thị trường, không phải hàng HLB đang bán.
 
 [ẢNH: Trang kết quả tìm kiếm cho cụm đèn chống cháy nổ 20W với các trang sản phẩm đầu bảng | alt: Kết quả tìm kiếm Google cho cụm đèn chống cháy nổ 20W gồm các trang sản phẩm | tên file: ket-qua-tim-kiem-google-cum-den-chong-no-20w-ngay-01-12.jpg]
 
-Danh sách đã có, câu hỏi tiếp theo là sáu đèn này khác nhau ở đâu khi đặt cạnh nhau.
-
 ## Bảng so sánh nhanh 6 đèn chống cháy nổ 20W
 
 Bảng dùng chung một bộ tiêu chí cho cả sáu model. Ô ghi "chưa kiểm tra được" nghĩa là chúng tôi không mở được trang nguồn, không phải hãng không công bố.
 
-| Model | Dạng đèn | Quang thông | Cấp bảo vệ | Kích thước |
-|---|---|---|---|---|
-| Rạng Đông CN01 1200/20W.PLUS | Thẳng 1,2 m | 2.000 lm (trang hãng); trang khác ghi 2.400-2.600 lm | IP54 | 1320 mm |
-| HALEDCO HLEP1-20w | Tròn | 2.600 lm | IP66 | D190 x H110 mm |
+| Model | Dạng đèn và kích thước | Quang thông | Cấp bảo vệ | Ký hiệu Ex trên trang |
+| --- | --- | --- | --- | --- |
+| Rạng Đông CN01 1200/20W.PLUS | Thẳng 1,2 m, dài 1320 mm | 2.000 lm (trang hãng); trang khác ghi 2.400-2.600 lm | IP54 | Trang không nêu |
+| HALEDCO HLEP1-20w | Tròn, D190 x H110 mm | 2.600 lm | IP66 | Ex de II CT6 Gb (trang ghi) |
 | Hasoco 20W | Chưa kiểm tra được | Chưa kiểm tra được | Chưa kiểm tra được | Chưa kiểm tra được |
-| Paragon BCD 200 20W | Bulb trong chụp phòng nổ | Chưa kiểm tra được | Chưa kiểm tra được | Chưa kiểm tra được |
-| Zalaa bulb LED E27 20W | Bulb E27 | Chưa kiểm tra được | Chưa kiểm tra được | Chưa kiểm tra được |
-| Thiên Lộc máng treo trần 20W | Máng treo trần | Chưa kiểm tra được | Chưa kiểm tra được | φ145 x H350 mm (theo mô tả trên Google) |
+| Paragon BCD 200 20W | Bulb trong chụp phòng nổ; kích thước chưa kiểm tra được | Chưa kiểm tra được | Chưa kiểm tra được | Chưa kiểm tra được |
+| Zalaa bulb LED E27 20W | Bulb E27; kích thước chưa kiểm tra được | Chưa kiểm tra được | Chưa kiểm tra được | Chưa kiểm tra được |
+| Thiên Lộc máng treo trần 20W | Máng treo trần, φ145 x H350 mm (theo mô tả trên Google) | Chưa kiểm tra được | Chưa kiểm tra được | Chưa kiểm tra được |
 
-[ẢNH: Bảng so sánh sáu đèn chống cháy nổ 20W theo dạng đèn, quang thông, cấp bảo vệ và kích thước | alt: Bảng so sánh sáu đèn chống cháy nổ 20W theo dạng đèn, quang thông, IP và kích thước | tên file: bang-so-sanh-sau-den-chong-no-20w-theo-dang-quang-thong-ip.jpg]
-
-Hai model đủ số liệu cho thấy quang thông chênh nhau, còn bốn model kia cần thêm nguồn, nên phần sau đi lần lượt từng mục.
+[ẢNH: Bảng so sánh sáu đèn chống cháy nổ 20W theo dạng đèn, quang thông, cấp bảo vệ, ký hiệu Ex | alt: Bảng so sánh sáu đèn chống cháy nổ 20W theo dạng đèn, quang thông, IP và ký hiệu Ex | tên file: bang-so-sanh-sau-den-chong-no-20w-theo-dang-quang-thong-ip.jpg]
 
 ## Top 6 đèn chống cháy nổ 20W đang lên Google
 
@@ -59,12 +55,14 @@ Mỗi mục theo cùng cấu trúc: thông số có nguồn, ưu điểm, giới
 
 Đây là dạng nhiều người tìm bằng cụm "đèn chống cháy nổ 1m2 20w", thân dài 1320 mm. Theo trang của Rạng Đông, bộ đèn có công suất danh định 20W (tối đa 22W) và điện áp 220V, dải hoạt động 170-250V. Quang thông là 2.000 lm, hiệu suất 100 lm/W theo hãng công bố. Góc chiếu 120 độ, Ra từ 80 trở lên, IP54, tuổi thọ 30.000 giờ.
 
-**Chênh lệch giữa các trang:** hai trang cửa hàng ghi quang thông 2.000 lm, một trang ghi 2.400 lm hoặc 2.600 lm, và nhiệt độ màu 3000K hoặc 6500K. Chính trang hãng cũng ghi 6500K ở phần tóm tắt nhưng 4000K ở bảng thông số. Bạn nên lấy số trên trang hãng làm chuẩn và hỏi lại hãng trước khi đặt.
+**Chênh lệch giữa các trang:** trang hãng và trang rangdongstore ghi quang thông 2.000 lm, còn trang shoprangdong ghi 2.400 lm hoặc 2.600 lm và nhiệt độ màu 3000K hoặc 6500K. Chính trang hãng cũng ghi 6500K ở phần tóm tắt nhưng 4000K ở bảng thông số. Bạn nên lấy số trên trang hãng làm chuẩn và hỏi lại hãng trước khi đặt.
 
 - **Ưu:** dạng thẳng trải sáng theo chiều dài, hợp hành lang, dãy kệ. Hãng công bố đủ quang thông, hiệu suất và tuổi thọ.
-- **Giới hạn:** IP54 chịu nước bắn tóe, không hợp khu rửa sàn bằng tia nước. Trang hãng ghi hệ số công suất 0,5, thấp hơn nhiều so với mức thường gặp ở đèn LED nhà xưởng, nên bạn hỏi thêm nếu lắp nhiều bộ cùng tuyến. Điều quan trọng nhất: trang không nêu ký hiệu Ex, vật liệu vỏ hay chứng nhận chống nổ. Các tiêu chuẩn trang liệt kê là tiêu chuẩn chung cho đèn chiếu sáng, không thay cho chứng nhận chống nổ.
+- **Giới hạn:** IP54 chịu nước bắn tóe, không hợp khu rửa sàn bằng tia nước. Trang hãng ghi hệ số công suất 0,5, thấp hơn nhiều so với mức thường gặp ở đèn LED nhà xưởng, nên bạn hỏi thêm nếu lắp nhiều bộ cùng tuyến.
+- **Bảo hành:** thời hạn trên trang hãng khác mốc 24 tháng của Rạng Đông mà HLB đã tra, nên bài chưa nêu con số [CẦN KIỂM TRA: trang hãng ghi 3 năm, Knowledge 1.1 ghi 24 tháng, cần hãng xác nhận].
+- **Điều quan trọng nhất:** trang không nêu ký hiệu Ex, vật liệu vỏ hay chứng nhận chống nổ. Các tiêu chuẩn trang liệt kê là tiêu chuẩn chung cho đèn chiếu sáng, không thay cho chứng nhận chống nổ.
 - **Hợp khu nào:** hành lang và phòng kỹ thuật có hơi dung môi, sau khi hãng cung cấp giấy chứng nhận chống nổ và nhãn Ex hợp vùng nguy hiểm. Các dòng tuýp công suất khác được so ở bài [đèn tuýp LED chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-tuyp-led-chong-chay-no/).
-- **Nguồn kiểm tra:** trang bộ đèn LED chống nổ của Rạng Đông, mở ngày 01/12/2026; hai trang cửa hàng chỉ xem đoạn mô tả trên Google.
+- **Nguồn kiểm tra:** trang bộ đèn LED chống nổ của Rạng Đông, mở ngày 01/12/2026; hai trang cửa hàng (rangdongstore, shoprangdong) chỉ xem đoạn mô tả trên Google.
 
 [ẢNH: Bộ đèn chống nổ thẳng 1,2 m 20W lắp dọc hành lang phòng kỹ thuật | alt: Bộ đèn chống nổ thẳng 1,2 m 20W lắp dọc hành lang phòng kỹ thuật | tên file: bo-den-chong-no-thang-1m2-20w-lap-doc-hanh-lang-ky-thuat.jpg]
 
@@ -78,9 +76,9 @@ Về chống nổ, trang ghi ký hiệu "Ex de II CT6 Gb", dùng cho Zone 1 và 
 
 Zone là cách chia khu theo mức thường xuyên xuất hiện khí cháy, Zone 1 thường xuyên hơn Zone 2. [CẦN KIỂM TRA: trang ghi "II CT6", có thể là IIC T6, cần đối chiếu giấy chứng nhận]. Mục chứng nhận trên trang chỉ ghi tên hai tổ chức tiêu chuẩn. Phần mô tả nêu thêm các chứng nhận hệ thống quản lý chất lượng và môi trường của nhà sản xuất, không phải chứng nhận chống nổ của sản phẩm.
 
-- **Ưu:** quang thông và IP công bố cao hơn mẫu thẳng ở bảng, một chip COB trong thấu kính kính cường lực, hợp chiếu điểm. Đây cũng là model đầu tiên trong sáu mục có ghi ký hiệu Ex ngay trên trang (đúng với trang đã mở, chưa đối chiếu giấy chứng nhận).
+- **Ưu:** quang thông và IP công bố cao hơn mẫu thẳng ở bảng, một chip COB trong thấu kính kính cường lực, hợp chiếu điểm. Trong hai trang đã mở, chỉ trang này ghi ký hiệu Ex (chưa đối chiếu giấy chứng nhận).
 - **Giới hạn:** trang ghi vật liệu không thống nhất, bảng thông số ghi hợp kim nhôm còn phần mô tả ghi thép hợp kim. Đèn chiếu tập trung quanh một điểm, hành lang dài phải đặt dày. Đây là loại "đèn chống nổ 20w" dạng tròn, không thay ruột như tuýp.
-- **Hợp khu nào:** chiếu sáng điểm tại cửa kho, trạm bơm, khu bồn, trạm biến áp theo danh sách ứng dụng của trang, với điều kiện nhãn Ex khớp vùng nguy hiểm.
+- **Hợp khu nào:** chiếu sáng điểm tại trạm bơm, trạm biến áp, trạm điện, cây xăng dầu, cầu cảng, đường hầm theo danh sách ứng dụng của trang (trang còn nêu mỏ dầu, dàn khoan, nhà máy lọc dầu), với điều kiện nhãn Ex khớp vùng nguy hiểm.
 - **Nguồn kiểm tra:** trang sản phẩm HLEP1-20w của HALEDCO, đọc ngày 01/12/2026.
 
 [ẢNH: Đèn chống nổ 20W dạng tròn treo trần chiếu điểm tại cửa kho | alt: Đèn chống nổ 20W dạng tròn treo trần chiếu điểm tại cửa kho | tên file: den-tron-chong-no-20w-treo-tran-chieu-diem-cua-kho.jpg]
@@ -110,12 +108,12 @@ Chúng tôi không mở được trang này nên chưa có thông số nào đ�
 
 ### 5. Zalaa bulb LED E27 20W: bóng trong chụp chống nổ
 
-Với từ khóa "bóng đèn chống cháy nổ 20w E27", đây là mục gần nhất. E27 là loại đuôi vặn thông dụng của bóng bulb. Theo mô tả trên Google, sản phẩm có dải công suất từ 20W đến 80W và kết cấu thép, kính, hợp kim.
+Với từ khóa "bóng đèn chống cháy nổ 20w E27", đây là mục gần nhất. E27 là loại đuôi vặn thông dụng của bóng bulb. Theo mô tả trên Google, sản phẩm có dải công suất 20W, 30W, 40W đến 50W và kết cấu thép, kính, hợp kim.
 
 - **Thông số:** quang thông, IP, kích thước, ký hiệu Ex chưa kiểm tra được.
 - **Giới hạn quan trọng:** một bóng bulb E27 20W bản thân không phải đèn chống nổ. Phần chống nổ nằm ở chụp bảo vệ và nhãn Ex của cả bộ. Bạn không thể mua bóng E27 rồi lắp vào đèn thường và coi như đã chống nổ.
 - **Hợp khu nào:** thay nguồn sáng cho vị trí đã có chụp chống nổ đúng loại, sau khi hãng xác nhận bóng dùng được trong chụp đó.
-- **Nguồn kiểm tra:** đoạn mô tả trên Google ngày 01/12/2026. Tiêu đề trang trên Google ghi 20W-50W còn đường dẫn ghi 20W đến 80W, nên dải công suất cần hỏi lại.
+- **Nguồn kiểm tra:** đoạn mô tả trên Google ngày 01/12/2026. Tiêu đề và mô tả trên Google ghi 20W-50W còn đường dẫn ghi tới 80W, nên dải công suất cần hỏi lại.
 
 [ẢNH: Bóng bulb E27 20W đặt trong chụp thép kính chống nổ | alt: Bóng bulb E27 20W đặt trong chụp thép kính chống nổ | tên file: bong-bulb-e27-20w-dat-trong-chup-thep-kinh-chong-no.jpg]
 
@@ -124,14 +122,12 @@ Với từ khóa "bóng đèn chống cháy nổ 20w E27", đây là mục gần
 Theo mô tả trên Google, đây là máng đèn treo trần bằng hợp kim nhôm sơn tĩnh điện, màu xám, kích thước φ145 x H350 mm (đường kính 145 mm, cao 350 mm). Thân cao như vậy cho thấy đèn khá dài theo chiều đứng, bạn cần kiểm tra khoảng trống dưới trần trước khi chọn.
 
 - **Thông số:** IP, quang thông và ký hiệu Ex chưa kiểm tra được.
-- **Ưu theo mô tả:** vỏ hợp kim nhôm sơn tĩnh điện, nhẹ hơn thép cùng kích thước và hạn chế gỉ.
+- **Ưu theo mô tả:** vỏ hợp kim nhôm sơn tĩnh điện, màu xám.
 - **Giới hạn:** chưa có số liệu quang thông nên chưa tính được số đèn cho một phòng.
 - **Hợp khu nào:** treo trần thấp, kho nhỏ, phòng bơm, nếu nhãn Ex hợp vùng nguy hiểm.
 - **Nguồn kiểm tra:** đoạn mô tả trên Google ngày 01/12/2026.
 
 [ẢNH: Máng đèn chống nổ 20W treo trần thấp trong kho nhỏ | alt: Máng đèn chống nổ 20W treo trần thấp trong kho nhỏ | tên file: mang-den-chong-no-20w-treo-tran-thap-kho-nho.jpg]
-
-Biết mỗi model có gì và thiếu gì, bạn còn phải chọn đúng dạng đèn và đọc đúng nhãn cho khu của mình.
 
 ## Chọn đèn chống cháy nổ 20W theo khu vực và nhu cầu
 
@@ -143,7 +139,7 @@ Ba dạng trong danh sách hợp ba việc khác nhau:
 
 - **Đèn thẳng 1,2 m:** trải sáng theo chiều dài, hợp hành lang và dãy kệ. Cả bộ vỏ, nguồn và đầu nối là một khối, bạn không thay ruột như tuýp thường.
 - **Đèn tròn hoặc máng treo trần:** chiếu quanh một điểm, hợp cửa kho, buồng bơm, khu bồn. Hành lang dài mà dùng đèn tròn thì phải đặt dày để không có đoạn tối.
-- **Bulb E27 trong chụp chống nổ:** hợp khi bạn cần thay nguồn sáng dễ. Phải dùng đúng bóng mà hãng ghi cho chụp đó.
+- **Bulb E27 trong chụp chống nổ:** hợp khi cần thay nguồn sáng dễ, với bóng hãng ghi cho chụp đó.
 
 Nếu khu không có khí, hơi hay bụi cháy thì không cần đèn chống nổ, và bạn xem [đèn LED nhà xưởng 50W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/) cho khu thường.
 
@@ -197,7 +193,7 @@ Trần cao hơn thì UF thấp đi, số đèn cũng tăng. Với trần cao b�
 Các lỗi dưới đây làm bộ đèn mất mức chống nổ dù công suất đúng:
 
 - **Coi đèn kín nước là chống nổ.** IP66 chỉ nói về bụi và nước.
-- **Coi bóng E27 20W là đèn chống nổ.** Phải có chụp và nhãn Ex của cả bộ.
+- **Lắp bóng E27 vào đèn thường.** Chống nổ tính theo cả bộ có chụp và nhãn Ex (xem mục 5).
 - **Thiếu giấy tờ.** Cần chứng nhận chống nổ đúng model, ghi khớp nhãn Ex, cùng CO và CQ của lô hàng. Chứng nhận hệ thống quản lý của nhà máy chưa đủ.
 - **Sai cấp nhiệt độ.** Chọn T4 cho khu có chất tự cháy dưới 135°C.
 - **Đấu nối hở.** Mối nối dây phải nằm trong hộp đấu nối đúng loại, đầu vào dây là loại chống nổ, lắp kín.
@@ -207,13 +203,11 @@ Lưu ý an toàn: việc đấu nối và bảo trì nên do thợ điện có k
 
 [ẢNH: Đầu cáp chống nổ lắp kín đúng cách trên đèn 20W | alt: Đầu cáp chống nổ lắp kín đúng cách trên đèn chống cháy nổ 20W | tên file: dau-cap-chong-no-lap-kin-dung-cach-tren-den-20w.jpg]
 
-Tránh được các lỗi này, còn lại là vài câu hỏi hay gặp về độ sáng, thay thế và bulb.
-
 ## Câu hỏi thường gặp (FAQ)
 
 ### Đèn chống cháy nổ 20W sáng cỡ nào, chiếu được bao nhiêu mét vuông?
 
-Hai model có số công bố ở trên cho 2.000 lm và 2.600 lm. Với giả định 100 lux, UF và MF cùng 0,8, mỗi đèn phủ khoảng 12,8-16,6 m² (ước tính). Diện tích này giảm khi cần độ rọi cao hơn hoặc khi trần cao. Vì vậy 20W hợp phòng nhỏ, hành lang ngắn hoặc chiếu điểm, không hợp kho rộng.
+Hai model có số công bố ở trên cho 2.000 lm và 2.600 lm. Với giả định 100 lux, UF và MF cùng 0,8, mỗi đèn phủ khoảng 12,8-16,6 m² (ước tính), và con số giảm khi cần độ rọi cao hơn hoặc trần cao. Vì vậy 20W hợp phòng nhỏ, hành lang ngắn hoặc chiếu điểm, không hợp kho rộng.
 
 ### Đèn chống cháy nổ là gì và khác đèn chống nước thế nào?
 
@@ -221,11 +215,11 @@ Hai model có số công bố ở trên cho 2.000 lm và 2.600 lm. Với giả �
 
 ### Đèn chống cháy nổ 20W thay được huỳnh quang chống nổ 36W không?
 
-Có thể thay, nhưng không quy đổi chỉ bằng công suất. Bạn so quang thông công bố của bộ LED với bộ huỳnh quang cũ, rồi tính lại số bộ theo độ rọi cần đạt. Bộ mới phải có nhãn Ex và cấp T hợp khu, và khớp kiểu lắp của vị trí cũ. Một bộ 20W thường không đủ thay một bộ 36W nếu quang thông thấp hơn.
+Có thể thay, nhưng không quy đổi chỉ bằng công suất. Bạn so quang thông công bố của bộ LED với bộ huỳnh quang cũ, rồi tính lại số bộ theo độ rọi cần đạt. Bộ mới phải có nhãn Ex, cấp T hợp khu và khớp kiểu lắp cũ.
 
 ### Bóng bulb E27 20W có tự là đèn chống cháy nổ không?
 
-Không. Bóng chỉ là nguồn sáng. Phần chống nổ nằm ở chụp bảo vệ, gioăng và đầu nối của cả bộ, và được ghi bằng nhãn Ex. Vặn bóng E27 vào đèn thường không làm đèn đó chống nổ. Bạn chỉ dùng bóng mà hãng cho phép trong đúng chụp chống nổ, vì công suất khác có thể làm vượt cấp nhiệt độ.
+Không. Bóng chỉ là nguồn sáng, còn mức chống nổ do cả bộ gồm chụp, gioăng, đầu nối và nhãn Ex quyết định. Bạn chỉ dùng loại bóng hãng cho phép cho chụp đó.
 
 ## Chọn đèn chống cháy nổ 20W theo từng trường hợp
 
@@ -242,7 +236,7 @@ Bạn gửi cho HLB loại khu vực (khí, hơi dung môi hay bụi), kích th�
 **1. Placeholder còn lại**
 - Phần B có 0 chỗ `[CẦN BỔ SUNG]`. Bốn mục 3-6 (Hasoco, Paragon BCD 200, Zalaa, Thiên Lộc) thiếu thông số thật vì không mở được trang, thân bài ghi "chưa kiểm tra được". Chỗ cần bổ sung nếu người duyệt có nguồn: quang thông, IP, kích thước, nhãn Ex, hãng sản xuất của bốn model này.
 - Heading Top 6 và các H3 phần chọn đã rút gọn, outline đã lưu lại theo heading mới (01/12/2026). Mục HALEDCO dùng nhãn "Ex de II CT6 Gb", Zone 1 và 2 lấy từ trang hãng.
-- `[CẦN KIỂM TRA]` 2 chỗ: (a) mục HALEDCO, trang ghi "II CT6", có thể là IIC T6; (b) mục "Đọc nhãn Ex và IP", mã TCVN tương đương IEC 60079 và bản hiện hành (chưa có trong `tieu_chuan_da_kiem.csv`). Cách đọc Ex, nhóm khí, cấp T viết từ kiến thức chung, nên người có chuyên môn chống nổ đọc lại.
+- `[CẦN KIỂM TRA]` 3 chỗ: (c) mục Rạng Đông, bảo hành Rạng Đông 3 năm theo trang hãng khác 24 tháng ở Knowledge 1.1; (a) mục HALEDCO, trang ghi "II CT6", có thể là IIC T6; (b) mục "Đọc nhãn Ex và IP", mã TCVN tương đương IEC 60079 và bản hiện hành (chưa có trong `tieu_chuan_da_kiem.csv`). Cách đọc Ex, nhóm khí, cấp T viết từ kiến thức chung, nên người có chuyên môn chống nổ đọc lại.
 
 **2. Nguồn đã dùng (truy cập 01/12/2026)**
 - Rạng Đông CN01 1200/20W.PLUS: https://rangdong.com.vn/bo-den-led-chong-no-pr1927.html (đã mở, đọc thông số). Hai trang cửa hàng chỉ có đoạn mô tả từ SERP vì không mở được (rangdongstore.vn trả 403, shoprangdong.vn không truy cập được): https://rangdongstore.vn/bo-den-led-chong-no-cn01-120020wplus-6500k-p-240123003873, https://www.shoprangdong.vn/bo-den-led-chong-no-cn01-1200-20w-plus-p979.
@@ -264,7 +258,7 @@ Bạn gửi cho HLB loại khu vực (khí, hơi dung môi hay bụi), kích th�
 **6. Schema đề xuất:** Article, FAQPage (ItemList cho toplist nếu người duyệt muốn).
 
 **7. Chênh lệch giữa các nguồn**
-- Rạng Đông CN01: trang hãng ghi bảo hành 3 năm, khác mốc 24 tháng đã tra ở Knowledge mục 1.1, nên bài không nêu bảo hành của model này (cần xác nhận). Quang thông 2.000 lm (trang hãng, rangdongstore) và 2.400/2.600 lm (shoprangdong); nhiệt độ màu 6500K ở phần tóm tắt nhưng 4000K ở bảng thông số trang hãng; hệ số công suất 0,5 trên trang hãng (có thể lỗi nhập, cần hãng xác nhận); trang hãng không nêu Ex và vật liệu vỏ.
+- Rạng Đông CN01: trang hãng ghi bảo hành 3 năm, khác mốc 24 tháng đã tra ở Knowledge mục 1.1, nên bài ghi 3 năm theo trang hãng trong bảng kèm [CẦN KIỂM TRA] (cần xác nhận). Quang thông 2.000 lm (trang hãng, rangdongstore) và 2.400/2.600 lm (shoprangdong); nhiệt độ màu 6500K ở phần tóm tắt nhưng 4000K ở bảng thông số trang hãng; hệ số công suất 0,5 trên trang hãng (có thể lỗi nhập, cần hãng xác nhận); trang hãng không nêu Ex và vật liệu vỏ.
 - HALEDCO HLEP1-20w: bảng thông số ghi thân hợp kim nhôm, phần mô tả ghi thép hợp kim; mục Chứng nhận ghi "ISO, IEC" nhưng mô tả có "Ex de II CT6 Gb"; trang có thêm giá bản lẻ và số điện thoại khác, không dùng.
 - Zalaa: tiêu đề trên Google 20W-50W, đường dẫn 20W-80W.
 
