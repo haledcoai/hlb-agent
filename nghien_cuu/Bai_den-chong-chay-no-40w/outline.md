@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-01T01:25. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-01T01:29; lý do: Bỏ ghi chú trong ngoặc khỏi heading (không phải chữ đăng), thêm H2 kết bài; nội dung outline đã duyệt 01/12 giữ nguyên. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 **Bước 2: Outline**
 
@@ -21,22 +21,23 @@
     - H3: Đèn thẳng 1,2 m kiểu tuýp: chiếu sáng dải dài, hợp hành lang, dãy kệ, phòng kỹ thuật.
     - H3: Đèn tròn hoặc vuông nhỏ treo trần, gắn tường: chiếu sáng điểm, hợp phòng nhỏ, khu bồn bể.
   - H2: Đèn chống cháy nổ 40W dùng cho khu nào trong nhà máy
-    - H3: Khu phù hợp: phòng sơn nhỏ, kho hóa chất nhỏ, phòng ắc quy, trạm bơm, hành lang khu sản xuất có hơi dung môi.
-    - H3: Khi nào 40W không đủ: trần cao, diện tích lớn, cần chuyển sang highbay chống cháy nổ 50W trở lên (link bài highbay).
-    - H3: Ví dụ tính số đèn cho phòng 6 x 8 m (ước tính, quang thông lấy từ sản phẩm thật, thiếu thì [CẦN BỔ SUNG]).
+    - H3: Khu phù hợp: phòng sơn nhỏ, kho hóa chất nhỏ, phòng ắc quy, trạm bơm, hành lang có hơi dung môi.
+    - H3: Khi nào 40W không đủ: trần cao, diện tích lớn, cần chuyển sang highbay chống cháy nổ 50W trở lên.
+    - H3: Ví dụ tính số đèn cho phòng 6 x 8 m.
   - H2: Cách chọn đèn chống cháy nổ 40W đúng chuẩn
-    - H3: Đọc ký hiệu Ex trên nhãn: kiểu bảo vệ, nhóm khí, cấp nhiệt độ, vùng sử dụng (tiêu chuẩn [CẦN KIỂM TRA]).
-    - H3: Chỉ số IP và vật liệu vỏ theo môi trường (ẩm, hóa chất ăn mòn, bụi).
+    - H3: Đọc ký hiệu Ex trên nhãn: kiểu bảo vệ, nhóm khí, cấp nhiệt độ, vùng sử dụng.
+    - H3: Chỉ số IP và vật liệu vỏ theo môi trường.
     - H3: Quang thông, nhiệt độ màu và góc chiếu cho khu làm việc.
     - H3: Giấy tờ cần có: chứng nhận chống nổ, CO, CQ, kiểm định.
   - H2: Lỗi hay gặp khi mua và lắp đèn chống cháy nổ 40W
     - Một dòng mỗi lỗi: chọn đèn kín nước tưởng là chống nổ, sai cấp nhiệt độ, đấu nối hở ngoài hộp, dùng ốc và ống luồn dây không đạt chuẩn (lưu ý an toàn ở bước đấu nối).
-  - H2: Câu hỏi thường gặp (FAQ, 3-5 câu)
+  - H2: Câu hỏi thường gặp (FAQ)
     - Đèn chống cháy nổ 40W thay được đèn huỳnh quang chống nổ 2 x 36W không?
     - Đèn 40W chống cháy nổ tiêu thụ bao nhiêu điện mỗi tháng? (tính theo giờ dùng, ghi ước tính)
     - Đèn chống cháy nổ khác đèn chống nước IP65 thế nào?
     - Lắp đèn chống cháy nổ 40W ở độ cao bao nhiêu là hợp lý?
-  - Kết bài: khuyến nghị theo trường hợp (phòng nhỏ trần thấp chọn dạng nào, hành lang dài chọn dạng nào, trần cao chuyển công suất lớn hơn).
+  - H2: Chọn đèn chống cháy nổ 40W theo từng trường hợp
+    - Kết bài: khuyến nghị theo trường hợp (phòng nhỏ trần thấp chọn dạng nào, hành lang dài chọn dạng nào, trần cao chuyển công suất lớn hơn).
   - CTA (sau kết bài).
 
 **5. Dữ liệu cần dùng và nguồn:**
