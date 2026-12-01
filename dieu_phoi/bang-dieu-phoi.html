@@ -868,9 +868,10 @@ async function fireAgent(reason) {
       fireOk = true;
       return "Đã gọi Agent chạy ngay.";
     } catch (e) {
+      try { console.warn("fire_trigger error", e); } catch (_) {}
       if (e && (e.code === "approval_required" || e.code === "not_in_manifest")) fireLoi = "Chưa được phép gọi Agent.";
       else if (e && (e.code === "server_not_connected" || e.code === "needs_reauth")) fireLoi = "Kết nối Claude Code Remote chưa sẵn sàng.";
-      else fireLoi = "Lỗi khi gọi Agent" + (e && e.code ? " (" + e.code + ")" : "") + ".";
+      else { let lyDo = ""; try { lyDo = String((e && e.message) || ""); if (!lyDo.trim() && e && e.result) { const ct = Array.isArray(e.result.content) ? e.result.content.filter(c => c && c.type === "text" && c.text).map(c => c.text).join(" ") : ""; lyDo = ct || JSON.stringify(e.result); } } catch (_) {} lyDo = String(lyDo || "").replace(/\s+/g, " ").trim(); if (lyDo.length > 200) lyDo = lyDo.slice(0, 200) + "..."; fireLoi = "Lỗi khi gọi Agent" + (e && e.code ? " (" + e.code + ")" : "") + (lyDo ? ": " + lyDo.replace(/[.\s]+$/, "") : "") + "."; }
       if (lan === 1) await ngu(3000);
     }
   }
