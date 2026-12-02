@@ -11,3 +11,4 @@ metadata:
 - SerpApi gọi trực tiếp bằng python urllib (engine google, start=10/20 cho trang 2/3) khi cần quét nhiều truy vấn; google_shopping cho từ khóa đèn trả toàn trà (vô dụng). mpe.vn chặn, dùng www.mpe.com.vn; WebFetch được paragon.com.vn, ledbanmai.com, hasoco.vn.
 - outline_len_bang.py --kiem: mục 7 cần 3-5 link nội bộ trong bài mới (7 link là LỖI).
 - Đèn chống nổ "0.6m": đa số trang là đại lý không ghi nhà sản xuất; Paragon BZD133 đại lý ghi 0m6 nhưng trang hãng 760 mm.
+- kiem_tra_bai.py báo LỖI khi bài nêu chữ "GS", "CE" (chứng nhận không có trong CSV): viết "một số nhãn chứng nhận không kèm số". Meta thiếu ký tự thì thêm từ gợi hành động.
