@@ -4,17 +4,17 @@
 |---|---|
 | Focus keyword | đèn led chống cháy nổ 50w |
 | SEO title | Top 7 đèn LED chống cháy nổ 50W trên Google: thông số, cách chọn |
-| Meta description | Đèn LED chống cháy nổ 50W: xem 7 model đang lên Google, thông số, nhãn Ex, IP và cách tính số đèn cho kho 8 x 12 m. Tham khảo bảng so sánh, nhận tư vấn. |
+| Meta description | Đèn LED chống cháy nổ 50W: xem 6 model đang lên Google cùng HALEDCO HLEP4-50W, nhãn Ex, IP, cách tính số đèn cho kho 8 x 12 m. Tham khảo bảng so sánh. |
 | Slug | den-led-chong-chay-no-50w |
 | Category | Tư vấn |
 | Tag | đèn chống cháy nổ, đèn pha chống cháy nổ 50W, đèn highbay chống cháy nổ, nhãn Ex, chiếu sáng kho hóa chất |
-| Excerpt | Tổng hợp 7 đèn LED chống cháy nổ 50W đang xuất hiện đầu Google, kèm cách đọc nhãn Ex, IP và ước tính số đèn cho kho nhỏ. |
+| Excerpt | Tổng hợp 6 đèn LED chống cháy nổ 50W đang lên Google cùng HALEDCO HLEP4-50W, kèm cách đọc nhãn Ex, IP và ước tính số đèn cho kho nhỏ. |
 
 # B. Nội dung bài viết
 
 # Top 7 đèn LED chống cháy nổ 50W trên Google và cách chọn
 
-Đèn LED chống cháy nổ 50W trên các trang đang lên Google ngày 02/12/2026 công bố quang thông 5.000-6.500 lm, hợp kho nhỏ hoặc phòng pha chế có hơi cháy. Chúng tôi mở 7 model, chỉ ghi thông số có trên trang nguồn và nói rõ ô nào trang không nêu. Số thứ tự chỉ để đánh mục, không phải xếp hạng.
+Đèn LED chống cháy nổ 50W trên các trang đang lên Google ngày 02/12/2026 công bố quang thông 5.000-6.500 lm, hợp kho nhỏ hoặc phòng pha chế có hơi cháy. Chúng tôi mở 6 model đang lên Google cùng HALEDCO HLEP4-50W và chỉ ghi thông số có trên trang nguồn. Số thứ tự không phải xếp hạng. Bài giúp bạn so thông số, đọc nhãn Ex và ước tính số đèn trước khi hỏi nơi bán.
 
 Bạn kiểm bốn điểm trước khi xét model nào:
 
@@ -29,9 +29,11 @@ Chúng tôi lấy 16 trang khác nhau từ hai lần tìm trên Google Việt Na
 
 Chúng tôi mở từng trang và giữ model có ít nhất hai trong ba chỉ số: quang thông, cấp IP, ký hiệu Ex. Sáu model đạt điều kiện này. Mười trang còn lại bị loại. Trang nhà cung cấp nước ngoài không có thông số, trang danh mục chỉ liệt kê tên, và vài trang bán hàng không ghi IP, quang thông hay ký hiệu Ex.
 
-Mục 7, HALEDCO HLEP4-50W, là ngoại lệ vì trang hãng không nằm trong 16 trang trên. Chúng tôi thêm model này vì HALEDCO là một trong các thương hiệu HLB phân phối. HALEDCO là đơn vị sản xuất đèn LED, và model được xếp ngang các model khác theo cùng bộ tiêu chí.
+Mục 7, HALEDCO HLEP4-50W, là ngoại lệ vì trang hãng không nằm trong 16 trang trên. Chúng tôi thêm model này vì HALEDCO là một trong các thương hiệu HLB phân phối. Model được xếp ngang các model khác theo cùng bộ tiêu chí.
 
 HLB chưa niêm yết đèn chống cháy nổ trên website, nên đây là tổng hợp thị trường, không phải danh sách hàng đang bán. Bài không nêu giá vì giá thay đổi theo thời điểm và số lượng. Ô ghi "trang không nêu" nghĩa là chúng tôi đã mở trang nhưng trang không có thông số đó. Nhờ vậy bạn biết mỗi con số đến từ trang nào và ô nào còn trống.
+
+Bảng ngay dưới đây gom thông số của bảy model để bạn so nhanh trước khi đọc từng mục.
 
 [ẢNH: Ảnh ghép các mẫu đèn chống cháy nổ 50W thật gồm đèn pha, đèn tròn treo trần và bulb E27 trong chụp của các hãng trong bài | alt: Các mẫu đèn LED chống cháy nổ 50W gồm đèn pha, đèn tròn và bulb E27 trong chụp | tên file: anh-ghep-cac-mau-den-led-chong-chay-no-50w-pha-tron-bulb.jpg]
 
@@ -111,7 +113,7 @@ Trang của Lizuvi giới thiệu đèn pha LED chống cháy nổ BAT95T với 
 Ký hiệu Ex trong bảng là "Ex demb IIC T6 Gb", còn phần mô tả ghi "Exd IIC T6 Gb" cho khí và "Ex tD A21 IP66 T80°C" cho bụi. Vùng áp dụng là Zone 1, 2, 21, 22.
 
 - **Ưu:** đèn pha chỉnh hướng được, có nhiều bậc công suất cùng dòng nên dễ đổi lên hoặc xuống khi tính lại số đèn. Vỏ hợp kim nhôm sơn tĩnh điện, cấp chống ăn mòn WF2.
-- **Giới hạn:** hai ký hiệu Ex không khớp nhau, và hãng chip ghi Lumileds ở phần mô tả nhưng Cree ở bảng thông số. Trang không có số chứng nhận hay kích thước. Nhiều thông số (nhãn Ex, WF2, PF, nhiệt độ làm việc) trùng với trang Hasoco BAT95R1-50, nên bạn nên hỏi nơi bán về đơn vị sản xuất gốc.
+- **Giới hạn:** hai ký hiệu Ex không khớp nhau, và hãng chip ghi Lumileds ở phần mô tả nhưng Cree ở bảng thông số. Trang không có số chứng nhận hay kích thước. Nhiều thông số (nhãn Ex, WF2, PF, nhiệt độ làm việc) trùng với trang Hasoco BAT95R1-50, nên bạn hỏi nơi bán về nguồn gốc và datasheet riêng của model.
 - **Hợp khu nào:** bồn chứa, khu nạp xăng dầu, trạm biến áp theo danh sách trên trang, khi cần chiếu một hướng.
 - **Nguồn kiểm tra:** trang sản phẩm Lizuvi, mở ngày 02/12/2026.
 
@@ -130,20 +132,20 @@ Trang duhalmall.com ghi đèn công nghiệp chống nổ DCN0502 công suất 5
 
 ### 7. HALEDCO HLEP4-50W: highbay tròn
 
-HALEDCO là đơn vị sản xuất đèn LED và là một trong các thương hiệu HLB phân phối. Chúng tôi xếp HLEP4-50W ngang các model khác, theo thông số trên trang hãng. Trang này không nằm trong 16 kết quả đầu của Google, nên mục này theo mô tả ở phần lập danh sách.
+Chúng tôi xếp HLEP4-50W ngang các model khác, theo thông số trên trang hãng. Trang này không nằm trong 16 kết quả đầu của Google, nên mục này theo mô tả ở phần lập danh sách.
 
 Trang ghi công suất 50W, điện áp 85-265 VAC (50/60 Hz), quang thông 6.500 lm, hiệu suất 130 lm/W, PF trên 0,95, IP66, góc chiếu 120 độ. Ra trên 70, tuổi thọ 50.000-65.000 giờ, bảo hành 2 năm, nhiệt độ màu 2700-3800K hoặc 5500-6700K. Dạng đèn là highbay tròn thân đúc liền, thân hợp kim nhôm, kính cường lực mờ.
 
 Ký hiệu Ex trên trang là "Ex d IIB T6 Gb", dùng cho Zone 1 và Zone 2. Nhóm IIB nghĩa là hợp khí nhóm IIA và IIB, không hợp khí nhóm IIC.
 
 - **Ưu:** quang thông và IP công bố ngang Hasoco BAT95R1-50, kèm Zone và cấp T6. Dạng highbay tròn chiếu xuống sàn nên phủ đều quanh đèn.
-- **Giới hạn:** trang không nêu kích thước, khối lượng hay số chứng nhận chống nổ. Mục chứng nhận chỉ nêu chứng nhận hệ thống quản lý chất lượng và môi trường của nhà sản xuất, không phải chứng nhận chống nổ của sản phẩm. Vật liệu thân ghi "hợp kim nhôm" ở bảng nhưng "hợp kim nhôm nguyên chất" ở phần mô tả.
+- **Giới hạn:** trang không nêu kích thước, khối lượng hay số chứng nhận chống nổ. Mục chứng nhận có liên kết "Chứng nhận kiểm định đèn phòng nổ" nhưng chỉ có tên, không nêu số giấy chứng nhận hay cơ quan cấp; các liên kết còn lại là chứng nhận hệ thống quản lý và tiêu chuẩn đèn LED nói chung, nên bạn xin giấy chống nổ ghi đúng model. Vật liệu thân ghi "hợp kim nhôm" ở bảng nhưng "hợp kim nhôm nguyên chất" ở phần mô tả.
 - **Hợp khu nào:** kho nhiên liệu, trạm xăng, nhà máy sơn và hóa chất theo danh sách trên trang, với điều kiện khí trong khu thuộc nhóm IIA hoặc IIB và giấy chứng nhận đúng model.
 - **Nguồn kiểm tra:** trang sản phẩm HLEP4-50W của HALEDCO, đọc ngày 02/12/2026.
 
 [ẢNH: Đèn highbay tròn chống cháy nổ HALEDCO HLEP4-50W thân đúc liền | alt: Đèn highbay tròn chống cháy nổ HALEDCO HLEP4-50W thân đúc liền | tên file: den-highbay-tron-chong-chay-no-haledco-hlep4-50w-than-duc.jpg]
 
-Bảy mục cho thấy chỉ hai model có đủ ba chỉ số, nên chọn model thường phải đi kèm việc xin thêm giấy tờ. Dạng đèn và khu lắp quyết định bước chọn tiếp theo.
+Chọn model thường phải đi kèm việc xin thêm giấy tờ. Dạng đèn và khu lắp quyết định bước chọn tiếp theo.
 
 ## Chọn đèn LED chống cháy nổ 50W theo khu vực và nhu cầu
 
@@ -255,7 +257,7 @@ Không. Mức chống nổ do cả bộ gồm chụp, gioăng, đầu nối và 
 
 Chọn đèn đã có đủ nhãn Ex, IP và chứng nhận đúng model, rồi mới so quang thông. Trong 7 model, Hasoco BAT95R1-50 và HALEDCO HLEP4-50W là hai model có đủ ba chỉ số trên trang.
 
-**Chọn HALEDCO HLEP4-50W** cho kho hoặc buồng pha chế có khí nhóm IIA hoặc IIB, trần vừa, vì trang ghi Ex d IIB T6 Gb, Zone 1 và Zone 2. 
+**Chọn HALEDCO HLEP4-50W** cho kho hoặc buồng pha chế có khí nhóm IIA hoặc IIB, trần vừa, vì trang ghi Ex d IIB T6 Gb, Zone 1 và Zone 2. Điều kiện là giấy chứng nhận chống nổ ghi đúng model.
 
 **Chọn Hasoco BAT95R1-50** khi khu có khí nhóm IIC hoặc bụi cháy, vì trang ghi nhãn cho cả khí và bụi, và bạn xác nhận lại model theo giấy chứng nhận. **Chọn đèn pha như Duhal DCN2050 hoặc Lizuvi BAT95T** khi cần chiếu một hướng, ví dụ bồn chứa hay khu nạp, sau khi hãng gửi nhãn Ex và giấy tờ.
 
@@ -301,7 +303,7 @@ Bạn gửi cho HLB loại khu vực (khí, hơi dung môi hay bụi), kích th�
 - Hasoco BAT95R1-50: tiêu đề 50W, phần mô tả nhắc "60w", ảnh minh họa ghi "40w".
 - Lizuvi BAT95T: ký hiệu Ex bảng "demb" và mô tả "Exd" không khớp; chip Lumileds ở mô tả, Cree ở bảng. Nhiều thông số trùng với Hasoco BAT95R1-50.
 - Zalaa: đường dẫn 20W-80W, tiêu đề 20W-50W; IP54-IP65 và "Exd IIC T6 Gb hoặc tương đương" cho cả dòng; vỏ ghi "hợp kim nhôm đúc hoặc gang".
-- HALEDCO HLEP4-50W: bảng ghi "hợp kim nhôm", mô tả ghi "hợp kim nhôm nguyên chất"; mục chứng nhận chỉ nêu chứng nhận hệ thống quản lý của nhà máy; có thêm "TCVN 8781:2015 (IEC 62031:2014)" ở mục chứng nhận, không dùng vì chưa có trong `tieu_chuan_da_kiem.csv`; trang ghi IP66 "tuyệt đối", bài không dùng chữ này. Mô tả đầu trang ghi HALEDCO "lắp và phân phối" còn mục khác ghi có nhà máy.
+- HALEDCO HLEP4-50W: bảng ghi "hợp kim nhôm", mô tả ghi "hợp kim nhôm nguyên chất"; mục chứng nhận có liên kết "Chứng nhận kiểm định đèn phòng nổ đạt chuẩn an toàn" chỉ có tên, không số giấy hay cơ quan cấp (mở lại trang 02/12/2026); còn có ISO 9001:2015, TCVN 7722 và "TCVN 8781:2015 (IEC 62031:2014)" ở mục chứng nhận, không dùng vì chưa có trong `tieu_chuan_da_kiem.csv`; trang ghi IP66 "tuyệt đối", bài không dùng chữ này. Mô tả đầu trang ghi HALEDCO "lắp và phân phối" còn mục khác ghi có nhà máy.
 
 **8. Điểm cần người dùng quyết định**
 1. HALEDCO HLEP4-50W không nằm trong 16 trang SERP ngày 02/12/2026 (trang HALED STORE của HALEDCO có mặt ở kết quả thứ 5 của truy vấn thứ hai, nhưng là trang danh mục chỉ ghi tên model). Bài vẫn đưa vào mục 7 và nói rõ điều này. Giữ hay bỏ?

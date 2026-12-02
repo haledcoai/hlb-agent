@@ -1918,5 +1918,95 @@
   "bai": "den-chong-chay-no-20w",
   "vong": 1,
   "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "mo-ta-nguon-mau-thuan",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1 HLEP4: trang co link chung nhan kiem dinh den phong no, bai ghi chi co ISO",
+  "ma": "L038",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "dem-trang-nguon-khong-khop",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9 Meta, excerpt, sapo noi 7 model len Google nhung HLEP4 ngoai SERP",
+  "ma": "L038",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "sapo-thieu-loi-ich",
+  "muc": "nen_sua",
+  "tieu_chi": "intent",
+  "mo_ta": "I2 Cau cuoi sapo khong noi bai giup nguoi doc dieu gi",
+  "ma": "L038",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "khuyen-nghi-thieu-dieu-kien",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T4 Ket bai chon HLEP4 khong kem dieu kien chung nhan; cau BAT95T nghi sao chep",
+  "ma": "L038",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 HALEDCO lap dong 32 va 133; hai model du ba chi so lap 3 cho",
+  "ma": "L038",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S12 H2 Cach chung toi lap danh sach ket chua dan sang bang",
+  "ma": "L038",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "tieu-de-noi-vuot-nguon",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "intent",
+  "mo_ta": "I4 H1, SEO title, H2 Top 7 tren Google nhung model 7 ngoai SERP",
+  "ma": "L038",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 Cau hai model du ba chi so lap o dong 54 va 258",
+  "ma": "L039",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "tieu-de-noi-vuot-nguon",
+  "muc": "cho_nguoi_dung",
+  "tieu_chi": "intent",
+  "mo_ta": "I4 H1, SEO title, H2 Top 7 tren Google nhung model 7 ngoai SERP",
+  "ma": "L039",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 2,
+  "ten_tieu_chi": "Đáp ứng search intent"
  }
 ]
