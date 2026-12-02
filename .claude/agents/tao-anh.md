@@ -78,7 +78,8 @@ Không thử lại nguồn đã thất bại cho cùng loại ảnh trong cùng 
 
 - `luu(fig, OUT, "<tên file>.jpg")` tự kiểm tra chữ (đè, tràn, dưới 13 px, em dash/en dash), lỗi thì không lưu: rút gọn chữ rồi chạy lại. Qua thì tự chuẩn hóa về JPG 820 px.
 - Dạng chưa có mẫu: vẽ bằng matplotlib với `hinh()`, `tieu_de()`, `chan_trang()`, `luu()` của `mau_anh.py`. Dạng dùng lại được thì báo để thêm mẫu.
-- Mọi con số lấy từ bài hoặc Knowledge. Sơ đồ ước lượng ghi "cần tính bằng DIALux".
+- **Không ghi chữ ghi chú vào trong ảnh (người dùng chốt 02/12/2026):** trong ảnh chỉ có tiêu đề, nhãn trục, tiêu đề cột và dữ liệu. Không có dòng nguồn, ngày lấy số liệu, lưu ý ("số chung cả dòng", "ước tính", "cần tính bằng DIALux"), chân trang (`chan_trang()`). Ghi các ý đó ở chú thích (`--chu-thich`), alt hoặc mô tả Media. Ảnh sản phẩm ghép cũng không có nhãn hay chú thích ngoài tên model khi đoạn văn cần.
+- Mọi con số lấy từ bài hoặc Knowledge. Sơ đồ ước lượng ghi "cần tính bằng DIALux" ở chú thích, không ghi trong ảnh.
 - Cách viết số (Knowledge 8.3): nghìn dùng dấu chấm (1.000 m², 19.500 lm); thập phân dấu phẩy (0,95; 2,5 m); công suất viết liền, W hoa (100W, 50-300W); nhiệt độ màu viết liền, không chấm nghìn (6500K); cấp bảo vệ viết liền (IP65); đơn vị khác có dấu cách (130 lm/W, 300 lux, 8 m, 220 V); khoảng giá trị dùng hyphen, không dấu cách (6-8 m); so sánh trong câu viết bằng chữ (trên 80), trong bảng được dùng ký hiệu (>80, ≥0,95); giá có dấu chấm nghìn (1.599.000 đồng hoặc khoảng 1,6 triệu đồng); diện tích, thể tích ký hiệu mũ (m², m³).
 - `_goc/` chỉ là thư mục tạm, `kiem` đủ ảnh thì tự xóa. `--file` luôn trỏ tới bản 820 px.
 
