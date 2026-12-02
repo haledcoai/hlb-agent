@@ -62,26 +62,6 @@
       "trang_thai": "cho_duyet"
     },
     {
-      "ten": "bang-so-sanh-bay-den-chong-no-50w-theo-quang-thong-ip-ex.jpg",
-      "file": "anh/Bai_den-led-chong-chay-no-50w/bang-so-sanh-bay-den-chong-no-50w-theo-quang-thong-ip-ex.jpg",
-      "nguon": "python",
-      "alt": "Bảng so sánh bảy đèn LED chống cháy nổ 50W theo dạng đèn, quang thông, IP và ký hiệu Ex",
-      "chu_thich": "Bảng gom dạng đèn, quang thông, cấp IP và ký hiệu Ex của bảy model.",
-      "mo_ta_media": "Bảng bảy đèn chống cháy nổ 50W: Hodiled HO-CNEXP-50, Duhal DCN2050, Hasoco BAT95R1-50, Zalaa ZXCC-Buld-E27, Lizuvi BAT95T, Duhal DCN0502, HALEDCO HLEP4-50W, theo dạng đèn, quang thông, cấp IP và ký hiệu Ex.",
-      "ghi_chu_duoi_anh": "Số liệu theo trang nguồn mở ngày 02/12/2026. Số của dòng Zalaa và BAT95T là số chung cả dòng, không phải riêng bản 50W.",
-      "mo_ta": "Bảng so sánh bảy đèn chống cháy nổ 50W theo dạng đèn, quang thông, cấp bảo vệ, ký hiệu Ex",
-      "url_website": null,
-      "media_id": null,
-      "dai_dien": false,
-      "ghi_chu": "Bảng vẽ Python từ bảng so sánh trong bài. Làm lại 02/12/2026: bỏ phụ đề và dòng nguồn trong ảnh, đưa vào chú thích và mô tả Media. Ghi lại 02/12/2026: chú thích chỉ tả bảng, lưu ý chuyển sang ghi chú dưới ảnh.",
-      "prompt": "",
-      "tac_gia": "",
-      "url_nguon": "",
-      "kieu": "so-do",
-      "ly_do_doi_ten": "",
-      "trang_thai": "cho_duyet"
-    },
-    {
       "ten": "dau-cap-chong-no-lap-kin-dung-cach-tren-den-50w.jpg",
       "file": "anh/Bai_den-led-chong-chay-no-50w/dau-cap-dong-tren-den-chong-no-tron-hasoco.jpg",
       "nguon": "nha-san-xuat",
@@ -278,6 +258,26 @@
       "tac_gia": "HALEDCO",
       "url_nguon": "https://haledco.com/den-led/den-led-chong-chay-no/hlep4-50w.html",
       "kieu": "",
+      "ly_do_doi_ten": "",
+      "trang_thai": "cho_duyet"
+    },
+    {
+      "ten": "bang-so-sanh-bay-den-chong-no-50w-theo-quang-thong-ip-ex.jpg",
+      "file": "anh/Bai_den-led-chong-chay-no-50w/bang-so-sanh-bay-den-chong-no-50w-theo-quang-thong-ip-ex.jpg",
+      "nguon": "python",
+      "alt": "Bảng so sánh bảy đèn LED chống cháy nổ 50W theo dạng đèn, quang thông, IP và ký hiệu Ex",
+      "chu_thich": "Bảng so sánh dạng đèn, quang thông, cấp IP và ký hiệu Ex của bảy mẫu: 1 Hodiled HO-CNEXP-50, 2 Duhal DCN2050, 3 Hasoco BAT95R1-50, 4 Zalaa ZXCC-Buld-E27, 5 Lizuvi BAT95T, 6 Duhal DCN0502, 7 HALEDCO HLEP4-50W.",
+      "mo_ta_media": "Bảng bảy hàng đánh số Mẫu 1 đến Mẫu 7 theo thứ tự Top 7 trong bài, các cột dạng đèn, quang thông, cấp IP và ký hiệu Ex ghi trên trang nguồn.",
+      "ghi_chu_duoi_anh": "Số liệu theo trang nguồn mở ngày 02/12/2026. Số của mẫu 4 (Zalaa) và mẫu 5 (BAT95T) là số chung cả dòng, không phải riêng bản 50W.",
+      "mo_ta": "Bảng so sánh bảy đèn chống cháy nổ 50W theo dạng đèn, quang thông, cấp bảo vệ, ký hiệu Ex",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Bảng vẽ Python (bang_khong_ten_model.py) từ bảng so sánh trong bài. Làm lại 02/12/2026: không ghi tên model trong ảnh, cột đầu là Mẫu 1-7 khớp H3, tên model ở chú thích.",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "kieu": "so-do",
       "ly_do_doi_ten": "",
       "trang_thai": "cho_duyet"
     }

@@ -12,7 +12,7 @@ Mau co san:
                                                  khong ghep nhu that (khong dat den vao canh)
   luoi_san_pham(anh, nhan=None, ...)             luoi 2-9 anh san pham that, khong nhan (ten model o chu thich)
 
-Khong phu de, chan trang, ghi chu trong anh (nguoi dung chot 02/12/2026): truyen phu_de, ghi_chu, nhan, nhan_nen
+Khong phu de, chan trang, ghi chu, ten model trong anh (nguoi dung chot 02/12/2026): truyen phu_de, ghi_chu, nhan, nhan_nen, ten_sp
 se bao loi. Nguon, gia dinh, luu y ghi o tao_anh.py ghi --ghi-chu-duoi-anh.
 
 luu(fig, thu_muc, ten_file) tu kiem tra chu tren hinh (de nhau, tran khung, nho hon 13 px khi hien thi
@@ -442,6 +442,8 @@ def san_pham_va_khong_gian(anh_sp, anh_nen, ten_sp, tieu_de_anh, phu_de=None, nh
     bo_cuc="doi": san pham trai, khong gian phai.  bo_cuc="goc": khong gian ca khung, o san pham goc phai duoi.
     ten_sp: ten model dung nhu trang san pham. nhan_nen: mo ta ngan khong gian (vd "Kho hóa chất trần cao").
     Mac dinh khong ghi chu tren anh (nguoi dung chot 30/11/2026); "anh ghep bo cuc" ghi o --ghi-chu khi tao_anh.py ghi."""
+    if ten_sp:
+        raise SystemExit("Không ghi tên model trong ảnh (người dùng chốt 02/12/2026): truyền ten_sp=None, tên model ghi ở --chu-thich")
     if nhan_nen:
         raise SystemExit("Không ghi nhãn không gian trong ảnh (người dùng chốt 02/12/2026): tả ở --chu-thich")
     if bo_cuc not in ("doi", "goc"):
@@ -460,7 +462,6 @@ def san_pham_va_khong_gian(anh_sp, anh_nen, ten_sp, tieu_de_anh, phu_de=None, nh
                                     fc="white", ec="#d5dbe3", lw=1.2))
         _dat_anh(fig, sp, 0.4, y + 0.1, rong_sp - 0.2, o_cao - 0.2, vua=True)
         _dat_anh(fig, _doc_anh(anh_nen, rong_nen / o_cao), x_nen, y, rong_nen, o_cao)
-        _chu_vua(ax, 0.3 + rong_sp / 2, y - 0.24, ten_sp, rong_sp, 11, weight="bold", color=NAVY)
         if nhan_nen:
             _chu_vua(ax, x_nen + rong_nen / 2, y - 0.24, nhan_nen, rong_nen, 11, color=GRAY)
     else:
@@ -480,7 +481,6 @@ def san_pham_va_khong_gian(anh_sp, anh_nen, ten_sp, tieu_de_anh, phu_de=None, nh
                                      fc="white", ec=NAVY, lw=1.4))
         a = _dat_anh(fig, sp, cx + 0.1, cy + chan, c - 0.2, cao_sp - 0.1, vua=True)
         a.set_zorder(6)
-        _chu_vua(the, cx + c / 2, cy + chan / 2, ten_sp, c - 0.2, 10, weight="bold", color=NAVY)
         if nhan_nen:
             the.text(0.45, y + o_cao - 0.25, nhan_nen, va="center", fontsize=10.5, weight="bold", color=NAVY,
                      bbox=dict(boxstyle="round,pad=0.3", fc="white", ec="none", alpha=0.9))
