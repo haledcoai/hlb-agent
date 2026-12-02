@@ -1,71 +1,57 @@
-<!-- Lưu 2026-12-01T01:19; lý do: Bỏ ghi chú viết trong ngoặc khỏi heading, đặt chữ H2 kết bài; nội dung outline người dùng duyệt 01/12 giữ nguyên. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Viết lại 02/12/2026 theo yêu cầu người dùng trong chat ("viết lại cho tôi"); trưởng phòng duyệt thay, theo khuôn bài 20W đã duyệt. Thay outline hướng dẫn chọn ngày 01/12/2026. Chưa chạy luu-outline (Agent blog không được chạy), trưởng phòng lưu lại nếu cần. -->
 
-**Bước 2: Outline**
+**Bước 2: Outline** (viết lại 02/12/2026: bài toplist các model 50W đang xuất hiện ở đầu Google, thay bản hướng dẫn chung chung; viết lại bài cũ ID 4082, đăng bằng `--update 4082`)
 
-**1. Loại bài:** hướng dẫn chọn (kèm ứng dụng và bố trí).
+**1. Loại bài:** toplist sản phẩm (kèm hướng dẫn chọn ở cuối). Danh sách lấy từ SERP Google Việt Nam ngày 02/12/2026 cho "đèn led chống cháy nổ 50w" và "đèn chống cháy nổ 50w" (16 trang), mở từng trang, giữ 7 model có ít nhất hai trong ba chỉ số quang thông, cấp IP, ký hiệu Ex. Số thứ tự chỉ để đánh mục, không phải xếp hạng. Không chấm điểm, không nêu giá.
 
-**2. Phân tích bài đang xếp hạng** (top là trang sản phẩm, rút ý từ thông tin các trang này trình bày):
-- Ý bắt buộc: dạng đèn 50W (highbay tròn, đèn pha, đèn tròn đui E27), quang thông, ký hiệu Ex (ví dụ dạng Ex db IIC T6 Gb), IP66, vật liệu vỏ, góc chiếu, nơi lắp (trạm xăng dầu, kho hóa chất, nhà máy sơn, trạm biến áp).
-- Góc khác biệt: (1) chọn 50W hay 40W hay 100W theo chiều cao lắp và diện tích, kèm ví dụ tính số đèn cho kho nhỏ; (2) chọn dạng đèn (highbay, pha, tròn E27) theo vị trí lắp và lỗi hay gặp khi lắp đèn chống cháy nổ 50W.
+**2. Phân tích bài đang xếp hạng:**
+- Ý bắt buộc: công suất 50W, điện áp, quang thông, cấp IP (IP65, IP66), ký hiệu Ex, kích thước, vật liệu vỏ, dạng đèn (highbay tròn, đèn pha, bulb E27), nơi dùng (trạm xăng dầu, kho hóa chất, nhà máy sơn).
+- Góc khác biệt: (1) bảng so sánh 7 model cùng bộ tiêu chí, ô trang không nêu ghi rõ; (2) từng model có ưu, giới hạn, hợp khu nào, kèm cảnh báo chỗ trang tự mâu thuẫn; (3) ví dụ tính số đèn cho kho 8 x 12 m bằng quang thông công bố thật, so với 40W và 100W; (4) lỗi hay gặp khi mua và lắp.
+- Giới hạn nguồn: 0 bài blog trong 16 kết quả, toàn trang sản phẩm. Trang không mở được hoặc không có thông số thì ghi "trang không nêu".
 
-**3. Từ khóa phụ** (tự đề xuất, bạn chưa đưa):
-- Giữ: "đèn chống cháy nổ 50w", "đèn highbay chống cháy nổ 50w", "đèn pha led chống cháy nổ 50w".
-- Tách: "đèn chống cháy nổ 100w" (công suất khác, nên có bài hoặc danh mục riêng), "giá đèn chống cháy nổ 50w" (intent báo giá).
-- Bỏ: "đèn pin chống cháy nổ" (thiết bị cầm tay, lệch chủ đề chiếu sáng nhà xưởng).
+**3. Từ khóa phụ:**
+- Giữ: "đèn chống cháy nổ 50w", "đèn pha led chống cháy nổ 50w", "đèn highbay chống cháy nổ 50w".
+- Tách: "đèn chống cháy nổ 100w", "giá đèn chống cháy nổ 50w".
 
 **4. Outline**
-- H1: Đèn LED chống cháy nổ 50W: chọn loại nào, lắp ở đâu, cần mấy bộ (63 ký tự)
-  - SEO title đề xuất: Đèn LED chống cháy nổ 50W: chọn loại nào, lắp ở đâu, cần mấy bộ (63 ký tự)
-  - Mở bài: trả lời nhanh 50W hợp với khu nào, độ cao lắp, dạng phổ biến nhất, điều phải kiểm tra trên nhãn.
-  - H2: Đèn LED chống cháy nổ 50W có những dạng nào
-    - H3: Highbay tròn treo trần: dùng cho kho, xưởng trần vừa.
-    - H3: Đèn pha chống cháy nổ: chiếu sáng ngoài trời, bồn bể, cây xăng.
-    - H3: Đèn tròn đui E27 công suất nhỏ: thay bóng được, hợp phòng nhỏ, hành lang.
-  - H2: Đèn chống cháy nổ 50W dùng cho khu nào
-    - H3: Khu phù hợp và chiều cao lắp hợp lý
+- H1: Top 7 đèn LED chống cháy nổ 50W trên Google và cách chọn (56 ký tự)
+  - SEO title đề xuất: Top 7 đèn LED chống cháy nổ 50W trên Google: thông số, cách chọn (64 ký tự)
+  - Mở bài: câu đầu có "đèn led chống cháy nổ 50w"; nói đây là 7 model đang xuất hiện ở đầu Google ngày 02/12/2026; thông số chỉ lấy từ trang nguồn; bốn điểm phải kiểm trước khi chọn.
+  - H2: Cách chúng tôi lập danh sách đèn LED chống cháy nổ 50W
+  - H2: Bảng so sánh nhanh 7 đèn LED chống cháy nổ 50W
+  - H2: Top 7 đèn LED chống cháy nổ 50W đang lên Google
+    - H3: 1. Hodiled HO-CNEXP-50: máng chụp nhựa PC
+    - H3: 2. Duhal DCN2050: đèn pha hợp kim nhôm
+    - H3: 3. Hasoco BAT95R1-50: nhãn Ex cho cả khí và bụi
+    - H3: 4. Zalaa bulb LED E27: bóng trong chụp chống nổ
+    - H3: 5. Lizuvi BAT95T: đèn pha dải 50W-250W
+    - H3: 6. Duhal DCN0502: đèn công nghiệp dùng trong nhà
+    - H3: 7. HALEDCO HLEP4-50W: highbay tròn
+  - H2: Chọn đèn LED chống cháy nổ 50W theo khu vực và nhu cầu
+    - H3: Chọn theo dạng đèn
     - H3: So với 40W và 100W: khi nào giảm, khi nào tăng công suất
+    - H3: Đọc nhãn Ex, IP và giấy tờ
     - H3: Ví dụ tính số đèn cho kho 8 x 12 m
-  - H2: Cách chọn đèn LED chống cháy nổ 50W đúng chuẩn
-    - H3: Đọc ký hiệu Ex
-    - H3: IP, vật liệu vỏ, kính và khả năng chịu ăn mòn.
-    - H3: Quang thông, góc chiếu, nhiệt độ màu theo vị trí lắp.
-    - H3: Giấy tờ cần có: chứng nhận chống nổ, CO, CQ, kiểm định.
-  - H2: Lỗi hay gặp khi lắp đèn chống cháy nổ 50W
-    - Một dòng mỗi lỗi: dùng đèn IP66 thường thay đèn chống nổ, sai cấp nhiệt độ, đầu cáp và ống luồn dây không đạt chuẩn, mở đèn khi còn điện trong khu nguy hiểm (lưu ý an toàn ở bước đấu nối, bảo trì).
+    - H3: Lỗi hay gặp khi mua và lắp
   - H2: Câu hỏi thường gặp (FAQ)
-    - Đèn chống cháy nổ 50W thay được đèn cao áp chống nổ bao nhiêu W? (chỉ nêu khi có số liệu nguồn)
-    - Đèn 50W chống cháy nổ tốn bao nhiêu điện mỗi tháng? (ước tính theo giờ dùng)
-    - Đèn chống cháy nổ khác đèn chống nước IP66 thường thế nào?
-    - Lắp đèn chống cháy nổ 50W cao bao nhiêu là hợp lý?
+    - H3: Đèn LED chống cháy nổ 50W sáng cỡ nào, chiếu được bao nhiêu mét vuông?
+    - H3: Đèn chống cháy nổ khác đèn chống nước IP66 thường thế nào?
+    - H3: Đèn chống cháy nổ 50W tốn bao nhiêu điện mỗi tháng?
+    - H3: Bóng bulb E27 50W có tự là đèn chống cháy nổ không?
   - H2: Chọn đèn LED chống cháy nổ 50W theo từng trường hợp
-    - Kết bài: khuyến nghị theo trường hợp (kho nhỏ trần vừa, khu ngoài trời bồn bể, phòng nhỏ trần thấp).
-  - CTA (sau kết bài).
+    - Kết bài "chọn A khi..., chọn B khi..." và CTA.
 
-**5. Dữ liệu cần dùng và nguồn:**
-- Thông số ví dụ (quang thông, ký hiệu Ex): website chính thức của hãng (Rạng Đông, Philips, Điện Quang) mở được trong phiên viết; không lấy từ cửa hàng khác. Không có thì [CẦN BỔ SUNG].
-- Model HALEDCO HLEP4-50W, HLEP2-50W trong bài 3821: chỉ dùng khi bạn xác nhận (câu hỏi 2).
-- Ký hiệu Ex, vùng nguy hiểm: IEC 60079 và TCVN tương đương [CẦN KIỂM TRA], chưa có trong `tieu_chuan_da_kiem.csv`.
-- Độ rọi kho, xưởng: TCVN 7114-1:2008, QCVN 22:2016/BYT (đã kiểm), trích đúng bảng.
-- Ví dụ tính số đèn: Python, UF, MF theo quy tắc hiện hành, ghi "ước tính".
+**5. Dữ liệu cần dùng và nguồn:** trang sản phẩm của từng model, mở ngày 02/12/2026 (liệt kê ở phần C của bài). `loc_san_pham.py` 02/12/2026: CSV không có đèn chống cháy nổ, nên không có giá và không nêu "HLB đang bán". Độ rọi chỉ là giả định trong ví dụ tính.
 
 **6. Câu hỏi cho người dùng:**
-1. Từ khóa 40W đang chờ duyệt outline gần như trùng ý định với 50W. Chúng tôi đề xuất gộp thành một bài (ví dụ "Đèn LED chống cháy nổ 40W, 50W: chọn loại nào, lắp ở đâu"), bạn chọn từ khóa chính. Hay giữ 2 bài riêng, hoặc chỉ cập nhật mục 50W trong bài 3821?
-2. Bài 3821 ghi HLB phân phối đèn chống cháy nổ và nêu model HALEDCO HLEP4-50W, HLEP2-50W, giá 1.550.000 - 3.050.000 đồng. Thông tin này còn đúng không? Có thì bài nêu model và CTA mời báo giá; không thì chỉ tư vấn chọn loại, và bài 3821 cũng cần sửa.
-3. Có model 50W của Philips, Rạng Đông, Điện Quang nào bạn muốn nêu (kèm link trang hãng) không?
+1. HLB có cung cấp model nào trong 7 model này (ví dụ HALEDCO HLEP4-50W) không? Có thì đổi CTA và thêm link sản phẩm.
+2. Trang HALEDCO HLEP4-50W không nằm trong 16 kết quả đầu; bài vẫn đưa vào và nói rõ điều này. Giữ hay bỏ?
+3. Gộp 40W, 50W thành một bài hay giữ riêng như hiện tại?
 
 **7. Gợi ý link:**
-- Link nội bộ trong bài mới:
-  - "đèn LED highbay chống cháy nổ" -> /tu-van/den-led-highbay-chong-chay-no/ (H3 so với 40W, 100W)
-  - "tiêu chuẩn đèn chống cháy nổ" -> /tu-van/tieu-chuan-den-chong-chay-no/ (H3 đọc ký hiệu Ex)
-  - "đèn chống cháy nổ là gì" -> /tu-van/den-chong-chay-no-la-gi/ (mở bài)
-  - "bảng báo giá đèn LED chống cháy nổ" -> /tu-van/bang-bao-gia-den-led-chong-chay-no/ (kết bài)
-  - Danh mục: "đèn LED nhà xưởng 50W" -> https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/ (khu không có khí cháy). Website chưa có danh mục chống cháy nổ, nên chỉ 1 link danh mục.
-- Link ngoài: trang IEC về IEC 60079 [CẦN KIỂM TRA URL], chỉ khi bài nêu tiêu chuẩn.
-- Link từ bài cũ về bài mới (phần C khi viết):
-  - /tu-van/den-led-highbay-chong-chay-no/: cuối mục 1 (50W), anchor "cách chọn đèn LED chống cháy nổ 50W"
-  - /tu-van/den-chong-chay-no-gia-re/: mục 2.3 highbay giá rẻ, anchor "đèn LED chống cháy nổ 50W"
-  - /tu-van/bang-bao-gia-den-led-chong-chay-no/: phần công suất nhỏ, anchor "chọn đèn chống cháy nổ 50W"
+- Link nội bộ: /tu-van/den-chong-chay-no-la-gi/, /tu-van/den-led-highbay-chong-chay-no/, /tu-van/tieu-chuan-den-chong-chay-no/, /tu-van/bang-bao-gia-den-led-chong-chay-no/, danh mục /den-led-nha-xuong-50w/ (đã mở kiểm 02/12/2026, đều 200).
+- Link ngoài: không có. Không link trang bán hàng hay trang hãng.
 
-**8. CTA:** bạn gửi loại khu vực (khí, hơi, bụi), kích thước, chiều cao lắp; chúng tôi gợi ý dạng đèn, số lượng, cách bố trí. Báo giá chỉ nêu khi bạn xác nhận câu hỏi 2.
+**8. CTA:** bạn gửi loại khu vực (khí, hơi dung môi hay bụi), kích thước kho, chiều cao lắp; chúng tôi gợi ý dạng đèn, số lượng và cách bố trí.
 
 **9. Chủ đề nên viết bài riêng:** "đèn chống cháy nổ 100w", "giá đèn chống cháy nổ 50w".

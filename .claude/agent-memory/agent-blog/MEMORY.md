@@ -1,0 +1,1 @@
+- [Mẹo script và nguồn](meo_script_nguon.md) - kiem_tra_bai.py bắt "bảo hành 3 năm", "ISO"; loc_san_pham.py cần PYTHONIOENCODING=utf-8
