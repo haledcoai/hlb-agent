@@ -1,13 +1,13 @@
 {
   "file": "Bai_den-led-chong-chay-no-50w.md",
-  "sha256": "d0afbd46c03ab81a63ae6ba21a1a99683817e618a23c71c54ea987eee3bcb675",
-  "diem": 97,
+  "sha256": "22aba5fc766baf3aa6947f69d2d576e7c72ceb2786fad71658c90812ce92ef56",
+  "diem": 91,
   "diem_cho_nguoi_dung": 1,
-  "diem_tinh": 98,
-  "loi_bat_buoc": 0,
+  "diem_tinh": 92,
+  "loi_bat_buoc": 2,
   "nguong": 95,
-  "ket_luan": "DAT",
-  "vong": 2,
-  "che_do": "kiem-lai",
-  "thoi_gian": "2026-12-01T08:24:05+07:00"
+  "ket_luan": "CAN_SUA",
+  "vong": 1,
+  "che_do": "du",
+  "thoi_gian": "2026-12-02T08:11:37+07:00"
 }
