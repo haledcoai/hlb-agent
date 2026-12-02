@@ -425,6 +425,7 @@ Anchor text:
 - Đề xuất ảnh theo phần cần minh họa (bảng thông số, sơ đồ bố trí, ảnh công trình, ảnh sản phẩm).
 - Mỗi ảnh ghi: vị trí, nội dung, alt text, tên file gợi ý.
 - Alt text dưới 125 ký tự, mô tả đúng ảnh, có từ khóa khi tự nhiên.
+- **Đúng ngữ nghĩa ảnh (người dùng chốt 02/12/2026):** nội dung ảnh, alt, tên file trong `[ẢNH]` chỉ nói điều một bức ảnh nhìn thấy được. Không ghi điều ảnh không chứng minh được: "lắp kín đúng cách", "đạt chuẩn", vật liệu ("hợp kim nhôm", "kính cường lực") hay kiểu thân ("thân máng") khi chưa biết ảnh thật trông thế nào. Viết theo hình dạng, bộ phận nhìn thấy: `dau-cap-dong-tren-than-den-chong-no.jpg`, không phải `dau-cap-chong-no-lap-kin-dung-cach.jpg`.
 - Tên file không dấu, nối bằng hyphen, đuôi `.jpg` (website chỉ dùng ảnh JPG). Tên này được dùng nguyên văn làm tên file ảnh.
 - Tên ảnh (bỏ `.jpg`) không được trùng slug của bài đang viết, và không trùng slug bài, trang, sản phẩm, danh mục, ảnh đã có trên website (người dùng chốt 22/10/2026). WordPress tạo trang đính kèm theo tên file, trùng slug thì link bài có thể bị chuyển hướng sang ảnh. Thêm từ mô tả nội dung ảnh: bài `den-chong-chay-no-gia-re` dùng `den-chong-chay-no-gia-re-lap-kho-hoa-chat.jpg`, không dùng `den-chong-chay-no-gia-re.jpg`.
 - Kích thước ảnh tạo ra (người dùng chốt 21/10/2026): rộng 800-850 px, cao 400-800 px. Dung lượng tối đa 200 KB (người dùng chốt 16/11/2026).

@@ -10,7 +10,10 @@ Mau co san:
   cac_buoc(buoc, ...)                            quy trinh 3-6 buoc, buoc co rui ro co canh bao an toan
   san_pham_va_khong_gian(anh_sp, anh_nen, ...)   ghep bo cuc: anh san pham that + anh khong gian, co nhan,
                                                  khong ghep nhu that (khong dat den vao canh)
-  luoi_san_pham(anh, nhan=None, ...)             luoi 2-9 anh san pham that, co hoac khong nhan model
+  luoi_san_pham(anh, nhan=None, ...)             luoi 2-9 anh san pham that, khong nhan (ten model o chu thich)
+
+Khong phu de, chan trang, ghi chu trong anh (nguoi dung chot 02/12/2026): truyen phu_de, ghi_chu, nhan, nhan_nen
+se bao loi. Nguon, gia dinh, luu y ghi o tao_anh.py ghi --ghi-chu-duoi-anh.
 
 luu(fig, thu_muc, ten_file) tu kiem tra chu tren hinh (de nhau, tran khung, nho hon 13 px khi hien thi
 o 820 px, co em dash/en dash). Co loi thi khong luu va bao loi de ve lai. Qua kiem tra thi luu PNG dpi 200
@@ -69,6 +72,10 @@ def hinh(cao_in):
 
 
 def tieu_de(fig, chu, phu=None):
+    # Khong ghi chu, phu de, chan trang trong anh (nguoi dung chot 02/12/2026): nguon, gia dinh, luu y ghi o
+    # tao_anh.py ghi --ghi-chu-duoi-anh, wp_draft in thanh dong "Ghi chú: ..." duoi anh.
+    if phu:
+        raise SystemExit("Không ghi phụ đề trong ảnh: \"%s\". Ghi ở --ghi-chu-duoi-anh hoặc --chu-thich khi tao_anh.py ghi" % phu)
     h = fig.get_figheight()
     fig.text(0.5, 1 - 0.42 / h, chu, ha="center", va="center", fontsize=16, weight="bold", color=NAVY)
     if phu:
@@ -76,6 +83,8 @@ def tieu_de(fig, chu, phu=None):
 
 
 def chan_trang(fig, chu):
+    if chu:
+        raise SystemExit("Không ghi chân trang, ghi chú trong ảnh: \"%s\". Ghi ở --ghi-chu-duoi-anh khi tao_anh.py ghi" % chu)
     if chu:
         fig.text(0.5, 0.22 / fig.get_figheight(), chu, ha="center", va="center", fontsize=9.5, color=GRAY, style="italic")
 
@@ -135,7 +144,7 @@ def _mui_ten(ax, a, b, mau=GRAY):
 
 # ---------- Mau ----------
 
-def luoi_bo_tri(dai, rong, so_cot, so_hang, tieu_de_anh, phu_de=None, ghi_chu=DIALUX):
+def luoi_bo_tri(dai, rong, so_cot, so_hang, tieu_de_anh, phu_de=None, ghi_chu=None):
     """Mat bang dai x rong (m), so_cot den theo chieu dai, so_hang theo chieu rong, den dat giua o luoi.
     Canh dai luon nam ngang."""
     if rong > dai:
@@ -433,6 +442,8 @@ def san_pham_va_khong_gian(anh_sp, anh_nen, ten_sp, tieu_de_anh, phu_de=None, nh
     bo_cuc="doi": san pham trai, khong gian phai.  bo_cuc="goc": khong gian ca khung, o san pham goc phai duoi.
     ten_sp: ten model dung nhu trang san pham. nhan_nen: mo ta ngan khong gian (vd "Kho hóa chất trần cao").
     Mac dinh khong ghi chu tren anh (nguoi dung chot 30/11/2026); "anh ghep bo cuc" ghi o --ghi-chu khi tao_anh.py ghi."""
+    if nhan_nen:
+        raise SystemExit("Không ghi nhãn không gian trong ảnh (người dùng chốt 02/12/2026): tả ở --chu-thich")
     if bo_cuc not in ("doi", "goc"):
         raise SystemExit("bo_cuc chỉ nhận \"doi\" hoặc \"goc\"")
     tren = 1.15 if phu_de else 0.85
@@ -486,6 +497,8 @@ def luoi_san_pham(anh, nhan=None, tieu_de_anh=None, phu_de=None, so_cot=None, kh
     n = len(anh)
     if not 2 <= n <= 9:
         raise SystemExit("luoi_san_pham nhận 2-9 ảnh, đang có %d" % n)
+    if nhan:
+        raise SystemExit("Ảnh ghép không có nhãn trong ảnh (người dùng chốt 02/12/2026): tên model, thứ tự ô ghi ở --chu-thich")
     if nhan is not None and len(nhan) != n:
         raise SystemExit("Số nhãn (%d) khác số ảnh (%d)" % (len(nhan), n))
     cot = so_cot or (2 if n in (2, 4) else 3)

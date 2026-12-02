@@ -398,8 +398,15 @@ def ghi(args):
         if args.kieu == "so-do" and not CHO_SO_DO.search(cho[args.ten]["mo_ta"] + " " + cho[args.ten]["alt"]):
             sys.exit("Chỗ ảnh %s không phải sơ đồ, bảng, biểu đồ: cần ảnh thật (website, trang hãng, video, thư viện, "
                      "ghép ảnh thật). Hết nguồn thì để trống, ghi vào \"Cần người dùng làm\"" % args.ten)
+    ly_do_doi_ten = (args.ly_do_doi_ten or "").strip()
     if args.nguon != "website" and os.path.basename(path) != args.ten:
-        sys.exit("Tên file ảnh phải đúng như gợi ý trong bài: %s (đang là %s)" % (args.ten, os.path.basename(path)))
+        # Ten goi y trong bai ta dieu anh khong the hien (vi du "lap-kin-dung-cach", "than-mang" khi anh la than tron):
+        # dat ten moi theo noi dung anh that, ghi ly do (nguoi dung chot 02/12/2026). Khong sua dong [ANH] trong bai.
+        if not ly_do_doi_ten:
+            sys.exit("Tên file ảnh phải đúng như gợi ý trong bài: %s (đang là %s). Nếu tên gợi ý tả điều ảnh không có, "
+                     "đặt tên mới theo nội dung ảnh và ghi --ly-do-doi-ten" % (args.ten, os.path.basename(path)))
+        if not TEN_HOP_LE.match(os.path.basename(path)):
+            sys.exit("Tên file mới phải là chữ thường không dấu, số, nối bằng hyphen, đuôi .jpg: %s" % os.path.basename(path))
     m = doc_manifest(args.article)
     m["anh"] = [a for a in m["anh"] if a["ten"] != args.ten]  # anh moi hoac lam lai: quay ve cho duyet
     if args.dai_dien:
@@ -412,6 +419,7 @@ def ghi(args):
         "alt": args.alt.strip(),
         "chu_thich": args.chu_thich.strip(),
         "mo_ta_media": (args.mo_ta_media or "").strip(),
+        "ghi_chu_duoi_anh": (args.ghi_chu_duoi_anh or "").strip(),
         "mo_ta": cho[args.ten]["mo_ta"],
         "url_website": args.url_website,
         "media_id": args.media_id,
@@ -421,6 +429,7 @@ def ghi(args):
         "tac_gia": args.tac_gia or "",
         "url_nguon": args.url_nguon or "",
         "kieu": args.kieu or "",
+        "ly_do_doi_ten": ly_do_doi_ten,
         "trang_thai": "cho_duyet",
     })
     os.makedirs(thu_muc(args.article), exist_ok=True)
@@ -432,7 +441,8 @@ def ghi(args):
 def kiem_chu(args):
     """Alt, chu thich, mo ta Media do agent viet theo noi dung anh that va ngu canh doan van (chot 01/12/2026)."""
     for ten, gia_tri in (("--alt", args.alt), ("--chu-thich", args.chu_thich),
-                         ("--mo-ta-media", getattr(args, "mo_ta_media", None))):
+                         ("--mo-ta-media", getattr(args, "mo_ta_media", None)),
+                         ("--ghi-chu-duoi-anh", getattr(args, "ghi_chu_duoi_anh", None))):
         if gia_tri and GACH.search(gia_tri):
             sys.exit("%s có em dash hoặc en dash, chỉ dùng hyphen" % ten)
     if not args.alt.strip() or len(args.alt.strip()) > MAX_ALT:
@@ -521,20 +531,24 @@ def kiem(args):
     cho = [c for c in cho if c["ten"] not in bo]  # nguoi dung da loai bo: khong can anh, khong kiem
     m = {t: a for t, a in m.items() if t not in bo}
     co = sum(1 for c in cho if c["ten"] in m)
+    def ten_file(c):  # ten file se tai len: ten that cua file anh (co the da doi theo --ly-do-doi-ten), chua co thi ten goi y
+        a = m.get(c["ten"])
+        return os.path.basename(a["file"]) if a and a.get("nguon") != "website" and a.get("file") else c["ten"]
     slug = slug_bai(args.article)
     if not slug:
         loi.append("Không đọc được slug bài ở phần A (dòng | Slug | ... |), chưa so được tên ảnh với slug bài")
-    can_tra = [] if args.khong_web else [c["ten"][:-4] if c["ten"].lower().endswith(".jpg") else c["ten"]
+    can_tra = [] if args.khong_web else [ten_file(c)[:-4] if ten_file(c).lower().endswith(".jpg") else ten_file(c)
                                          for c in cho if not (m.get(c["ten"]) or {}).get("url_da_tai")]
     ket_qua_web = slug_trung_website(can_tra)  # anh da tai len thi khong so voi chinh no
     ten_da_gap = set()
     for c in cho:
-        goc = c["ten"][:-4] if c["ten"].lower().endswith(".jpg") else c["ten"]
-        if not TEN_HOP_LE.match(c["ten"]):
-            loi.append("Tên file phải là chữ thường không dấu, số, nối bằng hyphen, đuôi .jpg: %s" % c["ten"])
-        if c["ten"] in ten_da_gap:
-            loi.append("Tên file bị lặp trong bài: %s" % c["ten"])
-        ten_da_gap.add(c["ten"])
+        tf = ten_file(c)
+        goc = tf[:-4] if tf.lower().endswith(".jpg") else tf
+        if not TEN_HOP_LE.match(tf):
+            loi.append("Tên file phải là chữ thường không dấu, số, nối bằng hyphen, đuôi .jpg: %s" % tf)
+        if tf in ten_da_gap:
+            loi.append("Tên file bị lặp trong bài: %s" % tf)
+        ten_da_gap.add(tf)
         if slug and bo_hau_to(goc) == bo_hau_to(slug):
             loi.append("Tên ảnh %s trùng slug bài (%s). Thêm từ mô tả nội dung ảnh, ví dụ %s-so-do.jpg"
                        % (c["ten"], slug, slug))
@@ -554,7 +568,7 @@ def kiem(args):
             loi += ["%s: %s" % (a["file"], x) for x in loi_chuan(f)]
         if not a["alt"] or len(a["alt"]) > MAX_ALT:
             loi.append("Alt của %s trống hoặc quá %d ký tự" % (c["ten"], MAX_ALT))
-        if GACH.search(a["alt"] + a.get("chu_thich", "") + a.get("mo_ta_media", "")):
+        if GACH.search(a["alt"] + a.get("chu_thich", "") + a.get("mo_ta_media", "") + a.get("ghi_chu_duoi_anh", "")):
             loi.append("Alt, chú thích hoặc mô tả Media của %s có em dash hoặc en dash, chỉ dùng hyphen" % c["ten"])
         if a["nguon"] == "video" and not (a.get("url_nguon") and a.get("tac_gia")):
             loi.append("%s là ảnh cắt từ video nhưng thiếu link video hoặc tên kênh (ghi lại với --url-nguon, --kenh, --nen)"
@@ -612,6 +626,10 @@ def main():
     p.add_argument("--alt", required=True, help="alt theo noi dung anh that va doan van, toi da 125 ky tu")
     p.add_argument("--chu-thich", required=True, help="chu thich hien duoi anh, dung noi dung anh va ngu canh doan van")
     p.add_argument("--mo-ta-media", help="mo ta trong thu vien Media; bo trong thi dung chu thich")
+    p.add_argument("--ghi-chu-duoi-anh", help="dong ghi chu hien duoi anh, tach khoi chu thich: nguon, ngay lay so lieu, "
+                   "luu y (so chung ca dong, uoc tinh). Khong viet ghi chu vao trong anh (chot 02/12/2026)")
+    p.add_argument("--ly-do-doi-ten", help="ten goi y trong bai ta dieu anh khong the hien: dat ten file moi theo noi dung "
+                   "anh, ghi ly do o day")
     p.add_argument("--dai-dien", action="store_true"); p.add_argument("--ghi-chu"); p.add_argument("--prompt")
     p.add_argument("--tac-gia", help="ten tac gia anh (nguoi-dung); anh video tu ghi tu --kenh, --nen")
     p.add_argument("--url-nguon", help="anh video: link video co moc thoi gian; anh nha-san-xuat: link trang san pham cua hang")

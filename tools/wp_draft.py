@@ -268,14 +268,18 @@ def insert_images(content, images, src_of, preview=False):
             # Anh cat tu video: chu thich ghi nguon anh, link toi video (nguoi dung chot 30/11/2026)
             cap += ' (Nguồn ảnh: <a href="%s" target="_blank" rel="nofollow noopener">%s</a>)' % (
                 html.escape(a["url_nguon"]), html.escape(a["tac_gia"]))
+        # Ghi chu duoi anh (nguon, ngay lay so lieu, luu y) tach khoi chu thich mo ta anh, khong ve vao anh (chot 02/12/2026)
+        note = a.get("ghi_chu_duoi_anh", "").strip()
+        note = ('\n<p style="text-align:center;font-size:14px"><em>Ghi chú: %s</em></p>'
+                % html.escape(hoa_dau(note).rstrip(".") + ".")) if note else ""
         if preview:
-            return ('<figure class="aligncenter"><img src="%s" alt="%s"%s><figcaption>%s</figcaption></figure>'
-                    % (html.escape(src_of(a)), html.escape(hoa_dau(a["alt"])), size, cap))
+            return ('<figure class="aligncenter"><img src="%s" alt="%s"%s><figcaption>%s</figcaption></figure>%s'
+                    % (html.escape(src_of(a)), html.escape(hoa_dau(a["alt"])), size, cap, note))
         mid = a.get("media_id")
         img = '<img class="size-full%s" src="%s" alt="%s"%s>' % (
             " wp-image-%d" % mid if mid else "", html.escape(src_of(a)), html.escape(hoa_dau(a["alt"])), size)
-        return '[caption id="%s" align="aligncenter" width="%d"]%s %s[/caption]' % (
-            "attachment_%d" % mid if mid else "", w or 820, img, cap)
+        return '[caption id="%s" align="aligncenter" width="%d"]%s %s[/caption]%s' % (
+            "attachment_%d" % mid if mid else "", w or 820, img, cap, note)
     return re.sub(r"<p>@@ANH:([^@]+)@@</p>", repl, content)
 
 
