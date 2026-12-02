@@ -10,5 +10,5 @@ Cập nhật: 01/12/2026 giờ VN. Mỗi lượt đọc file này sau `DIEU_PHOI
 ## Trạng thái từ khóa
 
 - Trạng thái thật của từng từ khóa đọc trên bảng, không ghi lại ở đây.
-- 26/11/2026 người dùng chốt xóa sạch dữ liệu cũ trên bảng; 11 từ khóa cũ có dấu `da_xoa/<id>` để `doi_chieu_bang.py` không nạp lại. 30/11/2026 người dùng chốt xóa file bài blog và danh mục cũ trên repo (commit e66edd7); bản nháp WordPress, Trang nháp 8548, 8549 giữ nguyên.
+- 26/11/2026 người dùng chốt xóa sạch dữ liệu cũ trên bảng; 11 từ khóa cũ có dấu `da_xoa/<id>` để `doi_chieu_bang.py` không nạp lại. 30/11/2026 người dùng chốt xóa file bài blog và danh mục cũ trên repo (commit e66edd7); bản nháp WordPress, Trang nháp 8548 giữ nguyên. 02/12/2026 người dùng chốt bỏ danh mục 0.6m (website chưa có sản phẩm chống cháy nổ): Trang nháp 8549 vào Thùng rác, xóa Media 8551-8555, viết lại bài blog 4147 (từ khóa `den-chong-chay-no-0-6m-k7m3` trên bảng).
 - Người dùng nạp lại hoặc bấm Tiếp tục một từ khóa cũ: tra bảng lưu trữ ở `dieu_phoi/luu_tru.md` mục 9.2 để biết `draft_id`, bài trùng slug trên website và câu hỏi còn mở.
