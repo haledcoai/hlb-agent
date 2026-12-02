@@ -198,7 +198,7 @@ def ghi(args):
         "diem_tinh": diem_tinh,
         "loi_bat_buoc": args.loi_bat_buoc,
         "nguong": NGUONG,
-        "ket_luan": "DAT" if dat else "CAN_SUA",
+        "ket_luan": "DAT" if dat else ("KHONG_DAT" if diem_tinh < 60 else "CAN_SUA"),
         "vong": args.vong,
         "che_do": args.che_do,
         "thoi_gian": gio_vn(),

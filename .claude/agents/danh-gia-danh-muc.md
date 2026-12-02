@@ -47,7 +47,7 @@ Dữ liệu đối chiếu nằm ở `nghien_cuu/DM_<slug>/`: `danh_muc.json` (I
 Thang 100 điểm, cần điểm tính ngưỡng (tổng + điểm trừ chỉ vì chờ người dùng) từ 95/100 và không còn lỗi bắt buộc. Luôn ghi dạng x/100.
 - **ĐẠT:** được đưa lên Trang nháp để người dùng duyệt. Agent không ghi lên danh mục.
 - **CẦN SỬA:** dưới 95 hoặc còn lỗi bắt buộc.
-- **KHÔNG ĐẠT:** dưới 60, hoặc có thông tin bịa, sai giá, sai thông số, model không thuộc danh mục, nói xấu thương hiệu.
+- **KHÔNG ĐẠT:** điểm tính ngưỡng dưới 60 (`phieu_duyet.py` tự ra kết luận này). Thông tin bịa, sai giá, sai thông số, model không thuộc danh mục, nói xấu thương hiệu là lỗi bắt buộc (phiếu ra CẦN SỬA khi điểm từ 60), ghi rõ "viết lại phần bị lỗi" trong cách sửa.
 
 Lỗi bắt buộc: các mục mức BB trong checklist, gồm LỖI script đã xác nhận, thông tin sai hoặc không nguồn, sai kiến thức chiếu sáng, model ngoài danh mục, số đếm sai, sai danh mục cha/con, ý sai của nội dung cũ còn sót, phép tính sai, vi phạm 4 quy tắc cốt lõi, heading lệch outline đã chốt.
 

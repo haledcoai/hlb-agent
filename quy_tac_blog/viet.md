@@ -57,7 +57,7 @@ Quy tắc trình bày dưới đây người dùng chốt ngày 28/10/2026, áp 
 ### Câu, đoạn và định dạng
 - **Câu:** câu khẳng định, tốt nhất 15-30 từ (01/12/2026). Câu từ 35 từ trở lên thì ngắt.
 - **Đoạn:** 2-4 câu, tốt nhất 2,5-3 dòng (khoảng 50-70 từ), không để quá 4 dòng (khoảng 80 từ) mà không ngắt. Giữa các đoạn có khoảng cách.
-- **Quan hệ từ** để các câu, đoạn nối mạch, người đọc muốn đọc tiếp: nhưng, tuy nhiên, mặc dù, vì vậy, trong khi, dựa theo, một số, không những... mà còn, không chỉ... mà còn. Dùng đa dạng, mỗi kiểu không lặp quá 2 lần trong bài (mục 5).
+- **Quan hệ từ** để các câu, đoạn nối mạch, người đọc muốn đọc tiếp: nhưng, tuy nhiên, mặc dù, vì vậy, trong khi, dựa theo, một số, không những... mà còn, không chỉ... mà còn. Dùng đa dạng, không dồn vào một kiểu. Giới hạn 1-2 lần mỗi kiểu chỉ áp cho các câu nối ở phần "Cấm" của mục 5 ("Điều này", "Ngoài ra", "Bên cạnh đó", "Việc...", "Không chỉ... mà còn"); "nhưng", "tuy nhiên", "vì vậy" không bị giới hạn số lần.
 - **Gạch đầu dòng** khi liệt kê từ 3 ý ngắn, thay cho đoạn chữ dài, để người đọc quét nhanh. Gạch đầu dòng mô tả nhiều mục thì viết **tên mục in đậm + dấu hai chấm**, rồi đến mô tả (01/12/2026).
 - **Bảng** khi so sánh từ 3 tiêu chí trở lên, tối đa 5 cột để đọc được trên điện thoại.
 - **In đậm** ý chính khi liệt kê hoặc cần nhấn mạnh (con số quan trọng, kết luận, lưu ý). Không in đậm dày đặc làm mất tác dụng.

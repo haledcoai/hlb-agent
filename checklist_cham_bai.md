@@ -1,6 +1,6 @@
 # CHECKLIST CHẤM BÀI BLOG HLB
 
-Phiên bản: 28/10/2026 (thêm quy tắc trình bày người dùng chốt 28/10), thang chấm v3. Agent đánh giá (Leader Content) dùng file này cùng `quy_tac_cham.md` mỗi lần chấm bài blog `Bai_*.md`.
+Phiên bản: 02/12/2026 (đồng bộ với `quy_tac_blog/viet.md`: quan hệ từ, kết bài, D7), thang chấm v3. Agent đánh giá (Leader Content) dùng file này cùng `quy_tac_cham.md` mỗi lần chấm bài blog `Bai_*.md`.
 
 Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã có trong Instructions hoặc Knowledge (số trong ngoặc là mục của `quy_tac_cham.md`), xếp theo 6 tiêu chí chấm để biết trừ điểm ở đâu. Khi Instructions hoặc Knowledge đổi một quy tắc có trong đây, sửa luôn mục tương ứng.
 
@@ -41,7 +41,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 | D4 | Tính lại mọi phép tính bằng Python. Đủ giả định; UF, MF khoảng 0,8 (xưởng bụi MF thấp hơn) hoặc nêu lý do dùng số khác; số đèn làm tròn lên; có lưu ý cần mô phỏng DIALux theo mặt bằng thật (4) | Tính sai BB, thiếu giả định hoặc lưu ý NS |
 | D5 | Mã tiêu chuẩn có trong `tieu_chuan_da_kiem.csv` hoặc có nguồn, hoặc `[CẦN KIỂM TRA]`. Giá trị cụ thể (mức lux) đúng văn bản. Không dùng bản đã bị thay thế (4) | Sai giá trị (đã mở nguồn) BB, bản cũ NS |
 | D6 | Bảo hành: HALEDCO và dòng BUFO, B-series, B8 DX 2 năm; hãng khác thường 2 năm; Philips theo từng model, không viết chung 24 tháng (2) | Sai thời hạn BB, thêm điều kiện ngoài nguồn NS |
-| D7 | Chính sách, dịch vụ chỉ dùng những gì được phép (2). Điểm đang chờ xác nhận để `[CHỜ XÁC NHẬN]` hoặc không nêu | BB |
+| D7 | Chính sách, dịch vụ chỉ dùng những gì được phép (2). Điểm đang chờ xác nhận (file tổng hợp mục 5) thì không nêu, hoặc để `[CẦN KIỂM TRA: ...]` | BB |
 | D8 | Không có câu cấm chép từ website (3) | BB |
 | D9 | Không bịa dự án, khách hàng, chứng nhận, số liệu thị trường. Kiến thức chung (IP, Ra, PF, tuổi thọ, góc chiếu) viết đúng (4) | BB |
 | D10 | Không chép câu, đoạn, bảng của bài đối thủ. Script: trùng từ 25 từ liền nhau là LỖI, từ 10 từ là cảnh báo (4) | 25 từ BB, 10 từ NS |
@@ -75,7 +75,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 | G2 | Không lặp ý giữa các phần; mỗi phần đúng phạm vi của heading (6) | NS |
 | G3 | Thuật ngữ theo Knowledge mục 7, giải thích ngắn ở lần đầu, thống nhất cả bài (6) | NS |
 | G4 | Xưng "chúng tôi" hoặc "HLB", gọi người đọc là "bạn" ("khách hàng" khi nói chính sách, báo giá; nhóm B2B gọi đích danh); không "quý khách", "mình", "HLB chúng tôi"; tiếng Việt đơn giản, không dịch gượng (6) | NS |
-| G5 | Câu 15-30 từ (từ 35 từ phải ngắt); đoạn 2-4 câu, 2,5-3 dòng, không quá 4 dòng (khoảng 80 từ); quan hệ từ dùng đa dạng để nối mạch, câu nối mỗi kiểu không quá 1-2 lần; định dạng số đúng (4) | NS |
+| G5 | Câu 15-30 từ (từ 35 từ phải ngắt); đoạn 2-4 câu, 2,5-3 dòng, không quá 4 dòng (khoảng 80 từ); quan hệ từ dùng đa dạng để nối mạch, không dồn vào một kiểu; câu nối "Điều này", "Ngoài ra", "Bên cạnh đó", "Việc...", "Không chỉ... mà còn" mỗi kiểu không quá 1-2 lần ("nhưng", "tuy nhiên", "vì vậy" không giới hạn số lần); định dạng số đúng (4) | NS |
 | G8 | Liệt kê từ 3 ý dùng gạch đầu dòng, mục mô tả viết "**Tên mục:** mô tả"; ý chính, con số quan trọng in đậm, không in đậm dày đặc (4) | NS |
 | G9 | Giọng kỹ sư tư vấn (6, bộ giọng văn 01/12/2026): số liệu hoặc căn cứ thay tính từ chung, tính từ quảng cáo ("cao cấp", "nổi trội") không đứng một mình; lợi ích kèm lý do ("nhờ ..."); cam kết kèm điều kiện; dám khuyên phương án an toàn hoặc rẻ hơn khi đúng; thân bài tư vấn, phần bán dồn về cuối; không từ làm yếu "khá tốt", "tương đối tốt"; FAQ có/không mở bằng "Có." hoặc "Không."; cụm từ khóa không lặp nguyên quá 2 lần trong một đoạn | NS |
 | G6 | Bài lắp đặt, đấu nối có lưu ý an toàn điện và làm việc trên cao đúng ở bước có rủi ro (6) | NS |
@@ -93,7 +93,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 | S6 | Bảng dùng khi so sánh từ 3 tiêu chí, tối đa 5 cột, hàng xếp theo thứ tự dễ đọc (6) | NS |
 | S7 | Ảnh `[ẢNH: nội dung ảnh \| alt \| tên file]`, alt dưới 125 ký tự, tên file không trùng slug, mô tả khớp đoạn chứa ảnh; nội dung, alt, tên file chỉ nói điều ảnh nhìn thấy được, không ghi "lắp đúng cách", "đạt chuẩn", vật liệu (Knowledge 9.5, chốt 02/12/2026). Số lượng: H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh (trừ FAQ, kết bài, mục có ảnh người dùng đã loại bỏ: `loai_bo` trong `anh/<bài>/anh.json`). Vị trí: ảnh hướng dẫn, giải thích ở trên hoặc cạnh đoạn mô tả; ảnh minh họa, chứng minh kết quả sau đoạn nội dung (4, 7). Chỗ ảnh phải là ảnh thật được (sản phẩm, cảnh lắp đặt) hoặc sơ đồ, bảng; không có chỗ ảnh "trang kết quả Google", danh sách nguồn; ảnh đầu bài không phải bảng, sơ đồ (Knowledge 9.5, chốt 01/12/2026) | Thiếu alt, trùng slug BB; còn lại NS |
 | S8 | FAQ 3-5 câu, trước kết bài, mỗi câu trả lời 40-80 từ, trả lời thẳng ở câu đầu, không lặp thân bài (7) | NS |
-| S9 | Kết bài là H2 cuối (sau FAQ): tóm tắt, đánh giá cả bài, khuyến nghị theo từng trường hợp, có từ khóa chính, không mở bằng "Tóm lại", "Nhìn chung", không chép nguyên câu thân bài, không mâu thuẫn thân bài (4) | NS |
+| S9 | Kết bài là H2 cuối (sau FAQ): lời khuyên chính gói trong 1-2 câu ở đầu kết bài, rồi tóm tắt, đánh giá cả bài, khuyến nghị theo từng trường hợp; ưu tiên có từ khóa chính (thiếu thì trừ ở S3, không trừ lại ở đây); không mở bằng "Tóm lại", "Nhìn chung", không chép nguyên câu thân bài, không mâu thuẫn thân bài (4) | NS |
 | S12 | Mỗi H2 (trừ FAQ, kết bài) có câu kết chốt ý và gợi ra câu hỏi H2 sau trả lời, có thông tin, không phải câu dẫn rỗng (4) | NS |
 | S10 | Phần C đủ: placeholder kèm vị trí, nguồn (URL, ngày), link chưa xác minh, đề xuất link từ bài cũ, ảnh, schema, chênh lệch trên website, điểm cần người dùng quyết; bài viết lại có ý bài gốc đã bỏ và lý do (7) | Placeholder phần B thiếu ở C: BB; thiếu mục khác: NS |
 | S11 | Phần B không quá 5 chỗ `[CẦN BỔ SUNG]`. Quá thì hook chặn đăng nháp: gom danh sách dữ liệu cần bổ sung | 2b |

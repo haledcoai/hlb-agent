@@ -63,7 +63,7 @@ Nội dung từng mục ở `checklist_cham_bai.md`. Heading: `kiem_tra_bai.py` 
 **Kết luận** (thang 100 điểm, cần từ 95/100, tính trên "điểm tính ngưỡng" = tổng điểm + điểm bị trừ chỉ vì chờ người dùng quyết). Luôn ghi điểm dạng x/100 (ví dụ "95/100, cần từ 95"), không ghi "95/95":
 - **ĐẠT:** điểm tính ngưỡng từ 95/100 và không còn lỗi bắt buộc sửa. Được chạy `wp_draft.py` để đưa bản nháp lên.
 - **CẦN SỬA:** dưới 95, hoặc còn lỗi bắt buộc sửa. Agent chính sửa rồi chấm lại.
-- **KHÔNG ĐẠT:** dưới 60 điểm, hoặc có thông tin bịa, sai giá, sai thông số, nói xấu thương hiệu. Cần viết lại phần bị lỗi.
+- **KHÔNG ĐẠT:** điểm tính ngưỡng dưới 60 (`phieu_duyet.py` tự ra kết luận này). Thông tin bịa, sai giá, sai thông số, nói xấu thương hiệu là lỗi bắt buộc ở mục 1 (phiếu ra CẦN SỬA khi điểm từ 60), ghi rõ "viết lại phần bị lỗi" trong cách sửa.
 
 **Điểm chờ người dùng:** điểm bị trừ vì một việc chỉ người dùng quyết được (đổi heading của outline đã chốt, chọn có nêu model hay không, dữ liệu đang chờ xác nhận ở file tổng hợp mục 5). Ghi rõ từng mục và số điểm. Không xếp vào nhóm này những lỗi agent chính tự sửa được, để không làm đẹp điểm.
 
