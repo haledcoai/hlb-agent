@@ -488,7 +488,7 @@ function anhTienDo(r) {
   const thieu = Array.isArray(r.anh_thieu) ? r.anh_thieu : [];
   if (!tong && !rs.length) return "";
   return `<p class="hint" style="margin-top:10px">Ảnh: đã có ${rs.length - loai}/${tong}, bạn đã duyệt ${duyet}${cho ? `, còn ${cho} chờ bạn duyệt` : ""}${loai ? `, đã loại bỏ ${loai} ảnh thừa` : ""}.${thieu.length ? ` Agent còn thiếu: ${thieu.map(esc).join(", ")}.` : ""}
-    ${rs.length ? ` <button class="btn ghost" type="button" data-go="anh" data-bai="${esc(key)}">Mở tab Kiểm duyệt hình ảnh</button>` : ""}</p>`;
+    ${rs.length && r.trang_thai !== "cho_duyet_anh" ? ` <button class="btn ghost" type="button" data-go="anh" data-bai="${esc(key)}">Mở tab Kiểm duyệt hình ảnh</button>` : ""}</p>`;
 }
 
 const DUNG_BTN = dis => `<button class="btn stop" type="button" data-act="dung" ${dis}>Tạm dừng</button>`;
@@ -603,10 +603,9 @@ function actionHtml(r) {
       </div><div class="msg err" data-err hidden></div></div>`;
   if (t === "cho_duyet_anh") return `<div class="panel act box">
       <h3>Duyệt ảnh</h3>
-      <p class="hint">Duyệt, yêu cầu làm lại hoặc loại bỏ ảnh thừa ở tab Kiểm duyệt hình ảnh. Xong thì quay lại bấm nút bên dưới.</p>${anhTienDo(r)}
+      <p class="hint">Duyệt, yêu cầu làm lại hoặc loại bỏ ảnh thừa ở tab Kiểm duyệt hình ảnh. Duyệt hoặc loại bỏ xong ảnh cuối cùng thì bảng tự báo Agent chèn ảnh vào bản nháp, bạn không cần bấm thêm.</p>${anhTienDo(r)}
       <div class="actions">
         <button class="btn main" type="button" data-go="anh" data-bai="${esc((r.file_bai || "").replace(/\.md$/, ""))}">Mở tab Kiểm duyệt hình ảnh</button>
-        <button class="btn ok" type="button" data-act="anh_xong" ${dis}>Đã duyệt ảnh xong</button>
         <button class="btn stop" type="button" data-act="dung" ${dis}>Tạm dừng</button>
       </div><div class="msg err" data-err hidden></div></div>`;
   if (t === "can_xu_ly") return `<div class="panel stopbox box">
@@ -940,6 +939,34 @@ async function act(r, kind, btn) {
   }
 }
 
+// Duyệt xong ảnh cuối cùng thì tự chuyển sang hoàn thiện, không bắt người dùng bấm "Đã duyệt ảnh xong" (chốt 02/12/2026).
+// Đủ điều kiện: Agent không còn thiếu ảnh, mọi ảnh của bài đã "duyet" hoặc "loai_bo", không ảnh nào chờ duyệt hay làm lại.
+const daTuChuyen = new Set();
+function anhDaXong(r) {
+  const key = (r.file_bai || "").replace(/\.md$/, ""), rs = anh.filter(a => a.bai === key);
+  if (!rs.length || (Array.isArray(r.anh_thieu) && r.anh_thieu.length)) return false;
+  const loai = rs.filter(a => a.trang_thai === "loai_bo").length, tong = (r.anh_tong || rs.length) - loai;
+  const duyet = rs.filter(a => a.trang_thai === "duyet").length;
+  return duyet >= tong && rs.every(a => a.trang_thai === "duyet" || a.trang_thai === "loai_bo");
+}
+let henQuetTimer = null;
+function henQuetAnhXong() { clearTimeout(henQuetTimer); henQuetTimer = setTimeout(quetAnhXong, 800); }
+async function quetAnhXong() {
+  if (!db || readOnly) return;
+  for (const r0 of rows.filter(x => x.trang_thai === "cho_duyet_anh" && !daTuChuyen.has(x.id) && anhDaXong(x))) {
+    daTuChuyen.add(r0.id);
+    try {
+      const d = await db.doc("tu_khoa/" + r0.id).get();
+      const r = { ...r0, ...(d.data() || {}) };
+      if (d.exists === false || r.trang_thai !== "cho_duyet_anh" || !anhDaXong(r)) { daTuChuyen.delete(r0.id); continue; }
+      const t = now(), lich = Array.isArray(r.lich_su) ? r.lich_su : [];
+      await db.doc("tu_khoa/" + r.id).update({ trang_thai: "cho_hoan_thien", cap_nhat: t, goi_agent_luc: t, goi_agent_kq: null, goi_agent_loi: null,
+        lich_su: [...lich, { luc: t, ai: "ban", viec: "Duyệt xong toàn bộ ảnh (bảng tự chuyển sang hoàn thiện)" }] });
+      flash(await fireAgent(`Bảng điều phối: đã duyệt xong ảnh cho từ khóa "${r.tu_khoa}" (${r.id}).`)); ghiKetQuaGoi([r.id]);
+    } catch (e) { daTuChuyen.delete(r0.id); }
+  }
+}
+
 function flash(m) { $("#runInfo").textContent = m; }
 async function ghiKetQuaGoi(ids) { for (const id of ids) { try { await db.doc("tu_khoa/" + id).update({ goi_agent_kq: fireOk ? "ngay" : fireChuaRo ? "chua_ro" : "dinh_ky", goi_agent_loi: fireOk || fireChuaRo ? null : fireLoi, goi_agent_chi_tiet: fireChiTiet }); } catch (e) {} } }
 async function goiLai(r, b) {
@@ -1103,10 +1130,10 @@ $("#addForm").addEventListener("submit", async e => {
   // Lỗi ở quyền người xem hay kết nối gọi Agent không được làm đứng trang: vẫn đăng ký dữ liệu bên dưới
   try { const user = await claude.use("user"); if (user && (await user.can("data.write")) === false) readOnly = true; } catch (e) {}
   claude.use("mcp").then(m => { mcp = m; }).catch(() => { mcp = null; });
-  db.collection("tu_khoa").onSnapshot(s => { rows = s.docs.map(d => ({ id: d.id, ...d.data() })); if (!selId) { const f = rows.find(r => cls(r) === "you"); if (f) selId = f.id; } render(); },
+  db.collection("tu_khoa").onSnapshot(s => { rows = s.docs.map(d => ({ id: d.id, ...d.data() })); if (!selId) { const f = rows.find(r => cls(r) === "you"); if (f) selId = f.id; } render(); henQuetAnhXong(); },
     () => { $("#list").innerHTML = `<div class="empty">Mất kết nối dữ liệu. Tải lại trang.</div>`; });
   db.doc("cau_hinh/chung").onSnapshot(d => { cfg = d.data() || {}; render(); }, () => {});
-  db.collection("anh").onSnapshot(q => { anh = q.docs.map(d => ({ id: d.id, ...d.data() })); render(); }, () => {});
+  db.collection("anh").onSnapshot(q => { anh = q.docs.map(d => ({ id: d.id, ...d.data() })); render(); henQuetAnhXong(); }, () => {});
   db.collection("yeu_cau").onSnapshot(q => { yeuCau = q.docs.map(d => ({ id: d.id, ...d.data() })); render(); }, () => {});
   db.doc("cham_bai/tong_hop").onSnapshot(d => { cham = d.exists ? d.data() : null; render(); }, () => {});
 })();
