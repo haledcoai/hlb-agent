@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "Ví dụ ký hiệu theo nhãn ghi trên trang HALEDCO HLEP4-50W. Đây là sơ đồ ký hiệu, không phải ảnh nhãn thật; nhãn của lô hàng lấy theo giấy chứng nhận.",
       "mo_ta": "Nhãn đèn chống nổ có ký hiệu Ex và IP được chú thích từng phần",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8597,
       "dai_dien": false,
       "ghi_chu": "Sơ đồ ký hiệu vẽ Python theo nhãn trang HALEDCO HLEP4-50W; T6 khoảng 85°C theo bài. Không phải ảnh nhãn thật. Làm lại 02/12/2026: bỏ phụ đề và chân trang trong ảnh, chuyển sang ghi chú dưới ảnh.",
       "prompt": "",
@@ -19,7 +19,11 @@
       "url_nguon": "",
       "kieu": "so-do",
       "ly_do_doi_ten": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/nhan-den-chong-no-ky-hieu-ex-ip-chu-thich-tung-phan-50w.jpg",
+      "sha_da_tai": "bfd7f2e97b1cae4a0dbcccb2895ec52cac4adb935e1b0bc876343ffe84836d25",
+      "chu_thich_da_ghi": "Sáu ô ký hiệu Ex, d, IIB, T6, Gb và IP66 đánh số 1-6, bên dưới là lời giải nghĩa từng phần; IP66 chỉ nói về bụi và nước"
     },
     {
       "ten": "so-do-bo-tri-6-den-chong-no-50w-kho-8x12m.jpg",
@@ -31,7 +35,7 @@
       "ghi_chu_duoi_anh": "Số đèn là ước lượng, cần mô phỏng bằng DIALux theo mặt bằng thực tế.",
       "mo_ta": "Sơ đồ bố trí 6 đèn 50W xếp 2 hàng x 3 đèn trong kho 8 x 12 m",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8598,
       "dai_dien": false,
       "ghi_chu": "luoi_bo_tri(12, 8, 3, 2). Số theo bài: 6 đèn, cách khoảng 4 m. Ước lượng, cần DIALux. Làm lại 02/12/2026: bỏ phụ đề và chân trang trong ảnh.",
       "prompt": "",
@@ -39,7 +43,11 @@
       "url_nguon": "",
       "kieu": "so-do",
       "ly_do_doi_ten": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-bo-tri-6-den-chong-no-50w-kho-8x12m.jpg",
+      "sha_da_tai": "cec3af186235b1e4d3beb8f92a18d0fa494bfb56bef24b8ae6c22c700a493ffd",
+      "chu_thich_da_ghi": "Sáu đèn 50W xếp 2 hàng x 3 đèn trong kho 8 x 12 m, các đèn cách nhau khoảng 4 m; bài tính được 5 đèn nhưng chọn 6 đèn để xếp lưới đều"
     },
     {
       "ten": "bang-so-sanh-so-den-chong-no-40w-50w-100w-kho-8x12m.jpg",
@@ -51,7 +59,7 @@
       "ghi_chu_duoi_anh": "Ước tính với hệ số sử dụng UF = 0,8, hệ số bảo trì MF = 0,8, độ rọi trung bình 200 lux; cần tính bằng DIALux theo mặt bằng thực tế.",
       "mo_ta": "Bảng so sánh số đèn 40W, 50W và 100W cho kho 8 x 12 m ở 200 lux",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8599,
       "dai_dien": false,
       "ghi_chu": "Số lấy từ bài: UF 0,8, MF 0,8, 5.200/6.500/13.000 lm, 6/5/3 đèn, 240W/250W/300W. Làm lại 02/12/2026: bỏ phụ đề và chân trang trong ảnh.",
       "prompt": "",
@@ -59,7 +67,11 @@
       "url_nguon": "",
       "kieu": "so-do",
       "ly_do_doi_ten": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bang-so-sanh-so-den-chong-no-40w-50w-100w-kho-8x12m.jpg",
+      "sha_da_tai": "60ae2a859c6324588dbfb435aead3b40c1081835bf1c81d65be5dfe563fdb4cb",
+      "chu_thich_da_ghi": "Kho 8 x 12 m ở 200 lux cần 6 đèn 40W, 5 đèn 50W hoặc 3 đèn 100W, kèm quang thông một đèn và tổng công suất"
     },
     {
       "ten": "dau-cap-chong-no-lap-kin-dung-cach-tren-den-50w.jpg",
@@ -71,7 +83,7 @@
       "ghi_chu_duoi_anh": "Ảnh lấy từ trang Hasoco, ô phóng to là một phần của chính ảnh đèn bên trái. Ảnh chỉ cho thấy đầu cáp, không chứng minh đầu cáp đã lắp đúng chuẩn.",
       "mo_ta": "Đầu cáp chống nổ lắp kín đúng cách trên đèn 50W",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8600,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Hasoco, đã cắt bỏ logo, chữ của bên trung gian. Ghép từ một ảnh thật của trang Hasoco: toàn thân và phóng to đầu cáp. Ảnh không chứng minh đầu cáp đã lắp đúng chuẩn; chú thích chỉ tả cái thấy. Làm lại 02/12/2026: bỏ hai dòng chữ dưới ô, đổi tên file theo ảnh.",
       "prompt": "",
@@ -79,7 +91,11 @@
       "url_nguon": "https://hasoco.vn/den-led-chong-chay-no-nha-xuong-50w",
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "Tên gợi ý trong bài là lap-kin-dung-cach, khẳng định đầu cáp lắp kín đúng cách; ảnh chỉ cho thấy đầu cáp đồng trên đèn tròn Hasoco, không chứng minh lắp kín hay đúng chuẩn.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/dau-cap-dong-tren-den-chong-no-tron-hasoco.jpg",
+      "sha_da_tai": "560c2238bf2c564a28540c332f82ba695dce0061fa7a8b97f5c224ec5b8b1020",
+      "chu_thich_da_ghi": "Ảnh bên trái là đèn chống nổ tròn của Hasoco nhìn toàn thân, ảnh bên phải phóng to đầu cáp đồng nơi dây dẫn vào thân đèn"
     },
     {
       "ten": "ba-dang-den-chong-no-50w-tron-treo-tran-pha-bulb-e27.jpg",
@@ -91,7 +107,7 @@
       "ghi_chu_duoi_anh": "Ảnh Zalaa là ảnh chung cả dòng ba cỡ, không riêng bản 50W. Ảnh đèn pha lấy trên trang Duhal, chưa xác nhận đúng mã DCN2050.",
       "mo_ta": "Ba dạng đèn chống cháy nổ 50W gồm đèn tròn treo trần, đèn pha và bulb E27 trong chụp đặt cạnh nhau",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8601,
       "dai_dien": false,
       "ghi_chu": "Ghép lưới 3 ảnh thật: HALEDCO HLEP4-50W (haledco.com), Duhal DCN2050 (duhal.com.vn), Zalaa E27 (zalaa.vn). Ảnh ghép bố cục, không phải ảnh lắp đặt. Làm lại 02/12/2026: bỏ nhãn dưới ô, tên model và thứ tự ghi ở chú thích.",
       "prompt": "",
@@ -99,7 +115,11 @@
       "url_nguon": "",
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/ba-dang-den-chong-no-50w-tron-treo-tran-pha-bulb-e27.jpg",
+      "sha_da_tai": "40c7f23698d33893b11426eadea833fdb4aa860df558e3c3602b3963081b214b",
+      "chu_thich_da_ghi": "Từ trái sang phải: đèn tròn treo trần HALEDCO HLEP4-50W, đèn pha Duhal và bulb E27 Zalaa trong chụp"
     },
     {
       "ten": "den-chong-chay-no-hodiled-ho-cnexp-50-than-mang-chup-pc.jpg",
@@ -111,7 +131,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn chống cháy nổ Hodiled HO-CNEXP-50 thân máng chụp nhựa PC",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8602,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Hodiled, đã cắt bỏ logo, chữ của bên trung gian. Ảnh Hodiled trên trang Hoàng Phát Lighting (ảnh 350 px), làm lại 02/12/2026: cắt bỏ logo HODILED và chữ PHILIPS, bỏ nhãn trong ảnh. Ảnh chi tiết cùng trang có watermark Hoàng Phát nên không dùng; không có ảnh đúng dạng máng chụp PC nên giữ ảnh này. Hình là thân tròn, không phải máng như trang tả. Trang nguồn ghi thân máng và chụp nhựa PC, ảnh trên trang cho thấy dạng tròn. Đổi tên file 02/12/2026, ảnh không đổi.",
       "prompt": "",
@@ -120,7 +140,10 @@
       "kieu": "",
       "ly_do_doi_ten": "Tên gợi ý trong bài có than-mang-chup-pc theo trang nguồn (ghi thân máng, chụp nhựa PC); ảnh cho thấy thân tròn có cánh tản nhiệt, không thấy dạng máng hay chụp PC.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-chong-chay-no-hodiled-ho-cnexp-50-than-tron-vo-cam.jpg",
+      "sha_da_tai": "8a05461c26314bd831f456aaea43579d1fcfa43ceb2570452e1349f211cbbb32",
+      "chu_thich_da_ghi": "Hodiled HO-CNEXP-50: thân tròn màu cam, cánh tản nhiệt quanh mặt đèn, chip LED ở giữa và hộp đấu nối phía sau"
     },
     {
       "ten": "anh-ghep-cac-mau-den-led-chong-chay-no-50w-pha-tron-bulb.jpg",
@@ -132,7 +155,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Ảnh ghép các mẫu đèn chống cháy nổ 50W thật gồm đèn pha, đèn tròn treo trần và bulb E27 trong chụp của các hãng trong bài",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8603,
       "dai_dien": true,
       "ghi_chu": "Ghép lưới 7 ảnh thật từ trang nguồn (Hodiled qua Hoàng Phát Lighting, Duhal, Hasoco, Zalaa, Lizuvi, duhalmall, HALEDCO). Làm lại 02/12/2026: cắt bỏ logo HODILED và chữ PHILIPS khỏi ảnh Hodiled, bỏ nhãn tên model trong ảnh (tên model nằm ở chú thích). Ảnh Hasoco là ảnh đèn trên trang Hasoco. Ảnh HALEDCO giữ chữ mờ của hãng trên thân đèn. Ghi lại 02/12/2026: mô tả Media đúng bảy ô, bỏ câu quy trình.",
       "prompt": "",
@@ -141,7 +164,10 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/anh-ghep-cac-mau-den-led-chong-chay-no-50w-pha-tron-bulb.jpg",
+      "sha_da_tai": "b3996ebc31d0fc5c06fc68104746183a9421f19d5d807d77710337ea2e763f7c",
+      "chu_thich_da_ghi": "Bảy mẫu đèn trong bài, từ trái sang phải, hàng trên xuống: Hodiled HO-CNEXP-50, Duhal DCN2050, Hasoco BAT95R1-50, bulb E27 Zalaa, Lizuvi BAT95T, Duhal DCN0502 và HALEDCO HLEP4-50W"
     },
     {
       "ten": "den-pha-chong-no-duhal-dcn2050-hop-kim-nhom-kinh-cuong-luc.jpg",
@@ -153,7 +179,7 @@
       "ghi_chu_duoi_anh": "Ảnh trên trang Duhal của đèn pha chống nổ 50W (trang ghi mã FCN0501), chưa xác nhận là đúng bản DCN2050.",
       "mo_ta": "Đèn pha chống nổ Duhal DCN2050 thân hợp kim nhôm mặt kính cường lực",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8604,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Duhal, đã cắt bỏ logo, chữ của bên trung gian. Ảnh fcn-4632.png lấy từ trang Duhal (mã URL FCN0501; bài đã ghi mâu thuẫn mã). Không chắc ảnh là đúng bản DCN2050, cần đối chiếu. Làm lại 02/12/2026: bỏ nhãn tên model trong ảnh; chú thích bỏ 'chỉnh hướng được trên giá' vì ảnh không thấy giá. Vật liệu hợp kim nhôm, kính cường lực theo trang Duhal nên giữ tên file.",
       "prompt": "",
@@ -161,7 +187,11 @@
       "url_nguon": "https://duhal.com.vn/den-pha-led-chong-no-50w-fcn0501",
       "kieu": "",
       "ly_do_doi_ten": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-pha-chong-no-duhal-dcn2050-hop-kim-nhom-kinh-cuong-luc.jpg",
+      "sha_da_tai": "444c59ab6e61fc0fb0f9ebd69c27d754c05e19d5ba13fe2508570b0e51313bf6",
+      "chu_thich_da_ghi": "Đèn pha vuông thân vàng trong ảnh trên trang Duhal: khung viền có vít, mặt phẳng phủ nhiều chip LED, khối tản nhiệt phía sau"
     },
     {
       "ten": "den-chong-chay-no-hasoco-bat95r1-50-than-tron-kinh-bao-ve.jpg",
@@ -173,7 +203,7 @@
       "ghi_chu_duoi_anh": "Trang Hasoco ghi ảnh này là ảnh minh họa đèn 40W; kiểu dáng cùng dòng, chưa xác nhận đúng bản BAT95R1-50.",
       "mo_ta": "Đèn chống cháy nổ Hasoco BAT95R1-50 thân tròn kính bảo vệ",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8605,
       "dai_dien": false,
       "ghi_chu": "Ảnh đại diện trên trang Hasoco (trang ghi ảnh minh họa 40w, bài đã nêu mâu thuẫn); không có watermark bên trung gian. Làm lại 02/12/2026: bỏ nhãn tên model trong ảnh, đổi tên file.",
       "prompt": "",
@@ -181,7 +211,11 @@
       "url_nguon": "https://hasoco.vn/den-led-chong-chay-no-nha-xuong-50w",
       "kieu": "",
       "ly_do_doi_ten": "Tên gợi ý trong bài có kinh-bao-ve (nói chất liệu kính); ảnh chỉ thấy chụp bán cầu trong, không xác định được là kính. Đổi theo hình dạng thấy được.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-chong-chay-no-hasoco-bat95r1-50-than-tron-chup-ban-cau.jpg",
+      "sha_da_tai": "2eeb424b44ac3447c8794906aa88ccff22dcf57ae8acf835dd1ef74dc8759181",
+      "chu_thich_da_ghi": "Đèn chống nổ tròn của Hasoco trong ảnh trên trang: thân vàng có cánh tản nhiệt, chụp bán cầu phía dưới, giá treo và đầu cáp đồng"
     },
     {
       "ten": "bong-bulb-led-e27-zalaa-trong-chup-thep-kinh-chong-no.jpg",
@@ -193,7 +227,7 @@
       "ghi_chu_duoi_anh": "Ảnh chung cả dòng ba cỡ của trang Zalaa, không riêng bản 50W; bóng nằm trong chụp nên không thấy rõ.",
       "mo_ta": "Bóng bulb LED E27 Zalaa trong chụp thép kính chống nổ",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8606,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Zalaa, đã cắt bỏ logo, chữ của bên trung gian. Ảnh sản phẩm trang Zalaa (bizweb, 297c2e15). Là ảnh cả dòng ba cỡ, không riêng bản 50W; bóng bulb nằm trong chụp nên không thấy rõ bóng. Làm lại 02/12/2026: bỏ nhãn trong ảnh. Trang Zalaa ghi lồng thép, kính cường lực nên giữ tên file.",
       "prompt": "",
@@ -201,7 +235,11 @@
       "url_nguon": "https://www.zalaa.vn/den-chong-chay-no-buld-led-e27-20w-30w-40w-50w-60w-80w",
       "kieu": "",
       "ly_do_doi_ten": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bong-bulb-led-e27-zalaa-trong-chup-thep-kinh-chong-no.jpg",
+      "sha_da_tai": "127189e43d387a00ad354743846ba48f7cb0f46c13778d8eab9f66376d297fc2",
+      "chu_thich_da_ghi": "Dòng bulb E27 của Zalaa: ba chụp thân xanh lá, kính trong và lưới thép bảo vệ, xếp theo ba cỡ"
     },
     {
       "ten": "den-pha-chong-chay-no-bat95t-than-hop-kim-nhom-mat-kinh.jpg",
@@ -213,7 +251,7 @@
       "ghi_chu_duoi_anh": "Chữ khắc trên khung trong ảnh là Exdemb IIC T4; thông số trên trang Lizuvi ghi Ex demb IIC T6 Gb.",
       "mo_ta": "Đèn pha chống cháy nổ BAT95T thân hợp kim nhôm mặt kính",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8607,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Lizuvi, đã cắt bỏ logo, chữ của bên trung gian. Ảnh den-pha-led-chong-chay-no-50w- trên trang Lizuvi. Ảnh có chữ Exdemb IIC T4 trên khung, khác ký hiệu T6 trong bài; chú thích không nêu T cấp. Làm lại 02/12/2026: bỏ nhãn tên model trong ảnh, đổi tên file.",
       "prompt": "",
@@ -221,7 +259,11 @@
       "url_nguon": "https://lizuvi.com/san-pham/den-pha-led-chong-chay-no-bat95t/",
       "kieu": "",
       "ly_do_doi_ten": "Tên gợi ý trong bài có mat-kinh (nói mặt kính); ảnh không phân biệt được kính. Giữ hop-kim-nhom vì trang Lizuvi ghi hợp kim nhôm, đổi mat-kinh thành khung-vuong theo hình dạng thấy được.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-pha-chong-chay-no-bat95t-than-hop-kim-nhom-khung-vuong.jpg",
+      "sha_da_tai": "9639f76b78bf7daeb4fab53c20fad64df2543502e206c8a02d09f69044d7f467",
+      "chu_thich_da_ghi": "Đèn pha BAT95T của Lizuvi trong ảnh trên trang: khung vàng vuông, mặt đèn có hàng chip LED và giá chỉnh góc phía sau"
     },
     {
       "ten": "den-cong-nghiep-chong-no-duhal-dcn0502-than-hop-kim-nhom.jpg",
@@ -233,7 +275,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn công nghiệp chống nổ Duhal DCN0502 thân hợp kim nhôm",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8608,
       "dai_dien": false,
       "ghi_chu": "Ảnh dcnxxx2-1-6571.webp trên duhalmall.com, không logo bên trung gian. Làm lại 02/12/2026: bỏ nhãn tên model trong ảnh. Trang duhalmall ghi vỏ hợp kim nhôm nên giữ tên file.",
       "prompt": "",
@@ -241,7 +283,11 @@
       "url_nguon": "https://duhalmall.com/den-led-cong-nghiep-chong-no-50w-dcn0502",
       "kieu": "",
       "ly_do_doi_ten": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-cong-nghiep-chong-no-duhal-dcn0502-than-hop-kim-nhom.jpg",
+      "sha_da_tai": "97c7b13a122a60d55a9fb587bd53dc11d0c7203d9e040028be1ec08356ecd278",
+      "chu_thich_da_ghi": "Duhal DCN0502 trên trang sản phẩm: đèn tròn thân vàng treo bằng giá chữ U, mặt đèn phẳng có chip LED, dây dẫn đi lên từ giá"
     },
     {
       "ten": "den-highbay-tron-chong-chay-no-haledco-hlep4-50w-than-duc.jpg",
@@ -253,7 +299,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Đèn highbay tròn chống cháy nổ HALEDCO HLEP4-50W thân đúc liền",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8610,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng HALEDCO, đã cắt bỏ logo, chữ của bên trung gian. Ảnh kieu-dang-den-led-chong-chay-no-hlep4-50w.jpg trên trang HALEDCO; có chữ HALEDCO mờ của hãng trên thân đèn. Làm lại 02/12/2026: bỏ nhãn tên model trong ảnh. Trang HALEDCO ghi thân đúc liền khối hợp kim nhôm nên giữ tên file.",
       "prompt": "",
@@ -261,7 +307,11 @@
       "url_nguon": "https://haledco.com/den-led/den-led-chong-chay-no/hlep4-50w.html",
       "kieu": "",
       "ly_do_doi_ten": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/den-highbay-tron-chong-chay-no-haledco-hlep4-50w-than-duc.jpg",
+      "sha_da_tai": "553d0fe413bf6c826889e4f31810dbaec509f3747b93423fe5731de90203474a",
+      "chu_thich_da_ghi": "HALEDCO HLEP4-50W là highbay tròn thân vàng, cánh tản nhiệt quanh thân và mặt dưới mờ"
     },
     {
       "ten": "bang-so-sanh-bay-den-chong-no-50w-theo-quang-thong-ip-ex.jpg",
@@ -273,7 +323,7 @@
       "ghi_chu_duoi_anh": "Số liệu theo trang nguồn mở ngày 02/12/2026. Số của mẫu 4 (Zalaa) và mẫu 5 (BAT95T) là số chung cả dòng, không phải riêng bản 50W.",
       "mo_ta": "Bảng so sánh bảy đèn chống cháy nổ 50W theo dạng đèn, quang thông, cấp bảo vệ, ký hiệu Ex",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8611,
       "dai_dien": false,
       "ghi_chu": "Bảng vẽ Python (bang_khong_ten_model.py) từ bảng so sánh trong bài. Làm lại 02/12/2026: không ghi tên model trong ảnh, cột đầu là Mẫu 1-7 khớp H3, tên model ở chú thích.",
       "prompt": "",
@@ -281,7 +331,11 @@
       "url_nguon": "",
       "kieu": "so-do",
       "ly_do_doi_ten": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bang-so-sanh-bay-den-chong-no-50w-theo-quang-thong-ip-ex.jpg",
+      "sha_da_tai": "fe4409da76e33fe8542a29f56b4b854874c9f93b8f7112abb5310d5ade9c5a5e",
+      "chu_thich_da_ghi": "Bảng so sánh dạng đèn, quang thông, cấp IP và ký hiệu Ex của bảy mẫu: 1 Hodiled HO-CNEXP-50, 2 Duhal DCN2050, 3 Hasoco BAT95R1-50, 4 Zalaa ZXCC-Buld-E27, 5 Lizuvi BAT95T, 6 Duhal DCN0502, 7 HALEDCO HLEP4-50W"
     }
   ]
 }
