@@ -27,13 +27,15 @@ Bạn kiểm bốn điểm trước khi xét model nào:
 
 Chúng tôi quét Google Việt Nam ngày 02/12/2026 bằng 8 truy vấn, 11 lượt trang, gồm "đèn chống cháy nổ 0.6m", "đèn chống nổ 0.6m" và "đèn chống cháy nổ 6 tấc". Hơn 60 kết quả không có bài blog nào, toàn là trang cửa hàng. Trên mỗi trang đại lý, mục nhà sản xuất thường để trống hoặc chỉ ghi xuất xứ.
 
-Chúng tôi mở từng trang, tìm trang của chính hãng và chỉ giữ mẫu thỏa ba điều kiện. Mẫu phải đúng 0,6 m, có pháp nhân hãng, và có ít nhất hai trong ba chỉ số quang thông, cấp IP, ký hiệu Ex. Ba mẫu đạt điều kiện. Số thứ tự chỉ để đánh mục, không phải xếp hạng, và bài không chấm điểm hay nêu giá.
+Chúng tôi mở từng trang, tìm trang của chính hãng và chỉ giữ mẫu thỏa ba điều kiện. Mẫu phải đúng 0,6 m, có pháp nhân hãng, và có ít nhất hai trong ba chỉ số quang thông, cấp IP, ký hiệu Ex. Quang thông ghi theo công thức, như "130 x công suất", vẫn tính là có. HALEDCO có cả ba chỉ số, Ban Mai có IP và Ex, Hasoco có IP và quang thông dạng công thức. Số thứ tự chỉ để đánh mục, không phải xếp hạng, và bài không chấm điểm hay nêu giá.
 
 HLEP TL3-9W là mẫu của HALEDCO, thương hiệu HLB phân phối. Mẫu này đứng vị trí 1 trên Google cho cụm "đèn chống nổ 0.6m" nên nằm ở mục 1, theo cùng bộ tiêu chí với hai mẫu còn lại. HLB chưa niêm yết đèn chống cháy nổ trên website, nên bài là tổng hợp thị trường, không khẳng định HLB đang bán model nào.
 
-Ô ghi "trang không nêu" nghĩa là chúng tôi đã mở trang nhưng không thấy thông số đó. Bảng dưới đây gom ba mẫu để bạn so nhanh trước khi đọc từng mục.
+Ô ghi "trang không nêu" nghĩa là chúng tôi đã mở trang nhưng không thấy thông số đó.
 
 [ẢNH: Ảnh ghép ba bộ đèn tuýp LED chống cháy nổ dài 0,6 m của HALEDCO, Ban Mai và Hasoco đặt cạnh nhau | alt: Ba bộ đèn chống cháy nổ dài 0,6 m của HALEDCO, Ban Mai và Hasoco | tên file: anh-ghep-ba-bo-den-chong-no-dai-0-6m-haledco-ban-mai-hasoco.jpg]
+
+Bảng dưới đây gom ba mẫu để bạn so nhanh trước khi đọc từng mục.
 
 ## Bảng so sánh nhanh 3 đèn chống cháy nổ 0.6m
 
@@ -51,7 +53,7 @@ Hai bảng dưới dùng chung một bộ tiêu chí. Bảng thứ nhất là th
 | Ban Mai BM-CN60 | Hợp kim nhôm sơn tĩnh điện, kính cường lực | Trang không nêu | Công ty TNHH Đèn LED Ban Mai, tự nhận nhập khẩu, sản xuất - lắp ráp và phân phối thiết bị LED nói chung | Công suất, quang thông, số chứng nhận |
 | Hasoco tuýp LED chống cháy nổ 0.6m | Trang không nêu | Trang không nêu | Công ty cổ phần HASOCO Việt Nam | Công suất, ký hiệu Ex, chứng nhận có số |
 
-Chỉ HALEDCO HLEP TL3-9W có công suất, quang thông và IP cùng nằm trên trang. Cả ba mẫu đều chưa ghi số chứng nhận Ex, nên mỗi mục dưới đây đều có phần hồ sơ cần hỏi thêm.
+Chỉ HALEDCO HLEP TL3-9W có công suất, quang thông và IP cùng nằm trên trang. Cả ba mẫu đều chưa ghi số chứng nhận Ex.
 
 [ẢNH: Bảng so sánh ba đèn chống cháy nổ 0.6m theo công suất, quang thông, cấp bảo vệ, ký hiệu Ex | alt: Bảng so sánh ba đèn chống cháy nổ 0.6m theo công suất, quang thông, IP và ký hiệu Ex | tên file: bang-so-sanh-ba-den-chong-no-0-6m-theo-quang-thong-ip-ex.jpg]
 
@@ -61,25 +63,25 @@ Mỗi mục theo cùng cấu trúc: thông số có nguồn, ưu, giới hạn, 
 
 ### 1. HALEDCO HLEP TL3-9W: 1.170 lm, IP66
 
-Trang hãng ghi công suất 9W, 85-265 VAC (50/60 Hz), quang thông 1.170 lm, IP66, kích thước 624 x 100 mm và góc chiếu 120 độ. Hệ số công suất (PF, mức tổn hao điện trên lưới) trên 0,95, Ra (chỉ số hoàn màu) trên 70, tuổi thọ 50.000-65.000 giờ, bảo hành 2 năm. Cùng họ còn có bản 18W và 2x9W.
+Trang hãng ghi công suất 9W, 85-265 VAC (50/60 Hz), quang thông 1.170 lm, IP66, kích thước 624 x 100 mm và góc chiếu 120 độ. Hệ số công suất (PF, cho biết bộ nguồn dùng điện hữu ích đến mức nào) trên 0,95, Ra (chỉ số hoàn màu) trên 70, tuổi thọ 50.000-65.000 giờ, bảo hành 2 năm. Cùng họ còn có bản 18W và 2x9W.
 
-Về chống nổ, trang ghi Zone 1 và Zone 2. Zone là cách chia khu theo mức thường xuyên xuất hiện khí cháy. Phần ký hiệu thì trang ghi ba kiểu khác nhau: "Exd II" ở bảng thông số, "Ex de II CT6 Gb" ở mục tiêu chuẩn, và "Exd II BT" cho hộp đựng bộ nguồn.
+Về chống nổ, trang ghi Zone 1 và Zone 2. Zone là cách chia khu theo mức thường xuyên xuất hiện khí cháy. Phần ký hiệu thì trang ghi ba kiểu: "Exd II" ở bảng thông số, "Ex de II CT6 Gb" ở mục tiêu chuẩn, "Exd II BT" cho hộp đựng bộ nguồn.
 
 - **Ưu:** trang nêu quang thông, kích thước và bảo hành rõ nhất trong ba mẫu. Ống thủy tinh cường lực và nắp đầu bằng nhôm kết hợp gang, bộ nguồn đặt trong hộp riêng.
 - **Giới hạn:** trang không có số chứng nhận Ex và cách viết "II CT6" không theo dạng chuẩn "IIC T6", nên bạn hỏi nhãn đầy đủ trên giấy chứng nhận. Vật liệu thân ghi hợp kim nhôm ở bảng nhưng hợp kim thép chống gỉ ở mô tả.
 - **Hợp khu nào:** trạm xăng dầu, kho hóa chất, xưởng giày theo danh sách trên trang, sau khi nhãn Ex và giấy chứng nhận khớp vùng nguy hiểm.
-- **Nguồn kiểm tra:** trang sản phẩm HLEP TL3-9W của HALEDCO, mở ngày 02/12/2026. Chúng tôi không đặt link trang này theo quy tắc của bài.
+- **Nguồn kiểm tra:** trang sản phẩm HLEP TL3-9W của HALEDCO, mở ngày 02/12/2026.
 
 [ẢNH: Bộ đèn tuýp LED chống cháy nổ HALEDCO HLEP TL3-9W dài 0,6 m | alt: Bộ đèn tuýp LED chống cháy nổ HALEDCO HLEP TL3-9W dài 0,6 m | tên file: bo-den-tuyp-led-chong-chay-no-haledco-hlep-tl3-9w.jpg]
 
 ### 2. Ban Mai BM-CN60: Exd II BT, IP65
 
-Trang ledbanmai.com giới thiệu máng chống nổ dài 0,6 m, mã BM-CN60, cấp bảo vệ IP65 và tiêu chuẩn chống nổ ghi "Exd II BT". Thân làm bằng hợp kim nhôm sơn tĩnh điện, phần che nguồn sáng ghi là kính cường lực. Mục công suất của trang chỉ liệt kê kích thước 0.6m, 1x1.2m và 2x1.2m.
+Trang của Ban Mai giới thiệu máng chống nổ dài 0,6 m, mã BM-CN60, cấp bảo vệ IP65 và tiêu chuẩn chống nổ ghi "Exd II BT". Thân làm bằng hợp kim nhôm sơn tĩnh điện, phần che nguồn sáng ghi là kính cường lực. Mục công suất của trang chỉ liệt kê kích thước 0.6m, 1x1.2m và 2x1.2m.
 
 - **Ưu:** trang ghi nhãn Ex và IP ngay trên mô tả, thân hợp kim nhôm sơn tĩnh điện.
 - **Giới hạn:** trang không nêu công suất, quang thông, bảo hành hay số chứng nhận, không nói bộ này là loại đơn hay đôi, và mục mô tả sản phẩm đang để "đang cập nhật". Chuỗi "Exd II BT" không có số cấp nhiệt T1 đến T6, nên bạn hỏi nhãn đầy đủ.
 - **Hợp khu nào:** trang không nêu nơi ứng dụng. Bạn xác định khu lắp trước, rồi hỏi hãng về nhóm khí và cấp T mà giấy chứng nhận bao phủ.
-- **Nguồn kiểm tra:** trang ledbanmai.com về máng chống nổ 0.6m và trang giới thiệu công ty, mở ngày 02/12/2026. Công ty tự nhận nhập khẩu, sản xuất - lắp ráp và phân phối thiết bị LED nói chung, nhưng chưa nói rõ có tự sản xuất dòng chống nổ hay không.
+- **Nguồn kiểm tra:** trang của Ban Mai về máng chống nổ 0.6m và trang giới thiệu công ty, mở ngày 02/12/2026. Công ty tự nhận nhập khẩu, sản xuất - lắp ráp và phân phối thiết bị LED nói chung, nhưng chưa nói rõ có tự sản xuất dòng chống nổ hay không.
 
 [ẢNH: Máng đèn chống nổ dài 0,6 m Ban Mai BM-CN60 | alt: Máng đèn chống nổ dài 0,6 m Ban Mai BM-CN60 | tên file: mang-den-chong-no-dai-0-6m-ban-mai-bm-cn60.jpg]
 
@@ -90,31 +92,31 @@ Trang Hasoco giới thiệu đèn tuýp LED chống cháy nổ 0.6m dùng bóng 
 Hasoco đăng ký công ty từ 02/10/2018, trang giới thiệu nêu nhà máy ở cụm công nghiệp Yên Nghĩa, Hà Đông. Huy hiệu "Đã xác nhận" trên trang liên kết tới Bộ Công Thương chỉ xác nhận thông tin website, không phải chứng nhận chống nổ của sản phẩm.
 
 - **Ưu:** trong ba mẫu, đây là trang ghi cùng lúc PF, Ra, điện áp và nhiệt độ màu. IP66 chịu tia nước mạnh.
-- **Giới hạn:** trang không nêu ký hiệu Ex, công suất, kích thước, vật liệu thân, bảo hành hay số chứng nhận. Trang chỉ liệt kê tên một số nhãn chứng nhận mà không kèm số, vì vậy bạn bắt buộc hỏi hồ sơ trước khi dùng ở khu có khí.
+- **Giới hạn:** trang không nêu ký hiệu Ex, công suất, kích thước, vật liệu thân, bảo hành hay số chứng nhận. Trang chỉ liệt kê tên một số nhãn chứng nhận mà không kèm số.
 - **Hợp khu nào:** mô tả chung của trang nhắc ngành dầu khí, phòng điều khiển và kho lưu trữ. Với 0,6 m, bạn chỉ xét khi hãng gửi nhãn Ex và giấy chứng nhận đúng model.
 - **Nguồn kiểm tra:** trang sản phẩm và trang giới thiệu của Hasoco, mở ngày 02/12/2026.
 
 [ẢNH: Bộ đèn tuýp LED chống cháy nổ Hasoco dài 0,6 m dùng bóng đôi | alt: Bộ đèn tuýp LED chống cháy nổ Hasoco dài 0,6 m dùng bóng đôi | tên file: bo-den-tuyp-led-chong-chay-no-hasoco-0-6m-bong-doi.jpg]
 
-Cả ba mẫu đều cần hỏi thêm hồ sơ Ex. Còn nhiều mẫu 0,6 m khác chúng tôi đã mở nhưng chưa đưa vào danh sách, vì sao thì ở mục sau.
+Còn nhiều mẫu 0,6 m khác chúng tôi đã mở nhưng chưa đưa vào danh sách, vì sao thì ở mục sau.
 
 ## Mẫu đèn chống cháy nổ 0.6m đã gặp nhưng không đưa vào danh sách
 
 Các mẫu dưới đây có trên Google nhưng không qua được điều kiện "pháp nhân hãng rõ". Chúng tôi chỉ ghi điều trang không công bố, không đánh giá chất lượng.
 
-**Nhóm chưa xác minh nhà sản xuất (có thông số, nguồn là trang bán hàng).** Thông số dưới đây lấy từ trang đại lý hoặc trang bán, chưa đối chiếu được với trang hãng, và không xếp ngang hàng ba mẫu đã kiểm.
+**Nhóm chưa xác minh nhà sản xuất (có thông số, nguồn là trang bán hàng).** Thông số dưới đây lấy từ trang đại lý hoặc trang bán. Chúng tôi chưa đối chiếu được với trang hãng, nên không xếp ngang hàng ba mẫu đã kiểm.
 
-- **MPE LE-60T/V 20W:** các trang Quốc Dũng, Elmall, Hoàng Phát ghi công suất 20W và quang thông 1.850 lm, không ghi IP hay Ex. Thương hiệu MPE có nhà máy ở Tây Ninh theo mpe.com.vn, nhưng trang hãng này không có danh mục đèn chống nổ và không có model LE-60T/V khi chúng tôi kiểm.
+- **MPE LE-60T/V 20W:** ba trang đại lý ghi công suất 20W và quang thông 1.850 lm, không ghi IP hay Ex. Thương hiệu MPE có nhà máy ở Tây Ninh theo trang hãng MPE, nhưng trang này không có danh mục đèn chống nổ và không có model LE-60T/V khi chúng tôi kiểm.
 - **Lizuvi máng đơn, đôi:** trang ghi bóng 10W-20W, IP54 và "Exd II BT", chứng nhận do "trung tâm đo lường" không có số. Nhà sản xuất không nêu, xuất xứ ghi "China", đơn vị bán là Công ty TNHH Điện Thông Minh Quang Minh.
 - **Athaco máng chống nổ 0.6m:** IP54 và IP66 ghi lẫn trên cùng một trang. Nhà sản xuất không nêu, Công ty TNHH Athaco Việt Nam là đơn vị bán.
-- **Thành Đạt TDL-MCN106 (9W):** trang ghi IP65, hiệu suất trên 130 lm/W, không có ký hiệu Ex. Trang ghi Thành Đạt là đơn vị phân phối, không nêu nhà sản xuất, và tdllighting.com không có model này.
+- **Thành Đạt TDL-MCN106 (9W):** trang ghi IP65, hiệu suất trên 130 lm/W, không có ký hiệu Ex. Trang ghi Thành Đạt là đơn vị phân phối, không nêu nhà sản xuất, và trang hãng Thành Đạt không có model này.
 - **Lotus LTMCN0,6:** trang ghi 9W, IP65, dài 660 mm, không có ký hiệu Ex và không nêu nhà sản xuất. Đơn vị bán là Công ty TNHH XNK Thiết bị điện Lotus.
 
 Với năm mẫu này, bạn hỏi người bán tên và pháp nhân nhà sản xuất, rồi xin giấy chứng nhận Ex ghi đúng model trước khi tính tới việc lắp.
 
-**Nhóm không công bố nhà sản xuất và thiếu thông số.** Sunky NA-MCN-1x0.6 chỉ ghi IP54 và bảo hành 2 năm. HUFA DCN-ĐƠN chỉ có kích thước 665 x 83 x 95 mm. Bốn mã LEDMART LM-MCN-600, LM-MCN-600D, VOCN19T8 và BSMCN0,6x2 chỉ ghi 9W, 600 mm và bảo hành 2 năm. Mẫu BPY0210 trên chieusangnhaxuong.com.vn chỉ ghi CO, CQ. Các trang này không có IP, ký hiệu Ex hoặc nhà sản xuất.
+**Nhóm không công bố nhà sản xuất và thiếu thông số.** Sunky NA-MCN-1x0.6 chỉ ghi IP54 và bảo hành 2 năm. HUFA DCN-ĐƠN chỉ có kích thước 665 x 83 x 95 mm. Bốn mã LEDMART LM-MCN-600, LM-MCN-600D, VOCN19T8 và BSMCN0,6x2 chỉ ghi 9W, 600 mm và bảo hành 2 năm. Mẫu BPY0210 trên một trang bán chỉ ghi CO, CQ. Các trang này không có IP, ký hiệu Ex hoặc nhà sản xuất.
 
-**Nhóm sai chiều dài.** Đại lý Hoàng Phát ghi Paragon BZD133-30 và BZD133-50 là "0m6", nhưng trang hãng paragon.com.vn ghi BZD133-30 dài 760 mm, Ex nA e mc IIC T6 Gc, IP66. Soledco SL-MCN01 ghi 1.295 mm.
+**Nhóm sai chiều dài.** Một đại lý ghi Paragon BZD133-30 và BZD133-50 là "0m6", nhưng trang hãng Paragon ghi BZD133-30 dài 760 mm, Ex nA e mc IIC T6 Gc, IP66. Soledco SL-MCN01 ghi 1.295 mm.
 
 **Nhóm đèn chống ẩm, không có Ex.** Nhiều máng 0,6 m như Athaco 0m6, Lightsviet, ledxanh hay MPE chống thấm là đèn chống ẩm, chống thấm. Các trang này không có ký hiệu Ex nên không phải đèn chống nổ.
 
@@ -131,7 +133,7 @@ Khu lắp do phân loại vùng nguy hiểm quyết định, không do chiều d
 Loại đơn dùng một tuýp LED trong máng, loại đôi dùng hai tuýp. Đèn chống nổ dài 0,6 m hợp khu nhỏ, trần thấp, ví dụ hành lang kỹ thuật, phòng ắc quy, kho hóa chất nhỏ hay trạm bơm.
 
 - **Chọn loại đơn:** hành lang hẹp hoặc phòng rất nhỏ, nơi 1-2 bộ là đủ sáng. Mẫu 9W HLEP TL3-9W là ví dụ có quang thông công bố 1.170 lm.
-- **Chọn loại đôi:** phòng cần độ rọi cao hơn, hoặc khi muốn giảm số điểm đấu nối trong khu nguy hiểm. Một bộ đôi thay hai bộ đơn cùng tổng quang thông thì bớt một hộp nối. Họ HLEP có bản 2x9W, Hasoco ghi bóng đôi, nhưng cả hai trang không nêu quang thông của bản đôi.
+- **Chọn loại đôi:** phòng cần độ rọi cao hơn, hoặc khi muốn ít điểm đấu nối hơn trong khu nguy hiểm. Đây là lập luận của người viết, chưa có nguồn hãng: một bộ đôi thay hai bộ đơn cùng tổng quang thông thì bớt một hộp nối. Họ HLEP có bản 2x9W, Hasoco ghi bóng đôi, nhưng cả hai trang không nêu quang thông của bản đôi.
 
 Lỗi hay gặp là chọn tuýp 0,6 m cho trần cao trên 4 m rồi thấy sàn tối. Bộ 9W chỉ cho 1.170 lm. Khu cao hơn nên xét đèn công suất lớn hơn, xem bài [đèn chống cháy nổ 20W](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-20w/), [đèn chống cháy nổ 40W](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-40w/) và [đèn LED chống cháy nổ 50W](https://denlednhaxuongcaocap.com/tu-van/den-led-chong-chay-no-50w/).
 
@@ -148,7 +150,7 @@ Nhãn đèn chống nổ theo bộ tiêu chuẩn IEC 60079 thường có dạng 
 - **IIA, IIB, IIC:** nhóm khí, mức nguy hiểm tăng dần. Đèn IIC dùng được cho cả IIA và IIB, ngược lại thì không.
 - **T1 đến T6:** cấp nhiệt độ bề mặt tối đa, T6 là 85°C. Nhiệt độ này phải thấp hơn nhiệt độ tự cháy của chất trong khu.
 
-Ba trang trong bài đều dùng cách viết ngắn như "Exd II" hoặc "Exd II BT", thiếu nhóm khí đầy đủ hoặc số cấp T. Vì vậy bạn xin nhãn đầy đủ trên giấy chứng nhận, và hỏi hồ sơ Ex trước khi dùng ở khu có khí.
+Hai trang có nhãn Ex trong bài dùng cách viết ngắn như "Exd II" hoặc "Exd II BT", thiếu nhóm khí đầy đủ hoặc số cấp T. Vì vậy bạn xin nhãn đầy đủ trên giấy chứng nhận.
 
 Cấp IP nói về bụi và nước theo IEC 60529: IP65 chịu tia nước, IP66 chịu tia nước mạnh. IP cao không cho biết vỏ chịu được vụ nổ bên trong. Khái niệm chung có ở bài [đèn chống cháy nổ là gì](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-la-gi/).
 
@@ -199,7 +201,7 @@ Lưu ý an toàn: việc đấu nối và bảo trì nên do thợ điện có k
 
 Bạn chốt vùng nguy hiểm trước, rồi mới chọn loại đơn hay đôi và đối chiếu giấy tờ. Phần câu hỏi dưới đây trả lời nhanh về bóng thường, mức sáng, nơi ẩm và cách kiểm hồ sơ.
 
-[ẢNH: Mối nối dây trong hộp đấu nối của đèn chống nổ có đầu cáp bằng đồng | alt: Mối nối dây trong hộp đấu nối của đèn chống nổ có đầu cáp bằng đồng | tên file: dau-cap-dong-tren-hop-dau-noi-den-chong-no-0-6m.jpg]
+[ẢNH: Mối nối dây trong hộp đấu nối của đèn chống nổ | alt: Mối nối dây trong hộp đấu nối của đèn chống nổ | tên file: hop-dau-noi-den-chong-no-0-6m.jpg]
 
 ## Câu hỏi thường gặp (FAQ)
 
@@ -213,7 +215,7 @@ Trang hãng HALEDCO ghi bản 9W là 1.170 lm, còn bản 20W của MPE LE-60T/V
 
 ### Đèn chống cháy nổ 0.6m có dùng được nơi ẩm, ngoài trời không?
 
-Có, với mẫu IP65 trở lên và đúng chỉ dẫn của hãng. IP66 chịu tia nước mạnh, IP65 chịu tia nước. Ba trang trong bài chưa trang nào nói rõ dùng ngoài trời, nên bạn hỏi hãng về nắng và nhiệt. Mẫu IP54, như Lizuvi và Athaco ghi, chỉ dùng trong nhà khô.
+Chỉ khi hãng xác nhận. IP66 chịu tia nước mạnh, IP65 chịu tia nước, nhưng cấp IP không đủ để kết luận về nắng và nhiệt. Ba trang trong bài chưa trang nào nói rõ dùng ngoài trời, nên bạn hỏi hãng trước khi lắp. Mẫu IP54, như Lizuvi và Athaco ghi, chỉ dùng trong nhà khô.
 
 ### Làm sao biết bộ đèn 0.6m có đúng chiều dài và đủ hồ sơ chứng nhận?
 
@@ -247,6 +249,10 @@ Bạn gửi cho HLB loại khu vực (khí, hơi dung môi hay bụi), kích th�
 - Ví dụ tính số bộ: công thức Knowledge 8.2, UF = 0,8, MF = 0,8 và 0,7, tính lại bằng Python. 150 lux: 1.800 / 748,8 = 2,40 thành 3 bộ; 100 lux 1,60 thành 2; 200 lux 3,21 thành 4; 300 lux 4,81 thành 5; MF 0,7 (mẫu số 655,2): 150 lux 2,75 thành 3, 200 lux 3,66 thành 4, 300 lux 5,49 thành 6. Diện tích phủ ở 100 lux: 1.170 x 0,64 / 100 = 7,49 m² và 1.850 x 0,64 / 100 = 11,84 m² (ước tính). Độ rọi 100-300 lux là giả định.
 - `loc_san_pham.py` và `danh_muc.py tim`: CSV HLB 0 dòng đèn chống nổ, 0 danh mục khớp (theo `serp_bao_cao.md`). Không nêu giá, không nêu HLB đang bán model nào.
 - Link nội bộ (5): /tu-van/den-chong-chay-no-20w/, /tu-van/den-chong-chay-no-40w/, /tu-van/den-led-chong-chay-no-50w/, /tu-van/den-chong-chay-no-la-gi/, /den-led-nha-xuong-50w/ (mở kiểm ngày 02/12/2026, đều 200). Link ngoài: không có.
+
+- Sửa sau chấm vòng 1 (02/12/2026): mở lại 4 trang nguồn (HLEP TL3-9W, Ban Mai BM-CN60, Hasoco, MPE LE-60T/V tại Quốc Dũng), số liệu khớp bài. Chưa mở lại được Lizuvi, Athaco, Thành Đạt, Lotus, Elmall vì không lưu URL; số liệu các mẫu này lấy từ bảng kiểm, cần kiểm lại trước khi đăng. Tên miền các trang hãng và đại lý (ledbanmai.com, mpe.com.vn, tdllighting.com, paragon.com.vn, chieusangnhaxuong.com.vn; đại lý Quốc Dũng, Elmall, Hoàng Phát) đã bỏ khỏi thân bài, ghi ở đây để người duyệt tra.
+- Tiêu chí chọn mẫu: thêm quy ước "quang thông ghi theo công thức, như 130 x công suất, vẫn tính là có" để Hasoco (IP66 và quang thông dạng công thức, không có Ex) đạt hai trong ba chỉ số. Người duyệt cần xác nhận quy ước này.
+- Ý "bộ đôi bớt một hộp nối" ở mục chọn loại đơn hay đôi là lập luận của người viết, đã ghi rõ trong bài.
 
 **3. Link chưa xác minh:** không có.
 

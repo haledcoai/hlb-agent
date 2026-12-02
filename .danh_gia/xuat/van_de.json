@@ -2008,5 +2008,115 @@
   "bai": "den-led-chong-chay-no-50w",
   "vong": 2,
   "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "sai-kien-thuc-pf",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9 dong 64: PF dinh nghia sai la muc ton hao dien",
+  "ma": "L040",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "tieu-chi-loc-mau-thuan-so-lieu",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9 Hasoco chi co IP, khong dat 2/3 chi so nhu bai noi",
+  "ma": "L040",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 canh bao hoi ho so Ex va 3 kieu ky hieu Ex lap nhieu muc",
+  "ma": "L040",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "eeat",
+  "mo_ta": "E1 dong 134 bo doi bot mot hop noi chua co nguon",
+  "ma": "L040",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Chuyên môn và EEAT"
+ },
+ {
+  "nhan": "ghi-chu-noi-bo-trong-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G1 dong 71 lo quy tac noi bo cua bai",
+  "ma": "L040",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G5 dong 105 cau 43 tu, dong 66 cau 34 tu",
+  "ma": "L040",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "nhac-ten-mien-hang-dai-ly",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T5 neu ten mien ledbanmai.com, mpe.com.vn, tdllighting.com",
+  "ma": "L040",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "mo-ta-anh-ghi-vat-lieu",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S7 dong 202 alt va ten file ghi bang dong",
+  "ma": "L040",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "faq-tra-loi-chua-thang",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S8 FAQ ngoai troi mo Co roi noi chua trang nao nen ngoai troi",
+  "ma": "L040",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "so-lieu-nhom-b-chua-mo-lai",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1 Lizuvi, Athaco, Thanh Dat, Lotus chua mo lai nguon, can kiem truoc khi dang",
+  "ma": "L041",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 2,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 Y hoi ho so Ex con lap o dong 56, 226, 230, 234 (nguoi dung da chot giu)",
+  "ma": "L041",
+  "bai": "den-chong-chay-no-0-6m",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
  }
 ]
