@@ -926,7 +926,9 @@ async function act(r, kind, btn) {
   else if (kind === "xoa_han") { await xoaTuKhoa(r, btn, showErr); return; }
   else return;
   if (note) viec += ": " + note.slice(0, 300);
-  if (queue) { upd.goi_agent_luc = upd.cap_nhat; upd.goi_agent_kq = null; upd.goi_agent_loi = null; }
+  // Ghi đè tien_do cũ (vd "Chờ bạn duyệt bài") để Agent không đọc nhầm ghi chú cũ thành việc chờ người dùng (sửa 04/12/2026)
+  if (queue) { upd.goi_agent_luc = upd.cap_nhat; upd.goi_agent_kq = null; upd.goi_agent_loi = null;
+    upd.tien_do = `Đã giao Agent: ${(ST[upd.trang_thai] || {}).t || upd.trang_thai} (bạn bấm ${viec.split(":")[0]})${kind === "tiep_tuc" && r.tien_do ? `. Việc dở trước khi dừng: ${r.tien_do}` : ""}`; }
   upd.lich_su = [...lich, { luc: upd.cap_nhat, ai: "ban", viec }];
   btn.disabled = true;
   try {
@@ -960,7 +962,7 @@ async function quetAnhXong() {
       const r = { ...r0, ...(d.data() || {}) };
       if (d.exists === false || r.trang_thai !== "cho_duyet_anh" || !anhDaXong(r)) { daTuChuyen.delete(r0.id); continue; }
       const t = now(), lich = Array.isArray(r.lich_su) ? r.lich_su : [];
-      await db.doc("tu_khoa/" + r.id).update({ trang_thai: "cho_hoan_thien", cap_nhat: t, goi_agent_luc: t, goi_agent_kq: null, goi_agent_loi: null,
+      await db.doc("tu_khoa/" + r.id).update({ trang_thai: "cho_hoan_thien", cap_nhat: t, goi_agent_luc: t, goi_agent_kq: null, goi_agent_loi: null, tien_do: "Đã giao Agent: Chờ hoàn thiện (đã duyệt xong ảnh)",
         lich_su: [...lich, { luc: t, ai: "ban", viec: "Duyệt xong toàn bộ ảnh (bảng tự chuyển sang hoàn thiện)" }] });
       flash(await fireAgent(`Bảng điều phối: đã duyệt xong ảnh cho từ khóa "${r.tu_khoa}" (${r.id}).`)); ghiKetQuaGoi([r.id]);
     } catch (e) { daTuChuyen.delete(r0.id); }
