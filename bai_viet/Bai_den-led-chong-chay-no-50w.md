@@ -45,13 +45,13 @@ Bảng dùng chung một bộ tiêu chí cho cả bảy model. Hai dòng Zalaa v
 | --- | --- | --- | --- | --- |
 | Hodiled HO-CNEXP-50 | Thân máng, chụp nhựa PC; kích thước trang không nêu | 5.000 lm (bảng kỹ thuật để trống) | IP65 | Trang không nêu |
 | Duhal DCN2050 | Đèn pha, 250 x 195 x 130 mm | 5.500 lm | IP65 | Trang không nêu |
-| Hasoco BAT95R1-50 | D225 x H267 mm, dạng đèn trang không nêu rõ | 6.500 lm | IP66 | Ex d emb IIC T6 Gb (khí); Ex tD A21 IP66 T80°C (bụi) |
+| Hasoco BAT95R1-50 | D225 x H267 mm, dạng đèn trang không nêu rõ | 6.500 lm | IP66 | EX demb IIC T6 Gb (khí); Ex tD A21 IP66 T80°C (bụi) |
 | Zalaa ZXCC-Buld-E27 | Bulb E27 trong chụp; kích thước trang không nêu | Không công bố riêng, chỉ ghi trên 100 lm/W cho cả dòng | IP54-IP65 (cả dòng) | Exd IIC T6 Gb "hoặc tương đương" (cả dòng) |
 | Lizuvi BAT95T | Đèn pha; kích thước trang không nêu | 6.500-32.500 lm (cả dải 50W-250W) | IP66 | Ex demb IIC T6 Gb trong bảng; mô tả ghi Exd IIC T6 Gb |
 | Duhal DCN0502 | Đèn công nghiệp, Ø205 x H240 mm | 5.000 lm | IP65 | Trang không nêu |
 | HALEDCO HLEP4-50W | Highbay tròn; kích thước trang không nêu | 6.500 lm | IP66 | Ex d IIB T6 Gb |
 
-Chỉ Hasoco BAT95R1-50 và HALEDCO HLEP4-50W có đủ quang thông, IP và ký hiệu Ex. Ba model Hodiled, Duhal DCN2050 và Duhal DCN0502 thiếu nhãn Ex, còn hai dòng Zalaa và BAT95T chỉ có số chung. Mục tiếp theo đi vào từng model, kèm chỗ trang tự mâu thuẫn.
+Chỉ Hasoco BAT95R1-50 và HALEDCO HLEP4-50W có đủ quang thông, IP và ký hiệu Ex. Ba model Hodiled, Duhal DCN2050 và Duhal DCN0502 thiếu nhãn Ex. Mục tiếp theo đi vào từng model, kèm chỗ trang tự mâu thuẫn.
 
 [ẢNH: Bảng so sánh bảy đèn chống cháy nổ 50W theo dạng đèn, quang thông, cấp bảo vệ, ký hiệu Ex | alt: Bảng so sánh bảy đèn LED chống cháy nổ 50W theo dạng đèn, quang thông, IP và ký hiệu Ex | tên file: bang-so-sanh-bay-den-chong-no-50w-theo-quang-thong-ip-ex.jpg]
 
@@ -68,7 +68,7 @@ Theo trang bán hàng của Hoàng Phát Lighting, mã HO-CNEXP-50 có công su�
 - **Hợp khu nào:** trạm xăng, tầng hầm, phòng sạch theo danh sách trên trang, sau khi nhãn Ex và chứng nhận khớp vùng nguy hiểm.
 - **Nguồn kiểm tra:** trang sản phẩm của Hoàng Phát Lighting, mở ngày 02/12/2026.
 
-[ẢNH: Đèn chống cháy nổ Hodiled HO-CNEXP-50 thân máng chụp nhựa PC | alt: Đèn chống cháy nổ Hodiled HO-CNEXP-50 thân máng chụp nhựa PC | tên file: den-chong-chay-no-hodiled-ho-cnexp-50-than-mang-chup-pc.jpg]
+[ẢNH: Đèn chống cháy nổ Hodiled HO-CNEXP-50 dạng thân máng | alt: Đèn chống cháy nổ Hodiled HO-CNEXP-50 dạng thân máng | tên file: den-chong-chay-no-hodiled-ho-cnexp-50-than-mang.jpg]
 
 ### 2. Duhal DCN2050: đèn pha hợp kim nhôm
 
@@ -79,16 +79,16 @@ Trang của Duhal ghi đèn pha LED chống nổ mã DCN2050, công suất 50W, 
 - **Hợp khu nào:** cây xăng dầu, bồn chứa dầu, trạm biến áp, phòng hóa chất theo danh sách của trang, sau khi có nhãn Ex hợp vùng.
 - **Nguồn kiểm tra:** trang sản phẩm Duhal, mở ngày 02/12/2026.
 
-[ẢNH: Đèn pha chống nổ Duhal DCN2050 thân hợp kim nhôm mặt kính cường lực | alt: Đèn pha chống nổ Duhal DCN2050 thân hợp kim nhôm mặt kính cường lực | tên file: den-pha-chong-no-duhal-dcn2050-hop-kim-nhom-kinh-cuong-luc.jpg]
+[ẢNH: Đèn pha chống nổ Duhal DCN2050 | alt: Đèn pha chống nổ Duhal DCN2050 | tên file: den-pha-chong-no-duhal-dcn2050.jpg]
 
 ### 3. Hasoco BAT95R1-50: nhãn Ex cho cả khí và bụi
 
 Trang của Hasoco ghi mã BAT95R1-50 có công suất 50W, quang thông 6.500 lm, hiệu suất từ 130 lm/W, IP66, D225 x H267 mm và nặng 3,6 kg. Điện áp AC 85-265V, hệ số công suất (PF, mức tổn hao điện trên lưới) từ 0,98, tuổi thọ từ 50.000 giờ, về thời hạn, trang ghi 3 năm. Chip LED ghi là Lumileds Luxeon 3030, Ra từ 85, nhiệt độ màu 2700-6500K.
 
-Về chống nổ, trang ghi "Ex d emb IIC T6 Gb" cho khí và "Ex tD A21 IP66 T80°C" cho bụi, áp dụng Zone 1, Zone 2, Zone 21, Zone 22. Zone là cách chia khu theo mức thường xuyên xuất hiện khí hoặc bụi cháy. Trang còn ghi cấp chống ăn mòn WF2 và nhiệt độ làm việc -20°C đến +135°C.
+Về chống nổ, trang ghi "EX demb IIC T6 Gb" cho khí và "Ex tD A21 IP66 T80°C" cho bụi, áp dụng Zone 1, Zone 2, Zone 21, Zone 22. Zone là cách chia khu theo mức thường xuyên xuất hiện khí hoặc bụi cháy. Trang còn ghi cấp chống ăn mòn WF2 và nhiệt độ làm việc -20°C đến +135°C.
 
 - **Ưu:** trong bảy mục, đây là model ghi nhãn cho cả khí lẫn bụi, kèm cấp T6 và nhóm IIC. Quang thông và IP công bố ngang HALEDCO HLEP4-50W.
-- **Giới hạn:** trang nêu tiêu chuẩn nhưng không có số chứng nhận. Phần mô tả nhắc "60w" và ảnh minh họa ghi "40w" trong khi tiêu đề là 50W, nên bạn xác nhận lại model và thông số với nơi bán. Dạng đèn và góc chiếu trang không nêu.
+- **Giới hạn:** trang nêu tiêu chuẩn nhưng không có số chứng nhận. Phần mô tả nhắc "60w" và ảnh minh họa ghi "40w" trong khi tiêu đề là 50W, nên bạn xác nhận lại model và thông số với nơi bán. Dạng đèn và góc chiếu trang không nêu. Ký hiệu Ex cho khí cũng không thống nhất: mục tiêu chuẩn phòng nổ ghi "EX demb IIC T6 Gb", trang còn ghi "Exd IIC T6 Gb" ở phần mô tả.
 - **Hợp khu nào:** trạm xăng dầu, phòng hóa chất, bồn chứa dầu, trạm biến áp theo trang, với điều kiện giấy chứng nhận khớp nhãn.
 - **Nguồn kiểm tra:** trang sản phẩm Hasoco, mở ngày 02/12/2026.
 
@@ -104,7 +104,7 @@ Dòng ZXCC-Buld-E27 của Zalaa có dải công suất 20W đến 50W. E27 là l
 - **Hợp khu nào:** vị trí đã có chụp chống nổ đúng loại, sau khi hãng xác nhận bóng dùng được trong chụp đó.
 - **Nguồn kiểm tra:** trang Zalaa, mở ngày 02/12/2026. Đường dẫn ghi dải tới 80W còn tiêu đề ghi 20W-50W, nên dải công suất cần hỏi lại.
 
-[ẢNH: Bóng bulb LED E27 Zalaa trong chụp thép kính chống nổ | alt: Bóng bulb LED E27 Zalaa đặt trong chụp thép kính chống nổ | tên file: bong-bulb-led-e27-zalaa-trong-chup-thep-kinh-chong-no.jpg]
+[ẢNH: Bóng bulb LED E27 Zalaa trong chụp chống nổ | alt: Bóng bulb LED E27 Zalaa đặt trong chụp chống nổ | tên file: bong-bulb-led-e27-zalaa-trong-chup-chong-no.jpg]
 
 ### 5. Lizuvi BAT95T: đèn pha dải 50W-250W
 
@@ -117,7 +117,7 @@ Ký hiệu Ex trong bảng là "Ex demb IIC T6 Gb", còn phần mô tả ghi "Ex
 - **Hợp khu nào:** bồn chứa, khu nạp xăng dầu, trạm biến áp theo danh sách trên trang, khi cần chiếu một hướng.
 - **Nguồn kiểm tra:** trang sản phẩm Lizuvi, mở ngày 02/12/2026.
 
-[ẢNH: Đèn pha chống cháy nổ BAT95T thân hợp kim nhôm mặt kính | alt: Đèn pha chống cháy nổ BAT95T thân hợp kim nhôm mặt kính | tên file: den-pha-chong-chay-no-bat95t-than-hop-kim-nhom-mat-kinh.jpg]
+[ẢNH: Đèn pha chống cháy nổ BAT95T | alt: Đèn pha chống cháy nổ BAT95T | tên file: den-pha-chong-chay-no-bat95t.jpg]
 
 ### 6. Duhal DCN0502: đèn công nghiệp dùng trong nhà
 
@@ -128,7 +128,7 @@ Trang duhalmall.com ghi đèn công nghiệp chống nổ DCN0502 công suất 5
 - **Hợp khu nào:** kho và xưởng trong nhà có hơi hoặc bụi cháy, sau khi có nhãn Ex và giấy chứng nhận.
 - **Nguồn kiểm tra:** trang sản phẩm trên duhalmall.com, mở ngày 02/12/2026.
 
-[ẢNH: Đèn công nghiệp chống nổ Duhal DCN0502 thân hợp kim nhôm | alt: Đèn công nghiệp chống nổ Duhal DCN0502 thân hợp kim nhôm | tên file: den-cong-nghiep-chong-no-duhal-dcn0502-than-hop-kim-nhom.jpg]
+[ẢNH: Đèn công nghiệp chống nổ Duhal DCN0502 | alt: Đèn công nghiệp chống nổ Duhal DCN0502 | tên file: den-cong-nghiep-chong-no-duhal-dcn0502.jpg]
 
 ### 7. HALEDCO HLEP4-50W: highbay tròn
 
@@ -139,11 +139,11 @@ Trang ghi công suất 50W, điện áp 85-265 VAC (50/60 Hz), quang thông 6.50
 Ký hiệu Ex trên trang là "Ex d IIB T6 Gb", dùng cho Zone 1 và Zone 2. Nhóm IIB nghĩa là hợp khí nhóm IIA và IIB, không hợp khí nhóm IIC.
 
 - **Ưu:** quang thông và IP công bố ngang Hasoco BAT95R1-50, kèm Zone và cấp T6. Dạng highbay tròn chiếu xuống sàn nên phủ đều quanh đèn.
-- **Giới hạn:** trang không nêu kích thước, khối lượng hay số chứng nhận chống nổ. Mục chứng nhận có liên kết "Chứng nhận kiểm định đèn phòng nổ" nhưng chỉ có tên, không nêu số giấy chứng nhận hay cơ quan cấp; các liên kết còn lại là chứng nhận hệ thống quản lý và tiêu chuẩn đèn LED nói chung, nên bạn xin giấy chống nổ ghi đúng model. Vật liệu thân ghi "hợp kim nhôm" ở bảng nhưng "hợp kim nhôm nguyên chất" ở phần mô tả.
-- **Hợp khu nào:** kho nhiên liệu, trạm xăng, nhà máy sơn và hóa chất theo danh sách trên trang, với điều kiện khí trong khu thuộc nhóm IIA hoặc IIB và giấy chứng nhận đúng model.
+- **Giới hạn:** trang không nêu kích thước, khối lượng hay số chứng nhận chống nổ. Mục chứng nhận chỉ có tên "Chứng nhận kiểm định đèn phòng nổ", không nêu số giấy hay cơ quan cấp. Các liên kết còn lại là chứng nhận hệ thống quản lý và tiêu chuẩn đèn LED nói chung. Bạn xin giấy chống nổ ghi đúng model. Vật liệu thân ghi "hợp kim nhôm" ở bảng nhưng "hợp kim nhôm nguyên chất" ở phần mô tả.
+- **Hợp khu nào:** kho nhiên liệu, trạm xăng, nhà máy sơn và hóa chất theo danh sách trên trang. Điều kiện là khí trong khu thuộc nhóm IIA hoặc IIB và giấy chứng nhận đúng model.
 - **Nguồn kiểm tra:** trang sản phẩm HLEP4-50W của HALEDCO, đọc ngày 02/12/2026.
 
-[ẢNH: Đèn highbay tròn chống cháy nổ HALEDCO HLEP4-50W thân đúc liền | alt: Đèn highbay tròn chống cháy nổ HALEDCO HLEP4-50W thân đúc liền | tên file: den-highbay-tron-chong-chay-no-haledco-hlep4-50w-than-duc.jpg]
+[ẢNH: Đèn highbay tròn chống cháy nổ HALEDCO HLEP4-50W | alt: Đèn highbay tròn chống cháy nổ HALEDCO HLEP4-50W | tên file: den-highbay-tron-chong-chay-no-haledco-hlep4-50w.jpg]
 
 Chọn model thường phải đi kèm việc xin thêm giấy tờ. Dạng đèn và khu lắp quyết định bước chọn tiếp theo.
 
@@ -177,7 +177,7 @@ Chọn 40W khi phòng nhỏ và cần đèn nhẹ. Chọn 100W khi trần cao ho
 
 ### Đọc nhãn Ex, IP và giấy tờ
 
-Nhãn đèn chống nổ theo bộ tiêu chuẩn IEC 60079 thường có dạng Ex d IIB T6 hoặc Ex d emb IIC T6. Cách đọc:
+Nhãn đèn chống nổ theo bộ tiêu chuẩn IEC 60079 thường có dạng Ex d IIB T6 hoặc Ex demb IIC T6. Phần yêu cầu chung có bản tương đương TCVN 10888-0:2015, vỏ chịu nổ "d" có TCVN 10888-1:2015. Cách đọc:
 
 - **Ex:** thiết bị dùng được trong khí quyển nổ.
 - **d, e, mb:** kiểu bảo vệ. "d" là vỏ chịu nổ, "e" là tăng cường an toàn, "mb" là bọc kín bằng chất đổ khuôn.
@@ -186,7 +186,7 @@ Nhãn đèn chống nổ theo bộ tiêu chuẩn IEC 60079 thường có dạng 
 
 Cấp IP nói về bụi và nước, ví dụ IP65 của Duhal và IP66 của Hasoco. IP cao không cho biết vỏ chịu được vụ nổ bên trong. Phần tiêu chuẩn chi tiết nằm ở bài [tiêu chuẩn đèn chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/tieu-chuan-den-chong-chay-no/).
 
-Về giấy tờ, bạn cần chứng nhận chống nổ ghi đúng model và khớp nhãn Ex, cùng CO và CQ của lô hàng. Chứng nhận hệ thống quản lý chất lượng hay môi trường của nhà máy không thay cho chứng nhận chống nổ.
+Về giấy tờ, bạn cần chứng nhận chống nổ ghi đúng model và khớp nhãn Ex, cùng CO và CQ (chứng nhận xuất xứ và chứng nhận chất lượng của lô hàng). Chứng nhận hệ thống quản lý chất lượng hay môi trường của nhà máy không thay cho chứng nhận chống nổ.
 
 [ẢNH: Nhãn đèn chống nổ có ký hiệu Ex và IP được chú thích từng phần | alt: Nhãn đèn chống nổ có ký hiệu Ex và IP được chú thích từng phần | tên file: nhan-den-chong-no-ky-hieu-ex-ip-chu-thich-tung-phan-50w.jpg]
 
@@ -223,8 +223,8 @@ Nếu kho nhiều bụi và MF giảm còn 0,7, đèn 6.500 lm ở 200 lux cần
 Các lỗi dưới đây làm bộ đèn mất mức chống nổ dù công suất đúng:
 
 - **Coi đèn kín nước là chống nổ.** IP65 hay IP66 chỉ nói về bụi và nước.
-- **Lấy số chung cả dòng làm số của bản 50W.** Dòng Zalaa và BAT95T là ví dụ, bạn cần datasheet riêng của đúng model.
-- **Thiếu giấy tờ.** Chứng nhận chống nổ đúng model, ghi khớp nhãn Ex, cùng CO và CQ của lô hàng.
+- **Lấy số chung cả dòng làm số của bản 50W.** Bạn cần datasheet riêng của đúng model.
+- **Thiếu giấy tờ.** Xem lại mục đọc nhãn Ex ở trên: thiếu chứng nhận chống nổ đúng model hoặc CO, CQ thì bộ đèn chưa đủ điều kiện lắp.
 - **Sai nhóm khí hoặc cấp nhiệt độ.** Đèn IIB đặt vào khu có khí nhóm IIC, hoặc chọn T4 cho khu có chất tự cháy dưới 135°C.
 - **Đấu nối hở.** Mối nối dây phải nằm trong hộp đấu nối đúng loại, đầu vào dây là loại chống nổ, lắp kín.
 - **Mở đèn khi còn điện.** Phải ngắt nguồn và theo hướng dẫn của hãng trước khi mở nắp.
@@ -233,7 +233,7 @@ Lưu ý an toàn: việc đấu nối và bảo trì nên do thợ điện có k
 
 Bạn chốt vùng nguy hiểm trước, rồi mới chọn dạng đèn và đối chiếu giấy tờ. Phần câu hỏi dưới đây trả lời nhanh về mức sáng, tiền điện và bóng E27.
 
-[ẢNH: Đầu cáp chống nổ lắp kín đúng cách trên đèn 50W | alt: Đầu cáp chống nổ lắp kín đúng cách trên đèn chống cháy nổ 50W | tên file: dau-cap-chong-no-lap-kin-dung-cach-tren-den-50w.jpg]
+[ẢNH: Đầu cáp chống nổ gắn trên thân đèn 50W | alt: Đầu cáp chống nổ gắn trên thân đèn chống cháy nổ 50W | tên file: dau-cap-chong-no-gan-tren-than-den-50w.jpg]
 
 ## Câu hỏi thường gặp (FAQ)
 
@@ -255,23 +255,25 @@ Không. Mức chống nổ do cả bộ gồm chụp, gioăng, đầu nối và 
 
 ## Chọn đèn LED chống cháy nổ 50W theo từng trường hợp
 
-Chọn đèn đã có đủ nhãn Ex, IP và chứng nhận đúng model, rồi mới so quang thông. Trong 7 model, Hasoco BAT95R1-50 và HALEDCO HLEP4-50W là hai model có đủ ba chỉ số trên trang.
+Chọn đèn đã có đủ nhãn Ex, IP và chứng nhận đúng model, rồi mới so quang thông.
 
-**Chọn HALEDCO HLEP4-50W** cho kho hoặc buồng pha chế có khí nhóm IIA hoặc IIB, trần vừa, vì trang ghi Ex d IIB T6 Gb, Zone 1 và Zone 2. Điều kiện là giấy chứng nhận chống nổ ghi đúng model.
+**Chọn HALEDCO HLEP4-50W** cho kho hoặc buồng pha chế có khí nhóm IIA hoặc IIB, trần vừa, vì trang ghi Ex d IIB T6 Gb, Zone 1 và Zone 2. Hãy xin giấy chứng nhận đúng model trước khi đặt.
 
 **Chọn Hasoco BAT95R1-50** khi khu có khí nhóm IIC hoặc bụi cháy, vì trang ghi nhãn cho cả khí và bụi, và bạn xác nhận lại model theo giấy chứng nhận. **Chọn đèn pha như Duhal DCN2050 hoặc Lizuvi BAT95T** khi cần chiếu một hướng, ví dụ bồn chứa hay khu nạp, sau khi hãng gửi nhãn Ex và giấy tờ.
 
-**Xét Hodiled, Duhal DCN0502 và Zalaa** khi người bán gửi đủ nhãn Ex và datasheet riêng cho bản 50W. Kho 8 x 12 m ở 200 lux cần khoảng 5-6 đèn 50W, con số tăng khi độ rọi hoặc bụi bám tăng.
+**Xét Hodiled, Duhal DCN0502 và Zalaa** khi người bán gửi đủ nhãn Ex và datasheet riêng. Kho 8 x 12 m ở 200 lux cần khoảng 5-6 đèn 50W, con số tăng khi độ rọi hoặc bụi bám tăng.
 
-Trần cao hoặc cần 300 lux thì xét 100W. Dù chọn đèn LED chống cháy nổ 50W dạng nào, bạn đối chiếu bốn điểm: nhãn Ex, cấp T, IP và giấy chứng nhận.
+Trần cao hoặc cần 300 lux thì xét 100W. Dù chọn đèn LED chống cháy nổ 50W dạng nào, bạn đối chiếu lại bốn điểm đầu bài.
 
-Bạn gửi cho HLB loại khu vực (khí, hơi dung môi hay bụi), kích thước kho và chiều cao lắp qua Zalo 0967569588. Chúng tôi sẽ gợi ý dạng đèn, số lượng và cách bố trí, kèm bảng tham khảo trong bài [bảng báo giá đèn LED chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/bang-bao-gia-den-led-chong-chay-no/).
+Bạn gửi cho HLB loại khu vực (khí, hơi dung môi hay bụi), kích thước kho và chiều cao lắp qua Zalo 0967569588. Chúng tôi sẽ gợi ý dạng đèn, số lượng và cách bố trí.
 
 # C. Ghi chú cho người duyệt
 
 **1. Placeholder còn lại**
 - Phần B có 0 chỗ `[CẦN BỔ SUNG]` và 0 chỗ `[CẦN KIỂM TRA]`. Chỗ trang nguồn không nêu thì thân bài ghi "trang không nêu". Cần bổ sung nếu có nguồn: kích thước, ký hiệu Ex, số chứng nhận chống nổ của Hodiled, Duhal DCN2050, Duhal DCN0502; quang thông, kích thước bản 50W của Zalaa; kích thước của Lizuvi BAT95T và HALEDCO HLEP4-50W.
-- Cách đọc Ex, nhóm khí, cấp T viết từ kiến thức chung (IEC 60079), nên người có chuyên môn chống nổ đọc lại. Chưa nêu mã TCVN tương đương IEC 60079 vì chưa có trong `tieu_chuan_da_kiem.csv`. Đã bỏ placeholder `[CẦN KIỂM TRA: mã TCVN]` và `[LINK: tiêu chuẩn đèn chống cháy nổ]` của bản cũ: mã TCVN không nêu, link bài tiêu chuẩn đã mở kiểm ngày 02/12/2026 (200).
+- Rà lại ngày 07/12/2026 theo "tự tra trước, hỏi sau": không còn placeholder nào cần hỏi người dùng. Các ô "trang không nêu" đã tra lại trang HALEDCO HLEP4-50W (không có kích thước, số chứng nhận chống nổ); các trang còn lại đã mở ngày 02/12/2026, không có thông tin đó nên giữ nguyên, không đáng thành placeholder.
+- Cách đọc Ex, nhóm khí, cấp T (IIA/IIB/IIC, T1-T6, ví dụ T4 135°C, T6 85°C) viết như kiến thức chung, nguồn thứ cấp engineeringtoolbox.com ghi trong `tieu_chuan_da_kiem.csv`, không gán là trích văn bản IEC. Mã tiêu chuẩn dùng trong bài: IEC 60079, TCVN 10888-0:2015, TCVN 10888-1:2015 (đều có trong CSV, ngày kiểm 07/12/2026; TCVN 10888-1 chưa xác nhận trực tiếp tình trạng hiện hành). Không dùng QCVN 24:2024/BCT vì chỉ cho mỏ hầm lò. Không nêu mã TCVN cho Ex e, mb: chưa tra được.
+- Link nội bộ rà lại HTTP 200 ngày 07/12/2026 (5/5); script báo "chưa mở được" ở hai link /tu-van/den-chong-chay-no-la-gi/ và /tu-van/tieu-chuan-den-chong-chay-no/ chỉ do timeout, curl trả 200.
 
 **2. Nguồn đã dùng (truy cập 02/12/2026)**
 - Hodiled HO-CNEXP-50: https://hoangphatlighting.vn/den-chong-chay-no-led-cn-exp-50w-hodiled-1669-15.html (đọc bằng WebFetch).
@@ -300,7 +302,7 @@ Bạn gửi cho HLB loại khu vực (khí, hơi dung môi hay bụi), kích th�
 **7. Chênh lệch giữa các nguồn**
 - Hodiled: quang thông 5.000 lm ở phần đầu trang, bảng thông số kỹ thuật để trống.
 - Duhal DCN2050: tiêu đề ghi DCN2050, đường dẫn ghi FCN0501; trang danh mục HALED STORE liệt kê "FCN0501 50W Duhal" là đèn pha, cần hỏi mã chính xác. Trang không nêu bảo hành.
-- Hasoco BAT95R1-50: tiêu đề 50W, phần mô tả nhắc "60w", ảnh minh họa ghi "40w".
+- Hasoco BAT95R1-50: tiêu đề 50W, phần mô tả nhắc "60w", ảnh minh họa ghi "40w"; mục Tiêu chuẩn phòng nổ ghi "EX demb IIC T6 Gb" còn phần mô tả ghi "Exd IIC T6 Gb" (mở lại trang 07/12/2026, trích nguyên văn).
 - Lizuvi BAT95T: ký hiệu Ex bảng "demb" và mô tả "Exd" không khớp; chip Lumileds ở mô tả, Cree ở bảng. Nhiều thông số trùng với Hasoco BAT95R1-50.
 - Zalaa: đường dẫn 20W-80W, tiêu đề 20W-50W; IP54-IP65 và "Exd IIC T6 Gb hoặc tương đương" cho cả dòng; vỏ ghi "hợp kim nhôm đúc hoặc gang".
 - HALEDCO HLEP4-50W: bảng ghi "hợp kim nhôm", mô tả ghi "hợp kim nhôm nguyên chất"; mục chứng nhận có liên kết "Chứng nhận kiểm định đèn phòng nổ đạt chuẩn an toàn" chỉ có tên, không số giấy hay cơ quan cấp (mở lại trang 02/12/2026); còn có ISO 9001:2015, TCVN 7722 và "TCVN 8781:2015 (IEC 62031:2014)" ở mục chứng nhận, không dùng vì chưa có trong `tieu_chuan_da_kiem.csv`; trang ghi IP66 "tuyệt đối", bài không dùng chữ này. Mô tả đầu trang ghi HALEDCO "lắp và phân phối" còn mục khác ghi có nhà máy.
