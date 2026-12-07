@@ -30,7 +30,7 @@ Trước khi đặt mua, bạn kiểm tra 4 điểm sau trên nhãn đèn và b�
 
 Nhiều người nghĩ đèn tuýp kín nước IP65 dùng được ở kho hóa chất vì "đã kín". Cấp bảo vệ IP (theo IEC 60529) chỉ nói đèn chống bụi và chống nước tới mức nào: IP65 là kín bụi và chịu được tia nước. Mã IP không nói gì về việc tia lửa ở công tắc, đầu nối hay bề mặt bóng nóng có làm bắt cháy hơi xăng, dung môi bên ngoài hay không.
 
-Đèn chống nổ được thử theo bộ tiêu chuẩn riêng cho thiết bị dùng trong môi trường khí nổ (IEC 60079 [CẦN KIỂM TRA: mã IEC 60079 và TCVN tương đương chưa có trong tieu_chuan_da_kiem.csv]) và mang ký hiệu Ex trên nhãn. Đèn chống nổ thường có IP cao, nhưng đèn IP cao chưa chắc là đèn chống nổ.
+Đèn chống nổ được thử theo bộ tiêu chuẩn riêng cho thiết bị dùng trong môi trường khí nổ. Đó là bộ IEC 60079: phần 0 là yêu cầu chung, phần 1 là vỏ chịu nổ "d", phần 7 là tăng cường an toàn "e". Việt Nam có bộ TCVN 10888 dựa trên bản IEC cũ hơn. Đèn đạt chuẩn mang ký hiệu Ex trên nhãn. Đèn chống nổ thường có IP cao, nhưng đèn IP cao chưa chắc là đèn chống nổ.
 
 ### Loại đơn và loại đôi
 
@@ -63,7 +63,7 @@ Phần này liệt kê mẫu của 4 hãng HLB phân phối. Thứ tự trình b
 - **Giá tham khảo:** cả bộ hay chỉ máng, ngày kiểm tra.
 - **Phù hợp khu nào** và **lưu ý khi chọn**.
 
-Bảng tóm tắt theo trang của từng hãng, đọc ngày 30/10/2026:
+Bảng tóm tắt theo trang của từng hãng, đọc ngày 30/10/2026 (riêng Philips đọc ngày 07/12/2026):
 
 | Hãng và model | Loại | Công suất | Ex và IP | Giá tham khảo |
 |---|---|---|---|---|
@@ -71,8 +71,9 @@ Bảng tóm tắt theo trang của từng hãng, đọc ngày 30/10/2026:
 | HALEDCO HLEP TL2-60 | Đôi | 60W | Ex de II CT6 Gb, IP66 | 4.906.688-8.921.250 đồng |
 | HALEDCO HLEP TL2-80 | Đôi | 80W | Ex de II CT6 Gb, IP66 | 5.284.125-9.607.500 đồng |
 | Rạng Đông CN01 1200/40W.PLUS | Không công bố | 40W | Không công bố Ex, IP54 | 2.461.000 đồng |
+| Philips Pacific LED Gen5 ATEX 2/22 (WT492C L1200) | Không công bố | 40W | ATEX vùng 2 và 22, IP66 | Theo báo giá |
 
-Philips và Điện Quang chưa có dòng trong bảng, lý do ghi ở hai mục tương ứng.
+Điện Quang chưa có dòng trong bảng, lý do ghi ở mục tương ứng.
 
 ### Đèn chống cháy nổ 1m2 HALEDCO
 
@@ -100,19 +101,19 @@ Bảo hành theo chính sách của Rạng Đông. Với IP54, mẫu này hợp 
 
 ### Đèn chống cháy nổ 1m2 Philips
 
-Philips có đèn chống nổ cho khu công nghiệp. Trước khi dùng thông số cho hồ sơ dự án, bạn nên đối chiếu với tài liệu kỹ thuật của hãng cho đúng mã sản phẩm.
+Mẫu dài 1,2 m có chứng nhận ATEX trên website Signify (Philips) là Pacific LED Gen5 ATEX 2/22, tên đặt hàng WT492C 64S/840 PSU WB W5 L1200 (mã 910925868704). Theo trang hãng, đèn có công suất 40W, quang thông 6.400 lm, dài tổng thể 1.248 mm, IP66, IK08, nhiệt độ môi trường -25 đến +45 độ C.
 
-[CẦN BỔ SUNG: model Philips chống nổ dài 1,2 m (mã sản phẩm), loại đơn/đôi, công suất, quang thông, ký hiệu Ex, IP, chờ người dùng chọn nguồn thông số]
+Hãng phân loại mẫu này cho vùng nguy hiểm 2 (khí) và vùng 22 (bụi), không phải vùng 1. Trang không ghi đầy đủ ký hiệu Ex (kiểu bảo vệ, nhóm khí, cấp nhiệt độ) và không nêu đơn hay đôi. Nếu khu của bạn xếp vùng 1, mẫu này chưa đáp ứng. Nếu là vùng 2 hoặc 22, bạn xin tài liệu ATEX của mã này để đối chiếu nhóm khí và cấp nhiệt độ với chất trong kho.
 
-Philips bảo hành theo từng model, không có một thời hạn chung. Khi nhận báo giá, bạn hỏi rõ thời hạn bảo hành ghi cho đúng mã sản phẩm.
+Trang hãng ghi bảo hành 5 năm cho mã này. Philips bảo hành theo từng model, nên với mã khác bạn hỏi lại thời hạn ghi trên trang của đúng mã đó.
 
 [ẢNH: Bộ đèn chống nổ Philips dài 1,2 m, nhìn rõ đầu cáp và kính bảo vệ | alt: Đèn chống cháy nổ 1m2 Philips | tên file: den-chong-no-1m2-philips-dau-cap.jpg]
 
 ### Đèn chống cháy nổ 1m2 Điện Quang
 
-Chúng tôi đã rà danh sách sản phẩm trên website Điện Quang ngày 30/10/2026 và chưa thấy model nào ghi chống nổ hay ký hiệu Ex. Bộ đèn LED máng mica dài 1,2 m của Điện Quang là đèn chiếu sáng thường, không dùng thay đèn chống nổ ở khu có khí, hơi dễ cháy.
+Chúng tôi đã rà danh sách sản phẩm trên website Điện Quang ngày 30/10/2026. Ô tìm kiếm "chống nổ" ngày 07/12/2026 cũng chưa thấy model nào ghi chống nổ hay ký hiệu Ex. Bộ đèn LED máng mica dài 1,2 m của Điện Quang là đèn chiếu sáng thường, không dùng thay đèn chống nổ ở khu có khí, hơi dễ cháy.
 
-[CẦN BỔ SUNG: model Điện Quang chống nổ 1m2 có ký hiệu Ex, hoặc người dùng quyết định bỏ mục này]
+Vì vậy bài không đưa mẫu Điện Quang vào bảng. Khu cần đèn chống nổ 1m2, bạn chọn trong các mẫu có ký hiệu Ex ở các mục khác.
 
 [ẢNH: Bộ đèn LED máng mica thông thường đặt cạnh bộ đèn chống nổ 1m2 để thấy khác biệt về thân vỏ và đầu cáp (ảnh minh họa) | alt: Đèn LED máng mica thường và đèn chống cháy nổ 1m2 đặt cạnh nhau | tên file: den-mang-mica-thuong-canh-den-chong-no-1m2.jpg]
 
@@ -173,7 +174,7 @@ Một số trang bán hàng ghi rút gọn như "Exd II BT", thiếu cấp nhi�
 
 [ẢNH: Sơ đồ giải thích từng phần của ký hiệu Ex trên nhãn đèn chống nổ | alt: Cách đọc ký hiệu Ex trên nhãn đèn chống cháy nổ 1m2 | tên file: cach-doc-ky-hieu-ex-den-chong-no.jpg]
 
-Vùng nguy hiểm gồm vùng 0, 1, 2 với khí và vùng 20, 21, 22 với bụi. Phân vùng do đơn vị thiết kế hoặc bộ phận an toàn phòng cháy của nhà máy xác định, không phải người bán đèn.
+Vùng nguy hiểm gồm vùng 0, 1, 2 với khí và vùng 20, 21, 22 với bụi. Phân vùng do đơn vị thiết kế hoặc bộ phận an toàn phòng cháy của nhà máy xác định, không phải người bán đèn. Cách xác định vùng khí nguy hiểm nằm trong tiêu chuẩn IEC 60079-10-1 (phân vùng khí nguy hiểm).
 
 Chúng tôi hay gặp trường hợp khách chỉ ghi "kho hóa chất" mà không có phân vùng, lúc đó nên hỏi lại bộ phận an toàn trước khi chốt mẫu. Bảng đầy đủ các ký hiệu có ở bài [tiêu chuẩn đèn chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/tieu-chuan-den-chong-chay-no/).
 
@@ -232,7 +233,7 @@ Giá đèn chống cháy nổ 1m2 chênh khá nhiều giữa các hãng, và ch�
 - **Kiểu bảo vệ và nhóm khí:** đèn đạt nhóm IIC thường có giá cao hơn đèn IIB cùng kích thước.
 - **Phụ kiện:** đầu cáp, giá treo, nút bịt lỗ thừa có thể tính riêng.
 
-Bảng dưới là giá tham khảo tại thời điểm 30/10/2026, lấy theo trang của từng hãng. Cấu hình khác nhau (cả bộ hay chỉ máng, đã gồm VAT hay chưa), nên bảng chỉ để dự trù, không dùng để so hãng nào rẻ hơn.
+Bảng dưới là giá tham khảo tại thời điểm 30/10/2026 (Philips: 07/12/2026), lấy theo trang của từng hãng. Cấu hình khác nhau (cả bộ hay chỉ máng, đã gồm VAT hay chưa), nên bảng chỉ để dự trù, không dùng để so hãng nào rẻ hơn.
 
 | Nhóm | Hãng | Mẫu | Giá tham khảo | Ghi chú |
 |---|---|---|---|---|
@@ -240,6 +241,7 @@ Bảng dưới là giá tham khảo tại thời điểm 30/10/2026, lấy theo 
 | HLB phân phối | HALEDCO | HLEP TL2-60 (đôi) | 4.906.688-8.921.250 đồng | Giá bán lẻ đề xuất |
 | HLB phân phối | HALEDCO | HLEP TL2-80 (đôi) | 5.284.125-9.607.500 đồng | Giá bán lẻ đề xuất |
 | HLB phân phối | Rạng Đông | CN01 1200/40W.PLUS | 2.461.000 đồng | Giá bán lẻ đề xuất |
+| HLB phân phối | Philips | Pacific LED Gen5 ATEX 2/22 (WT492C L1200) | Theo báo giá | Hãng không niêm yết |
 | Không bán trên website HLB | Duhal | SLSC140 (đơn) | 1.652.000 đồng | Đã gồm VAT |
 | Không bán trên website HLB | Duhal | SLSC240 (đôi) | 2.666.000 đồng | Đã gồm VAT |
 | Không bán trên website HLB | Paragon (EEW) | BYS1x36W (1 bóng) | 6.478.000 đồng | Giá trên trang hãng |
@@ -248,7 +250,7 @@ Bảng dưới là giá tham khảo tại thời điểm 30/10/2026, lấy theo 
 | Không bán trên website HLB | Athaco | MCN1M2 đơn | 500.000 đồng | Chỉ máng, chưa gồm bóng, VAT |
 | Không bán trên website HLB | Athaco | MCN1M2 đôi | 650.000 đồng | Chỉ máng, chưa gồm bóng, VAT |
 
-[CẦN BỔ SUNG: khoảng giá cả bộ đèn chống nổ 1m2 Philips, chờ người dùng chọn nguồn]
+Philips không niêm yết giá công khai cho mã WT492C L1200 trên website hãng, nên bảng không có con số cho mẫu này. Bạn gửi mã sản phẩm cho HLB để nhận báo giá.
 
 Giá thực tế đổi theo số lượng và thời điểm mua. HLB có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu.
 
@@ -305,15 +307,16 @@ Gửi HLB loại khu vực (khí, hơi, bụi, vùng nguy hiểm nếu có), kí
 
 **1. Placeholder còn lại (phần B)**
 
-Phần B còn **3 chỗ [CẦN BỔ SUNG]** (dưới mức 5 chỗ chặn đăng nháp), cả 3 chờ người dùng quyết định (mục 8):
+Phần B không còn `[CẦN BỔ SUNG]` hay `[CẦN KIỂM TRA]` (rà lại 07/12/2026 theo quy tắc "tự tra trước, hỏi sau"). Cách xử lý 4 chỗ trước đây:
 
-| Vị trí | Dữ liệu cần có |
+| Chỗ cũ | Xử lý 07/12/2026 |
 |---|---|
-| H3 Philips | Model chống nổ 1,2 m (mã sản phẩm), thông số, Ex, IP; chờ chọn nguồn thông số (mục 8, câu 2) |
-| H3 Điện Quang | Model chống nổ 1m2 có ký hiệu Ex, hoặc quyết định bỏ mục (mục 8, câu 1) |
-| H2 Giá, dưới bảng | Khoảng giá cả bộ Philips, chờ chọn nguồn (mục 8, câu 2) |
+| H3 Philips: model, thông số | Tra signify.com: Pacific LED Gen5 ATEX 2/22, WT492C 64S/840 PSU WB W5 L1200, mã 910925868704: 40W, 6.400 lm, dài tổng 1.248 mm, IP66, IK08, -25 đến +45 độ C, bảo hành 5 năm, vùng 2 và 22. Trang không ghi đầy đủ ký hiệu Ex và không ghi đơn/đôi, bài ghi rõ "không ghi". Bài nói rõ mẫu không dùng cho vùng 1. Đã bỏ nguồn congtydenled.com.vn (trang bán hàng đăng 07/06/2021, không có mã Philips đáng tin: mục 1m2 không ghi mã, mục 20W ghi BPY LED218 và HTExd120 là mã không khớp Philips) |
+| H2 Giá: khoảng giá Philips | Tra signify.com, tìm theo mã 910925868704, 871951462764200 và "WT492C price": không có trang nào niêm yết giá tại Việt Nam. Bài ghi "Theo báo giá", không đưa giá của trang bán hàng 2021 |
+| H3 Điện Quang | Rà lại website Điện Quang (ô tìm kiếm "chống nổ" 07/12/2026, trước đó sitemap 30/10/2026): không có sản phẩm chống nổ. Giữ heading, nội dung nói rõ chưa có mẫu, không đưa vào bảng |
+| H2 đầu: mã IEC 60079 | Thay bằng mô tả bộ IEC 60079 (phần 0, 1, 7), TCVN 10888, IEC 60079-10-1 ở H3 đọc ký hiệu Ex. Mọi mã đều có trong `tieu_chuan_da_kiem.csv` (ngày kiểm 07/12/2026); không ghi năm bản IEC, không ghi QCVN 24:2024/BCT (chỉ cho mỏ hầm lò) |
 
-**[CẦN KIỂM TRA]** còn 1 chỗ: H2 đầu, đoạn 3, mã IEC 60079 và TCVN tương đương chưa có trong `tieu_chuan_da_kiem.csv`. Phiên 30/10/2026 vẫn không vào được iec.ch, webstore.iec.ch, thuvienphapluat.vn, luatvietnam.vn để tra. Phần giải thích ký hiệu Ex (kiểu bảo vệ d, e, m; nhóm khí IIA, IIB, IIC; cấp nhiệt độ T1-T6; mức bảo vệ Gb; vùng 0/1/2, 20/21/22) viết theo kiến thức chung của ngành, nên đối chiếu IEC 60079-0 và IEC 60079-10-1 khi tra được.
+Phần giải thích ký hiệu Ex (kiểu bảo vệ d, e, m; nhóm khí IIA, IIB, IIC; cấp nhiệt độ T1-T6; mức bảo vệ Gb; vùng 0/1/2, 20/21/22) viết theo kiến thức chung của ngành.
 
 Đã bỏ 4 nhãn [CẦN KIỂM TRA] sau khi đối chiếu trang hãng ngày 30/10/2026:
 - HALEDCO "có cả loại đơn và loại đôi": khớp (HLEP TL3-18 đơn 1m2; HLEP TL2-60, TL2-80 đôi 1m2).
@@ -327,8 +330,8 @@ Phần B còn **3 chỗ [CẦN BỔ SUNG]** (dưới mức 5 chỗ chặn đăng
 - Rạng Đông CN01 1200/40W.PLUS: trang ghi "CRI= 82", bài ghi Ra 82. Trang không ghi ký hiệu Ex, không ghi số bóng; tiêu chuẩn áp dụng là TCCS 31:2020/RĐ và tiêu chuẩn đèn điện chung (IEC 60598-2-1, IEC 62722-2-1). Trang còn ghi PF danh định 0,5, bài không nêu vì không thuộc bộ tiêu chí.
 - Duhal SLSC140: phần mô tả ghi IP66, bảng thông số ghi IP65; bài dùng bảng thông số. Mẫu LSC1181, SLSC2181 ghi IP54 "chỉ sử dụng trong nhà", không đưa vào bài.
 - Paragon: BYS ghi IP65 ở bảng, BYS-LED2x18 ghi IP66 ở phần đặc điểm; bài dùng bảng. BHY-LED2X18X tự ghi khác nhau: ô IP ghi 66, ô Cấp bảo vệ và phần đặc điểm ghi IP65, nên bài ghi "IP65-IP66"; bảng thông số ghi "Ex ed mb IIC T6 Gb", phần đặc điểm ghi "Exedmb II CT5", bài giữ ký hiệu của bảng thông số. Trang không công bố quang thông cho cả ba mẫu BYS, BHY. Dòng BPY1x36, BPY2x36 (2.488.000, 3.969.000 đồng, "Exd II BT6") không ghi chiều dài nên không đưa vào bài.
-- Điện Quang: rà sitemap dienquang.com (1.042 URL sản phẩm, bộ sưu tập, bài viết) không có sản phẩm chống nổ. Trang DQ LEDMF02 36 người dùng gửi là "Bộ đèn LED Mica ... 1.2m 36W, nguồn tích hợp", không có ký hiệu Ex.
-- Philips: trang congtydenled.com.vn (đơn vị bán hàng, không phải Philips) có mục "Đèn tuýp chống cháy nổ Philips 1m2 đơn 18w" (Exd II BT6, IP65, 1.599.000-1.998.000 đồng/bộ) và "1m2 2 bóng 36w" (Exd II BT6, IP65, 2.280.000-3.537.000 đồng/bộ), nhưng không ghi mã sản phẩm Philips. Chưa đưa vào bài, chờ người dùng chọn (mục 8, câu 2). signify.com vẫn bị chặn.
+- Điện Quang: rà sitemap dienquang.com (1.042 URL sản phẩm, bộ sưu tập, bài viết) ngày 30/10/2026 và ô tìm kiếm "chống nổ" ngày 07/12/2026: không có sản phẩm chống nổ. Trang DQ LEDMF02 36 là "Bộ đèn LED Mica ... 1.2m 36W, nguồn tích hợp", không có ký hiệu Ex.
+- Philips: dùng trang chính thức signify.com (đọc 07/12/2026). Tên đặt hàng ghi "Pacific LED Gen5, Waterproof, 40 W, L1200 mm, 6400 lm, 4000 K, Wide beam, Clear, IP66, IK08, ATEX 2/22"; dài tổng thể 1.248 mm (tender text), bảo hành 5 năm, vùng nguy hiểm 2 và 22; trang không ghi ký hiệu Ex đầy đủ, nhóm khí, cấp nhiệt, số module LED. Mã "64S" trong tên không được trang giải thích nên bài không diễn giải. Không tìm được giá công khai tại Việt Nam.
 
 **2. Nguồn đã dùng**
 
@@ -336,7 +339,8 @@ Phần B còn **3 chỗ [CẦN BỔ SUNG]** (dưới mức 5 chỗ chặn đăng
 - HALEDCO: https://haledco.com/den-led/den-led-chong-chay-no/hlep-tl3-18.html, .../hlep-tl3-36.html, .../hlep-tl2-60.html, .../hlep-tl2-80.html (danh sách lấy từ sitemap sản phẩm haledco.com). Không đặt link trong bài.
 - Rạng Đông: https://rangdong.com.vn/bo-den-led-chong-no-pr1928.html
 - Điện Quang: https://dienquang.com/sitemap.xml (sitemap sản phẩm, bộ sưu tập, bài viết), https://dienquang.com/products/bo-den-led-mica-dien-quang-dq-ledmf02-36-nguon-tich-hop
-- Philips (trang bán hàng, chưa dùng): https://congtydenled.com.vn/blog/tu-van/den-chong-no/den-chong-no-philips.html
+- Philips (đọc 07/12/2026): https://www.signify.com/global/prof/indoor-luminaires/waterproof-and-cleanroom/waterproof-luminaires/philips-pacific-led-gen5/910925868704_EU/product và https://www.docs.signify.com/assets/NTD/Tender_Text_910925868706_en_AE.txt (mã 910925868706, cùng dòng, dùng cho chiều dài tổng thể, bảo hành, nhiệt độ). Đã xem nhưng không dùng: https://congtydenled.com.vn/blog/tu-van/den-chong-no/den-chong-no-philips.html (bán hàng, đăng 2021, không có mã Philips đáng tin)
+- IEC/TCVN: `tieu_chuan_da_kiem.csv` (IEC 60079-0, -1, -7, -10-1, TCVN 10888-0, -1, ngày kiểm 07/12/2026)
 - Duhal: https://duhal.com.vn/den-led-chong-no-slsc140, https://duhal.com.vn/den-led-chong-no-2x18w-slsc240 (tìm bằng https://duhal.com.vn/tim-kiem&keywords=chống nổ)
 - Paragon: https://paragon.com.vn/shop/den-phong-chong-no-eew-bys1x36w/, https://paragon.com.vn/shop/den-phong-chong-no-eew-bys2x36/, https://paragon.com.vn/shop/den-phong-chong-no-hieu-eew-bhy-x/
 - Athaco: https://athaco.vn/san-pham/den-chong-chay-no-led-1m2, https://athaco.vn/bao-gia-bong-den-chong-chay-no-1-2m
@@ -344,12 +348,12 @@ Phần B còn **3 chỗ [CẦN BỔ SUNG]** (dưới mức 5 chỗ chặn đăng
 Đọc ngày 29/10/2026:
 - Website HLB: REST `wp/v2/search`, Store API `wc/store/v1/products?search=chống nổ`, CSV `du_lieu_san_pham_HLB_28-10-2026.csv`: 0 sản phẩm đèn chống nổ 1m2. Vì vậy bài viết "Website HLB hiện chưa có trang sản phẩm riêng cho mẫu 1m2".
 - Bài gốc #3904: https://denlednhaxuongcaocap.com/wp-json/wp/v2/posts/3904 (chỉ dùng chia ý Giữ/Bỏ, không lấy số).
-- Bảo hành: HALEDCO 2 năm (file Knowledge mục 1, khớp trang hãng), Philips theo từng model (file Knowledge mục 1.1).
+- Bảo hành: HALEDCO 2 năm (file Knowledge mục 1, khớp trang hãng); Philips 5 năm cho mã WT492C L1200 theo trang model trên signify.com, Philips theo từng model (Knowledge mục 1.1).
 - Mã IP theo IEC 60529 (`tieu_chuan_da_kiem.csv`). QCVN 22:2016/BYT (`tieu_chuan_da_kiem.csv`), bài không trích giá trị lux, ví dụ tính dùng mức giả định 200 lux.
 
 Phép tính đã kiểm bằng Python: 12.000 / (7.800 x 0,64) = 12.000 / 4.992 = 2,40 (làm tròn 3 bộ đôi); 12.000 / (2.340 x 0,64) = 12.000 / 1.497,6 = 8,01 (làm tròn 9 bộ đơn); 3 x 60 = 180W, 180 / 60 = 3 W/m²; 9 x 18 = 162W; 60 x 12 x 30 / 1.000 = 21,6 kWh; 36 x 12 x 30 / 1.000 = 12,96 kWh.
 
-**Nguồn vẫn bị chặn** (30/10/2026): signify.com (Philips), iec.ch, webstore.iec.ch, thuvienphapluat.vn, luatvietnam.vn.
+**Nguồn bị chặn:** phiên 30/10/2026 không vào được signify.com, iec.ch; phiên 07/12/2026 đã vào được signify.com.
 
 **3. Link chưa xác minh:** không có. 5 link nội bộ đã mở được (HTTP 200 ngày 29/10/2026): /tu-van/den-huynh-quang-chong-chay-no/, /tu-van/tieu-chuan-den-chong-chay-no/, /tu-van/den-led-highbay-chong-chay-no/, /tu-van/mang-den-chong-chay-no/ và danh mục /den-led-nha-xuong-50w/. Không có link ngoài.
 
@@ -373,8 +377,9 @@ Phép tính đã kiểm bằng Python: 12.000 / (7.800 x 0,64) = 12.000 / 4.992 
 
 **8. Điểm cần bạn quyết định**
 
-1. H3 Điện Quang: website Điện Quang (rà sitemap ngày 30/10/2026) không có sản phẩm chống nổ nào, link DQ LEDMF02 36 là máng mica thường. (a) Bạn gửi model Điện Quang chống nổ khác; (b) Khuyến nghị: bỏ H3 Điện Quang (lưu lại outline bằng `nghien_cuu.py luu-outline --ly-do`), bỏ tên Điện Quang khỏi sapo, sửa "4 hãng" thành "3 hãng".
-2. Philips: signify.com vẫn bị chặn. Nguồn đọc được duy nhất là trang bán hàng congtydenled.com.vn, không ghi mã sản phẩm Philips. (a) Dùng trang này cho thông số và giá, ghi rõ nguồn; (b) Khuyến nghị: chỉ dùng trang này cho khoảng giá (đơn 18W 1.599.000-1.998.000, đôi 36W 2.280.000-3.537.000 đồng/bộ), thông số chờ mở signify.com; (c) để "không công bố".
+Không còn câu hỏi thông tin nội bộ HLB. Hai điểm người dùng có thể cân nhắc (không chặn đăng nháp):
+1. Heading H3 Điện Quang vẫn giữ (outline đã duyệt), nội dung nói rõ hãng chưa có mẫu chống nổ. Muốn bỏ mục này thì cần lưu lại outline bằng `nghien_cuu.py luu-outline --ly-do`.
+2. HLB có báo giá cho Philips Pacific LED Gen5 ATEX 2/22 (WT492C L1200) hay không (bài ghi "Theo báo giá"); nếu HLB không nhập mã này thì nên sửa dòng đó.
 
 **9. Ý bài gốc #3904 đã bỏ và lý do**
 

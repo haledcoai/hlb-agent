@@ -1,13 +1,13 @@
 {
   "file": "Bai_den-chong-chay-no-1m2.md",
-  "sha256": "515d932e304a741ea3de0c58be54a5d16a65af20b372fed6bf6504404428681c",
+  "sha256": "1f26b69eeab787259e20606b862abadc2d9dc204637f37709f22a1c374688362",
   "diem": 95,
-  "diem_cho_nguoi_dung": 2,
-  "diem_tinh": 97,
+  "diem_cho_nguoi_dung": 0,
+  "diem_tinh": 95,
   "loi_bat_buoc": 0,
   "nguong": 95,
   "ket_luan": "DAT",
-  "vong": 4,
+  "vong": 1,
   "che_do": "du",
-  "thoi_gian": "2026-10-30T14:31:51+07:00"
+  "thoi_gian": "2026-12-07T14:59:30+07:00"
 }
