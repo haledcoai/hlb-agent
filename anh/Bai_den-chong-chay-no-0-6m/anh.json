@@ -122,26 +122,6 @@
       "trang_thai": "cho_duyet"
     },
     {
-      "ten": "bo-den-tuyp-led-chong-chay-no-hasoco-0-6m-bong-doi.jpg",
-      "file": "anh/Bai_den-chong-chay-no-0-6m/bo-den-tuyp-led-chong-chay-no-hasoco-0-6m-bong-doi.jpg",
-      "nguon": "nha-san-xuat",
-      "alt": "Bộ đèn tuýp LED chống cháy nổ có lồng dây bảo vệ và hộp đấu nối, gắn sát trần và đang sáng",
-      "chu_thich": "Bộ đèn tuýp có lồng dây bảo vệ, hộp đấu nối ở đầu trái, lắp sát trần và đang sáng, ảnh trên trang Hasoco.",
-      "mo_ta_media": "",
-      "ghi_chu_duoi_anh": "",
-      "mo_ta": "Bộ đèn tuýp LED chống cháy nổ Hasoco dài 0,6 m dùng bóng đôi",
-      "url_website": null,
-      "media_id": null,
-      "dai_dien": false,
-      "ghi_chu": "Ảnh từ trang hãng Hasoco, đã cắt bỏ logo, chữ của bên trung gian. og:image trang Hasoco, gốc 749 px nền trắng 820 px. Chữ HASOCO đỏ đã xóa bằng inpaint OpenCV (còn vệt mờ nhỏ ở giữa thân). Người dùng 04/12 cho phép.",
-      "prompt": "",
-      "tac_gia": "Hasoco",
-      "url_nguon": "https://hasoco.vn/den-tuyp-led-chong-chay-no-kich-thuoc-0-6m-su-dung-bong-doi-cao-cap-gia-re",
-      "kieu": "",
-      "ly_do_doi_ten": "",
-      "trang_thai": "cho_duyet"
-    },
-    {
       "ten": "hop-dau-noi-den-chong-no-0-6m.jpg",
       "file": "anh/Bai_den-chong-chay-no-0-6m/hop-dau-noi-den-chong-no-0-6m.jpg",
       "nguon": "nha-san-xuat",
@@ -178,6 +158,26 @@
       "tac_gia": "",
       "url_nguon": "",
       "kieu": "ghep-anh-that",
+      "ly_do_doi_ten": "",
+      "trang_thai": "cho_duyet"
+    },
+    {
+      "ten": "bo-den-tuyp-led-chong-chay-no-hasoco-0-6m-bong-doi.jpg",
+      "file": "anh/Bai_den-chong-chay-no-0-6m/bo-den-tuyp-led-chong-chay-no-hasoco-0-6m-bong-doi.jpg",
+      "nguon": "nha-san-xuat",
+      "alt": "Bộ đèn tuýp LED chống cháy nổ có lồng dây bảo vệ bao quanh ống đèn và hộp đấu nối ở một đầu",
+      "chu_thich": "Bộ đèn tuýp có lồng dây thép bao quanh ống trong, hộp đấu nối bằng kim loại ở một đầu, ảnh sản phẩm cùng dòng tuýp chống cháy nổ trên trang Hasoco.",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "",
+      "mo_ta": "Bộ đèn tuýp LED chống cháy nổ Hasoco dài 0,6 m dùng bóng đôi",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh từ trang hãng Hasoco, đã cắt bỏ logo, chữ của bên trung gian. Làm lại vòng 2: bỏ ảnh inpaint bị lem. Ảnh sạch (không logo, chữ) từ wp-content/uploads/2019/04/den-tuyp-led-chong-chay-no-18w-1.jpg của hasoco.vn, là tuýp chống nổ cùng dòng, công suất 18W và dài hơn 0,6 m, không phải đúng model bóng đôi 0,6 m; chỉ minh họa kiểu dáng.",
+      "prompt": "",
+      "tac_gia": "Hasoco",
+      "url_nguon": "https://hasoco.vn/den-tuyp-led-chong-chay-no-kich-thuoc-0-6m-su-dung-bong-doi-cao-cap-gia-re",
+      "kieu": "",
       "ly_do_doi_ten": "",
       "trang_thai": "cho_duyet"
     }
