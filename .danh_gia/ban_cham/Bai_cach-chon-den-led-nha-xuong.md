@@ -3,8 +3,8 @@
 | Trường | Nội dung |
 |---|---|
 | Focus keyword | cách chọn đèn led nhà xưởng |
-| SEO title | Cách chọn đèn LED nhà xưởng: 6 bước đúng kỹ thuật |
-| Meta description | Cách chọn đèn LED nhà xưởng theo chiều cao trần, độ rọi, quang thông và môi trường xưởng, kèm bảng chọn nhanh và ví dụ tính số đèn cụ thể. |
+| SEO title | Cách chọn đèn LED nhà xưởng: 6 bước theo chiều cao, môi trường |
+| Meta description | Cách chọn đèn LED nhà xưởng theo chiều cao trần, độ rọi, quang thông và môi trường xưởng, kèm bảng chọn nhanh và ví dụ tính số đèn cụ thể. Xem bài viết. |
 | Slug | chon-den-led-cho-nha-xuong (giữ URL cũ) |
 | Category | Tư vấn |
 | Tag | đèn LED nhà xưởng, chiếu sáng nhà xưởng, độ rọi nhà xưởng, đèn UFO nhà xưởng, kinh nghiệm chọn đèn |
@@ -14,9 +14,9 @@
 
 # B. NỘI DUNG BÀI VIẾT
 
-# Cách chọn đèn LED nhà xưởng: 6 bước theo chiều cao, diện tích và môi trường
+# Cách chọn đèn LED nhà xưởng: 6 bước theo chiều cao và môi trường
 
-Nhiều xưởng chọn đèn theo số W, lắp xong mới thấy sàn chỗ sáng chỗ tối, công nhân kêu chói, hóa đơn điện không giảm như kỳ vọng. Cách chọn đèn LED nhà xưởng đúng phải bắt đầu từ độ rọi cần đạt và chiều cao lắp, rồi mới tới công suất, kiểu đèn và thương hiệu.
+Cách chọn đèn LED nhà xưởng đúng phải bắt đầu từ độ rọi cần đạt và chiều cao lắp, rồi mới tới công suất, kiểu đèn và thương hiệu. Nhiều xưởng chọn đèn theo số W, lắp xong mới thấy sàn chỗ sáng chỗ tối, công nhân kêu chói, hóa đơn điện không giảm như kỳ vọng.
 
 Năm điều cần chốt:
 
@@ -34,18 +34,19 @@ Năm điều cần chốt:
 
 ### Độ rọi theo loại hình nhà xưởng
 
-Bảng dưới đây là mức độ rọi duy trì tham khảo cho một số khu vực phổ biến trong nhà xưởng. Bạn có thể xem giải thích chi tiết hơn tại bài [quy chuẩn độ rọi theo từng không gian](https://denlednhaxuongcaocap.com/tu-van/do-roi-tieu-chuan-quy-dinh-moi/).
+Bảng dưới đây là mức độ rọi duy trì (Em) cho một số khu vực phổ biến trong nhà xưởng, theo TCVN 7114-1:2008 và đối chiếu với QCVN 22:2016/BYT. Bạn có thể xem giải thích chi tiết hơn tại bài [quy chuẩn độ rọi theo từng không gian](https://denlednhaxuongcaocap.com/tu-van/do-roi-tieu-chuan-quy-dinh-moi/).
 
-| Khu vực | Độ rọi tham khảo (lux) | Ví dụ |
+| Khu vực | Độ rọi duy trì (lux) | Ví dụ |
 |---|---|---|
-| Kho chứa hàng | 100 | Kho thành phẩm, kho nguyên liệu |
-| Lắp ráp thô | 200 | Lắp kết cấu thép, máy lớn |
-| Khu đóng gói, xuất hàng | 300 | Bàn đóng gói, khu bốc xếp trong nhà |
-| Lắp ráp, gia công vừa | 300 | Cơ khí, may mặc |
-| Lắp ráp tinh | 500 | Linh kiện điện tử nhỏ |
-| Kiểm tra sản phẩm | 750 trở lên | Kiểm tra lỗi bề mặt, kiểm màu |
+| Kho chứa hàng | 100 (200 nếu có người làm việc thường xuyên) | Kho thành phẩm, kho nguyên liệu |
+| Lắp ráp thô | 200 | Lắp ráp chi tiết thô ngành cơ khí |
+| Khu đóng gói hàng gửi đi | 300 | Khu đóng gói, xuất hàng |
+| Lắp ráp trung bình, gia công cơ khí | 300 | Lắp ráp cơ khí trung bình, gia công dung sai từ 0,1 mm |
+| Lắp ráp chi tiết nhỏ, gia công chính xác | 500 | Lắp ráp chi tiết nhỏ ngành cơ khí, gia công dung sai dưới 0,1 mm, may mũ |
+| Vạch dấu, kiểm tra cơ khí; may, thêu | 750 | Vạch dấu và kiểm tra chi tiết cơ khí, may, đan sợi nhỏ |
+| Kiểm tra màu, kiểm tra vải | 1.000 | Kiểm tra màu vải, kiểm tra màu ngành hóa chất, chất dẻo |
 
-[CẦN KIỂM TRA: đối chiếu toàn bộ giá trị trong bảng với TCVN 7114-1:2008 và ghi đúng mã, năm ban hành trước khi đăng] [LINK: trang tra cứu TCVN 7114-1:2008]
+Giá trị trên là mức tối thiểu cho từng loại công việc. Các ngành khác như điện tử, ô tô, thực phẩm có mức riêng, nên tra đúng dòng của ngành bạn trước khi tính.
 
 ### Vì sao không nên dùng một mức độ rọi cho cả xưởng
 
@@ -59,7 +60,7 @@ Khi chọn đèn nhà xưởng theo chiều cao trần, điều cần nhớ là 
 
 ### Bảng chọn nhanh công suất và góc chiếu theo chiều cao lắp
 
-Bảng sau là khoảng tham khảo phổ biến khi tư vấn cho nhà xưởng mặt bằng rộng, độ rọi mục tiêu khoảng 200-300 lux, dùng đèn có hiệu suất chiếu sáng (lượng ánh sáng trên mỗi watt, xem bước 3) khoảng 130 lm/W. Đây không phải tiêu chuẩn, số lượng và công suất chính xác cần tính theo mặt bằng thực tế.
+Bảng sau là khoảng tham khảo phổ biến khi tư vấn cho nhà xưởng mặt bằng rộng, độ rọi mục tiêu khoảng 200-300 lux. Đèn giả định có hiệu suất chiếu sáng (lượng ánh sáng trên mỗi watt, xem bước 3) khoảng 130 lm/W. Đây không phải tiêu chuẩn, số lượng và công suất chính xác cần tính theo mặt bằng thực tế.
 
 | Chiều cao lắp | Công suất gợi ý mỗi đèn | Góc chiếu | Kiểu đèn phù hợp |
 |---|---|---|---|
@@ -97,8 +98,6 @@ Ba kiểu đèn nhà xưởng phổ biến phân bố ánh sáng khác nhau, nê
 
 Đèn UFO là lựa chọn mặc định cho đa số xưởng sản xuất hiện nay vì gọn, nhẹ và tản nhiệt tốt. Với kho có kệ cao, đèn dạng dài treo dọc theo lối đi thường cho ánh sáng lên mặt kệ đều hơn so với đèn tròn.
 
-[CẦN KIỂM TRA: website hiện có bán đèn nhà xưởng dạng dài không. Nếu không, giữ nội dung trung lập như trên và không đặt link sản phẩm.]
-
 ## Bước 5: Chọn cấp bảo vệ IP, nhiệt độ màu và Ra theo môi trường xưởng
 
 Cấp bảo vệ IP gồm hai chữ số: số đầu là khả năng chống bụi (6 là kín bụi), số sau là khả năng chống nước. Chỉ số hoàn màu (Ra) cho biết đèn hiển thị màu vật thể đúng tới đâu, thang tới 100. Chi tiết cách đọc xem tại bài [cách đọc cấp bảo vệ IP](https://denlednhaxuongcaocap.com/tu-van/chi-so-ip-19-thong-tin-quan-trong/).
@@ -115,13 +114,17 @@ Môi trường ít bụi và không có nước, đèn IP40 hoặc IP54 là đ�
 
 Bụi bám vào mặt đèn và cánh tản nhiệt làm đèn tối đi và nóng lên nhanh. Nên chọn đèn kín bụi, cấp bảo vệ từ IP65 trở lên, mặt kính phẳng để lau nhanh. Đèn IP54 như dòng BUFO4 chỉ chống bụi một phần nên chỉ hợp với xưởng ít bụi, không hợp với môi trường này.
 
-Khi tính số đèn cho xưởng bụi, nên lấy hệ số duy trì thấp (khoảng 0,7) để bù phần ánh sáng bị giảm giữa hai lần vệ sinh. [CẦN BỔ SUNG: dòng cao cấp chưa có model từ IP65 trở lên. Xác nhận có gợi ý đèn IP65/IP66 của hãng khác đang bán trên website (Philips BY239P, BPLCE-200, BPLCE-250, Rạng Đông BD HB03L 390/250W) hay để trung lập]
+Khi tính số đèn cho xưởng bụi, nên lấy hệ số duy trì thấp (khoảng 0,7) để bù phần ánh sáng bị giảm giữa hai lần vệ sinh.
+
+Các dòng BUFO, B-series HLB phân phối hiện ở mức IP40 hoặc IP54. Với xưởng bụi, trên website HLB có Philips BPLCE-200w (200W) và BPLCE-250 (250W) ghi IP65.
+
+Chọn nhóm này khi trần từ 8 m trở lên cần công suất lớn. Trần thấp hơn thì nên nhờ HLB tư vấn model IP65 công suất nhỏ hơn. Với mọi model, hãy hỏi HLB bản thông số của hãng trước khi đặt, vì thông số trên trang sản phẩm có thể chưa đồng nhất giữa các mục.
 
 ### Xưởng nóng (nhựa, luyện kim, sấy)
 
 Nhiệt độ môi trường cao làm driver và chip LED xuống cấp nhanh hơn, đây là nguyên nhân hỏng sớm thường gặp ở xưởng nóng. Cần chọn đèn có công bố rõ dải nhiệt độ làm việc cho phép, và không treo đèn ngay phía trên lò, máy ép nhựa hay miệng xả khí nóng.
 
-Với vị trí nóng quanh năm, có thể cân nhắc đèn có driver tách rời đặt ở chỗ mát hơn. [CẦN BỔ SUNG: dải nhiệt độ môi trường cho phép của dòng BUFO]
+Với vị trí nóng quanh năm, có thể cân nhắc đèn có driver tách rời đặt ở chỗ mát hơn.
 
 ### Xưởng ẩm, có hơi nước (thực phẩm, thủy sản)
 
@@ -136,7 +139,7 @@ Chip LED hiếm khi là bộ phận hỏng đầu tiên. Đèn nhà xưởng h�
 - **Hệ số công suất (PF):** càng gần 1 càng ít tổn hao trên lưới điện. Nhà xưởng lắp hàng chục, hàng trăm đèn nên chọn PF từ 0,9 trở lên. Ví dụ BUFO4-150 công bố PF 0,98.
 - **Driver:** hỏi rõ hãng driver và điện áp làm việc. Với BUFO4-150, trang sản phẩm cho phép chọn hãng chip LED và hãng driver theo ngân sách dự án.
 - **Tản nhiệt:** thân nhôm đúc, cánh tản nhiệt đủ dày và có khe thoát khí. Đèn nhẹ bất thường so với công suất thường là dấu hiệu tản nhiệt mỏng.
-- **Bảo hành:** hỏi bảo hành có gồm driver không, đổi mới hay sửa chữa, và ai chịu chi phí tháo lắp. Dòng đèn cao cấp HLB phân phối được bảo hành 2 năm cho linh kiện driver (bộ nguồn) và chip LED, cần giữ giấy tờ bảo hành. Đèn HALEDCO bảo hành 2 năm. Philips, Rạng Đông, Điện Quang thường bảo hành 2 năm, thời hạn cụ thể theo chính sách của từng hãng và từng model. Hỗ trợ kỹ thuật và bảo hành qua số 02437 918 122.
+- **Bảo hành:** hỏi bảo hành có gồm driver không, đổi mới hay sửa chữa, và ai chịu chi phí tháo lắp. Các dòng BUFO, B-series HLB phân phối được bảo hành 2 năm cho driver (bộ nguồn) và chip LED, cần giữ giấy tờ bảo hành. Đèn HALEDCO bảo hành 2 năm. Philips, Rạng Đông, Điện Quang thường bảo hành 2 năm, thời hạn cụ thể theo chính sách của từng hãng và từng model. Hỗ trợ kỹ thuật và bảo hành qua số 02437 918 122.
 
 Đèn rẻ trở thành đắt khi phải thay sớm. Với đèn treo 9-10 m, mỗi lần thay thường cần xe nâng hoặc giàn giáo, chi phí nhân công và dừng sản xuất có khi cao hơn tiền mua một bộ đèn.
 
@@ -187,7 +190,9 @@ Chỉ dùng được ở vị trí có mái che kín, không bị mưa tạt tr�
 
 ## Cách chọn đèn LED nhà xưởng cho từng trường hợp
 
-Với đa số xưởng khô, mặt bằng rộng, đèn UFO IP54 chọn theo bảng chiều cao ở bước 2 là phương án gọn và tiết kiệm nhất. Xưởng bụi, ẩm hoặc có rửa sàn nên chốt cấp bảo vệ IP65, IP66 trước rồi mới so giá. Xưởng nóng nên chọn đèn công bố rõ dải nhiệt độ làm việc và tránh treo trên nguồn nhiệt. Kho kệ cao lối đi hẹp nên cân nhắc đèn dạng dài treo dọc lối đi.
+Với đa số xưởng khô, mặt bằng rộng, đèn UFO IP54 chọn theo bảng chiều cao ở bước 2 là phương án gọn và tiết kiệm nhất. Xưởng bụi, ẩm hoặc có rửa sàn nên chốt cấp bảo vệ IP65, IP66 trước rồi mới so giá. Xưởng nóng nên chọn đèn công bố rõ dải nhiệt độ làm việc và tránh treo trên nguồn nhiệt.
+
+Kho kệ cao lối đi hẹp nên cân nhắc đèn dạng dài treo dọc lối đi.
 
 Gửi kích thước nhà xưởng, chiều cao lắp và độ rọi mong muốn qua trang [liên hệ HLB](https://denlednhaxuongcaocap.com/lien-he/) hoặc hotline, Zalo 0967569588, chúng tôi tính số lượng và vị trí đèn bằng DIALux cho bạn.
 
@@ -195,19 +200,23 @@ Gửi kích thước nhà xưởng, chiều cao lắp và độ rọi mong muố
 
 # C. GHI CHÚ CHO NGƯỜI DUYỆT
 
-## 1. Placeholder còn lại
+## 1. Placeholder còn lại và cách đã xử lý (rà ngày 07/12/2026)
 
-| Vị trí | Nội dung |
+Phần B còn 0 placeholder. Không còn câu hỏi nội bộ HLB cho bài này.
+
+| Placeholder cũ | Xử lý |
 |---|---|
-| Bước 1, bảng độ rọi | `[CẦN KIỂM TRA]` đối chiếu giá trị với TCVN 7114-1:2008, mã và năm ban hành |
-| Bước 1 | `[LINK: trang tra cứu TCVN 7114-1:2008]` |
-| Bước 4 | `[CẦN KIỂM TRA]` website có bán đèn nhà xưởng dạng dài không |
-| Bước 5, xưởng nhiều bụi | `[CẦN BỔ SUNG]` có gợi ý đèn IP65/IP66 của hãng khác đang bán trên website hay để trung lập (dòng cao cấp chưa có model từ IP65) |
-| Bước 5, xưởng nóng | `[CẦN BỔ SUNG]` dải nhiệt độ môi trường cho phép của dòng BUFO |
+| `[CẦN KIỂM TRA]` bảng độ rọi với TCVN 7114-1:2008 | Đã mở văn bản và đối chiếu (mục 2). Sửa 3 dòng sai: "Lắp ráp tinh 500 - linh kiện điện tử nhỏ" (điện tử nhỏ là 750, cơ khí nhỏ là 500), "Kiểm tra sản phẩm 750 trở lên" (tách thành vạch dấu kiểm tra 750 và kiểm tra màu 1.000), ví dụ "may mặc" ở dòng 300 lux (may là 500-750). Thêm mã tiêu chuẩn vào câu dẫn. |
+| `[LINK: trang tra cứu TCVN 7114-1:2008]` | Bỏ. Chỉ mở được bản chép trên atld.vn, không phải nguồn chính thức; không đặt link. |
+| `[CẦN KIỂM TRA]` website có đèn dạng dài không | Đã tra 113 dòng CSV và các danh mục: không có sản phẩm dạng dài (tuýp, batten). Giữ nội dung trung lập, không đặt link sản phẩm. |
+| `[CẦN BỔ SUNG]` gợi ý đèn IP65/IP66 hãng khác | Đã kiểm trang sản phẩm. Gợi ý Philips BPLCE-200 (IP65, trang nhất quán) và BPLCE-250 (IP65, CSV). Không nêu Philips BY239P (bảng ghi IP66 nhưng mục cấu tạo ghi IP40, không chống nước) và Rạng Đông BD HB03L 390/250W (ghi IP65 nhưng mô tả "không chống nước", quang thông lệch). |
+| `[CẦN BỔ SUNG]` dải nhiệt độ môi trường BUFO | Đã mở trang BUFO4-150: không công bố. Bỏ ý, giữ lời khuyên chung chọn đèn có công bố dải nhiệt độ. |
 
-## 2. Nguồn đã dùng (truy cập 21/10/2026)
+## 2. Nguồn đã dùng (truy cập 21/10/2026, bổ sung 07/12/2026)
 
-- BUFO4-150: https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/bufo4-150/ (150W, 19.500 lm, PF 0,98, Ra 90, IP54, góc 60/90/120 độ, bảo hành 24 tháng; mục 1.1 và 1.2 cho chọn hãng chip LED và hãng driver Meanwell, Done theo dự án)
+- Bảng độ rọi (bước 1): bản TCVN 7114-1:2008 (Ecgônômi - Chiếu sáng nơi làm việc - Phần 1: Trong nhà, tương đương ISO 8995-1:2002/Cor 1:2005) chép tại https://atld.vn/law/2880/content, và QCVN 22:2016/BYT tại https://www.atld.vn/law/473/content, mở 07/12/2026. Hai văn bản khớp nhau ở các giá trị đã dùng: kho 100 (200 nếu làm việc thường xuyên), lắp ráp cơ khí thô 200, trung bình 300, nhỏ 500, đóng gói hàng gửi đi 300, gia công dung sai từ 0,1 mm 300, dưới 0,1 mm 500, vạch dấu kiểm tra 750, may và đan sợi nhỏ 750, may mũ 500, kiểm tra màu vải 1.000. Bản chép không phải nguồn chính thức nên không đặt link; bản PDF ở thuvien.rangdong.com.vn không mở được (từ chối kết nối).
+- BUFO4-150: https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/bufo4-150/ (150W, 19.500 lm, PF 0,98, Ra 90, IP54, góc 60/90/120 độ, bảo hành 24 tháng; mục 1.1 và 1.2 cho chọn hãng chip LED và hãng driver Meanwell, Done theo dự án; không công bố dải nhiệt độ làm việc, kiểm 07/12/2026)
+- Philips BPLCE-200: https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/philips-200w/bplce-200/ (IP65, 200W, 26.000 lm, kiểm 07/12/2026). BPLCE-250: theo CSV 25/11/2026 (IP65, 250W).
 - Chính sách bảo hành: https://denlednhaxuongcaocap.com/chinh-sach-bao-hanh/ (2 năm cho sản phẩm dòng cao cấp, lỗi chip LED và bộ nguồn). Bảo hành Philips, Rạng Đông, Điện Quang theo Knowledge mục 1.1; HALEDCO 2 năm và "các hãng khác thường 2 năm" theo người dùng xác nhận 26/10/2026.
 - Đèn so sánh 100 lm/W, 15.000 lm ở bước 3 và phần ví dụ là đèn giả định để minh họa chênh lệch hiệu suất. Con số 15.000 lm trùng quang thông công bố của Rạng Đông BD HB02L 430/150W; bài không nêu tên hãng hay model nào cho đèn này.
 - Bảng chọn nhanh ở bước 2 và phần môi trường ở bước 5 viết từ kinh nghiệm chung của ngành, đã ghi rõ là tham khảo, không trình bày như tiêu chuẩn.
@@ -222,9 +231,9 @@ Gửi kích thước nhà xưởng, chiều cao lắp và độ rọi mong muố
 | Bài cũ | Vị trí đặt | Anchor |
 |---|---|---|
 | /tu-van/den-led-nha-xuong-chat-luong/ | Đầu H2 "Chất lượng ánh sáng" | cách chọn đèn LED nhà xưởng |
-| /tu-van/cac-loai-den-led-nha-xuong/ | Đoạn nói về đèn highbay `[CẦN KIỂM TRA]` | chọn đèn nhà xưởng theo chiều cao trần |
-| /tu-van/3-cach-treo-den-nha-xuong/ | Đoạn mở đầu `[CẦN KIỂM TRA]` | kinh nghiệm chọn đèn LED nhà xưởng |
-| /tu-van/bang-gia-den-led-nha-xuong-150w/ | Trước bảng giá `[CẦN KIỂM TRA]` | tiêu chí chọn đèn LED nhà xưởng |
+| /tu-van/cac-loai-den-led-nha-xuong/ | Đoạn nói về đèn highbay (đã kiểm 07/12/2026, mục có trong bài cũ) | chọn đèn nhà xưởng theo chiều cao trần |
+| /tu-van/3-cach-treo-den-nha-xuong/ | Đoạn mở đầu (đã kiểm 07/12/2026, mục có trong bài cũ) | kinh nghiệm chọn đèn LED nhà xưởng |
+| /tu-van/bang-gia-den-led-nha-xuong-150w/ | Trước bảng giá (đã kiểm 07/12/2026, mục có trong bài cũ) | tiêu chí chọn đèn LED nhà xưởng |
 
 ## 4. Ảnh cần chuẩn bị
 
@@ -247,3 +256,5 @@ Article cho toàn bài, FAQPage cho 4 câu hỏi thường gặp.
 - Phần B dài khoảng 3.050 từ (tính cả placeholder và ghi chú ảnh), cao hơn mức dự kiến 2.200-2.600 từ. Phần dài nhất là bước 5 (4 môi trường), đây cũng là góc khác biệt của bài.
 - Slug giữ nguyên `chon-den-led-cho-nha-xuong` để không mất URL cũ, dù không chứa đủ từ khóa chính "cách chọn".
 - Khi đăng, xóa các mục cũ đã bỏ khỏi bài (giá qua mạng xã hội, đơn vị uy tín, đèn phòng sạch, hãng nào tốt) và đặt chuyển hướng nếu có anchor nội bộ trỏ vào các mục đó.
+- 07/12/2026: SEO title, meta và câu đầu sapo đã chỉnh cho đủ độ dài và có từ khóa chính (không phải heading). H1 hiện 75 ký tự (cần 55-65) nhưng là heading, chưa có outline đã chốt nên giữ nguyên, cần người dùng hoặc trưởng phòng quyết định rút gọn.
+- H1 đã đổi theo đồng ý của trưởng phòng 07/12/2026 (bài chưa có outline lưu). Cũ: "Cách chọn đèn LED nhà xưởng: 6 bước theo chiều cao, diện tích và môi trường" (75 ký tự). Mới: "Cách chọn đèn LED nhà xưởng: 6 bước theo chiều cao và môi trường" (64 ký tự). Nội dung bài giữ nguyên.
