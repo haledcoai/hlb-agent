@@ -5,7 +5,7 @@
 | Tiêu đề mới cho bài gốc | Mẫu nhà xưởng 200m2: 8 kiểu phổ biến, chi phí và cách bố trí đèn |
 | Focus keyword | mẫu nhà xưởng 200m2 |
 | SEO title | Mẫu nhà xưởng 200m2: 8 kiểu phổ biến và cách bố trí đèn |
-| Meta description | Mẫu nhà xưởng 200m2 phổ biến, kích thước, chi phí xây tham khảo và ví dụ tính số đèn cho xưởng 10 x 20 m theo chiều cao trần và độ rọi QCVN. |
+| Meta description | Mẫu nhà xưởng 200m2 phổ biến, kích thước, chi phí xây tham khảo, ví dụ tính số đèn cho xưởng 10 x 20 m theo chiều cao trần, độ rọi theo QCVN 22:2016/BYT. |
 | Slug | mau-nha-xuong-nho-dep (giữ nguyên URL cũ) |
 | Category | Tư vấn |
 | Excerpt | Các mẫu nhà xưởng 200m2 hay gặp, chi phí xây tham khảo và cách tính số đèn cho xưởng 10 x 20 m theo chiều cao trần. |
@@ -15,7 +15,7 @@
 
 # Mẫu nhà xưởng 200m2: 8 kiểu phổ biến, chi phí và cách bố trí đèn
 
-Với mẫu nhà xưởng 200m2, phương án được chọn nhiều nhất là khung thép tiền chế 1 tầng, mái tôn, kích thước khoảng 10 x 20 m. Kiểu này dựng nhanh, chi phí dễ kiểm soát và đủ chỗ cho một dây chuyền nhỏ hoặc một kho hàng. Phần khó thường không nằm ở chọn mẫu, mà ở những chi tiết làm sau mới thấy tốn: mái quá nóng, nền yếu, đèn bố trí sai làm xưởng tối dù đã lắp nhiều.
+Với mẫu nhà xưởng 200m2, phương án được chọn nhiều nhất là khung thép tiền chế 1 tầng, mái tôn, kích thước khoảng 10 x 20 m. Kiểu này dựng nhanh, chi phí dễ kiểm soát và đủ chỗ cho một dây chuyền nhỏ hoặc một kho hàng. Phần khó nằm ở các chi tiết làm sau mới thấy tốn: mái nóng, nền yếu, đèn bố trí sai làm xưởng tối.
 
 Chọn nhanh theo nhu cầu:
 
@@ -51,7 +51,7 @@ Phần lớn xưởng 200m2 được xây mới dùng khung thép tiền chế v
 
 Mỗi mẫu dưới đây kèm một lưu ý chiếu sáng riêng, vì kết cấu mái và chiều cao quyết định loại đèn dùng được.
 
-**[ẢNH: phối cảnh 8 mẫu nhà xưởng 200m2 | alt: các mẫu nhà xưởng 200m2 khung thép, bê tông, gác lửng, 2 tầng | tên file: mau-nha-xuong-200m2-tong-hop.jpg]**
+**[ẢNH: Phối cảnh 8 mẫu nhà xưởng 200m2 | alt: Các mẫu nhà xưởng 200m2 khung thép, bê tông, gác lửng, 2 tầng | tên file: mau-nha-xuong-200m2-tong-hop.jpg]**
 
 ### Nhà xưởng khung thép mái tôn 1 tầng
 
@@ -59,7 +59,7 @@ Mỗi mẫu dưới đây kèm một lưu ý chiếu sáng riêng, vì kết c�
 
 Lưu ý chiếu sáng: không treo đèn sát mái tôn. Lớp không khí ngay dưới mái nóng nhất, driver (bộ nguồn) của đèn làm việc lâu ở nhiệt độ cao sẽ nhanh xuống cấp.
 
-**[ẢNH: nhà xưởng khung thép mái tôn 1 tầng | alt: mẫu nhà xưởng 200m2 khung thép mái tôn 1 tầng | tên file: nha-xuong-200m2-khung-thep-mai-ton.jpg]**
+**[ẢNH: Nhà xưởng 1 tầng nhìn từ bên ngoài | alt: Mẫu nhà xưởng 200m2 khung thép mái tôn 1 tầng | tên file: nha-xuong-200m2-khung-thep-mai-ton.jpg]**
 
 ### Nhà xưởng bê tông cốt thép
 
@@ -67,7 +67,7 @@ Cột, dầm bê tông, mái tôn hoặc mái bê tông. Hợp với xưởng đ
 
 Lưu ý chiếu sáng: dầm bê tông thường to và thấp hơn kèo thép. Vị trí đèn nên tránh nằm sát dầm, nếu không dầm sẽ che một phần ánh sáng và tạo vệt tối trên sàn.
 
-[ẢNH: nhà xưởng bê tông cốt thép | alt: mẫu nhà xưởng 200m2 bê tông cốt thép | tên file: nha-xuong-200m2-be-tong-cot-thep.jpg]
+**[ẢNH: Nhà xưởng cột dầm to nhìn từ bên ngoài | alt: Mẫu nhà xưởng 200m2 bê tông cốt thép | tên file: nha-xuong-200m2-be-tong-cot-thep.jpg]**
 
 ### Nhà xưởng có gác lửng
 
@@ -75,7 +75,7 @@ Một phần xưởng, thường ở đầu hồi, làm gác lửng để chứa
 
 Lưu ý chiếu sáng: khu dưới gác trần thấp, chỉ khoảng 2,5-3 m, không dùng chung loại đèn với khu xưởng cao. Khu này hợp với đèn tuýp hoặc đèn panel, còn khu xưởng giữ đèn nhà xưởng treo cao.
 
-[ẢNH: nhà xưởng có gác lửng ở đầu hồi | alt: mẫu nhà xưởng 200m2 có gác lửng | tên file: nha-xuong-200m2-gac-lung.jpg]
+**[ẢNH: Nhà xưởng có gác lửng ở đầu hồi | alt: Mẫu nhà xưởng 200m2 có gác lửng | tên file: nha-xuong-200m2-gac-lung.jpg]**
 
 ### Nhà xưởng kết hợp văn phòng
 
@@ -83,7 +83,7 @@ Khối văn phòng 1-2 tầng đặt ở mặt trước, phía sau là xưởng.
 
 Lưu ý chiếu sáng: theo QCVN 22:2016/BYT, phòng làm việc chung cần độ rọi duy trì tối thiểu 300 lux, phòng đánh máy, xử lý dữ liệu cần 500 lux. Ánh sáng văn phòng nên dịu, ít chói. Tách mạch điện chiếu sáng văn phòng và xưởng để tắt riêng từng khu.
 
-[ẢNH: nhà xưởng có khối văn phòng phía trước | alt: mẫu nhà xưởng 200m2 kết hợp văn phòng | tên file: nha-xuong-200m2-ket-hop-van-phong.jpg]
+**[ẢNH: Nhà xưởng có khối văn phòng phía trước | alt: Mẫu nhà xưởng 200m2 kết hợp văn phòng | tên file: nha-xuong-200m2-ket-hop-van-phong.jpg]**
 
 ### Nhà xưởng 2 tầng
 
@@ -91,7 +91,7 @@ Tổng diện tích sàn 400m2 trên 200m2 đất. Tầng 1 đặt máy nặng, 
 
 Lưu ý chiếu sáng: tầng 1 thường cao 3,5-4,5 m nên dùng đèn công suất nhỏ, góc chiếu rộng. Tầng 2 sát mái tôn nóng, vì vậy càng cần chú ý khoảng cách từ đèn tới mái.
 
-[ẢNH: nhà xưởng 2 tầng | alt: mẫu nhà xưởng 200m2 2 tầng | tên file: nha-xuong-200m2-2-tang.jpg]
+**[ẢNH: Nhà xưởng 2 tầng | alt: Mẫu nhà xưởng 200m2 2 tầng | tên file: nha-xuong-200m2-2-tang.jpg]**
 
 ### Nhà xưởng mái vòm
 
@@ -99,7 +99,7 @@ Mái cong một nhịp, ít hoặc không có cột giữa, thoát nước mưa 
 
 Lưu ý chiếu sáng: chiều cao từ mái tới sàn thay đổi theo vị trí, đỉnh vòm cao còn hai bên thấp. Nên dùng dây treo điều chỉnh được để các đèn ở cùng một cao độ, ánh sáng xuống sàn mới đều.
 
-[ẢNH: nhà xưởng mái vòm một nhịp | alt: mẫu nhà xưởng 200m2 mái vòm | tên file: nha-xuong-200m2-mai-vom.jpg]
+**[ẢNH: Nhà xưởng mái vòm một nhịp | alt: Mẫu nhà xưởng 200m2 mái vòm | tên file: nha-xuong-200m2-mai-vom.jpg]**
 
 ### Nhà kho 200m2
 
@@ -107,7 +107,7 @@ Mặt bằng thông, cửa cuốn lớn cho xe tải hoặc xe nâng, nền ch�
 
 Lưu ý chiếu sáng: kệ cao tạo ra các lối đi hẹp và sâu. Đèn nên đặt thẳng trên lối đi giữa các dãy kệ, không đặt trên nóc kệ, nếu không mặt hàng ở tầng thấp sẽ bị tối.
 
-[ẢNH: nhà kho có kệ hàng và lối đi | alt: mẫu nhà kho 200m2 có kệ hàng | tên file: nha-kho-200m2.jpg]
+**[ẢNH: Nhà kho có kệ hàng và lối đi | alt: Mẫu nhà kho 200m2 có kệ hàng | tên file: nha-kho-200m2.jpg]**
 
 ### Xưởng sản xuất nhỏ có khu bốc xếp
 
@@ -115,7 +115,9 @@ Xưởng có mái hiên vươn ra phía trước vài mét để xe vào bốc d
 
 Lưu ý chiếu sáng: khu mái hiên là nơi bị hắt mưa. Đèn ở đây cần cấp bảo vệ IP (khả năng chống bụi và nước) từ IP65 trở lên, không dùng loại đèn IP54 chỉ dành cho trong nhà.
 
-[ẢNH: xưởng có mái hiên bốc xếp hàng | alt: mẫu nhà xưởng 200m2 có khu bốc xếp | tên file: nha-xuong-200m2-khu-boc-xep.jpg]
+**[ẢNH: Xưởng có mái hiên bốc xếp hàng | alt: Mẫu nhà xưởng 200m2 có khu bốc xếp | tên file: nha-xuong-200m2-khu-boc-xep.jpg]**
+
+Sau khi chọn được mẫu, bước tiếp theo là xem các điểm thiết kế ảnh hưởng tới chiếu sáng và chi phí.
 
 ## Những điểm cần tính khi thiết kế nhà xưởng 200m2
 
@@ -123,7 +125,9 @@ Lưu ý chiếu sáng: khu mái hiên là nơi bị hắt mưa. Đèn ở đây 
 
 Mái tôn xưởng nhỏ cần đủ độ dốc để thoát nước nhanh, độ dốc cụ thể do đơn vị thiết kế tính theo loại tôn và chiều dài mái. Tấm lấy sáng (tôn nhựa trong) giúp giảm giờ bật đèn ban ngày, nhưng đặt nhiều quá sẽ làm xưởng nóng và chói.
 
-Cách làm hay gặp là bố trí tấm lấy sáng thành dải xen kẽ, tránh đặt ngay trên bàn thao tác hoặc máy có màn hình. Không có một tỷ lệ diện tích cố định dùng chung cho mọi xưởng. Diện tích tấm lấy sáng nên để đơn vị thiết kế tính theo hệ số ánh sáng ban ngày, tức tỷ lệ giữa độ rọi trong xưởng và độ rọi ngoài trời, và theo hướng mái của từng công trình.
+Cách làm hay gặp là bố trí tấm lấy sáng thành dải xen kẽ, tránh đặt ngay trên bàn thao tác hoặc máy có màn hình.
+
+Không có một tỷ lệ diện tích cố định dùng chung cho mọi xưởng. Diện tích tấm lấy sáng nên để đơn vị thiết kế tính theo hệ số ánh sáng ban ngày, tức tỷ lệ giữa độ rọi trong xưởng và độ rọi ngoài trời. Hướng mái của từng công trình cũng cần được tính tới.
 
 ### Nền và móng theo tải trọng hàng hóa, máy móc
 
@@ -139,9 +143,9 @@ Nhiệt độ trong xưởng cũng ảnh hưởng tới đèn. Đèn LED tỏa n
 
 ### Phòng cháy chữa cháy với xưởng quy mô nhỏ
 
-Yêu cầu phòng cháy chữa cháy phụ thuộc vào hạng nguy hiểm cháy của hàng hóa và công việc trong xưởng. Hạng A, B là nhóm nguy hiểm cháy nổ cao như xăng dầu, dung môi; hạng C gồm vật liệu cháy được như gỗ, giấy, vải; hạng D, E là vật liệu khó cháy hoặc không cháy.
+Yêu cầu phòng cháy chữa cháy phụ thuộc vào hạng nguy hiểm cháy của hàng hóa và công việc trong xưởng. Hạng A, B là nhóm nguy hiểm cháy nổ cao như xăng dầu, dung môi. Hạng C gồm vật liệu cháy được như gỗ, giấy, vải; hạng D, E là vật liệu khó cháy hoặc không cháy.
 
-Theo Phụ lục III Nghị định 105/2025/NĐ-CP (hiệu lực từ 01/07/2025), công trình sản xuất phải thẩm định thiết kế phòng cháy chữa cháy khi đạt các ngưỡng sau:
+Theo danh mục công trình phải thẩm định thiết kế phòng cháy chữa cháy trong quy định hiện hành, nhà sản xuất và nhà kho phải thẩm định khi đạt các ngưỡng sau:
 
 | Hạng nguy hiểm cháy | Ngưỡng phải thẩm định thiết kế |
 |---|---|
@@ -150,7 +154,9 @@ Theo Phụ lục III Nghị định 105/2025/NĐ-CP (hiệu lực từ 01/07/202
 | Nhà sản xuất hạng D, E | Khối tích từ 30.000 m³ hoặc tổng diện tích sàn từ 10.000m2 |
 | Nhà kho hàng hạng A, B, C | Khối tích từ 15.000 m³ hoặc tổng diện tích sàn từ 2.000m2 |
 
-Xưởng 200m2 thông thường nằm dưới các ngưỡng này, trừ nhóm công trình đặc thù như kho xăng dầu, kho khí hóa lỏng, cơ sở liên quan vật liệu nổ. Không thuộc diện thẩm định không có nghĩa là bỏ qua phòng cháy chữa cháy: xưởng vẫn cần lối thoát nạn, bình chữa cháy và đèn chiếu sáng sự cố. Bạn nên hỏi cơ quan cảnh sát phòng cháy chữa cháy tại địa phương từ khi lên thiết kế.
+Xưởng 200m2 thông thường nằm dưới các ngưỡng này, trừ nhóm công trình đặc thù như kho xăng dầu, kho khí hóa lỏng, cơ sở liên quan vật liệu nổ.
+
+Không thuộc diện thẩm định không có nghĩa là bỏ qua phòng cháy chữa cháy: xưởng vẫn cần lối thoát nạn, bình chữa cháy và đèn chiếu sáng sự cố. Các ngưỡng trên có thể được cập nhật, nên bạn hỏi cơ quan cảnh sát phòng cháy chữa cháy tại địa phương từ khi lên thiết kế.
 
 ### Hệ thống điện
 
@@ -186,7 +192,7 @@ Bảng giá tham khảo năm 2025 của Wedo tách theo kết cấu:
 | Bê tông cốt thép | 2.600.000-3.400.000 đồng/m² | 520-680 triệu đồng |
 | Móng, nền, sơn epoxy (tùy chọn) | 400.000-800.000 đồng/m² | 80-160 triệu đồng |
 
-Trong phần hoàn thiện có hệ thống điện và chiếu sáng. Với ví dụ trần 5 m ở phần sau, 21 đèn BUFO4-50 tính theo giá niêm yết 2.550.000 đồng/bộ là khoảng 53,6 triệu đồng tiền đèn (giá tham khảo ngày 21/10/2026, thay đổi theo số lượng đặt và thời điểm mua, chưa gồm dây, tủ điện và công lắp).
+Trong phần hoàn thiện có hệ thống điện và chiếu sáng. Với ví dụ trần 5 m ở phần sau, 21 đèn BUFO4-50 tính theo giá niêm yết 2.550.000 đồng/bộ là khoảng 53,6 triệu đồng tiền đèn. Đây là giá tham khảo ngày 07/12/2026, thay đổi theo số lượng đặt và thời điểm mua, chưa gồm dây, tủ điện và công lắp.
 
 ### Yếu tố làm chi phí chênh lệch
 
@@ -200,13 +206,15 @@ Trong phần hoàn thiện có hệ thống điện và chiếu sáng. Với ví
 
 - Thời điểm thi công, vì giá thép và vật tư thay đổi theo thị trường.
 
+Sau khi chốt phần xây dựng, bước kế tiếp là tính chiếu sáng, vì số đèn và vị trí treo phụ thuộc kích thước và chiều cao trần đã chọn.
+
 ## Bố trí đèn chiếu sáng cho thiết kế nhà xưởng 200m2
 
 Phần chiếu sáng nên tính cùng lúc với thiết kế, không để tới khi xưởng xây xong mới mua đèn. Lúc đó móc treo, máng cáp và mạch điện đã cố định, muốn đổi bố trí sẽ tốn công.
 
 ### Độ rọi cần đạt theo loại xưởng
 
-QCVN 22:2016/BYT quy định độ rọi duy trì tối thiểu theo từng loại công việc, một số mức hay gặp ở xưởng nhỏ:
+QCVN 22:2016/BYT quy định độ rọi duy trì tối thiểu theo từng loại công việc. Bảng dưới trích một số mức hay gặp ở xưởng nhỏ; các dòng lắp ráp thuộc nhóm ngành cơ khí:
 
 | Khu vực, công việc | Độ rọi tối thiểu (lux) |
 |---|---|
@@ -239,9 +247,9 @@ Công thức thường dùng là phương pháp quang thông:
 
 N = (E x S) / (Φ x UF x MF)
 
-Trong đó N là số đèn, E là độ rọi cần đạt (lux), S là diện tích (m²), Φ là quang thông một đèn (lm), UF là hệ số sử dụng, MF là hệ số duy trì (tính tới bụi bẩn và suy giảm ánh sáng theo thời gian).
+Trong đó N là số đèn, E là độ rọi cần đạt (lux), S là diện tích (m²), Φ là quang thông một đèn (lm). UF là hệ số sử dụng, MF là hệ số duy trì (tính tới bụi bẩn và suy giảm ánh sáng theo thời gian).
 
-Hai ví dụ dưới đây dùng đèn dòng cao cấp HLB phân phối, với quang thông lấy theo trang sản phẩm.
+Hai ví dụ dưới đây dùng đèn dòng BUFO4 do HLB phân phối, với quang thông lấy theo trang sản phẩm.
 
 **Trường hợp 1: xưởng mộc hoặc cơ khí nhỏ, trần 5 m, cần 300 lux**
 
@@ -251,7 +259,7 @@ Hai ví dụ dưới đây dùng đèn dòng cao cấp HLB phân phối, với q
 
 3. N = (300 x 200) / (6.500 x 0,6 x 0,8) = 60.000 / 3.120 = 19,23.
 
-4. Làm tròn lên: 20 đèn. Để chia lưới đều trên mặt bằng 10 x 20 m, chọn 3 hàng x 7 đèn = 21 đèn, khoảng cách khoảng 3,3 m theo chiều rộng và 2,9 m theo chiều dài.
+4. Làm tròn lên: 20 đèn. Hệ số MF 0,8 phù hợp xưởng sạch, có lau đèn định kỳ. Xưởng mộc nhiều bụi nên lấy MF 0,7: N = 60.000 / (6.500 x 0,6 x 0,7) = 21,98, tức 22 đèn. Để chia lưới đều trên mặt bằng 10 x 20 m, chọn 3 hàng x 7 đèn = 21 đèn, khoảng cách khoảng 3,3 m theo chiều rộng và 2,9 m theo chiều dài.
 
 5. Tổng công suất: 21 x 50W = 1.050W, khoảng 5,25 W/m².
 
@@ -267,9 +275,9 @@ Hai ví dụ dưới đây dùng đèn dòng cao cấp HLB phân phối, với q
 
 5. Tổng công suất: 6 x 100W = 600W, khoảng 3 W/m².
 
-**[ẢNH: sơ đồ bố trí 21 đèn lưới 3 x 7 và 6 đèn lưới 2 x 3 trên mặt bằng 10 x 20 m | alt: sơ đồ bố trí đèn cho mẫu nhà xưởng 200m2 kích thước 10 x 20 m | tên file: so-do-bo-tri-den-nha-xuong-200m2.jpg]**
+**[ẢNH: Sơ đồ bố trí 21 đèn lưới 3 x 7 và 6 đèn lưới 2 x 3 trên mặt bằng 10 x 20 m | alt: Sơ đồ bố trí đèn cho mẫu nhà xưởng 200m2 kích thước 10 x 20 m | tên file: so-do-bo-tri-den-nha-xuong-200m2.jpg]**
 
-Kết quả trên chỉ để ước lượng ban đầu. Số lượng và vị trí chính xác cần tính bằng phần mềm mô phỏng chiếu sáng như DIALux theo mặt bằng, màu tường, chiều cao kệ thực tế. Xem thêm các mẫu [đèn LED nhà xưởng 50W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/) cho xưởng trần thấp và [đèn LED nhà xưởng cao cấp 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/) cho xưởng trần 7-8 m.
+Kết quả trên chỉ để ước lượng ban đầu. Số lượng và vị trí chính xác cần tính bằng phần mềm mô phỏng chiếu sáng như DIALux theo mặt bằng, màu tường, chiều cao kệ thực tế. Xem thêm các mẫu [đèn LED nhà xưởng 50W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/) cho xưởng trần thấp và [đèn LED nhà xưởng 100W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/cao-cap-100w/) cho xưởng trần 7-8 m.
 
 ### 4 lỗi chiếu sáng hay gặp ở xưởng nhỏ
 
@@ -295,6 +303,8 @@ Nếu diện tích đất khác 200m2, các mẫu kết cấu ở trên vẫn d�
 | 300m2 | 12 x 25 m, 15 x 20 m | BUFO4-100 (13.000 lm), trần 6-8 m | 15 đèn |
 | 500m2 | 20 x 25 m | BUFO4-100 (13.000 lm), trần 6-8 m | 25 đèn |
 
+**[ẢNH: Bảng so sánh số đèn cho xưởng 100m2, 300m2, 500m2 | alt: Bảng số đèn gợi ý cho nhà xưởng nhỏ 100m2, 300m2 và 500m2 | tên file: bang-so-den-nha-xuong-100-300-500m2.jpg]**
+
 Bản vẽ mặt bằng, mặt cắt cho từng kích thước có trong bài [bản vẽ nhà xưởng nhỏ](https://denlednhaxuongcaocap.com/tu-van/ban-ve-nha-xuong-nho/).
 
 ## Câu hỏi thường gặp
@@ -305,7 +315,7 @@ Theo ví dụ trong bài, xưởng 10 x 20 m trần 5 m dùng 21 đèn 50W, tổ
 
 ### Xưởng nhỏ có nên chia nhiều công tắc cho hệ đèn không?
 
-Có, và nên quyết định ngay từ lúc đi dây. Thêm mạch sau khi đã hoàn thiện thường phải đục tường, đi lại dây, tốn hơn nhiều so với làm từ đầu. Nên đặt công tắc theo đường đi của người làm: khu thao tác ở cạnh cửa chính, kho hoặc gác lửng ở cạnh lối vào khu đó, để người cuối ca tắt đúng khu không dùng. [CẦN KIỂM TRA: dòng đèn đang bán có hỗ trợ dimming hoặc cảm biến không, nếu có thì nhắc thêm.]
+Có, và nên quyết định ngay từ lúc đi dây. Thêm mạch sau khi đã hoàn thiện thường phải đục tường và đi lại dây, tốn hơn nhiều so với làm từ đầu. Nên đặt công tắc theo đường đi của người làm. Khu thao tác đặt công tắc cạnh cửa chính, kho hoặc gác lửng đặt cạnh lối vào khu đó, để người cuối ca tắt đúng khu không dùng.
 
 ### Xây nhà xưởng 200m2 mất bao lâu?
 
@@ -313,11 +323,13 @@ Xưởng khung thép tiền chế thường nhanh hơn bê tông cốt thép, v�
 
 ### Nhà xưởng 200m2 có cần giấy phép xây dựng không?
 
-Tùy vị trí đất và loại công trình. Theo Luật Xây dựng số 135/2025/QH15 [CẦN KIỂM TRA: điều, khoản miễn giấy phép cho công trình cấp IV và điều kiện quy mô, đối chiếu bản gốc], công trình cấp IV có thể được miễn giấy phép nếu không nằm trong khu chức năng, khu dân cư hoặc khu phát triển đô thị đã có quy hoạch. Xưởng trong khu đã có quy hoạch thường vẫn phải xin phép, trừ khi dự án thuộc diện miễn riêng. Bạn nên hỏi phòng quản lý đô thị hoặc ban quản lý khu công nghiệp nơi xây trước khi thiết kế.
+Tùy vị trí đất và loại công trình.
+
+Theo quy định hiện hành về miễn giấy phép xây dựng, công trình cấp IV có thể được miễn giấy phép trong một số trường hợp. Điều kiện phụ thuộc quy mô cùng vị trí xây. Xưởng trong khu đã có quy hoạch thường vẫn phải xin phép. Bạn nên hỏi cơ quan quản lý xây dựng địa phương hoặc ban quản lý khu công nghiệp nơi xây trước khi thiết kế.
 
 ## Nên chọn mẫu nào và bố trí đèn ra sao
 
-Xưởng sản xuất nhẹ trên đất rộng, chọn khung thép 1 tầng kích thước 10 x 20 m, trần 5-6 m, dùng đèn 50W bố trí dày. Đất hẹp hoặc cần văn phòng tại chỗ, chọn xưởng 2 tầng hoặc thêm gác lửng, và tách loại đèn theo từng khu cao thấp. Kho hàng có kệ, ưu tiên trần 7-8 m, dùng đèn 100W đặt trên lối đi.
+Với mẫu nhà xưởng 200m2 sản xuất nhẹ trên đất rộng, chọn khung thép 1 tầng kích thước 10 x 20 m, trần 5-6 m, dùng đèn 50W bố trí dày. Đất hẹp hoặc cần văn phòng tại chỗ, chọn xưởng 2 tầng hoặc thêm gác lửng, và tách loại đèn theo từng khu cao thấp. Kho hàng có kệ, ưu tiên trần 7-8 m, dùng đèn 100W đặt trên lối đi.
 
 Gửi kích thước nhà xưởng, chiều cao trần và loại công việc, HLB tính số lượng và vị trí đèn bằng DIALux cho bạn. Liên hệ hotline hoặc Zalo 0967569588 để được tư vấn.
 
@@ -325,19 +337,20 @@ Gửi kích thước nhà xưởng, chiều cao trần và loại công việc, 
 
 **1. Placeholder còn lại**
 
-Năm chỗ **[CẦN KIỂM TRA]** / **[CẦN BỔ SUNG]** của bản đầu đã xử lý ngày 21/10/2026 như bảng dưới. Bài còn 2 placeholder: FAQ "chia nhiều công tắc" (dòng đèn có hỗ trợ dimming, cảm biến không) và FAQ "giấy phép xây dựng" (điều, khoản miễn giấy phép).
+Bài không còn placeholder. Đợt rà 07/12/2026 xử lý 2 chỗ cuối như bảng dưới, 5 chỗ trước đó đã xử lý ngày 21/10/2026.
 
 | Vị trí | Đã điền | Mức chắc chắn |
 |---|---|---|
 | H3 "Mái, độ dốc và lấy sáng tự nhiên" | Bỏ con số tỷ lệ. Không tìm được nguồn chính thống nêu tỷ lệ cố định, chỉ có trang bán tôn. Thay bằng hướng dẫn tính theo hệ số ánh sáng ban ngày | Chắc chắn (không đưa số không có nguồn) |
-| H3 "Phòng cháy chữa cháy với xưởng quy mô nhỏ" | Ngưỡng thẩm định thiết kế theo Phụ lục III Nghị định 105/2025/NĐ-CP, mục 9.4 và 10 | Nguồn thứ cấp chép nguyên văn phụ lục. Nên đối chiếu bản gốc |
+| H3 "Phòng cháy chữa cháy với xưởng quy mô nhỏ" | Ngưỡng thẩm định thiết kế cho nhà sản xuất hạng A-E và nhà kho. Đã bỏ số hiệu nghị định và số phụ lục trong bài: nhansu.vn ghi Phụ lục III ở tiêu đề nhưng dẫn Phụ lục VIII, luatvietnam.vn ghi Phụ lục III và "hết hiệu lực một phần", tìm kiếm còn thấy Nghị định 347/2026/NĐ-CP; chưa mở được bản chính thức | Hai nguồn thứ cấp (nhansu.vn, luatvietnam.vn) thống nhất ngưỡng. Bài dặn hỏi cơ quan PCCC địa phương. Nên đối chiếu bản gốc |
 | H3 "Chi phí thiết kế" | Ví dụ 30.000 đồng/m² của Wedo (đơn giá do Wedo giả định) | Số liệu doanh nghiệp, đã ghi rõ là ví dụ |
 | FAQ "Xây nhà xưởng 200m2 mất bao lâu?" | 2-3 tuần cho nhà tiền chế 200m2, theo công bố của Wedo | Số liệu doanh nghiệp, đã ghi tên nguồn |
-| FAQ "giấy phép xây dựng" | Đã bỏ số khoản vì nguồn ghi ở mục 2 không khớp khoản 2 Điều 43, chèn [CẦN KIỂM TRA] | Chưa chắc chắn, cần đối chiếu bản gốc Luật 135/2025/QH15 |
+| FAQ "giấy phép xây dựng" | Đã bỏ số điều, khoản (không mở được bản gốc hay trang chính thức xác nhận điểm nào của khoản 2 Điều 43). Bài đã bỏ số hiệu luật và điều kiện cụ thể, chỉ nêu chung công trình cấp IV có thể được miễn giấy phép tùy quy mô và vị trí. Nguồn thứ cấp (hticlaw.vn, lsvn.vn, thuvienphapluat.vn qua tìm kiếm, moj.gov.vn, moc.gov.vn) thống nhất nội dung; thuvienphapluat.vn trả 403, moc.gov.vn chỉ thấy qua kết quả tìm kiếm, chưa mở được bản gốc | Nội dung chung chắc; không ghi điều khoản. Bài vẫn dặn người đọc hỏi cơ quan quản lý địa phương |
+| FAQ "chia nhiều công tắc" | Đã mở trang BUFO4-50 (07/12/2026) và dữ liệu CSV: không có thông tin dimming hay cảm biến. Bỏ ý này khỏi bài, không đề cập tính năng | Chắc chắn (không nêu tính năng không có nguồn) |
 
-Ảnh: 10 vị trí **[ẢNH]** (1 ảnh tổng hợp, 8 ảnh mẫu, 1 sơ đồ) đã có đủ ảnh, người dùng đã duyệt.
+Ảnh: 11 vị trí **[ẢNH]** (1 ảnh tổng hợp, 8 ảnh mẫu, 1 sơ đồ, 1 bảng so sánh mới thêm ở vòng sửa 07/12/2026, cần làm ảnh). Mô tả ảnh chỉ ghi điều nhìn thấy, tên file giữ nguyên.
 
-**2. Nguồn đã dùng (truy cập 21/10/2026)**
+**2. Nguồn đã dùng (truy cập 21/10/2026, rà lại 07/12/2026)**
 
 - Độ rọi: QCVN 22:2016/BYT ban hành kèm Thông tư 22/2016/TT-BYT, hiệu lực từ 01/12/2016. Bản đọc tại https://www.atld.vn/law/473/content (mở lại 26/10/2026: mục 2.22 Văn phòng, công sở ghi phòng làm việc chung 300 lux, phòng đánh máy, xử lý dữ liệu 500 lux). Nên đối chiếu thêm với bản trên cổng văn bản chính phủ trước khi đăng.
 
@@ -349,9 +362,9 @@ Năm chỗ **[CẦN KIỂM TRA]** / **[CẦN BỔ SUNG]** của bản đầu đ�
 
 - Chi phí thiết kế, bảng giá theo kết cấu năm 2025, thời gian thi công 2-3 tuần: bài "Danh sách 5 mẫu nhà xưởng 200m2 đẹp nhất kèm báo giá" của Wedo, https://wedo.vn/danh-sach-5-mau-nha-xuong-200m2-dep-nhat-kem-bao-gia/. Chỉ dẫn tên nguồn trong bài, không đặt link.
 
-- Phòng cháy chữa cháy: Phụ lục III Nghị định 105/2025/NĐ-CP, hiệu lực 01/07/2025. Bản đọc tại https://nhansu.vn/phap-luat-viet-nam/nghi-dinh-105-danh-muc-cong-trinh-thuoc-dien-tham-dinh-thiet-ke-ve-phong-chay-chua-chay-phu-luc-iii-28152.html.
+- Phòng cháy chữa cháy: danh mục công trình phải thẩm định thiết kế PCCC (nguồn thứ cấp, bài không ghi số hiệu). Bản đọc tại https://nhansu.vn/phap-luat-viet-nam/nghi-dinh-105-danh-muc-cong-trinh-thuoc-dien-tham-dinh-thiet-ke-ve-phong-chay-chua-chay-phu-luc-iii-28152.html và https://luatvietnam.vn/linh-vuc-khac/danh-muc-cong-trinh-phai-tham-dinh-thiet-ke-phong-chay-chua-chay-883-102307-article.html (đọc 07/12/2026).
 
-- Giấy phép xây dựng: Luật Xây dựng số 135/2025/QH15, thông qua 10/12/2025, hiệu lực 01/07/2026; khoản 2, 3 Điều 43 áp dụng từ 01/01/2026. Bản phân tích tại https://hticlaw.vn/tintuc/mien-giay-phep-xay-dung-luat-xay-dung-135-2025/. Các nguồn tin không thống nhất mốc 01/01/2026 hay 01/07/2026 cho phần miễn giấy phép; hiện đã qua cả hai mốc nên không ảnh hưởng nội dung bài.
+- Giấy phép xây dựng (bài không ghi số hiệu luật): Luật Xây dựng số 135/2025/QH15, thông qua 10/12/2025, hiệu lực 01/07/2026; khoản 2, 3 Điều 43 áp dụng từ 01/01/2026. Bản phân tích tại https://hticlaw.vn/tintuc/mien-giay-phep-xay-dung-luat-xay-dung-135-2025/. Các nguồn tin không thống nhất mốc 01/01/2026 hay 01/07/2026 cho phần miễn giấy phép; hiện đã qua cả hai mốc nên không ảnh hưởng nội dung bài.
 
 - Tấm lấy sáng: đã tìm, không có nguồn chính thống nêu tỷ lệ diện tích cố định.
 
