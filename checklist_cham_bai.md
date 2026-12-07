@@ -44,6 +44,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 | D7 | Chính sách, dịch vụ chỉ dùng những gì được phép (2). Điểm đang chờ xác nhận (file tổng hợp mục 5) thì không nêu, hoặc để `[CẦN KIỂM TRA: ...]` | BB |
 | D8 | Không có câu cấm chép từ website (3) | BB |
 | D9 | Không bịa dự án, khách hàng, chứng nhận, số liệu thị trường. Kiến thức chung (IP, Ra, PF, tuổi thọ, góc chiếu) viết đúng (4) | BB |
+| D11 | Mỗi `[CẦN BỔ SUNG]`, `[CẦN KIỂM TRA]` ở phần B là thông tin nội bộ HLB hoặc đã tra mà không có nguồn; phần C ghi loại và nguồn đã tra (`viet.md` "Tự tra trước, hỏi sau", chốt 07/12/2026). Agent chấm tự thử tra: tìm được trên website HLB, website hãng, văn bản tiêu chuẩn hoặc trang bán hàng công khai thì là lỗi | BB |
 | D10 | Không chép câu, đoạn, bảng của bài đối thủ. Script: trùng từ 25 từ liền nhau là LỖI, từ 10 từ là cảnh báo (4) | 25 từ BB, 10 từ NS |
 
 ## 3. Chuyên môn và EEAT (eeat, 15 điểm)

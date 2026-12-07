@@ -51,7 +51,7 @@ Không viết nội dung bài ở bước này. Trả về đúng 9 mục:
    - Cụm giữ trong bài tối đa 5. Ví dụ intent khác nhau phải tách: "cách chọn đèn nhà xưởng" và "giá đèn nhà xưởng".
 4. **Outline:** H1 dài 55-65 ký tự (đếm bằng công cụ, ghi số ký tự cạnh H1) kèm đề xuất SEO title cũng 55-65 ký tự, các H2, H3, H4 (nếu có). Dưới mỗi heading ghi 1 dòng nội dung chính cần trả lời. Outline phải phủ đủ ý bắt buộc và có chỗ cho góc khác biệt ở mục 2. Có vị trí FAQ và kết bài. Viết lại bài cũ: các ý nhóm "Giữ" ở Bước 1 phải có chỗ trong outline.
 5. **Dữ liệu cần dùng:** liệt kê thông số, giá sẽ đưa vào bài và nguồn cụ thể (URL trang sản phẩm, website chính thức của hãng).
-6. **Câu hỏi cho người dùng:** dữ liệu còn thiếu, điểm cần xác nhận. Gom tất cả vào đây, đánh số để người dùng trả lời một lần. Không có thì ghi "Không có".
+6. **Câu hỏi cho người dùng:** chỉ thông tin nội bộ HLB hoặc quyết định của người dùng (chốt 07/12/2026). Dữ liệu công khai (thông số hãng, mã tiêu chuẩn, khoảng giá thị trường, sản phẩm đang có trên website) thì tự tra ở bước này, không đưa vào câu hỏi. Gom tất cả vào đây, đánh số để người dùng trả lời một lần. Không có thì ghi "Không có".
 7. **Gợi ý link** (theo file Knowledge, mục 9.3):
    - **Link nội bộ trong bài mới:** 3-5 link tới trang khác trên denlednhaxuongcaocap.com, trong đó 1-3 link về trang danh mục sản phẩm. Ghi anchor text và vị trí dự kiến.
    - **Link ngoài trong bài mới:** 0-3 link tới nguồn có thẩm quyền, chỉ khi bài có dẫn số liệu hoặc tiêu chuẩn cần nguồn.

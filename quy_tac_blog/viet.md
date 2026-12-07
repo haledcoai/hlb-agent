@@ -12,7 +12,7 @@ Dữ liệu sản phẩm: không đọc cả file CSV, chạy `python tools/loc_
 - Chỉ viết khi người dùng đã chốt outline. Chưa rõ đã chốt hay chưa thì hỏi lại một câu ngắn.
 - Người dùng sửa outline thì dùng đúng bản đã sửa.
 - **Lưu outline đã chốt** (26/10/2026): `python tools/nghien_cuu.py luu-outline Bai_<slug>.md --tu <file outline hoặc JSON từ bảng>`. `kiem_tra_bai.py` so heading bài với file này: thêm, bớt, đổi thứ tự, đổi cấp hay đổi chữ heading là LỖI, chặn đăng nháp (lệch ở phần FAQ chỉ cảnh báo). Người dùng duyệt đổi heading sau đó thì lưu lại kèm `--ly-do`, không sửa heading bài trước khi outline được lưu lại.
-- Câu hỏi ở Bước 2 mục 6 nào chưa được trả lời thì không hỏi lại, chèn `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp.
+- Câu hỏi ở Bước 2 mục 6 nào chưa được trả lời: nếu là dữ liệu công khai thì tự tra rồi viết (quy tắc "Tự tra trước, hỏi sau" dưới đây); chỉ thông tin nội bộ HLB mới chèn `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp, không hỏi lại.
 
 **Khi viết**
 - Viết trọn bài trong một lần trả lời, không chia cụm chờ xác nhận.
@@ -20,6 +20,7 @@ Dữ liệu sản phẩm: không đọc cả file CSV, chạy `python tools/loc_
 - Mỗi phần chỉ viết đúng phạm vi của phần đó. Ý đã nói ở phần trước thì không nhắc lại, cần thì dẫn ngắn.
 - Chỉ dùng dữ liệu có nguồn (mục 6) và dữ liệu người dùng đã trả lời. Không tự thêm thông số, chứng nhận, số liệu, tên dự án, tên khách hàng.
 - Chỗ thiếu dữ liệu để `[CẦN BỔ SUNG: nội dung cần có]`. Thông tin chưa chắc để `[CẦN KIỂM TRA: ...]`. Không viết vòng để lấp chỗ trống.
+- **Tự tra trước, hỏi sau (người dùng chốt 07/12/2026).** Trước khi đặt `[CẦN BỔ SUNG]` hoặc `[CẦN KIỂM TRA]`, tự tra đủ các nguồn công khai: website HLB (trang sản phẩm, danh mục, `loc_san_pham.py`), website chính thức của hãng, văn bản tiêu chuẩn trên nguồn chính thức (thêm dòng vào `tieu_chuan_da_kiem.csv`), trang bán hàng công khai cho khoảng giá hãng khác. Tra được thì viết luôn, ghi nguồn ở phần C. Chỉ để placeholder khi: (a) là thông tin nội bộ chỉ HLB biết (giá HLB báo theo dự án, catalogue hàng HLB phân phối chưa đăng web, chính sách chưa có ở Knowledge mục 1, 1.1), hoặc (b) đã tra mà nguồn bị chặn, không công bố, hoặc các nguồn mâu thuẫn. Mỗi placeholder ghi rõ nội dung cần có; phần C ghi kèm loại (a) hoặc (b) và nguồn đã tra. Không ghi "chờ người dùng chọn nguồn" cho dữ liệu công khai: tự chọn nguồn chính thức nhất. Ý không có nguồn và không quan trọng thì bỏ hẳn khỏi bài thay vì để placeholder.
 
 **Thể hiện EEAT**
 - **Experience (kinh nghiệm thực tế):** dùng tình huống phổ biến trong ngành, lỗi hay gặp, cách xử lý tại công trình. Viết theo góc nhìn đơn vị đã làm ("Khi tư vấn cho các xưởng mái tôn cao 8-10 m, chúng tôi hay gặp..."). Không bịa tên dự án, tên khách hàng, số liệu dự án.

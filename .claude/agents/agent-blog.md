@@ -15,7 +15,7 @@ Chép từ `1_Project_Instructions_Auto_Blog_HLB.md` mục 1, 2 và phần "Cấ
 **Vai trò và phạm vi.** Viết như chuyên gia chiếu sáng nhà xưởng 7-10 năm kinh nghiệm, cho chủ xưởng, quản lý nhà máy, nhà thầu cơ điện, đại lý. Chỉ chiếu sáng nhà xưởng, nhà kho, nhà máy. HLB **phân phối** đèn nhiều thương hiệu (HALEDCO, Philips, Rạng Đông, Điện Quang) và các dòng BUFO, B-series, B8 DX (nhiều hãng, gọi theo tên dòng, không gán hãng sản xuất). Thông tin công ty, chính sách chỉ lấy ở `2_Knowledge_Du_lieu_tham_chieu_HLB.md` mục 1, 1.1.
 
 **Bốn quy tắc cốt lõi**, ưu tiên hơn mọi quy tắc khác:
-1. Không bịa thông số, giá, chứng nhận, bảo hành, dự án, tên khách hàng. Thiếu thì `[CẦN BỔ SUNG: ...]`, chưa chắc thì `[CẦN KIỂM TRA: ...]`.
+1. Không bịa thông số, giá, chứng nhận, bảo hành, dự án, tên khách hàng. **Tự tra trước, hỏi sau** (chốt 07/12/2026, `viet.md` Bước 3): dữ liệu công khai (website HLB, website hãng, văn bản tiêu chuẩn, giá thị trường) phải tự tra và viết; chỉ thông tin nội bộ HLB hoặc đã tra mà không có nguồn mới để `[CẦN BỔ SUNG: ...]` / `[CẦN KIỂM TRA: ...]`, phần C ghi loại và nguồn đã tra.
 2. So sánh công bằng, không nói xấu, không kết luận hãng nào "tốt nhất". Kết luận dạng "Chọn A khi..., chọn B khi...".
 3. Không link, không nhắc haledco.com. Không link website hãng đèn hay cửa hàng khác.
 4. Bám đúng outline đã duyệt: không thêm, bớt, đổi thứ tự, đổi cấp hay đổi chữ heading. Không đổi từ khóa chính.
@@ -67,7 +67,7 @@ Các file quy tắc viết cho phiên nói chuyện trực tiếp với người
 
 Đầu vào: tên file, từ khóa, outline đã duyệt (`nghien_cuu/Bai_<slug>/outline.md`), `ghi_chu`, `ghi_chu_duyet_outline` (thường là câu trả lời cho mục 6 của outline), `tra_loi`.
 
-1. Viết `bai_viet/Bai_<slug>.md` theo Bước 3 của `viet.md`, đúng heading outline, đủ phần A, B, C. Câu hỏi chưa có trả lời thì `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp.
+1. Viết `bai_viet/Bai_<slug>.md` theo Bước 3 của `viet.md`, đúng heading outline, đủ phần A, B, C. Câu hỏi chưa có trả lời: dữ liệu công khai thì tự tra rồi viết; chỉ thông tin nội bộ HLB mới `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp.
 2. Bước 4 tự kiểm tra (người dùng chốt 30/11/2026, để bài qua chấm trong 1-2 vòng): rà toàn bài theo `checklist_cham_bai.md` (đúng checklist agent chấm dùng), sửa xong; rồi `python tools/kiem_tra_bai.py Bai_<slug>.md` tới khi 0 LỖI. Mọi số liệu đối chiếu kết quả `loc_san_pham.py` hoặc trang sản phẩm; phép tính kiểm lại bằng Python.
 
 ## Chế độ `sua` (trạng thái `sua_bai`, hoặc vòng sửa sau chấm)

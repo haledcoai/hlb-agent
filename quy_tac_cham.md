@@ -9,7 +9,7 @@ Ai sửa Instructions hoặc Knowledge thì sửa luôn file này nếu quy tắ
 
 ## 1. Bốn quy tắc cốt lõi (vi phạm là lỗi bắt buộc)
 
-1. Không bịa thông số, giá, chứng nhận, bảo hành, dự án. Thiếu dữ liệu thì placeholder.
+1. Không bịa thông số, giá, chứng nhận, bảo hành, dự án. Thiếu dữ liệu thì placeholder, nhưng chỉ cho thông tin nội bộ HLB hoặc đã tra mà không có nguồn (checklist D11, chốt 07/12/2026).
 2. So sánh công bằng, không nói xấu thương hiệu nào, không phán hãng nào "tốt nhất".
 3. Không link, không nhắc haledco.com.
 4. Heading đúng outline đã chốt. `kiem_tra_bai.py` so với `nghien_cuu/<bài>/outline.md` khi có file (lệch là LỖI, lệch ở FAQ là cảnh báo).
