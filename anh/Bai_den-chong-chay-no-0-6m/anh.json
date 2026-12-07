@@ -11,8 +11,8 @@
       "ghi_chu_duoi_anh": "Nhãn minh họa cách đọc, không phải nhãn của một model cụ thể.",
       "mo_ta": "Nhãn đèn chống nổ có ký hiệu Ex và IP được chú thích từng phần",
       "url_website": null,
-      "media_id": null,
-      "dai_dien": false,
+      "media_id": 8624,
+      "dai_dien": true,
       "ghi_chu": "Nội dung theo mục Đọc nhãn Ex, IP trong bài",
       "prompt": "",
       "tac_gia": "",
@@ -20,7 +20,10 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/nhan-den-chong-no-ky-hieu-ex-ip-chu-thich-0-6m.jpg",
+      "sha_da_tai": "fbd782a5fa98a83602b88bffa02a2070a03e88c9a668ac2b220f0433355888f8",
+      "chu_thich_da_ghi": "Nhãn mẫu Ex d IIB T6 kèm IP66, mỗi ký hiệu có một dòng giải thích ngắn như trong phần đọc nhãn"
     },
     {
       "ten": "so-do-bo-tri-3-bo-den-chong-no-0-6m-phong-3x4m.jpg",
@@ -32,7 +35,7 @@
       "ghi_chu_duoi_anh": "Ước tính ban đầu theo ví dụ trong bài, cần mô phỏng bằng DIALux theo mặt bằng thực tế.",
       "mo_ta": "Sơ đồ bố trí 3 bộ đèn 0,6 m xếp một hàng trong phòng 3 x 4 m",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8625,
       "dai_dien": false,
       "ghi_chu": "Số liệu: phòng 3 x 4 m, 3 bộ, cách nhau khoảng 1,3 m, theo bài",
       "prompt": "",
@@ -41,7 +44,10 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-bo-tri-3-bo-den-chong-no-0-6m-phong-3x4m.jpg",
+      "sha_da_tai": "63744ae98b0668ba12652dda86d4b74ae1de0f975dde602b136bbb02510fe75a",
+      "chu_thich_da_ghi": "Mặt bằng phòng 3 x 4 m với ba bộ đèn 0,6 m xếp một hàng dọc giữa phòng, cách nhau khoảng 1,3 m"
     },
     {
       "ten": "anh-ghep-mang-den-chong-am-dai-0-6m.jpg",
@@ -53,7 +59,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Ảnh ghép các máng đèn chống ẩm dài 0,6 m đặt cạnh nhau",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8626,
       "dai_dien": false,
       "ghi_chu": "Ghép từ 2 ảnh trang athaco.vn (mang-den-chong-tham-0m6-don, -doi, 2024/07), đã cắt bỏ logo Athaco. Chỉ 2 ô, bài nhắc thêm Lightsviet, ledxanh, MPE nhưng chưa lấy được ảnh. Cần người dùng xác nhận nguồn",
       "prompt": "",
@@ -62,7 +68,10 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/anh-ghep-mang-den-chong-am-dai-0-6m.jpg",
+      "sha_da_tai": "e21e335930d589882335fce4bf0d7cc5fe5d739ee3078c772e5cd9450614a573",
+      "chu_thich_da_ghi": "Máng chống ẩm 0,6 m không có nhãn Ex: ô trái là máng đơn, ô phải là máng đôi, đều của Athaco"
     },
     {
       "ten": "anh-ghep-ba-bo-den-chong-no-dai-0-6m-haledco-ban-mai-hasoco.jpg",
@@ -74,7 +83,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Ảnh ghép ba bộ đèn tuýp LED chống cháy nổ dài 0,6 m của HALEDCO, Ban Mai và Hasoco đặt cạnh nhau",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8627,
       "dai_dien": false,
       "ghi_chu": "Ghép lưới từ ảnh trang hãng: haledco.com (HLEP TL3-9), ledbanmai.com (mang-tuyp-chong-no-06, model BM-CN60 theo trang), hasoco.vn (og:image, đã xóa chữ HASOCO bằng inpaint OpenCV). Ảnh Ban Mai cùng một ảnh gặp trên Lizuvi nên không rõ chủ ảnh gốc.",
       "prompt": "",
@@ -83,7 +92,10 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/anh-ghep-ba-bo-den-chong-no-dai-0-6m-haledco-ban-mai-hasoco.jpg",
+      "sha_da_tai": "da931da20be27c34cf3d11a34378803e78b0192b3f4020fe928646646fc69a07",
+      "chu_thich_da_ghi": "Ba bộ đèn ở ba ô, từ trái sang phải: HALEDCO HLEP TL3-9W, đèn Ban Mai và đèn Hasoco 0,6 m; ảnh lấy từ trang của từng hãng"
     },
     {
       "ten": "bo-den-tuyp-led-chong-chay-no-haledco-hlep-tl3-9w.jpg",
@@ -95,7 +107,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Bộ đèn tuýp LED chống cháy nổ HALEDCO HLEP TL3-9W dài 0,6 m",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8628,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng HALEDCO, đã cắt bỏ logo, chữ của bên trung gian. Ảnh kieu-dang trang haledco.com HLEP-TL3-9, gốc 600 px đặt lên nền trắng 820 px, giữ watermark HALEDCO (hãng HLB bán).",
       "prompt": "",
@@ -104,7 +116,10 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bo-den-tuyp-led-chong-chay-no-haledco-hlep-tl3-9w.jpg",
+      "sha_da_tai": "420f8a4379fd510e25d115bbfbd77248c82de5a58873dc52fd8473d7e9ea94be",
+      "chu_thich_da_ghi": "Kiểu dáng bộ đèn HLEP TL3-9W trên trang hãng: một tuýp trong lồng dây thép, hộp đấu nối màu xanh ở đầu"
     },
     {
       "ten": "mang-den-chong-no-dai-0-6m-ban-mai-bm-cn60.jpg",
@@ -116,7 +131,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Máng đèn chống nổ dài 0,6 m Ban Mai BM-CN60",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8629,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Ban Mai, đã cắt bỏ logo, chữ của bên trung gian. Ảnh mang-tuyp-chong-no-06.webp trang ledbanmai.com, 800 px, không chữ. Ảnh không ghi mã BM-CN60; cùng ảnh xuất hiện trên trang Lizuvi.",
       "prompt": "",
@@ -125,7 +140,10 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/mang-den-chong-no-dai-0-6m-ban-mai-bm-cn60.jpg",
+      "sha_da_tai": "a041715f03e0cb33287ddc4f66ba73dd93815dfeebc634f938108a579cbd92fd",
+      "chu_thich_da_ghi": "Ảnh trên trang máng chống nổ 0,6 m của Ban Mai: hai bộ đèn có lồng dây bảo vệ, hộp đấu nối xanh ở đầu"
     },
     {
       "ten": "hop-dau-noi-den-chong-no-0-6m.jpg",
@@ -137,7 +155,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Mối nối dây trong hộp đấu nối của đèn chống nổ",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8630,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng HALEDCO, đã cắt bỏ logo, chữ của bên trung gian. Ảnh cau-tao trang haledco.com HLEP-TL3-9, 600x450 đặt nền trắng 820 px. Không thấy mối nối dây bên trong hộp, tên file gợi ý 'mối nối' chỉ gần đúng.",
       "prompt": "",
@@ -146,7 +164,10 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/hop-dau-noi-den-chong-no-0-6m.jpg",
+      "sha_da_tai": "fed825a04c5a3379f321f210397167e8cae138dd137ae4990b7b6753447b5d79",
+      "chu_thich_da_ghi": "Ảnh cấu tạo trên trang HALEDCO: bộ đèn tuýp có hộp đấu nối ở hai đầu, bên dưới là hai hộp đấu nối rời"
     },
     {
       "ten": "mang-den-chong-no-0-6m-don-mot-tuyp-doi-hai-tuyp.jpg",
@@ -158,7 +179,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Máng đèn chống nổ đơn một tuýp và máng đôi hai tuýp dài 0,6 m đặt cạnh nhau",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8631,
       "dai_dien": false,
       "ghi_chu": "Ghép từ 2 ảnh kieu-dang trang haledco.com (HLEP-TL3-9 và HLEP-TL3-2X9), giữ watermark HALEDCO. Đây là bản dài 0,6 m một tuýp 9W và bản đôi 2x9W của cùng dòng; ảnh tuýp đơn trông dài hơn thực tế do góc chụp.",
       "prompt": "",
@@ -167,7 +188,10 @@
       "kieu": "ghep-anh-that",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/mang-den-chong-no-0-6m-don-mot-tuyp-doi-hai-tuyp.jpg",
+      "sha_da_tai": "1ba30ef2e4149a49889915792bcf8ccd42dd80b4f2819ffcab5edafe854ec04f",
+      "chu_thich_da_ghi": "Ô trái là HALEDCO HLEP TL3-9W một tuýp, ô phải là HLEP TL3-2x9 hai tuýp; ảnh hai bộ đèn dòng HLEP trên trang hãng"
     },
     {
       "ten": "bo-den-tuyp-led-chong-chay-no-hasoco-0-6m-bong-doi.jpg",
@@ -179,7 +203,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Bộ đèn tuýp LED chống cháy nổ Hasoco dài 0,6 m dùng bóng đôi",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8632,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Hasoco, đã cắt bỏ logo, chữ của bên trung gian. Làm lại vòng 2: bỏ ảnh inpaint bị lem. Ảnh sạch (không logo, chữ) từ wp-content/uploads/2019/04/den-tuyp-led-chong-chay-no-18w-1.jpg của hasoco.vn, là tuýp chống nổ cùng dòng, công suất 18W và dài hơn 0,6 m, không phải đúng model bóng đôi 0,6 m; chỉ minh họa kiểu dáng.",
       "prompt": "",
@@ -188,7 +212,10 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bo-den-tuyp-led-chong-chay-no-hasoco-0-6m-bong-doi.jpg",
+      "sha_da_tai": "9c166cfda2a8b79e26d76f7090e9fa517bacddd6798d3eddc8ae0d1e663117fd",
+      "chu_thich_da_ghi": "Bộ đèn tuýp có lồng dây thép bao quanh ống trong, hộp đấu nối bằng kim loại ở một đầu, ảnh sản phẩm cùng dòng tuýp chống cháy nổ trên trang Hasoco"
     },
     {
       "ten": "bo-den-tuyp-dai-0-6m-mpe-le-60t-v-20w.jpg",
@@ -200,7 +227,7 @@
       "ghi_chu_duoi_anh": "Nguồn ảnh: trang đại lý Elmall, mở ngày 07/12/2026. Ảnh không cho thấy ký hiệu chống nổ.",
       "mo_ta": "Bộ đèn tuýp dài 0,6 m MPE LE-60T/V 20W",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8633,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng MPE (ảnh trên trang đại lý Elmall), đã cắt bỏ logo, chữ của bên trung gian. Ảnh đại lý Elmall đăng cho LE-60T/V 20W 0,6 m (cùng ảnh với Quốc Dũng); trang mpe.com.vn không có đèn chống nổ. Đã cắt bỏ logo Elmall. Ảnh không thấy ký hiệu chống nổ.",
       "prompt": "",
@@ -209,7 +236,10 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bo-den-tuyp-dai-0-6m-mpe-le-60t-v-20w.jpg",
+      "sha_da_tai": "07dcebb4d917ee6410ab12abce9f3b15aff8b79b6c4387dc2aebc85c9fdfa77f",
+      "chu_thich_da_ghi": "Ảnh bộ đèn MPE LE-60T/V 20W trên trang đại lý, chỉ thấy phần đầu bộ đèn và dòng chữ MPE, không thấy ký hiệu Ex"
     },
     {
       "ten": "mang-den-chong-no-don-doi-lizuvi-dai-0-6m.jpg",
@@ -221,7 +251,7 @@
       "ghi_chu_duoi_anh": "Nguồn ảnh: trang sản phẩm Lizuvi, mở ngày 07/12/2026.",
       "mo_ta": "Máng đèn chống nổ đơn và đôi của Lizuvi",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8634,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Lizuvi, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang Lizuvi (tiêu đề trang: máng đèn LED chống cháy nổ 0.6M Athaco, đơn và đôi). Đã cắt bỏ logo Athaco ở góc dưới. Cùng nguồn ảnh với mục Athaco (mục 6 dùng crop bộ một ống).",
       "prompt": "",
@@ -230,7 +260,10 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/mang-den-chong-no-don-doi-lizuvi-dai-0-6m.jpg",
+      "sha_da_tai": "95e5fa365f25902080b507d9ad3270e6ca08c2f6c7f5cc1242e930ef1ebb2a9e",
+      "chu_thich_da_ghi": "Ảnh trên trang Lizuvi cho thấy hai bộ máng đèn chống nổ vỏ xanh lục, một bộ hai ống và một bộ một ống, mỗi bộ có lồng thép quanh ống thủy tinh"
     },
     {
       "ten": "mang-den-chong-no-dai-0-6m-athaco.jpg",
@@ -242,7 +275,7 @@
       "ghi_chu_duoi_anh": "Nguồn ảnh: trang sản phẩm Lizuvi (Athaco 0.6m), mở ngày 07/12/2026.",
       "mo_ta": "Máng đèn chống nổ dài 0,6 m của Athaco",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8635,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Athaco (ảnh trên trang Lizuvi), đã cắt bỏ logo, chữ của bên trung gian. Crop bộ đèn một ống từ ảnh Athaco 0.6m trên lizuvi.com (athaco.vn không có trang 0,6 m chống nổ); đã bỏ logo Athaco. Cùng ảnh gốc với mục Lizuvi.",
       "prompt": "",
@@ -251,7 +284,10 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/mang-den-chong-no-dai-0-6m-athaco.jpg",
+      "sha_da_tai": "44f9b64a5064eaae22419e3c6cc417bb68386ffbb848d4c09aaa0db02a652a82",
+      "chu_thich_da_ghi": "Máng đèn chống nổ một ống, hai đầu hộp xanh lục, lồng thép bao quanh ống thủy tinh, trên trang giới thiệu Athaco 0,6 m"
     },
     {
       "ten": "bo-den-mang-dai-0-6m-thanh-dat-tdl-mcn106.jpg",
@@ -263,7 +299,7 @@
       "ghi_chu_duoi_anh": "Nguồn ảnh: trang sản phẩm Thành Đạt LED, mở ngày 07/12/2026.",
       "mo_ta": "Bộ đèn máng dài 0,6 m Thành Đạt TDL-MCN106",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8636,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Thành Đạt LED, đã cắt bỏ logo, chữ của bên trung gian. Ảnh og:image trang TDL-MCN106 của thanhdathn.com, không logo; ảnh chụp 3 bộ cạnh nhau, chiều dài không đo được từ ảnh.",
       "prompt": "",
@@ -272,7 +308,10 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bo-den-mang-dai-0-6m-thanh-dat-tdl-mcn106.jpg",
+      "sha_da_tai": "fbba4c8fc8bd6dacef4ed59e827ba24be85a7f3a5e39d465104082b110508ead",
+      "chu_thich_da_ghi": "Ảnh trên trang sản phẩm TDL-MCN106 của Thành Đạt LED: máng đèn chống nổ có hộp đấu nối xanh lục và lồng thép bảo vệ ống"
     },
     {
       "ten": "bo-den-mang-lotus-ltmcn0-6.jpg",
@@ -284,7 +323,7 @@
       "ghi_chu_duoi_anh": "Nguồn ảnh: trang sản phẩm Lotus Lighting, mở ngày 07/12/2026.",
       "mo_ta": "Bộ đèn máng Lotus LTMCN0,6",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8637,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Lotus Lighting, đã cắt bỏ logo, chữ của bên trung gian. Ảnh sản phẩm trang lotuslighting.vn (đèn chống nổ đơn 0,6 m LTMCN0,6), nền trắng đặt lên khung 820 px, không logo.",
       "prompt": "",
@@ -293,7 +332,10 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bo-den-mang-lotus-ltmcn0-6.jpg",
+      "sha_da_tai": "28a40e9dd2dad66fb0a9f9f21fc8c9c82edfe5e8539122df41ec99deb7240e4a",
+      "chu_thich_da_ghi": "Ảnh trang Lotus: máng đèn chống nổ LTMCN0,6 treo bằng móc, hai đầu xanh lục, lồng thép quanh ống"
     },
     {
       "ten": "mang-den-don-dai-0-6m-ledmart-lm-mcn-600.jpg",
