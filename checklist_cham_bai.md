@@ -39,7 +39,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 | D2 | Số suy ra không trình bày như số công bố. Ước tính ghi "ước tính", lm/W tự tính ghi "tính từ thông số công bố" (4) | BB |
 | D3 | Giá lấy ở khối đầu trang của chính sản phẩm, ghi "giá tham khảo tại thời điểm [ngày]", nhắc giá đổi theo số lượng và thời điểm, không nêu % giảm giá. Hãng khác: khoảng giá thị trường có nguồn (4) | Sai giá BB, thiếu ngày hoặc thiếu câu lưu ý NS |
 | D4 | Tính lại mọi phép tính bằng Python. Đủ giả định; UF, MF khoảng 0,8 (xưởng bụi MF thấp hơn) hoặc nêu lý do dùng số khác; số đèn làm tròn lên; có lưu ý cần mô phỏng DIALux theo mặt bằng thật (4) | Tính sai BB, thiếu giả định hoặc lưu ý NS |
-| D5 | Mã tiêu chuẩn có trong `tieu_chuan_da_kiem.csv` hoặc có nguồn, hoặc `[CẦN KIỂM TRA]`. Giá trị cụ thể (mức lux) đúng văn bản. Không dùng bản đã bị thay thế (4) | Sai giá trị (đã mở nguồn) BB, bản cũ NS |
+| D5 | Mã tiêu chuẩn có trong `tieu_chuan_da_kiem.csv` hoặc có nguồn; không tra được thì không ghi mã, không để `[CẦN KIỂM TRA]` cho mã (chốt 07/12/2026). Giá trị cụ thể (mức lux) đúng văn bản. Không dùng bản đã bị thay thế (4) | Sai giá trị (đã mở nguồn) BB, bản cũ NS |
 | D6 | Bảo hành: HALEDCO và dòng BUFO, B-series, B8 DX 2 năm; hãng khác thường 2 năm; Philips theo từng model, không viết chung 24 tháng (2) | Sai thời hạn BB, thêm điều kiện ngoài nguồn NS |
 | D7 | Chính sách, dịch vụ chỉ dùng những gì được phép (2). Điểm đang chờ xác nhận (file tổng hợp mục 5) thì không nêu, hoặc để `[CẦN KIỂM TRA: ...]` | BB |
 | D8 | Không có câu cấm chép từ website (3) | BB |
