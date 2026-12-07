@@ -78,7 +78,7 @@ Khi viết: nêu "bảo hành theo chính sách của hãng" kèm thời hạn �
 
 **Không dùng:** các lời nhận xét của khách hàng ở trang chủ (chưa kiểm chứng được), các câu ở mục 5.
 
-Thiếu thì để `[CẦN BỔ SUNG: ...]`, không viết vòng cho đủ ý.
+Thông tin HLB cần cho bài mà thiếu thì để `[CẦN BỔ SUNG: ...]` (đây là thông tin nội bộ), không viết vòng cho đủ ý.
 
 ---
 
@@ -185,11 +185,12 @@ Ví dụ trang BUFO4-50 (kiểm tra 21/10/2026): 50W, 85-265 VAC, PF 0,98, quang
 
 ### 3.2 Cách dùng số liệu
 - Thông số là của **một model**. Không áp cho cả dòng hoặc cả mức công suất.
-- Hiệu suất chiếu sáng của model: được tính bằng quang thông chia công suất nếu trang có đủ hai số, ghi "tính từ thông số công bố" (ví dụ 6.500 lm / 50W = 130 lm/W).
+- Hiệu suất phát quang của model: được tính bằng quang thông chia công suất nếu trang có đủ hai số, ghi "tính từ thông số công bố" (ví dụ 6.500 lm / 50W = 130 lm/W).
 - Giá: dùng giá đang bán (giá sau khuyến mãi nếu có), ghi "giá tham khảo tại thời điểm [ngày]". Không nhắc phần trăm giảm giá trong blog vì thay đổi thường xuyên.
 - Chỉ lấy giá ở khối thông tin đầu trang của chính sản phẩm. Trang sản phẩm có khối "Sản phẩm liên quan" với giá của model khác, rất dễ đọc nhầm. Nguồn giá tin cậy nhất là API công khai `https://denlednhaxuongcaocap.com/wp-json/wc/store/v1/products?slug=[slug sản phẩm]`, trường `prices.price`.
 - File gốc dùng dấu chấm thập phân (0.98). Khi viết đổi sang dấu phẩy (0,98).
-- Trường trống hoặc không có: không điền thay, ghi "không công bố" trong bảng.
+- Trường trống hoặc không có: không điền thay, không nhắc trong bài (người dùng chốt 07/12/2026). Trong bảng: tiêu chí nhiều model thiếu thì bỏ cột hoặc dòng đó, ô lẻ để dấu "-".
+- File `du_lieu_san_pham_HLB_*.csv` (lọc bằng `loc_san_pham.py`) chỉ là mục lục model và đường dẫn (chốt 07/12/2026); số liệu đưa vào bài lấy từ trang sản phẩm mở trong phiên.
 - Trang sản phẩm có lỗi gõ (ví dụ "130/lm"): dùng giá trị đúng trong bảng thông số, ghi chênh lệch vào phần C.
 
 ---
@@ -227,14 +228,14 @@ Website hiện có một số câu quảng cáo và điểm chưa thống nhất
 Được viết từ hiểu biết chuyên môn, không cần nguồn riêng, nhưng phải đúng:
 
 - **Cấp bảo vệ IP (theo IEC 60529):** số thứ nhất là chống bụi (5 là chống bụi một phần, 6 là kín bụi), số thứ hai là chống nước. IP54 chịu nước bắn tóe, IP65 chịu tia nước, IP66 chịu tia nước mạnh. Đèn IP54 phù hợp trong nhà xưởng khô, không dùng ngoài trời.
-- **Hiệu suất chiếu sáng (lm/W):** lượng ánh sáng tạo ra trên mỗi watt điện. Cùng công suất, hiệu suất cao hơn thì sáng hơn.
+- **Hiệu suất phát quang (lm/W):** đơn vị đo hiệu suất phát sáng của đèn, là số lumen (lượng ánh sáng) tạo ra trên mỗi watt điện. Cùng công suất, hiệu suất cao hơn thì sáng hơn.
 - **Chỉ số hoàn màu (Ra):** khả năng hiển thị đúng màu vật thể, thang tới 100. Nhà kho, xưởng cơ khí thô thường chấp nhận Ra trên 70; xưởng cần phân biệt màu (in ấn, may mặc, kiểm tra sản phẩm) nên chọn trên 80.
 - **Hệ số công suất (PF):** càng gần 1 càng ít tổn hao trên lưới điện. Nhà xưởng nhiều đèn, PF thấp làm tăng dòng điện và có thể bị phạt công suất phản kháng tùy hợp đồng mua điện.
 - **Tuổi thọ:** số giờ đèn hoạt động trước khi quang thông giảm xuống mức quy định, không phải số giờ tới khi đèn tắt hẳn.
 - **Góc chiếu:** treo cao thì góc hẹp hơn để ánh sáng xuống tới sàn; treo thấp thì góc rộng để phủ đều. Góc cụ thể cho từng chiều cao chỉ nêu dạng kinh nghiệm phổ biến, không trình bày như tiêu chuẩn.
 - **Kiểu dáng:** đèn UFO (tròn, gọn, phổ biến cho xưởng cao vừa), đèn highbay dạng chuông, đèn dạng module. "Highbay" và "UFO" chỉ dùng khi nói kiểu dáng.
 
-**Phải có nguồn hoặc đánh dấu `[CẦN KIỂM TRA]`:**
+**Phải có nguồn, không tra được thì bỏ khỏi bài (chốt 07/12/2026):**
 - Mã số và năm ban hành tiêu chuẩn (TCVN, QCVN, IEC). Mã đã tra nguồn nằm ở `tieu_chuan_da_kiem.csv` (26/10/2026: TCVN 7114-1:2008, QCVN 22:2016/BYT, TCVN 4255:2025 thay bản 2008, TCVN 7722-1:2017, QCVN 19:2019/BKHCN, TCVN 10885-1, 10885-2-1:2015, QCVN 09:2017/BXD chỉ cho công trình dân dụng). Mã mới thêm vào file đó kèm nguồn.
 - Giá trị độ rọi yêu cầu theo tiêu chuẩn cho từng loại không gian.
 - Biểu giá điện, chính sách nhà nước.
@@ -247,7 +248,7 @@ Website hiện có một số câu quảng cáo và điểm chưa thống nhất
 | Dùng | Không dùng xen kẽ | Ghi chú |
 |---|---|---|
 | đèn LED nhà xưởng | đèn highbay, đèn công nghiệp | "highbay", "UFO" chỉ dùng khi nói kiểu dáng. Tên model giữ nguyên như hãng đặt |
-| hiệu suất chiếu sáng (lm/W) | hiệu suất phát quang, hiệu quả phát sáng | website đang dùng lẫn, bài mới dùng thống nhất |
+| hiệu suất phát quang (lm/W) | hiệu suất chiếu sáng, hiệu quả phát sáng | người dùng chốt 07/12/2026 (trước đó dùng "hiệu suất chiếu sáng"); website đang dùng lẫn, bài mới dùng thống nhất |
 | quang thông | lumen, độ sáng | đơn vị viết lm |
 | độ rọi | cường độ sáng | đơn vị lux |
 | chỉ số hoàn màu (Ra) | CRI, độ trung thực màu | có thể ghi "Ra (còn gọi CRI)" một lần |
@@ -300,16 +301,24 @@ N = (E x S) / (Φ x UF x MF)
 - S: diện tích cần chiếu sáng (m²)
 - Φ: quang thông một đèn (lm)
 - UF: hệ số sử dụng, phụ thuộc chiều cao, kích thước phòng, màu tường trần. Khi ước tính thường giả định khoảng 0,8 (người dùng chốt 26/10/2026).
-- MF: hệ số duy trì, tính tới bụi bẩn và suy giảm quang thông. Khi ước tính thường giả định khoảng 0,8 (người dùng chốt 26/10/2026). Xưởng nhiều bụi (gỗ, xi măng, dệt) nên lấy thấp.
+- MF: hệ số duy trì, tính tới bụi bẩn và suy giảm quang thông. Chọn theo môi trường (người dùng chốt 07/12/2026, thay mức chung 0,8 chốt 26/10/2026), ghi lý do chọn trong ví dụ:
+
+| Môi trường | MF |
+|---|---|
+| Sạch: xưởng điện tử, thực phẩm, dược, kho thành phẩm sạch, lau dọn thường xuyên | 0,8 |
+| Bụi trung bình: xưởng cơ khí, lắp ráp, kho hàng thông thường | 0,7 (khoảng 0,65-0,7) |
+| Bụi nhiều: xưởng gỗ, xi măng, dệt, đúc, hóa chất, sơn | 0,6 |
+
+Căn cứ: Trilux (hãng đèn Đức) dùng 0,8 cho nơi rất sạch, bảo trì thường xuyên, đèn LED ít suy giảm; 0,67 là giá trị tham khảo cho các trường hợp còn lại. Không ghi mã tiêu chuẩn cho bảng này.
 
 **Ví dụ mẫu:**
 
-Nhà kho 400 m², trần cao 5 m, giả sử cần độ rọi trung bình 200 lux, dùng đèn BUFO4-50 (quang thông công bố 6.500 lm).
+Nhà kho hàng thông thường 400 m², trần cao 5 m, giả sử cần độ rọi trung bình 200 lux, dùng đèn BUFO4-50 (quang thông công bố 6.500 lm).
 
-1. Giả định UF = 0,8, MF = 0,8
-2. N = (200 x 400) / (6.500 x 0,8 x 0,8) = 80.000 / 4.160 = 19,23
-3. Làm tròn lên: 20 đèn. Bố trí theo lưới đều, ví dụ 4 hàng x 5 đèn = 20 đèn.
-4. Tổng công suất: 20 x 50W = 1.000W, tương đương 2,5 W/m².
+1. Giả định UF = 0,8, MF = 0,7 (kho có bụi mức trung bình)
+2. N = (200 x 400) / (6.500 x 0,8 x 0,7) = 80.000 / 3.640 = 21,98
+3. Làm tròn lên: 22 đèn. Để bố trí lưới đều, chọn 4 hàng x 6 đèn = 24 đèn.
+4. Tổng công suất: 24 x 50W = 1.200W, tương đương 3 W/m².
 
 **Ví dụ tính tiền điện:**
 
@@ -436,8 +445,8 @@ Anchor text:
 ### 9.6 FAQ
 - 3-5 câu, ít hơn nếu không đủ câu có giá trị.
 - Lấy từ câu hỏi thật (mục "Mọi người cũng hỏi" trên Google, truy vấn mở rộng).
-- Không lặp nội dung thân bài. Mỗi câu trả lời 40-80 từ, trả lời thẳng ở câu đầu.
-- Vị trí mặc định: trước phần kết, trừ khi outline đã chốt khác.
+- Không lặp nội dung thân bài: chỉ chọn câu hỏi mà thân bài chưa trả lời. Câu "Mọi người cũng hỏi" đã được thân bài trả lời thì bỏ, không viết lại thành FAQ. Mỗi câu trả lời 40-80 từ, trả lời thẳng ở câu đầu.
+- Vị trí mặc định: **cuối bài, sau kết bài** (người dùng chốt 07/12/2026, thay "trước phần kết").
 
 ### 9.7 Schema
 Đề xuất trong phần C: Article cho mọi bài, FAQPage khi có FAQ. Không tự viết mã schema trừ khi người dùng yêu cầu.
@@ -461,10 +470,10 @@ Anchor text:
 ### Phần B. Nội dung bài viết
 
 - Markdown, bắt đầu bằng H1.
-- Thứ tự mặc định: sapo, đoạn trả lời nhanh, các H2 theo outline, FAQ, kết bài có CTA ở cuối. Outline đã chốt khác thì theo outline.
+- Thứ tự mặc định (người dùng chốt 07/12/2026): sapo, đoạn trả lời nhanh, các H2 theo outline, kết bài có CTA, FAQ cuối bài.
 - Link đã xác minh viết dạng `[anchor](URL)`. Chưa xác minh dùng `[LINK: tên trang]`.
 - Ảnh: `[ẢNH: nội dung ảnh | alt: ... | tên file: ...]`.
-- Dữ liệu thiếu: `[CẦN BỔ SUNG: ...]`. Thông tin chưa chắc: `[CẦN KIỂM TRA: ...]`.
+- Thông số, chỉ số kỹ thuật không quét được thì bỏ, không placeholder (chốt 07/12/2026). `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết.
 - Khi người dùng yêu cầu HTML: chỉ dùng thẻ h2, h3, h4, p, ul, ol, li, table, thead, tbody, tr, th, td, strong, a, img. Không style inline, không class, trừ ảnh: mỗi ảnh căn giữa và có chú thích hiển thị bên dưới, theo kiểu các bài cũ trên website: `[caption id="attachment_<ID>" align="aligncenter" width="<rộng>"]<img class="size-full wp-image-<ID>" ...> <chú thích>[/caption]` (người dùng chốt 21/10/2026). Chú thích do `tao-anh` viết theo ảnh thật, không tự thêm "(ảnh minh họa)" (mục 9.5). `wp_draft.py` tự tạo khi đăng. Website chạy WordPress, CMS tự tạo H1 từ tiêu đề nên bỏ H1 khỏi HTML.
 
 ### Phần C. Ghi chú cho người duyệt

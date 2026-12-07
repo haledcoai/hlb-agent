@@ -51,7 +51,8 @@ Báo 5 mục như `quy_tac_blog/nghien_cuu.md` Bước 1 (intent, định dạng
    - Giá tham khảo và cách nhận báo giá theo số lượng
    - Lưu ý lắp đặt, môi trường (bụi, nóng, ẩm)
    - Bảo hành, giao hàng, mua hàng
-   - Câu hỏi thường gặp (3-5 câu, không lặp phần trên)
+   - Kết khối dưới, rồi Câu hỏi thường gặp ở cuối (3-5 câu, chỉ hỏi điều phần trên chưa trả lời; FAQ cuối trang, người dùng chốt 07/12/2026)
+   Mỗi ý chỉ thuộc một heading (chốt 07/12/2026, chống lặp ý).
 5. **Dữ liệu cần dùng:** model, số liệu nào lấy từ `san_pham.md`.
 6. **Câu hỏi cho người dùng:** đánh số, không có thì ghi "Không có".
 7. **Link nội bộ:** 2-6 link: bài blog liên quan (Knowledge 2.4), danh mục cha/con hoặc công suất gần. Không link về chính danh mục này.
@@ -59,12 +60,12 @@ Báo 5 mục như `quy_tac_blog/nghien_cuu.md` Bước 1 (intent, định dạng
 ### Bước 3: Viết
 
 - Lưu outline đã duyệt: `python tools/nghien_cuu.py luu-outline DM_<slug>.md --tu <file>` (heading khối dưới phải đúng outline).
-- Viết file `danh_muc/DM_<slug>.md` theo mục 3. Chỉ dùng số liệu trong `san_pham.md`, Knowledge mục 1 và người dùng trả lời. Chỗ thiếu để `[CẦN BỔ SUNG: ...]`.
+- Viết file `danh_muc/DM_<slug>.md` theo mục 3. Chỉ dùng số liệu trong `san_pham.md`, trang sản phẩm đã mở, Knowledge mục 1 và người dùng trả lời. Trước khi viết quét đủ nguồn cho từng heading; thông số không quét được thì bỏ, không nhắc, không ghi chú (người dùng chốt 07/12/2026). `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết. Lập bảng ý trước khi viết, mỗi ý một chỗ (`quy_tac_blog/viet.md` Bước 3).
 - **Khối trên:** 80-150 từ, 1-2 đoạn, không heading. Đoạn đầu là sapo: **từ khóa chính ở câu đầu tiên**, 2,5-3 dòng, nêu khái quát danh mục. Nói danh mục có những dòng đèn nào (theo hãng, kiểu đèn), hợp với xưởng nào, một câu mời gọi báo giá có hotline 0967569588. Không kể lịch sử công ty, không giới thiệu chung về đèn LED.
-- **Khối dưới:** mở bằng 1-2 câu dẫn, rồi các H2 theo outline. Phương án hợp trường hợp phổ biến nói trước. Bảng so sánh dùng đúng sản phẩm đang bán trong danh mục, ô không có dữ liệu ghi "không công bố". Giá ghi "giá tham khảo tại thời điểm [ngày]" (hãng khác theo `quy_tac_blog/viet.md` mục 6).
+- **Khối dưới:** mở bằng 1-2 câu dẫn, rồi các H2 theo outline. Phương án hợp trường hợp phổ biến nói trước. Bảng so sánh dùng đúng sản phẩm đang bán trong danh mục, ô không có dữ liệu để "-", tiêu chí nhiều sản phẩm thiếu thì bỏ (chốt 07/12/2026). Giá ghi "giá tham khảo tại thời điểm [ngày]" (hãng khác theo `quy_tac_blog/viet.md` mục 6).
 - Phần giải thích dài (cách tính số đèn, tiêu chuẩn độ rọi) tóm 1-2 câu rồi link sang bài blog, không chép lại bài blog.
 - Mỗi H2 khối dưới (trừ FAQ, kết) có câu kết chốt ý, dẫn sang H2 sau (`quy_tac_blog/viet.md` mục 4).
-- **Kết khối dưới** (H2 cuối, sau FAQ): tóm tắt, đánh giá các lựa chọn trong danh mục theo trường hợp, có từ khóa chính, rồi CTA: hotline, Zalo 0967569588, email, link trang Liên hệ.
+- **Kết khối dưới** (ngay trước FAQ; FAQ là H2 cuối, người dùng chốt 07/12/2026): tóm tắt, đánh giá các lựa chọn trong danh mục theo trường hợp, có từ khóa chính, rồi CTA: hotline, Zalo 0967569588, email, link trang Liên hệ.
 - **Ảnh** (28/10/2026): khối dưới theo `quy_tac_blog/viet.md` mục 4 và Knowledge 9.5, H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh, trừ FAQ và kết. Ảnh hợp danh mục: ảnh sản phẩm đang bán trong danh mục (lấy từ trang sản phẩm), sơ đồ chọn công suất, ảnh lắp đặt minh họa. Đặt `[ẢNH: ... | alt: ... | tên file: ....jpg]`, ảnh làm như bài blog (agent `tao-anh`). Khối trên không đặt ảnh (đẩy lưới sản phẩm xuống).
 
 ### Bước 4: Tự kiểm tra và chấm

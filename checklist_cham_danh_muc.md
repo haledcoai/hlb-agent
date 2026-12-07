@@ -46,7 +46,7 @@ Phần lớn các mục lấy từ quy tắc đã có. Số trong ngoặc là m�
 | C3 | Có nói khi nào một dòng đèn KHÔNG hợp (ví dụ xưởng nóng, trần thấp, cần chống bụi), để khách tự loại phương án | NS |
 | C4 | Bố cục phục vụ search intent của từ khóa chính, đối chiếu trang top trong `nghien_cuu/DM_<slug>/serp/`; phần chỉ để đủ khung mà không giúp chọn mua là nên sửa (4). Thư mục trống thì ghi Chưa kiểm tra | NS |
 | C5 | (Leader Content) Có ít nhất một góc giá trị mà trang danh mục top chưa có, dùng được ngay khi chọn đèn (ví dụ bảng chọn nhanh model theo trần 6 m, 8 m, 10 m, lưu ý xưởng bụi) | NS |
-| C6 | FAQ (nếu có) 3-5 câu, hỏi đúng thắc mắc trước khi mua (giá theo số lượng, bảo hành, giao hàng, chọn công suất), trả lời thẳng ở câu đầu, không lặp phần trên (4) | NS |
+| C6 | FAQ (nếu có) 3-5 câu, là H2 cuối trang sau kết khối dưới (chốt 07/12/2026), chỉ hỏi điều phần trên chưa trả lời, hỏi đúng thắc mắc trước khi mua (giá theo số lượng, bảo hành, giao hàng, chọn công suất), trả lời thẳng ở câu đầu, không lặp phần trên (4) | NS |
 
 ## 3. SEO và technical (seo, 15 điểm)
 
@@ -57,7 +57,7 @@ Phần lớn các mục lấy từ quy tắc đã có. Số trong ngoặc là m�
 | S3 | Không H1 trong phần B; H2, H3 đúng outline đã chốt, không nhảy cấp; ít nhất một H2 có từ khóa chính hoặc biến thể gần (1, 4, 5) | Lệch outline BB, còn lại NS |
 | S4 | Link nội bộ 2-6: bài blog liên quan, danh mục cha, con hoặc công suất gần; không link về chính danh mục; anchor mô tả đúng trang đích, đặt trong câu có ngữ cảnh; link ngoài tối đa 2; không haledco.com, không website hãng (5) | BB |
 | S5 | (Leader Content) Không ăn thịt từ khóa với bài blog: có bài blog cùng intent thì phần C ghi URL và phân vai, danh mục giữ từ khóa mua hàng, hai bên link qua lại (5) | NS |
-| S6 | (Leader Content) Định dạng hợp với mô tả danh mục của theme: bảng tối đa 5 cột, đọc được trên điện thoại; không chèn shortcode, script, HTML lạ; ô thiếu dữ liệu ghi "không công bố" (4) | NS |
+| S6 | (Leader Content) Định dạng hợp với mô tả danh mục của theme: bảng tối đa 5 cột, đọc được trên điện thoại; không chèn shortcode, script, HTML lạ; ô thiếu dữ liệu để "-", tiêu chí nhiều sản phẩm thiếu thì bỏ; thông số không có nguồn bị bỏ khỏi bài, không placeholder, không câu "chưa công bố" (chốt 07/12/2026) (4) | NS |
 | S7 | (Leader Content) Từ khóa phụ đặt tự nhiên, không nhồi; cùng một cụm từ khóa không lặp liên tục ở các câu sát nhau | NS |
 
 ## 4. Gọn, đúng phạm vi (gon, 10 điểm)
@@ -66,7 +66,7 @@ Phần lớn các mục lấy từ quy tắc đã có. Số trong ngoặc là m�
 |---|---|---|
 | G1 | Không giới thiệu chung về đèn LED, không kể lịch sử công ty ở khối trên (3) | NS |
 | G2 | Không chép lại đoạn bài blog; giải thích dài chỉ tóm 1-2 câu rồi link (4) | NS |
-| G3 | Không lặp ý giữa khối trên, khối dưới, FAQ (3, 4) | NS |
+| G3 | Không lặp ý giữa khối trên, khối dưới, FAQ (3, 4). Ghi đủ mọi vị trí, nói rõ bản nào giữ, bản nào xóa | NS |
 | G4 | (Leader Content) Mỗi câu có việc: không câu rỗng, câu lấp chỗ, câu dẫn dài trước khi vào ý; câu 15-30 từ, đoạn 2-4 câu, 2,5-3 dòng (không quá 4 dòng), quan hệ từ nối mạch; liệt kê dùng gạch đầu dòng, ý chính in đậm; khách lướt vẫn bắt được ý chính (Instructions 4) | NS |
 | G5 | Mỗi H2 khối dưới (trừ FAQ, kết) có câu kết chốt ý, dẫn sang H2 sau, có thông tin; kết khối dưới tóm tắt, đánh giá các lựa chọn theo trường hợp, có từ khóa chính (Instructions 4) | NS |
 | G6 | Ảnh khối dưới: H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh (trừ FAQ, kết), ảnh khớp đoạn, đúng vị trí theo vai trò; khối trên không có ảnh (Instructions 4) | NS |

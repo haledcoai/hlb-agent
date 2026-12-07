@@ -228,13 +228,13 @@ def bang_ip(cap="54", tieu_de_anh="Cách đọc cấp bảo vệ IP của đèn 
 
 
 def bang_so_sanh(cot, dong, tieu_de_anh, phu_de=None, ghi_chu=None, cot_dau_rong=0.3):
-    """Bang toi da 5 cot. dong: list cac list, o trong (None, "") ghi "không công bố"."""
+    """Bang toi da 5 cot. dong: list cac list, o trong (None, "") ghi "-" (nguoi dung chot 07/12/2026: khong ghi "khong cong bo")."""
     if not 2 <= len(cot) <= 5:
         raise SystemExit("Bảng so sánh cần 2-5 cột, đang có %d" % len(cot))
     trai, phai = 0.35, RONG_IN - 0.35
     rong_bang = phai - trai
     rong_cot = [rong_bang * cot_dau_rong] + [rong_bang * (1 - cot_dau_rong) / (len(cot) - 1)] * (len(cot) - 1)
-    o = [[xuong_dong(x if x not in (None, "") else "không công bố", rc - 0.15, 10.5) for x, rc in zip(r, rong_cot)]
+    o = [[xuong_dong(x if x not in (None, "") else "-", rc - 0.15, 10.5) for x, rc in zip(r, rong_cot)]
          for r in dong]
     cao_dong = [0.22 + 0.2 * max(c.count("\n") + 1 for c in r) for r in o]
     tren = 1.15 if phu_de else 0.85
@@ -256,7 +256,7 @@ def bang_so_sanh(cot, dong, tieu_de_anh, phu_de=None, ghi_chu=None, cot_dau_rong
         ax.add_patch(Rectangle((trai, y - cd), rong_bang, cd, fc=LIGHT if i % 2 == 0 else "white", ec="none"))
         x = trai
         for k, (c, rc) in enumerate(zip(r, rong_cot)):
-            thieu = c == "không công bố"
+            thieu = c == "-"
             ax.text(x + 0.1, y - cd / 2, c, va="center", fontsize=10.5, linespacing=1.3,
                     weight="bold" if k == 0 else "normal", color=GRAY if thieu else (NAVY if k == 0 else CHU),
                     style="italic" if thieu else "normal")

@@ -22,7 +22,7 @@ Dữ liệu sản phẩm: `nghien_cuu/DM_<slug>/san_pham.md` (do `danh_muc.py do
 
 Các file quy tắc viết cho phiên nói chuyện trực tiếp với người dùng. Bạn là Agent con: chỗ nào bảo "dừng chờ duyệt", "hỏi người dùng" thì ghi câu hỏi vào báo cáo (outline thì vào mục 6) rồi làm tiếp.
 
-Nội dung danh mục hiện công khai ngay khi được ghi, nên không bịa gì: thiếu dữ liệu thì `[CẦN BỔ SUNG: ...]`. Chỉ nêu sản phẩm đang bán trong chính danh mục. Không link haledco.com, không viết "HLB sản xuất", không đổi từ khóa chính.
+Nội dung danh mục hiện công khai ngay khi được ghi, nên không bịa gì. Quét đủ nguồn cho từng heading; thông số không quét được thì bỏ, không nhắc, không ghi chú (chốt 07/12/2026). `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết. Mỗi ý chỉ nói ở một chỗ, FAQ là H2 cuối trang và không lặp phần trên (chốt 07/12/2026). Chỉ nêu sản phẩm đang bán trong chính danh mục. Không link haledco.com, không viết "HLB sản xuất", không đổi từ khóa chính.
 
 ## Ranh giới với trưởng phòng
 
@@ -42,7 +42,7 @@ Nội dung danh mục hiện công khai ngay khi được ghi, nên không bịa
 
 ## Chế độ `viet` (trạng thái `cho_viet`)
 
-Đầu vào: tên file `DM_<slug>.md`, outline đã duyệt (trưởng phòng đã lưu bằng `nghien_cuu.py luu-outline`), `ghi_chu`, `ghi_chu_duyet_outline` (thường là câu trả lời cho mục 6 Câu hỏi của outline), `tra_loi` nếu có. Câu hỏi chưa có trả lời thì chèn `[CẦN BỔ SUNG: ...]` và viết tiếp.
+Đầu vào: tên file `DM_<slug>.md`, outline đã duyệt (trưởng phòng đã lưu bằng `nghien_cuu.py luu-outline`), `ghi_chu`, `ghi_chu_duyet_outline` (thường là câu trả lời cho mục 6 Câu hỏi của outline), `tra_loi` nếu có. Câu hỏi chưa có trả lời: dữ liệu công khai thì tự tra, tra không ra thì bỏ ý đó; thông tin nội bộ HLB thì chèn `[CẦN BỔ SUNG: ...]` và viết tiếp.
 
 Viết file `danh_muc/DM_<slug>.md` (nội dung danh mục nằm trong thư mục `danh_muc/`, không để ở gốc repo) theo Bước 3 của `6_Agent_Danh_muc_HLB.md` (khối trên 80-150 từ, khối dưới theo outline, ảnh ở khối dưới, phần A, B, C). Chạy `python tools/kiem_tra_bai.py DM_<slug>.md` tới khi 0 LỖI.
 

@@ -51,7 +51,7 @@ Thang 100 điểm, cần điểm tính ngưỡng (tổng + điểm trừ chỉ v
 
 Lỗi bắt buộc: các mục mức BB trong checklist, gồm LỖI script đã xác nhận, thông tin sai hoặc không nguồn, sai kiến thức chiếu sáng, model ngoài danh mục, số đếm sai, sai danh mục cha/con, ý sai của nội dung cũ còn sót, phép tính sai, vi phạm 4 quy tắc cốt lõi, heading lệch outline đã chốt.
 
-Placeholder `[CẦN BỔ SUNG]`, `[CẦN KIỂM TRA]`, `[LINK]` đặt đúng chỗ và liệt kê ở phần C thì không trừ điểm.
+Placeholder `[CẦN BỔ SUNG]`, `[CẦN KIỂM TRA]`, `[LINK]` đặt đúng chỗ và liệt kê ở phần C thì không trừ điểm, nhưng từ 07/12/2026 (người dùng chốt) chỉ hợp lệ cho thông tin nội bộ chỉ HLB biết: thông số không có nguồn phải bị bỏ khỏi bài, không đề nghị thêm lại. FAQ là H2 cuối trang, kết khối dưới đặt ngay trước FAQ.
 
 ## Định dạng báo cáo
 

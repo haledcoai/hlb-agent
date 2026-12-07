@@ -116,7 +116,8 @@ BRAND_ROLE_WARN = {
 # Thuat ngu thong nhat (Knowledge muc 7)
 TERMS = {
     "cos phi": "hệ số công suất (PF)", "rửa sáng": "chiếu sáng phủ đều", "mạnh mẽ": "chiếu sáng mạnh",
-    "hiệu suất phát quang": "hiệu suất chiếu sáng", "hiệu quả phát sáng": "hiệu suất chiếu sáng",
+    # 07/12/2026 (nguoi dung chot): thuat ngu chuan cho lm/W la "hieu suat phat quang"
+    "hiệu suất chiếu sáng": "hiệu suất phát quang", "hiệu quả phát sáng": "hiệu suất phát quang",
     "cường độ sáng": "độ rọi", "nguồn led": "driver (bộ nguồn)", "nguồn đèn": "driver (bộ nguồn)",
     "góc mở": "góc chiếu", "độ trung thực màu": "chỉ số hoàn màu (Ra)",
     "chỉ số chống nước": "cấp bảo vệ IP",
@@ -414,9 +415,13 @@ def check_trinh_bay(rep, body, kw):
     if LOAI_BO:
         rep.info(None, "Ảnh người dùng đã loại bỏ (không chèn khi đăng nháp, không tính thiếu ảnh): " + ", ".join(sorted(LOAI_BO)))
     muc = muc_h2(khoi(body)[1] if DM else body)
+    # 07/12/2026 (nguoi dung chot): FAQ la H2 cuoi bai, ket bai la H2 ngay truoc FAQ (khong co FAQ thi H2 cuoi)
+    i_faq = [i for i, (_, ten, _) in enumerate(muc) if FAQ_H.search(ten)]
+    # Bai cu (truoc 07/12/2026) co FAQ dung truoc ket bai: ket bai van la H2 cuoi, chi canh bao thu tu
+    i_ket = (i_faq[0] - 1) if i_faq and i_faq[-1] == len(muc) - 1 else len(muc) - 1
     thieu_h3 = []
     for i, (no, ten, lines) in enumerate(muc):
-        if FAQ_H.search(ten) or i == len(muc) - 1:
+        if FAQ_H.search(ten) or i == i_ket:
             continue
         h3 = [j for j, (_, l) in enumerate(lines) if re.match(r"^### ", l)]
         if not h3:
@@ -429,12 +434,14 @@ def check_trinh_bay(rep, body, kw):
                 thieu_h3.append(lines[j][1][4:].strip())
     if thieu_h3:
         rep.info(None, "H3 chưa có ảnh (ưu tiên mỗi H3 một ảnh): " + "; ".join(short(t, 40) for t in thieu_h3))
-    # Ket bai: H2 cuoi (sau FAQ), tom tat, danh gia, co tu khoa chinh, co loi keu goi hanh dong
+    # Ket bai: H2 ngay truoc FAQ (FAQ la H2 cuoi, chot 07/12/2026), tom tat, danh gia, co tu khoa chinh, co CTA
     if muc:
-        no, ten, lines = muc[-1]
-        if FAQ_H.search(ten):
-            rep.warn(no, "Không thấy H2 kết bài sau FAQ (kết bài tóm tắt, đánh giá, kèm lời kêu gọi hành động)")
+        if i_faq and i_faq[-1] != len(muc) - 1:
+            rep.warn(muc[i_faq[-1]][0], "FAQ phải là H2 cuối bài, kết bài đặt ngay trước FAQ (người dùng chốt 07/12/2026)")
+        if i_ket < 0:
+            rep.warn(muc[0][0], "Không thấy H2 kết bài trước FAQ (kết bài tóm tắt, đánh giá, kèm lời kêu gọi hành động)")
         else:
+            no, ten, lines = muc[i_ket]
             text = " ".join(l for _, l in lines)
             if kwn and kwn not in norm(strip_markup(ten + " " + text)):
                 rep.warn(no, "Kết bài chưa có từ khóa chính \"%s\"" % kw)
@@ -757,6 +764,44 @@ def check_faq(rep, body):
         rep.info(None, "Không thấy mục FAQ (H2 \"Câu hỏi thường gặp\"), kiểm tra outline đã chốt có FAQ không")
     elif not 3 <= n <= 5:
         rep.warn(start, "FAQ có %d câu, nên 3-5 câu (ít hơn chỉ khi không đủ câu có giá trị)" % n)
+
+
+LAP_Y = 0.5        # cau o hai muc H2 khac nhau trung tu 50% cum 3 tu tro len thi canh bao (chot 07/12/2026)
+
+
+def check_lap_y(rep, body):
+    """Y lap giua cac phan (loi bi cham nhieu nhat): so tung cau giua cac muc H2 khac nhau bang cum 3 tu.
+    Chi canh bao, agent cham van doc va quyet dinh. Bo bang, anh, placeholder."""
+    cau_list, muc = [], 0  # muc 0: sapo va doan tra loi nhanh truoc H2 dau
+    for no, line in body:
+        s = line.strip()
+        if re.match(r"^## ", s):
+            muc += 1
+            continue
+        if not s or s.startswith("#") or s.startswith("|") or IMAGE.search(s):
+            continue
+        s = re.sub(r"^(- |\* |\d+\. )", "", s)
+        for c in cau(PLACEHOLDER.sub(" ", s)):
+            w = re.findall(r"\w+", no_accent(c).lower())
+            if len(w) >= 8:
+                cau_list.append((no, muc, c, {" ".join(w[i:i + 3]) for i in range(len(w) - 2)}))
+    trung, da = {}, set()  # gom theo cau goc: {dong goc: (cau, [dong lap])}
+    for i in range(len(cau_list)):
+        if i in da:
+            continue
+        for j in range(i + 1, len(cau_list)):
+            a, b = cau_list[i], cau_list[j]
+            if a[1] == b[1] or not a[3] or not b[3]:
+                continue
+            if len(a[3] & b[3]) / min(len(a[3]), len(b[3])) >= LAP_Y:
+                trung.setdefault(a[0], (short(a[2], 60), []))[1].append(b[0])
+                da.add(j)
+    nhom = sorted(trung.items())
+    for d1, (c, ds) in nhom[:8]:
+        rep.warn(d1, "Câu có thể lặp ý ở mục H2 khác, dòng %s: \"%s\". Giữ một chỗ đúng phạm vi, chỗ kia xóa hoặc dẫn ngắn"
+                 % (", ".join(str(d) for d in sorted(set(ds))), c))
+    if len(nhom) > 8:
+        rep.warn(None, "Còn %d câu khác có thể lặp ý" % (len(nhom) - 8))
 
 
 def check_quick_answer(rep, body):
@@ -1123,6 +1168,7 @@ def main():
     check_seo(rep, seo, b)
     check_trinh_bay(rep, b, seo.get("Focus keyword", (None, ""))[1])
     check_faq(rep, b)
+    check_lap_y(rep, b)
     if not DM:
         check_quick_answer(rep, b)
     check_price_note(rep, b)

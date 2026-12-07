@@ -69,7 +69,7 @@ Không thử lại nguồn đã thất bại cho cùng loại ảnh trong cùng 
 |---|---|
 | `luoi_bo_tri(dai, rong, so_cot, so_hang, tieu_de, phu_de)` | Số đèn, bố trí trên mặt bằng, khoảng cách đèn |
 | `bang_ip(cap, ...)` | Cách đọc IP, chọn IP theo môi trường |
-| `bang_so_sanh(cot, dong, tieu_de, ...)` | So sánh 2-4 model hoặc thương hiệu, tối đa 5 cột; ô trống tự ghi "không công bố" |
+| `bang_so_sanh(cot, dong, tieu_de, ...)` | So sánh 2-4 model hoặc thương hiệu, tối đa 5 cột; ô trống tự ghi "-" |
 | `bieu_do_cot(nhan, gia_tri, don_vi, tieu_de, noi_bat=...)` | Điện năng, chi phí, lumen giữa các phương án |
 | `mat_cat_lap_dat(chieu_cao, goc_chieu, khoang_cach, tieu_de)` | Chiều cao treo, góc chiếu, vùng sáng và tối trên sàn |
 | `cac_buoc(buoc, tieu_de, canh_bao=(...))` | Quy trình 3-6 bước; bước có rủi ro điện, trên cao ghi trong `canh_bao` |

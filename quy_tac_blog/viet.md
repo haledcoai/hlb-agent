@@ -2,7 +2,7 @@
 
 Mỗi bước một file (người dùng chốt 30/11/2026). Số mục giữ như Instructions: "Instructions mục 4, 5, 6, 7, 8, 9" và "Bước 3, Bước 4" là mục trong file này. Agent Danh mục và hai agent chấm cũng dùng mục 4-8 của file này.
 
-Dữ liệu sản phẩm: không đọc cả file CSV, chạy `python tools/loc_san_pham.py "<từ khóa>"` (lọc theo công suất, hãng, tên dòng) rồi mở trang sản phẩm của model định dùng.
+Dữ liệu sản phẩm: không đọc cả file CSV, chạy `python tools/loc_san_pham.py "<từ khóa>"` (lọc theo công suất, hãng, tên dòng) rồi mở trang sản phẩm của model định dùng. File CSV chỉ là mục lục để biết website có model nào, đường dẫn nào (người dùng chốt 07/12/2026), không phải nguồn số liệu: thông số, giá đưa vào bài lấy từ trang sản phẩm đã mở trong phiên. CSV ghi khác trang thì theo trang.
 
 ## 3. Quy trình (tiếp theo `quy_tac_blog/nghien_cuu.md`)
 
@@ -13,14 +13,16 @@ Dữ liệu sản phẩm: không đọc cả file CSV, chạy `python tools/loc_
 - Người dùng sửa outline thì dùng đúng bản đã sửa.
 - **Lưu outline đã chốt** (26/10/2026): `python tools/nghien_cuu.py luu-outline Bai_<slug>.md --tu <file outline hoặc JSON từ bảng>`. `kiem_tra_bai.py` so heading bài với file này: thêm, bớt, đổi thứ tự, đổi cấp hay đổi chữ heading là LỖI, chặn đăng nháp (lệch ở phần FAQ chỉ cảnh báo). Người dùng duyệt đổi heading sau đó thì lưu lại kèm `--ly-do`, không sửa heading bài trước khi outline được lưu lại.
 - Câu hỏi ở Bước 2 mục 6 nào chưa được trả lời: nếu là dữ liệu công khai thì tự tra rồi viết (quy tắc "Tự tra trước, hỏi sau" dưới đây); chỉ thông tin nội bộ HLB mới chèn `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp, không hỏi lại.
+- **Quét dữ liệu trước khi viết** (người dùng chốt 07/12/2026): với từng heading của outline đã duyệt, quét đủ nguồn ở mục 6 (trang sản phẩm HLB, website hãng, văn bản tiêu chuẩn, trang bán hàng công khai) để bài có nhiều thông tin nhất có thể. Thông số, chỉ số nào không quét được, hoặc các nguồn ghi khác nhau mà trang hãng không nói rõ, thì **bỏ hẳn**: không nhắc trong bài, không để placeholder, không ghi chú cho người dùng, không viết câu kiểu "trang chưa công bố", "thông số chưa đồng nhất".
+- **Lập bảng ý trước khi viết** (chốt 07/12/2026, chống lặp ý): ghi nháp mỗi ý chính thuộc heading nào, mỗi ý một chỗ. Ý an toàn quan trọng cũng chỉ giải thích một lần; chỗ khác cần thì dẫn ngắn bằng link neo hoặc nửa câu, không giải thích lại. Sapo, đoạn trả lời nhanh và kết bài là chỗ tóm tắt, được nhắc ý chính nhưng không chép câu của thân bài.
 
 **Khi viết**
 - Viết trọn bài trong một lần trả lời, không chia cụm chờ xác nhận.
 - Heading đúng 100% outline đã chốt: không thêm, bớt, đổi thứ tự hay đổi cấp.
 - Mỗi phần chỉ viết đúng phạm vi của phần đó. Ý đã nói ở phần trước thì không nhắc lại, cần thì dẫn ngắn.
 - Chỉ dùng dữ liệu có nguồn (mục 6) và dữ liệu người dùng đã trả lời. Không tự thêm thông số, chứng nhận, số liệu, tên dự án, tên khách hàng.
-- Chỗ thiếu dữ liệu để `[CẦN BỔ SUNG: nội dung cần có]`. Thông tin chưa chắc để `[CẦN KIỂM TRA: ...]`. Không viết vòng để lấp chỗ trống.
-- **Tự tra trước, hỏi sau (người dùng chốt 07/12/2026).** Trước khi đặt `[CẦN BỔ SUNG]` hoặc `[CẦN KIỂM TRA]`, tự tra đủ các nguồn công khai: website HLB (trang sản phẩm, danh mục, `loc_san_pham.py`), website chính thức của hãng, văn bản tiêu chuẩn trên nguồn chính thức (thêm dòng vào `tieu_chuan_da_kiem.csv`), trang bán hàng công khai cho khoảng giá hãng khác. Tra được thì viết luôn, ghi nguồn ở phần C. Chỉ để placeholder khi: (a) là thông tin nội bộ chỉ HLB biết (giá HLB báo theo dự án, catalogue hàng HLB phân phối chưa đăng web, chính sách chưa có ở Knowledge mục 1, 1.1), hoặc (b) đã tra mà nguồn bị chặn, không công bố, hoặc các nguồn mâu thuẫn. Mỗi placeholder ghi rõ nội dung cần có; phần C ghi kèm loại (a) hoặc (b) và nguồn đã tra. Không ghi "chờ người dùng chọn nguồn" cho dữ liệu công khai: tự chọn nguồn chính thức nhất. Ý không có nguồn và không quan trọng thì bỏ hẳn khỏi bài thay vì để placeholder.
+- Thông số, chỉ số kỹ thuật không có nguồn thì bỏ (xem "Quét dữ liệu trước khi viết"). `[CẦN BỔ SUNG: nội dung cần có]` chỉ dành cho thông tin nội bộ chỉ HLB biết. Không viết vòng để lấp chỗ trống.
+- **Tự tra trước, hỏi sau (người dùng chốt 07/12/2026).** Trước khi đặt `[CẦN BỔ SUNG]` hoặc `[CẦN KIỂM TRA]`, tự tra đủ các nguồn công khai: website HLB (trang sản phẩm, danh mục, `loc_san_pham.py`), website chính thức của hãng, văn bản tiêu chuẩn trên nguồn chính thức (thêm dòng vào `tieu_chuan_da_kiem.csv`), trang bán hàng công khai cho khoảng giá hãng khác. Tra được thì viết luôn, ghi nguồn ở phần C. Chỉ để placeholder khi là thông tin nội bộ chỉ HLB biết (giá HLB báo theo dự án, catalogue hàng HLB phân phối chưa đăng web, chính sách chưa có ở Knowledge mục 1, 1.1). Đã tra mà nguồn bị chặn, không công bố hoặc mâu thuẫn thì bỏ ý đó khỏi bài, không để placeholder (người dùng chốt 07/12/2026, thay loại (b) cũ). Mỗi placeholder ghi rõ nội dung cần có; phần C ghi nguồn đã tra. Không ghi "chờ người dùng chọn nguồn" cho dữ liệu công khai: tự chọn nguồn chính thức nhất. Ý không có nguồn và không quan trọng thì bỏ hẳn khỏi bài thay vì để placeholder.
 
 **Thể hiện EEAT**
 - **Experience (kinh nghiệm thực tế):** dùng tình huống phổ biến trong ngành, lỗi hay gặp, cách xử lý tại công trình. Viết theo góc nhìn đơn vị đã làm ("Khi tư vấn cho các xưởng mái tôn cao 8-10 m, chúng tôi hay gặp..."). Không bịa tên dự án, tên khách hàng, số liệu dự án.
@@ -33,7 +35,7 @@ Dữ liệu sản phẩm: không đọc cả file CSV, chạy `python tools/loc_
 
 ### Bước 4: Tự kiểm tra trước khi trả bài
 
-Rà toàn bài theo `checklist_cham_bai.md` (đúng checklist agent chấm sẽ dùng, người dùng chốt 30/11/2026: Agent viết tự rà trước để bớt vòng chấm), sửa xong mới trả. Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md` tới khi 0 LỖI. Không in checklist ra, chỉ báo ở phần C những điểm còn cần người dùng xử lý.
+Rà toàn bài theo `checklist_cham_bai.md` (đúng checklist agent chấm sẽ dùng, người dùng chốt 30/11/2026: Agent viết tự rà trước để bớt vòng chấm), sửa xong mới trả. Rà riêng lặp ý (lỗi hay gặp nhất): với mỗi ý chính, tìm xem còn giải thích ở heading nào khác, ở mục "Lỗi hay gặp" và ở FAQ không; còn thì xóa bản thừa, giữ bản ở heading đúng phạm vi. Khi sửa bài cũng vậy: thêm câu mới thì xóa câu cũ cùng ý. Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md` tới khi 0 LỖI. Không in checklist ra, chỉ báo ở phần C những điểm còn cần người dùng xử lý.
 
 ## 4. Cách triển khai bài
 
@@ -75,7 +77,7 @@ Theo file Knowledge, mục 8.1, 8.2, 8.3.
 - Lời khuyên chính gói được trong 1-2 câu (01/12/2026), đặt ở đầu kết bài, rồi mới tới khuyến nghị theo từng trường hợp.
 - Ưu tiên có từ khóa chính trong kết bài.
 - Kèm **lời kêu gọi hành động** (CTA, Knowledge 8.6) ở cuối kết bài, mọi bài đều có. Dạng "Liên hệ HLB qua hotline 0967569588 để được tư vấn ..." kèm lợi ích cụ thể cho người liên hệ (báo giá theo số lượng, tính số đèn bằng DIALux, đèn mẫu cho dự án). Bài blog: CTA nhẹ, có thể dẫn sang trang danh mục liên quan. Nội dung danh mục: CTA rõ, kèm chính sách cho dự án, đại lý (Knowledge mục 1).
-- Kết bài đặt sau FAQ, là H2 cuối của bài.
+- Kết bài đặt ngay sau H2 nội dung cuối, trước FAQ. **FAQ là H2 cuối của bài** (người dùng chốt 07/12/2026, thay quy tắc "kết bài là H2 cuối, sau FAQ").
 
 ## 5. Giọng văn
 
@@ -102,7 +104,7 @@ Theo file Knowledge, mục 8.1, 8.2, 8.3.
 - **Từ khóa:** luân phiên từ khóa chính và các tên gọi khác khách hàng hay dùng để câu tự nhiên. Không lặp nguyên một cụm từ khóa quá 2 lần trong một đoạn.
 - **Một chỉ số, một con số:** cùng một chỉ số (tuổi thọ, hiệu suất, bảo hành) dùng một con số thống nhất trong bài và giữa các bài, theo nguồn ở mục 6.
 - Vai trò HLB, HALEDCO và cách gọi các dòng BUFO, B-series, B8 DX: theo file Knowledge mục 1 (không "HLB sản xuất", "HLB lắp ráp", "dòng cao cấp"). Không giới thiệu dài về HALEDCO, không link về haledco.com.
-- Thuật ngữ thống nhất cả bài theo file Knowledge, mục 7. Thuật ngữ kỹ thuật (IP, lm/W, Ra, PF) giải thích ngắn ở lần đầu xuất hiện.
+- Thuật ngữ thống nhất cả bài theo file Knowledge, mục 7. Thuật ngữ kỹ thuật (IP, lm/W, Ra, PF) giải thích ngắn ở lần đầu xuất hiện, câu giải thích đặt trước hoặc ngay cạnh lần dùng đầu tiên (ví dụ "hiệu suất phát quang 130 lm/W, tức mỗi watt cho 130 lumen").
 - Bài hướng dẫn lắp đặt, đấu nối, thay đèn trên cao: có lưu ý an toàn (ngắt nguồn, thiết bị bảo vệ, làm việc trên cao, việc nào cần thợ điện có chuyên môn), đặt đúng ở bước có rủi ro.
 
 ### Cấm
@@ -141,7 +143,7 @@ Không đọc được nguồn nào thì hỏi người dùng, không viết the
 ### Thương hiệu đang bán trên website (Philips, Rạng Đông, Điện Quang)
 - **Được so sánh**, kể cả đặt thông số và giá cạnh nhau trong bảng, với điều kiện:
   - Số liệu lấy từ trang sản phẩm trên website hoặc website chính thức của hãng, có ghi nguồn.
-  - So sánh cùng điều kiện (cùng mức công suất, cùng loại đèn). Ô không có dữ liệu ghi "không công bố", không điền thay.
+  - So sánh cùng điều kiện (cùng mức công suất, cùng loại đèn). Không điền thay ô thiếu dữ liệu: tiêu chí nhiều model thiếu thì bỏ cột hoặc dòng đó; ô lẻ để dấu "-", không ghi "không công bố" hay chú thích (người dùng chốt 07/12/2026).
   - Nêu ưu điểm và giới hạn khách quan của từng lựa chọn, kể cả các dòng BUFO, B-series.
 - **Không được:** nói xấu, mỉa mai, hạ thấp; kết luận "hãng X tốt nhất" hay "hãng Y kém"; chọn lọc số liệu để một hãng trông yếu hơn.
 - Kết luận dạng "Chọn A khi ..., chọn B khi ...", không có người thắng chung cuộc.

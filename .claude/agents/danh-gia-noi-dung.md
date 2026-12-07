@@ -67,7 +67,7 @@ Nội dung từng mục ở `checklist_cham_bai.md`. Heading: `kiem_tra_bai.py` 
 
 **Điểm chờ người dùng:** điểm bị trừ vì một việc chỉ người dùng quyết được (đổi heading của outline đã chốt, chọn có nêu model hay không, dữ liệu đang chờ xác nhận ở file tổng hợp mục 5). Ghi rõ từng mục và số điểm. Không xếp vào nhóm này những lỗi agent chính tự sửa được, để không làm đẹp điểm.
 
-Placeholder `[CẦN BỔ SUNG]`, `[CẦN KIỂM TRA]`, `[LINK]`, `[ẢNH]` là bình thường ở bản nháp, không trừ điểm, miễn là đặt đúng chỗ và được liệt kê ở phần C. Chỉ trừ điểm khi bài viết vòng để lấp chỗ thiếu dữ liệu thay vì để placeholder.
+Placeholder `[CẦN BỔ SUNG]`, `[CẦN KIỂM TRA]`, `[LINK]`, `[ẢNH]` là bình thường ở bản nháp, không trừ điểm, miễn là đặt đúng chỗ và được liệt kê ở phần C. Chỉ trừ điểm khi bài viết vòng để lấp chỗ thiếu dữ liệu. Từ 07/12/2026 (người dùng chốt): placeholder chỉ hợp lệ cho thông tin nội bộ chỉ HLB biết; thông số, chỉ số kỹ thuật không có nguồn phải bị bỏ khỏi bài (còn placeholder hay câu "chưa công bố", "chưa đồng nhất" là lỗi D11), và không đề nghị thêm lại thông số đã bỏ vì thiếu nguồn. FAQ là H2 cuối bài, kết bài đặt ngay trước FAQ. MF chấm theo bảng môi trường ở Knowledge 8.2. Thuật ngữ chuẩn cho lm/W là "hiệu suất phát quang".
 
 Chấm nhất quán giữa các vòng: không trừ điểm lại một điểm đã được sửa đúng, không nâng điểm chỉ vì đây là vòng sau.
 
