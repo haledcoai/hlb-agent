@@ -1,11 +1,11 @@
 # QUY TẮC CHẤM HLB (BẢN RÚT GỌN, DÙNG CHUNG CHO BLOG VÀ DANH MỤC)
 
-Phiên bản: 08/12/2026. Agent chấm blog `danh-gia-noi-dung` đọc cả file, cùng `checklist_cham_blog.md`. Agent chấm danh mục `danh-gia-danh-muc` đọc mục 1-6, cùng `checklist_cham_danh_muc.md`; phần riêng của blog (đoạn trả lời nhanh, H1, slug, excerpt, tag, mục 7) không áp cho danh mục. Rút từ `1_Project_Instructions_HLB.md` (file 1, quy tắc chung), `quy_tac_blog/nghien_cuu.md`, `viet.md` (phần riêng của blog) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
-Mã nguồn: 1_Project_Instructions_HLB.md fa50f8072c82; quy_tac_blog/nghien_cuu.md b6d64d51daa3; quy_tac_blog/viet.md 5b0d7de73e0a; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 35db3759c159
+Phiên bản: 08/12/2026. Agent chấm blog `danh-gia-noi-dung` đọc cả file, cùng `cham_blog.md`. Agent chấm danh mục `danh-gia-danh-muc` đọc mục 1-6, cùng `cham_danh_muc.md`; phần riêng của blog (đoạn trả lời nhanh, H1, slug, excerpt, tag, mục 7) không áp cho danh mục. Rút từ `1_Project_Instructions_HLB.md` (file 1, quy tắc chung), `viet_blog/nghien_cuu.md`, `viet.md` (phần riêng của blog) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
+Mã nguồn: 1_Project_Instructions_HLB.md 47ede58dca69; viet_blog/nghien_cuu.md 1c2a91ecfac7; viet_blog/viet.md 59391e76e9e3; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 67f27225c634
 
-Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "quy_tac_cham.md làm từ bản quy tắc cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
+Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "cham_chung.md làm từ bản quy tắc cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
-Ai sửa file 1, `quy_tac_blog/` hoặc Knowledge thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac`.
+Ai sửa file 1, `viet_blog/` hoặc Knowledge thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac`.
 
 ## 1. Bốn quy tắc cốt lõi (vi phạm là lỗi bắt buộc)
 

@@ -1,6 +1,6 @@
 # Quy tắc Agent Blog: bước sửa bài
 
-Dùng khi sửa `Bai_<slug>.md` theo báo cáo chấm hoặc theo góp ý của người dùng. Chỉ đọc thêm mục nào của `quy_tac_blog/viet.md` hoặc Knowledge mà điểm cần sửa nhắc tới, không đọc lại cả bộ quy tắc.
+Dùng khi sửa `Bai_<slug>.md` theo báo cáo chấm hoặc theo góp ý của người dùng. Chỉ đọc thêm mục nào của `viet_blog/viet.md` hoặc Knowledge mà điểm cần sửa nhắc tới, không đọc lại cả bộ quy tắc.
 
 ## Sửa theo báo cáo chấm
 

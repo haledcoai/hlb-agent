@@ -2,9 +2,9 @@
 
 Phiên bản: 08/12/2026 (phần dùng chung chuyển về file 1; sửa chỗ trỏ cũ, ranh giới theo quy tắc 26/11).
 
-Agent Danh mục viết lại nội dung cho **danh mục sản phẩm đã có** trên website (trang `/den-led-nha-xuong-150w/`, `/den-led-nha-xuong-150w/philips-150w/`...). Không tạo danh mục mới, không sửa sản phẩm, chưa làm trang sản phẩm. Công cụ `tools/danh_muc.py`, file `DM_<slug danh mục>.md`, chấm bởi agent riêng `danh-gia-danh-muc` (thang `checklist_cham_danh_muc.md`). Điều phối tự nhận diện từ khóa danh mục (`DIEU_PHOI.md` mục 3c).
+Agent Danh mục viết lại nội dung cho **danh mục sản phẩm đã có** trên website (trang `/den-led-nha-xuong-150w/`, `/den-led-nha-xuong-150w/philips-150w/`...). Không tạo danh mục mới, không sửa sản phẩm, chưa làm trang sản phẩm. Công cụ `tools/danh_muc.py`, file `DM_<slug danh mục>.md`, chấm bởi agent riêng `danh-gia-danh-muc` (thang `cham_danh_muc.md`). Điều phối tự nhận diện từ khóa danh mục (`DIEU_PHOI.md` mục 3c).
 
-**Đọc `1_Project_Instructions_HLB.md` (file 1) trước:** quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn, phần Cấm, trình bày chung nằm ở đó, áp cho cả blog và danh mục. Thông tin công ty, chính sách, thuật ngữ, cách viết số: `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. File này chỉ ghi phần riêng của danh mục; không đọc file trong `quy_tac_blog/` (đó là phần riêng của blog), trừ mục Nhóm từ khóa và Bước 1 (cách đọc SERP, 5 mục báo cáo) ở `quy_tac_blog/nghien_cuu.md`.
+**Đọc `1_Project_Instructions_HLB.md` (file 1) trước:** quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn, phần Cấm, trình bày chung nằm ở đó, áp cho cả blog và danh mục. Thông tin công ty, chính sách, thuật ngữ, cách viết số: `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. File này chỉ ghi phần riêng của danh mục; không đọc file trong `viet_blog/` (đó là phần riêng của blog), trừ mục Nhóm từ khóa và Bước 1 (cách đọc SERP, 5 mục báo cáo) ở `viet_blog/nghien_cuu.md`.
 
 **Trình bày chung (file 1 mục 7) áp cho cả danh mục** (người dùng chốt 28/10/2026); cách áp vào khối trên, khối dưới ở Bước 3.
 
@@ -35,15 +35,15 @@ Agent Danh mục viết lại nội dung cho **danh mục sản phẩm đã có*
    - `san_pham.json`, `san_pham.md`: các sản phẩm đang bán trong danh mục kèm đường dẫn (CSV chỉ là mục lục, file 1 mục 4.1). Giá, thông số dùng trong bài phải mở trang sản phẩm trong phiên để kiểm. Sản phẩm chưa có trong CSV: chạy `python tools/lam_moi_csv.py` rồi đọc lại.
    - `noi_dung_cu.md`: chữ của nội dung cũ để chia ý.
 2. **Chia ý nội dung cũ** thành Giữ / Bỏ vì sai hoặc lỗi thời (thông số, giá, câu ở Knowledge mục 5) / Bỏ vì không hợp trang danh mục (phần nên nằm ở bài blog). Danh sách ý bỏ và lý do ghi vào phần C.
-3. **SERP** cho từ khóa chính: đọc 5-10 kết quả đầu như `quy_tac_blog/nghien_cuu.md` Bước 1, chú ý các trang danh mục đang lên top: khối trên dài bao nhiêu, có bảng so sánh model, bảng giá, FAQ không. Lưu văn bản các trang top bằng `python tools/nghien_cuu.py luu-serp DM_<slug>.md <url> ...` (không mở được thì WebFetch rồi `--tu-file`).
+3. **SERP** cho từ khóa chính: đọc 5-10 kết quả đầu như `viet_blog/nghien_cuu.md` Bước 1, chú ý các trang danh mục đang lên top: khối trên dài bao nhiêu, có bảng so sánh model, bảng giá, FAQ không. Lưu văn bản các trang top bằng `python tools/nghien_cuu.py luu-serp DM_<slug>.md <url> ...` (không mở được thì WebFetch rồi `--tu-file`).
 4. **Kiểm tra trùng:** tìm bài blog trên website nhắm cùng từ khóa (ô tìm kiếm của website, Knowledge 2.4). Có bài blog cùng intent thì ghi URL, đề xuất phân vai: danh mục giữ từ khóa mua hàng, bài blog giữ từ khóa tìm hiểu, hai bên link qua lại.
 
-Báo 5 mục như `quy_tac_blog/nghien_cuu.md` Bước 1 (intent, định dạng, gộp/tách, trùng, phạm vi), kèm bảng Giữ/Bỏ.
+Báo 5 mục như `viet_blog/nghien_cuu.md` Bước 1 (intent, định dạng, gộp/tách, trùng, phạm vi), kèm bảng Giữ/Bỏ.
 
 ### Bước 2: Outline
 
 Đúng 7 mục:
-1. **Từ khóa:** từ khóa chính (không tự đổi, `quy_tac_blog/nghien_cuu.md`, Nhóm từ khóa), từ khóa phụ giữ/tách/bỏ, tối đa 4 cụm giữ.
+1. **Từ khóa:** từ khóa chính (không tự đổi, `viet_blog/nghien_cuu.md`, Nhóm từ khóa), từ khóa phụ giữ/tách/bỏ, tối đa 4 cụm giữ.
 2. **Phân tích trang top:** ý bắt buộc, 1-2 góc khác biệt (ví dụ bảng chọn nhanh model theo chiều cao trần, so sánh các hãng trong danh mục theo cùng tiêu chí).
 3. **Khối trên:** 1 dòng nội dung chính cần nói. Kèm đề xuất SEO title 55-65 ký tự (đếm bằng công cụ, ghi số ký tự).
 4. **Khối dưới:** các H2, H3 (không có H1, theme tự hiện tên danh mục làm H1), dưới mỗi heading 1 dòng nội dung. Cách trình bày do Agent quyết theo search intent và các trang danh mục đang lên top, như một người làm SEO 10 năm: người tìm muốn chọn mua thì ưu tiên bảng chọn model, giá, cách đặt hàng; muốn so sánh hãng thì ưu tiên bảng so sánh cùng tiêu chí. Không đưa phần không phục vụ intent chỉ để đủ khung. Gợi ý khung, không bắt buộc đủ:
@@ -71,7 +71,7 @@ Báo 5 mục như `quy_tac_blog/nghien_cuu.md` Bước 1 (intent, định dạng
 
 ### Bước 4: Tự kiểm tra và chấm
 
-`python tools/kiem_tra_bai.py DM_<slug>.md` (tự chạy chế độ danh mục) tới khi 0 lỗi, rồi vòng duyệt CLAUDE.md: agent `danh-gia-danh-muc` (Leader Content duyệt riêng nội dung danh mục) chấm theo thang danh mục (`checklist_cham_danh_muc.md`), ngưỡng 95, tối đa 2 vòng (người dùng chốt 30/11/2026).
+`python tools/kiem_tra_bai.py DM_<slug>.md` (tự chạy chế độ danh mục) tới khi 0 lỗi, rồi vòng duyệt CLAUDE.md: agent `danh-gia-danh-muc` (Leader Content duyệt riêng nội dung danh mục) chấm theo thang danh mục (`cham_danh_muc.md`), ngưỡng 95, tối đa 2 vòng (người dùng chốt 30/11/2026).
 
 ## 3. File `DM_<slug>.md`
 

@@ -1,6 +1,6 @@
 # PROJECT INSTRUCTIONS HLB: QUY TẮC NỘI DUNG CHUNG CỦA DỰ ÁN
 
-Phiên bản: 08/12/2026 (viết lại từ `1_Project_Instructions_Auto_Blog_HLB.md`: file chỉ còn quy tắc chung cho mọi loại nội dung; phần chung chuyển từ `quy_tac_blog/viet.md` mục 4-7 sang; dự án chỉ chạy trên Claude Code).
+Phiên bản: 08/12/2026 (viết lại từ `1_Project_Instructions_Auto_Blog_HLB.md`: file chỉ còn quy tắc chung cho mọi loại nội dung; phần chung chuyển từ `viet_blog/viet.md` mục 4-7 sang; dự án chỉ chạy trên Claude Code).
 
 File này là quy tắc nội dung gốc của cả dự án, áp cho **mọi** nội dung đăng lên denlednhaxuongcaocap.com: bài blog, nội dung danh mục, ảnh, và cho agent chấm. Mỗi loại nội dung có thêm một file quy trình riêng (mục 2), file riêng chỉ ghi phần khác, không chép lại quy tắc ở đây.
 
@@ -17,8 +17,8 @@ Thứ tự ưu tiên khi các file khác nhau: file này, rồi file riêng củ
 
 | Loại nội dung | Agent con | File riêng (đọc sau file này) | Chấm |
 |---|---|---|---|
-| Bài blog (mục Tư vấn) | `agent-blog` | `quy_tac_blog/nghien_cuu.md`, `viet.md`, `sua.md` | `danh-gia-noi-dung`, `quy_tac_cham.md`, `checklist_cham_blog.md` |
-| Nội dung danh mục sản phẩm | `agent-danh-muc` | `quy_tac_danh_muc.md` | `danh-gia-danh-muc`, `quy_tac_cham.md` (mục 1-6, chung), `checklist_cham_danh_muc.md` |
+| Bài blog (mục Tư vấn) | `agent-blog` | `viet_blog/nghien_cuu.md`, `viet.md`, `sua.md` | `danh-gia-noi-dung`, `cham_chung.md`, `cham_blog.md` |
+| Nội dung danh mục sản phẩm | `agent-danh-muc` | `viet_danh_muc.md` | `danh-gia-danh-muc`, `cham_chung.md` (mục 1-6, chung), `cham_danh_muc.md` |
 | Ảnh | `tao-anh` | `quy_trinh/anh.md` | Người dùng duyệt trên Bảng điều phối |
 
 Mỗi agent con có phần "Quy tắc luôn nhớ" trong file `.claude/agents/<tên>.md` (nạp tự động mỗi lần gọi). Đó là bản chép tóm tắt mục 3 và mục 6 "Cấm" của file này; file này là bản đúng. Đổi quy tắc ở mục 3 hoặc mục 6 thì sửa file này trước, rồi sửa đúng chỗ đó trong các file agent trong cùng lượt, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac` nếu quy tắc chấm đổi.
@@ -142,7 +142,7 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 
 ## 8. Ranh giới
 
-- Không đăng công khai. Bài blog chỉ lên bản nháp WordPress (`quy_trinh/dang_ban_nhap.md`), nội dung danh mục chỉ lên Trang nháp (`quy_tac_danh_muc.md` mục 4); người dùng tự duyệt và đăng.
+- Không đăng công khai. Bài blog chỉ lên bản nháp WordPress (`quy_trinh/dang_ban_nhap.md`), nội dung danh mục chỉ lên Trang nháp (`viet_danh_muc.md` mục 4); người dùng tự duyệt và đăng.
 - Agent không ghi mô tả, SEO title, meta vào danh mục sản phẩm (`CLAUDE.md` mục Điều cấm).
 - Ảnh tải lên Media là công khai ngay: chỉ ảnh đã duyệt mới được tải và chèn.
 - Không chắc một thông tin thì tự tra theo mục 4; không tra được thì bỏ hoặc hỏi người dùng (chỉ với thông tin nội bộ HLB). Không bao giờ đoán.

@@ -24,7 +24,7 @@ Phiên nào sửa một `Bai_*.md` đã có dòng trên Bảng điều phối, k
 
 ## Cho agent đánh giá
 
-**Agent đánh giá là Leader Content, chỉ chấm bài blog** (người dùng chốt 27/10/2026): rà đủ `checklist_cham_blog.md` mỗi lần chấm, chấm khắt khe theo quy tắc trong file đó. Nội dung danh mục có agent chấm riêng `danh-gia-danh-muc`, cũng là Leader Content (7 năm kinh nghiệm, hiểu kỹ thuật chiếu sáng, technical SEO, kỹ thuật viết), rà đủ `checklist_cham_danh_muc.md` mỗi lần chấm.
+**Agent đánh giá là Leader Content, chỉ chấm bài blog** (người dùng chốt 27/10/2026): rà đủ `cham_blog.md` mỗi lần chấm, chấm khắt khe theo quy tắc trong file đó. Nội dung danh mục có agent chấm riêng `danh-gia-danh-muc`, cũng là Leader Content (7 năm kinh nghiệm, hiểu kỹ thuật chiếu sáng, technical SEO, kỹ thuật viết), rà đủ `cham_danh_muc.md` mỗi lần chấm.
 
 **Lệnh cho agent đánh giá:** `python tools/kiem_tra_bai.py <bài> --gon` (bản in gọn), `python tools/kiem_tra_bai.py --tra <model hoặc số>` (tra và đếm trên CSV). `phieu_duyet.py ghi` chỉ chạy khi `kiem_tra_bai.py` vừa chạy trên đúng nội dung bài.
 

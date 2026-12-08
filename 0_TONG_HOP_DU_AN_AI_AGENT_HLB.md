@@ -12,18 +12,18 @@ Agent nhận bộ từ khóa, nghiên cứu SERP, lập outline gửi duyệt, v
 |---|---|
 | CLAUDE.md | Quy tắc lúc nào cũng cần: đồng bộ code, vòng duyệt tự động (chấm, sửa, tối đa 2 vòng), mô hình phòng ban, điều cấm, và dòng chỉ đường tới `quy_trinh/` |
 | 1_Project_Instructions_HLB.md | File 1, quy tắc nội dung chung cho mọi loại nội dung (từ 08/12/2026): dự án, loại nội dung và agent, quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn và Cấm, trình bày chung, ranh giới |
-| quy_tac_blog/nghien_cuu.md, viet.md, sua.md | Phần riêng của bài blog: `nghien_cuu.md` (nhóm từ khóa, SERP, outline), `viet.md` (quy trình viết, sapo, kết bài, SEO, đầu ra), `sua.md` (sửa bài) |
+| viet_blog/nghien_cuu.md, viet.md, sua.md | Phần riêng của bài blog: `nghien_cuu.md` (nhóm từ khóa, SERP, outline), `viet.md` (quy trình viết, sapo, kết bài, SEO, đầu ra), `sua.md` (sửa bài) |
 | 2_Knowledge_Du_lieu_tham_chieu_HLB.md | Thông tin HLB đã xác nhận (mục 1, 1.1), URL danh mục và bài Tư vấn, cách đọc trang sản phẩm, chuẩn SEO, checklist. Tải lên Project Knowledge |
 | 3_Bang_hoi_thong_tin_co_dinh_HLB.md | Bảng hỏi thông tin cố định (8 nhóm). Câu còn chờ: mục 9 dưới đây |
-| quy_tac_danh_muc.md | Quy tắc Agent Danh mục (27/10/2026): viết lại nội dung danh mục sản phẩm đã có, file `danh_muc/DM_<slug>.md`, chỉ đưa lên Trang nháp (từ 26/11/2026 Agent không ghi lên danh mục) |
+| viet_danh_muc.md | Quy tắc Agent Danh mục (27/10/2026): viết lại nội dung danh mục sản phẩm đã có, file `danh_muc/DM_<slug>.md`, chỉ đưa lên Trang nháp (từ 26/11/2026 Agent không ghi lên danh mục) |
 | DIEU_PHOI.md, dieu_phoi/ | Quy trình Agent điều phối. `dieu_phoi/TRANG_THAI.md` (lịch, bảng đang dùng), `luu_tru.md` (từ khóa cũ, lịch cũ, lịch sử bảng), `danh_muc.md`, `xoa.md`, `tam_dung.md`, `anh.md`, `loi_dang_nhap.md` (phần hiếm dùng), `prompt_lich_phien_rieng.md` (prompt lịch cloud), `bang-dieu-phoi.html` (mã Bảng điều phối, sửa thì đăng lại bảng) |
 | dieu_phoi/*_len_bang.py, doi_chieu_bang.py | Đưa dữ liệu lên bảng: `outline_len_bang.py` (SERP, outline, có `--kiem`), `bai_len_bang.py`, `cham_len_bang.py`, `anh_len_bang.py` (ảnh chờ duyệt, bắt buộc `--tren-bang`); `doi_chieu_bang.py` so bảng với repo |
 | .claude/agents/agent-blog.md, agent-danh-muc.md | Agent con viết: nghiên cứu, viết, sửa bài blog và nội dung danh mục |
 | .claude/agents/danh-gia-noi-dung.md | Sub agent chấm bài blog: chạy `kiem_tra_bai.py`, đối chiếu dữ liệu, chấm 100 điểm (ĐẠT từ 95), ghi phiếu duyệt, trả báo cáo. Không sửa bài |
-| .claude/agents/danh-gia-danh-muc.md | Sub agent chấm nội dung danh mục (27/10/2026) theo `checklist_cham_danh_muc.md` và `quy_tac_cham.md` mục 1-6, ghi phiếu, không sửa bài |
+| .claude/agents/danh-gia-danh-muc.md | Sub agent chấm nội dung danh mục (27/10/2026) theo `cham_danh_muc.md` và `cham_chung.md` mục 1-6, ghi phiếu, không sửa bài |
 | .claude/agents/tao-anh.md | Sub agent chuẩn bị ảnh, ưu tiên ảnh thật (website, chính hãng, khung video), Python chỉ cho sơ đồ, bảng. Không sửa bài, không tải lên website |
-| quy_tac_cham.md, checklist_cham_blog.md | Bản rút gọn quy tắc và checklist chấm bài blog |
-| checklist_cham_danh_muc.md | File chấm riêng của nội dung danh mục: quy tắc riêng (R1-R6), thang chấm, checklist có mã mục (gộp `quy_tac_cham_danh_muc.md` 08/12/2026) |
+| cham_chung.md, cham_blog.md | Cho agent chấm: `cham_chung.md` quy tắc chấm chung (blog đọc cả file, danh mục đọc mục 1-6); `cham_blog.md` checklist có mã mục, mức lỗi, điểm cho bài blog (agent viết blog cũng tự rà trước khi nộp) |
+| cham_danh_muc.md | File chấm riêng của nội dung danh mục: quy tắc riêng (R1-R6), thang chấm, checklist có mã mục (gộp `quy_tac_cham_danh_muc.md` 08/12/2026) |
 | quy_trinh/ | Quy trình đọc khi cần (04/11/2026): `chay_tren_may.md` (cài đặt máy Windows), `nhat_ky_cham_va_bang.md` (nhật ký chấm, cập nhật bảng, hook, lệnh cho agent đánh giá), `anh.md` (ảnh), `dang_ban_nhap.md` (thủ tục đăng nháp) |
 | bai_viet/, danh_muc/ | File bài: `bai_viet/Bai_<slug>.md` (bài blog), `danh_muc/DM_<slug>.md` (nội dung danh mục, cùng `DM_<slug>.json`) từ 30/11/2026. `tools/duong_dan.py` tìm đúng thư mục nên lệnh ghi tên trần `Bai_<slug>.md` vẫn chạy |
 | nghien_cuu/ | Kết quả SERP, outline đã chốt, văn bản bài top của từng bài (`tools/nghien_cuu.py`) |
@@ -49,7 +49,7 @@ Agent nhận bộ từ khóa, nghiên cứu SERP, lập outline gửi duyệt, v
 
 Không chép lại ở đây để tránh lệch. Nguồn duy nhất:
 - Thương hiệu, vai trò HLB và HALEDCO, mốc năm, liên hệ, bảo hành, đổi trả, giao hàng, chiết khấu: `2_Knowledge_Du_lieu_tham_chieu_HLB.md` mục 1, 1.1.
-- Quy tắc nội dung (không link haledco.com, so sánh công bằng, không bịa, duyệt SERP và outline): `1_Project_Instructions_HLB.md`, `quy_tac_blog/nghien_cuu.md`.
+- Quy tắc nội dung (không link haledco.com, so sánh công bằng, không bịa, duyệt SERP và outline): `1_Project_Instructions_HLB.md`, `viet_blog/nghien_cuu.md`.
 - Tiêu đề, slug bản nháp, cách đăng: `quy_trinh/dang_ban_nhap.md`. Đăng nhập WordPress: `tools/HUONG_DAN_DANG_NHAP.md`.
 
 ## 4. Trạng thái công việc
@@ -78,6 +78,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **Đặt tên file quy tắc theo ai dùng (08/12/2026, người dùng chốt):** file cho agent viết bắt đầu bằng `viet_`, cho agent chấm bắt đầu bằng `cham_`. Đổi `quy_tac_blog/` thành `viet_blog/`, `quy_tac_danh_muc.md` thành `viet_danh_muc.md`, `quy_tac_cham.md` thành `cham_chung.md`, `checklist_cham_blog.md` thành `cham_blog.md`, `checklist_cham_danh_muc.md` thành `cham_danh_muc.md`; sửa mọi chỗ trỏ trong tài liệu, agent, `kiem_tra_bai.py`, `phieu_duyet.py`, `outline_len_bang.py`, `bang-dieu-phoi.html`. Lịch sử ở mục này giữ tên cũ.
 - **Gộp file chấm danh mục, sửa chỗ lệch giữa bản rút gọn và checklist (08/12/2026, người dùng chốt):** `quy_tac_cham_danh_muc.md` gộp vào `checklist_cham_danh_muc.md` (mục R1-R6, thang chấm); `quy_tac_cham.md` thành quy tắc chấm chung (blog đọc cả file, danh mục đọc mục 1-6); `kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc` ghi Mã nguồn vào checklist danh mục. Sửa chỗ lệch: `quy_tac_cham.md` 1.1 bỏ placeholder "đã tra mà không có nguồn"; Graphene, TCPlus 5s kèm "theo công bố của HALEDCO"; MF 0,8 cho xưởng bụi là nên sửa ở cả hai file; checklist blog thêm T8 (IP theo môi trường), T9 (toplist), xếp lại thứ tự mã; checklist danh mục thêm D7 (0 sản phẩm thì chuyển blog), D8 (placeholder chỉ cho thông tin nội bộ, thông số không nguồn là lỗi bắt buộc, chuyển từ S6), S8 (phần C), K3 không nguồn thì không ghi.
 - **Đồng bộ hai bản rút gọn quy tắc chấm (08/12/2026, người dùng chốt sau /doctor lần 2):** `quy_tac_cham.md` chỉ cập nhật Mã nguồn (file gốc chỉ đổi tên checklist). `quy_tac_cham_danh_muc.md` mục 2 bỏ ý cũ "danh mục đề xuất để `[CẦN BỔ SUNG]` cho sản phẩm", thêm quy tắc danh mục 0 sản phẩm chuyển sang blog và placeholder chỉ cho thông tin nội bộ, cập nhật Mã nguồn. Trước đó cả hai bị `kiem_tra_bai.py` báo cũ nên agent chấm phải đọc cả file gốc mỗi lần.
 - **Đổi tên file 6 (08/12/2026, người dùng chốt):** `6_Agent_Danh_muc_HLB.md` thành `quy_tac_danh_muc.md`, cho cùng kiểu với `quy_tac_blog/` (file 1 là quy tắc chung, mỗi loại nội dung có file quy tắc riêng). Sửa mọi chỗ trỏ, kể cả `kiem_tra_bai.py`, `bang-dieu-phoi.html`; nội dung không đổi.

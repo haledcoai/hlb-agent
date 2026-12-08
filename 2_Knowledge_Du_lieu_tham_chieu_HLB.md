@@ -4,7 +4,7 @@ Phiên bản: 08/12/2026 (thu gọn: bỏ danh sách cũ đã có công cụ tra
 
 Khi file này và file 1 khác nhau, làm theo file 1. Khi file này khác với thông tin đang đăng trên website, làm theo website (đã mở kiểm tra trong phiên) và ghi chênh lệch vào phần C.
 
-Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách đọc trang sản phẩm · 4. Phạm vi · 5. Thông tin cần thận trọng · 6. Kiến thức chung · 7. Thuật ngữ · 8. Quy tắc viết chi tiết · 9. SEO on-page · 10. Đầu ra. Checklist tự kiểm tra: `checklist_cham_blog.md`.
+Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách đọc trang sản phẩm · 4. Phạm vi · 5. Thông tin cần thận trọng · 6. Kiến thức chung · 7. Thuật ngữ · 8. Quy tắc viết chi tiết · 9. SEO on-page · 10. Đầu ra. Checklist tự kiểm tra: `cham_blog.md`.
 
 ---
 
@@ -294,7 +294,7 @@ Quy tắc so sánh thương hiệu (nguồn, cùng điều kiện, công bằng,
 
 ### 8.6 CTA
 
-Nội dung chốt ở Bước 2 mục 8, cách viết ở `1_Project_Instructions_HLB.md` mục 7.2 và `quy_tac_blog/viet.md` mục 2.3. Đặt cuối kết bài, 1-2 câu, nói rõ khách gửi gì và nhận gì, chỉ nhắc dịch vụ ở mục 1, link về trang Liên hệ hoặc danh mục liên quan. Ví dụ: "Gửi kích thước nhà xưởng, chiều cao lắp và độ rọi mong muốn, HLB tính số lượng đèn bằng DIALux cho bạn."
+Nội dung chốt ở Bước 2 mục 8, cách viết ở `1_Project_Instructions_HLB.md` mục 7.2 và `viet_blog/viet.md` mục 2.3. Đặt cuối kết bài, 1-2 câu, nói rõ khách gửi gì và nhận gì, chỉ nhắc dịch vụ ở mục 1, link về trang Liên hệ hoặc danh mục liên quan. Ví dụ: "Gửi kích thước nhà xưởng, chiều cao lắp và độ rọi mong muốn, HLB tính số lượng đèn bằng DIALux cho bạn."
 
 ---
 

@@ -15,15 +15,16 @@ HLB là đơn vị trung gian phân phối đèn LED nhà xưởng của nhiều
 | Dữ liệu tham chiếu: công ty, chính sách, URL danh mục, chuẩn SEO | `2_Knowledge_Du_lieu_tham_chieu_HLB.md` |
 | Danh sách file, việc dở, lịch sử thay đổi quy tắc | `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md` |
 | Quy trình Agent điều phối | `DIEU_PHOI.md`, rồi `dieu_phoi/TRANG_THAI.md` |
-| Viết nội dung danh mục sản phẩm | `quy_tac_danh_muc.md` |
+| Viết nội dung danh mục sản phẩm | `viet_danh_muc.md` |
 
 ## Cấu trúc thư mục
 
 | Đường dẫn | Nội dung |
 |---|---|
-| `0_` đến `6_*.md`, `CLAUDE.md`, `DIEU_PHOI.md` | Quy tắc, dữ liệu tham chiếu, quy trình điều phối |
-| `quy_tac_blog/`, `quy_trinh/` | Quy tắc Agent Blog theo bước; quy trình đọc khi cần |
-| `quy_tac_cham*.md`, `checklist_cham_*.md` | Thang chấm và checklist bài blog, nội dung danh mục |
+| `0_` đến `3_*.md`, `CLAUDE.md`, `DIEU_PHOI.md` | Tổng hợp, quy tắc chung, dữ liệu tham chiếu, quy trình điều phối |
+| `viet_blog/`, `viet_danh_muc.md` | Cho agent viết: quy tắc riêng của bài blog (theo bước), của nội dung danh mục |
+| `cham_chung.md`, `cham_blog.md`, `cham_danh_muc.md` | Cho agent chấm: quy tắc chấm chung, file chấm bài blog, file chấm nội dung danh mục |
+| `quy_trinh/` | Quy trình đọc khi cần |
 | `bai_viet/`, `danh_muc/` | Bài blog `Bai_<slug>.md`, nội dung danh mục `DM_<slug>.md` |
 | `nghien_cuu/`, `anh/`, `.danh_gia/` | Kết quả SERP và outline, ảnh từng bài, phiếu duyệt và nhật ký chấm |
 | `dieu_phoi/`, `tools/`, `.claude/` | Bảng điều phối và script đưa lên bảng, script Python, agent con và hook |

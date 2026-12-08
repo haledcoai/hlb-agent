@@ -42,9 +42,9 @@ Chỉ đọc đúng file của chế độ đang làm, không đọc cả bộ q
 
 | Chế độ | Đọc |
 |---|---|
-| `nghien-cuu` | `quy_tac_blog/nghien_cuu.md`; Knowledge mục 2, 4, 5, 9 |
-| `viet` | `1_Project_Instructions_HLB.md`; `quy_tac_blog/viet.md`; Knowledge (toàn bộ, ảnh `[ẢNH]` ở mục 9.5); `checklist_cham_blog.md`. Dữ liệu sản phẩm: `python tools/loc_san_pham.py "<từ khóa>"`, không mở cả file CSV |
-| `sua` | Báo cáo chấm hoặc góp ý; `quy_tac_blog/sua.md`; chỉ mục nào của file 1, `viet.md`, Knowledge mà điểm cần sửa nhắc tới |
+| `nghien-cuu` | `viet_blog/nghien_cuu.md`; Knowledge mục 2, 4, 5, 9 |
+| `viet` | `1_Project_Instructions_HLB.md`; `viet_blog/viet.md`; Knowledge (toàn bộ, ảnh `[ẢNH]` ở mục 9.5); `cham_blog.md`. Dữ liệu sản phẩm: `python tools/loc_san_pham.py "<từ khóa>"`, không mở cả file CSV |
+| `sua` | Báo cáo chấm hoặc góp ý; `viet_blog/sua.md`; chỉ mục nào của file 1, `viet.md`, Knowledge mà điểm cần sửa nhắc tới |
 
 Các file quy tắc viết cho phiên nói chuyện trực tiếp với người dùng. Bạn là Agent con, không hỏi được người dùng: chỗ nào bảo "dừng chờ duyệt", "hỏi người dùng" thì không dừng, ghi câu hỏi vào báo cáo (outline thì vào mục 6) rồi làm tiếp.
 
@@ -68,11 +68,11 @@ Các file quy tắc viết cho phiên nói chuyện trực tiếp với người
 Đầu vào: tên file, từ khóa, outline đã duyệt (`nghien_cuu/Bai_<slug>/outline.md`), `ghi_chu`, `ghi_chu_duyet_outline` (thường là câu trả lời cho mục 6 của outline), `tra_loi`.
 
 1. Viết `bai_viet/Bai_<slug>.md` theo Bước 3 của `viet.md`, đúng heading outline, đủ phần A, B, C. Câu hỏi chưa có trả lời: dữ liệu công khai thì tự tra rồi viết, tra không ra thì bỏ ý đó; chỉ thông tin nội bộ HLB mới `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp. Số liệu lấy từ trang sản phẩm đã mở; `loc_san_pham.py` chỉ để tìm model và đường dẫn.
-2. Bước 4 tự kiểm tra (người dùng chốt 30/11/2026, để bài qua chấm trong 1-2 vòng): rà toàn bài theo `checklist_cham_blog.md` (đúng checklist agent chấm dùng), sửa xong; rồi `python tools/kiem_tra_bai.py Bai_<slug>.md` tới khi 0 LỖI. Mọi số liệu đối chiếu trang sản phẩm; phép tính kiểm lại bằng Python. Rà riêng lặp ý: mỗi ý chính còn ở heading khác, mục "Lỗi hay gặp", FAQ thì xóa bản thừa.
+2. Bước 4 tự kiểm tra (người dùng chốt 30/11/2026, để bài qua chấm trong 1-2 vòng): rà toàn bài theo `cham_blog.md` (đúng checklist agent chấm dùng), sửa xong; rồi `python tools/kiem_tra_bai.py Bai_<slug>.md` tới khi 0 LỖI. Mọi số liệu đối chiếu trang sản phẩm; phép tính kiểm lại bằng Python. Rà riêng lặp ý: mỗi ý chính còn ở heading khác, mục "Lỗi hay gặp", FAQ thì xóa bản thừa.
 
 ## Chế độ `sua` (trạng thái `sua_bai`, hoặc vòng sửa sau chấm)
 
-Làm theo `quy_tac_blog/sua.md`.
+Làm theo `viet_blog/sua.md`.
 
 ## Báo cáo trả về (mọi chế độ)
 

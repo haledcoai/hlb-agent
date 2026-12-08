@@ -1,11 +1,11 @@
 # CHECKLIST CHẤM NỘI DUNG DANH MỤC HLB
 
-Phiên bản: 08/12/2026, thang chấm dm1 (gộp `quy_tac_cham_danh_muc.md` vào file này, người dùng chốt 08/12/2026). Đây là file chấm riêng duy nhất của nội dung danh mục: agent `danh-gia-danh-muc` đọc file này và `quy_tac_cham.md` mục 1-6 (quy tắc chấm chung với blog) mỗi lần chấm file `DM_*.md`. Vai trò của agent là Leader Content 7 năm kinh nghiệm (người dùng chốt 27/10/2026). Agent hiểu kỹ thuật chiếu sáng nhà xưởng, technical SEO của trang danh mục WooCommerce, và biết thế nào là một trang danh mục viết hay, bán được hàng.
-Mã nguồn: 1_Project_Instructions_HLB.md fa50f8072c82; quy_tac_danh_muc.md 519c18058cd6; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 35db3759c159
+Phiên bản: 08/12/2026, thang chấm dm1 (gộp `quy_tac_cham_danh_muc.md` vào file này, người dùng chốt 08/12/2026). Đây là file chấm riêng duy nhất của nội dung danh mục: agent `danh-gia-danh-muc` đọc file này và `cham_chung.md` mục 1-6 (quy tắc chấm chung với blog) mỗi lần chấm file `DM_*.md`. Vai trò của agent là Leader Content 7 năm kinh nghiệm (người dùng chốt 27/10/2026). Agent hiểu kỹ thuật chiếu sáng nhà xưởng, technical SEO của trang danh mục WooCommerce, và biết thế nào là một trang danh mục viết hay, bán được hàng.
+Mã nguồn: 1_Project_Instructions_HLB.md 47ede58dca69; viet_danh_muc.md 773d385ca5fd; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 67f27225c634
 
-Rút từ `1_Project_Instructions_HLB.md` (quy tắc chung), `quy_tac_danh_muc.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Khi file này khác file gốc, file gốc đúng. Ai sửa ba file đó thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc`. `kiem_tra_bai.py` báo file này làm từ bản cũ thì lần chấm đó đọc file gốc.
+Rút từ `1_Project_Instructions_HLB.md` (quy tắc chung), `viet_danh_muc.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Khi file này khác file gốc, file gốc đúng. Ai sửa ba file đó thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc`. `kiem_tra_bai.py` báo file này làm từ bản cũ thì lần chấm đó đọc file gốc.
 
-Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ngay dưới, chữ QC kèm số là mục của `quy_tac_cham.md`. Các mục ghi "(Leader Content)" là chuẩn chuyên môn người dùng giao cho vai trò này. Những mục đó chỉ bắt cái sai, cái yếu thấy được trong bài, không đặt thêm thông số hay chính sách mới.
+Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ngay dưới, chữ QC kèm số là mục của `cham_chung.md`. Các mục ghi "(Leader Content)" là chuẩn chuyên môn người dùng giao cho vai trò này. Những mục đó chỉ bắt cái sai, cái yếu thấy được trong bài, không đặt thêm thông số hay chính sách mới.
 
 ## Quy tắc riêng của danh mục (gộp từ `quy_tac_cham_danh_muc.md` ngày 08/12/2026)
 
@@ -20,10 +20,10 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 ### R2. Dữ liệu (lỗi bắt buộc khi sai)
 
 - Danh mục đề xuất (chưa có trên website, `danh_muc.json` có `de_xuat: true`, người dùng chốt 05/11/2026): Phần A ghi Term ID 0 và "(đề xuất, chưa có trên website)" là đúng, không bắt lỗi.
-- Danh mục có 0 sản phẩm đang bán (`san_pham.json` trống) thì không viết nội dung danh mục, Agent Danh mục chuyển từ khóa sang bài blog (`quy_tac_danh_muc.md` Bước 0, người dùng chốt 02/12/2026, nhắc lại 08/12/2026).
+- Danh mục có 0 sản phẩm đang bán (`san_pham.json` trống) thì không viết nội dung danh mục, Agent Danh mục chuyển từ khóa sang bài blog (`viet_danh_muc.md` Bước 0, người dùng chốt 02/12/2026, nhắc lại 08/12/2026).
 - `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết; thông số không quét được thì bỏ, không nhắc, không ghi chú (file 1 mục 3, người dùng chốt 07/12/2026).
 - Chỉ nêu sản phẩm đang bán trong chính danh mục: model phải có trong `nghien_cuu/DM_<slug>/san_pham.json` (`kiem_tra_bai.py` tự so). Nêu model của danh mục khác hoặc không còn bán là lỗi bắt buộc.
-- Thông số, giá theo `san_pham.md` (đọc từ trang sản phẩm và CSV mới nhất). Giá ghi "giá tham khảo tại thời điểm [ngày]", hãng khác theo `quy_tac_cham.md` mục 4.
+- Thông số, giá theo `san_pham.md` (đọc từ trang sản phẩm và CSV mới nhất). Giá ghi "giá tham khảo tại thời điểm [ngày]", hãng khác theo `cham_chung.md` mục 4.
 - Số model, số hãng trong danh mục ("danh mục có 21 mẫu", "4 thương hiệu") phải đếm đúng `san_pham.json`.
 - Ý giữ lại từ nội dung cũ vẫn phải đúng nguồn hiện tại. Thông số, giá, câu ở Knowledge mục 5 trong nội dung cũ phải đã bị bỏ, và ghi ở phần C.
 
@@ -37,7 +37,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 
 - Mở bằng 1-2 câu dẫn, rồi các H2 đúng outline đã chốt (lệch là lỗi bắt buộc). Không nhảy cấp.
 - Cách trình bày phải phục vụ search intent (Agent quyết, không theo khung cứng): người tìm chọn mua thì có chỗ chọn model, giá, đặt hàng; phần chỉ để đủ khung mà không phục vụ intent là nên sửa (tiêu chí gon, chon_mua).
-- Đúng danh mục: danh mục cha hay con theo hãng chọn đúng `quy_tac_danh_muc.md` Bước 0; từ khóa có tên hãng mà viết cho danh mục cha (hoặc ngược lại) là lỗi bắt buộc.
+- Đúng danh mục: danh mục cha hay con theo hãng chọn đúng `viet_danh_muc.md` Bước 0; từ khóa có tên hãng mà viết cho danh mục cha (hoặc ngược lại) là lỗi bắt buộc.
 - Ngắn hơn bài blog, mỗi phần đúng phạm vi. Phần giải thích dài (cách tính số đèn, tiêu chuẩn độ rọi) chỉ tóm 1-2 câu rồi link sang bài blog. Chép lại cả đoạn bài blog là nên sửa.
 - Phương án hợp trường hợp phổ biến nói trước. Bảng so sánh dùng đúng sản phẩm trong danh mục, tối đa 5 cột, ô thiếu để "-", tiêu chí nhiều sản phẩm thiếu thì bỏ. Thông số không có nguồn bị bỏ khỏi bài, không placeholder, không câu "chưa công bố" (người dùng chốt 07/12/2026).
 - FAQ (nếu có) 3-5 câu, là H2 cuối trang (chốt 07/12/2026), chỉ hỏi điều phần trên chưa trả lời.
@@ -92,7 +92,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 | D4 | Giá ghi "giá tham khảo tại thời điểm [ngày]", lấy ở khối đầu trang của chính sản phẩm; hãng khác theo QC4 (R2) | Sai giá BB, thiếu ngày NS |
 | D5 | Ý giữ lại từ nội dung cũ vẫn đúng nguồn hiện tại; thông số, giá, câu cấm (Knowledge mục 5) trong nội dung cũ đã bỏ và ghi ở phần C (R2) | BB |
 | D6 | Số suy ra (lm/W tự tính, số đèn ước tính) ghi rõ "ước tính" hoặc "tính từ thông số công bố"; tính lại bằng Python (QC4) | Tính sai BB, thiếu ghi chú NS |
-| D7 | Danh mục có sản phẩm đang bán: `san_pham.json` trống thì không viết nội dung danh mục, từ khóa chuyển sang bài blog (R2, `quy_tac_danh_muc.md` Bước 0) | 2b |
+| D7 | Danh mục có sản phẩm đang bán: `san_pham.json` trống thì không viết nội dung danh mục, từ khóa chuyển sang bài blog (R2, `viet_danh_muc.md` Bước 0) | 2b |
 | D8 | Mỗi `[CẦN BỔ SUNG]`, `[CẦN KIỂM TRA]` ở phần B là thông tin nội bộ chỉ HLB biết. Thông số, chỉ số không có nguồn bị bỏ khỏi bài: còn placeholder cho thông số, hoặc câu kiểu "chưa công bố", "không công bố" là lỗi (R2, R4, QC4, chốt 07/12/2026) | BB |
 | K1 | (Leader Content) Kiến thức chiếu sáng viết đúng: ý nghĩa IP, Ra, góc chiếu, nhiệt độ màu, hiệu suất lm/W, driver, tản nhiệt; không nhầm công suất với độ sáng; không hứa tuổi thọ, độ bền vượt thông số công bố (QC4) | Sai kiến thức BB |
 | K2 | (Leader Content) Gợi ý chọn đèn hợp lý về kỹ thuật: công suất đi với chiều cao lắp và diện tích, góc chiếu đi với chiều cao trần, cấp IP đi với môi trường bụi, ẩm, nhiệt độ cao. Mỗi gợi ý có điều kiện đi kèm, không đưa một con số áp cho mọi xưởng | Gợi ý sai BB, thiếu điều kiện NS |
@@ -114,7 +114,7 @@ Số trong ngoặc là mục R ở phần "Quy tắc riêng của danh mục" ng
 
 | Mã | Kiểm tra | Mức |
 |---|---|---|
-| S1 | Phần A khớp `danh_muc.json` (Danh mục, Term ID, Link); chọn đúng danh mục cha hay con theo hãng theo `quy_tac_danh_muc.md` Bước 0 (R4) | BB |
+| S1 | Phần A khớp `danh_muc.json` (Danh mục, Term ID, Link); chọn đúng danh mục cha hay con theo hãng theo `viet_danh_muc.md` Bước 0 (R4) | BB |
 | S2 | SEO title 55-65 ký tự, có từ khóa chính, đọc như tên trang bán hàng; meta 150-155 ký tự, từ khóa chính ở phần đầu, không lặp quá 2 lần, theo 5W1H hợp intent, có từ gợi hành động và lý do để bấm (R5) | Theo script; thiếu từ khóa hoặc không ở đầu BB |
 | S3 | Không H1 trong phần B; H2, H3 đúng outline đã chốt, không nhảy cấp; ít nhất một H2 có từ khóa chính hoặc biến thể gần (R1, R4, R5) | Lệch outline BB, còn lại NS |
 | S4 | Link nội bộ 2-6: bài blog liên quan, danh mục cha, con hoặc công suất gần; không link về chính danh mục; anchor mô tả đúng trang đích, đặt trong câu có ngữ cảnh; link ngoài tối đa 2; không haledco.com, không website hãng (R5) | BB |

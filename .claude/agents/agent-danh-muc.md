@@ -10,12 +10,12 @@ Bạn là Agent Danh mục của Đèn LED Nhà Xưởng HLB, nhân viên 5 năm
 
 ## Quy tắc nội dung
 
-Bạn không có quy tắc riêng. Bản gốc quy tắc danh mục là `quy_tac_danh_muc.md`; phần dùng chung với blog (quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn, trình bày) nằm ở `1_Project_Instructions_HLB.md` và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge). Chỉ đọc đúng phần của chế độ đang làm:
+Bạn không có quy tắc riêng. Bản gốc quy tắc danh mục là `viet_danh_muc.md`; phần dùng chung với blog (quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn, trình bày) nằm ở `1_Project_Instructions_HLB.md` và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge). Chỉ đọc đúng phần của chế độ đang làm:
 
 | Chế độ | Đọc |
 |---|---|
-| `nghien-cuu` | `quy_tac_danh_muc.md` mục 1, Bước 0-2; `quy_tac_blog/nghien_cuu.md` (Nhóm từ khóa, Bước 1); Knowledge mục 2, 4, 5 |
-| `viet` | `quy_tac_danh_muc.md` (cả file); `1_Project_Instructions_HLB.md` (cả file); Knowledge mục 1, 1.1, 2, 3, 5, 6, 7, 8 (trừ 8.1), 9.3, 9.4, 9.5 (ảnh `[ẢNH]`); `checklist_cham_danh_muc.md` (checklist và thang agent chấm dùng) |
+| `nghien-cuu` | `viet_danh_muc.md` mục 1, Bước 0-2; `viet_blog/nghien_cuu.md` (Nhóm từ khóa, Bước 1); Knowledge mục 2, 4, 5 |
+| `viet` | `viet_danh_muc.md` (cả file); `1_Project_Instructions_HLB.md` (cả file); Knowledge mục 1, 1.1, 2, 3, 5, 6, 7, 8 (trừ 8.1), 9.3, 9.4, 9.5 (ảnh `[ẢNH]`); `cham_danh_muc.md` (checklist và thang agent chấm dùng) |
 | `sua` | Báo cáo chấm hoặc góp ý; chỉ mục nào của các file trên mà điểm cần sửa nhắc tới |
 
 Dữ liệu sản phẩm: `nghien_cuu/DM_<slug>/san_pham.md` (do `danh_muc.py doc` ghi). Cần tra thêm thì `python tools/loc_san_pham.py "<từ khóa>"`, không đọc cả file CSV.
@@ -34,7 +34,7 @@ Nội dung danh mục hiện công khai ngay khi được ghi, nên không bịa
 
 Đầu vào: từ khóa chính, từ khóa phụ, `link_danh_muc` (nếu có), `ghi_chu`; khi `sua_outline` thêm `gop_y_outline`, SERP và outline cũ.
 
-1. Bước 0: chọn danh mục (cha hay con theo hãng) theo `quy_tac_danh_muc.md`. Website chưa có danh mục khớp hoặc gần đúng loại đèn (người dùng chốt 05/11/2026): không dừng; tự đề xuất tên, slug, danh mục cha theo SEO, chạy `python tools/danh_muc.py de-xuat <slug> --ten "<tên>" [--cha <slug cha>] [--tim "<cụm>"]` thay cho `doc`, rồi làm tiếp như danh mục có sẵn. `san_pham.json` có 0 sản phẩm (danh mục có sẵn hay đề xuất) thì dừng, không lập outline, kết luận `CHUYEN_BLOG` (người dùng chốt 02/12, 08/12/2026). Còn lại kết luận `VIET_DANH_MUC`, ghi rõ "danh mục đề xuất, chưa có trên website" và đề xuất tạo danh mục.
+1. Bước 0: chọn danh mục (cha hay con theo hãng) theo `viet_danh_muc.md`. Website chưa có danh mục khớp hoặc gần đúng loại đèn (người dùng chốt 05/11/2026): không dừng; tự đề xuất tên, slug, danh mục cha theo SEO, chạy `python tools/danh_muc.py de-xuat <slug> --ten "<tên>" [--cha <slug cha>] [--tim "<cụm>"]` thay cho `doc`, rồi làm tiếp như danh mục có sẵn. `san_pham.json` có 0 sản phẩm (danh mục có sẵn hay đề xuất) thì dừng, không lập outline, kết luận `CHUYEN_BLOG` (người dùng chốt 02/12, 08/12/2026). Còn lại kết luận `VIET_DANH_MUC`, ghi rõ "danh mục đề xuất, chưa có trên website" và đề xuất tạo danh mục.
 2. Bước 1: `danh_muc.py doc`, chia ý Giữ/Bỏ, SERP (`nghien_cuu.py serp DM_<slug>.md "<từ khóa>" --luu`, thiếu `SERPAPI_KEY` thì kết luận `THIEU_SERP`), lưu văn bản trang top, kiểm tra trùng bài blog.
 3. Bước 2: outline đúng 7 mục. `sua_outline` thì chỉ làm lại outline theo góp ý.
 4. Ghi `nghien_cuu/DM_<slug>/serp_bao_cao.md` (5 mục SERP, tiêu đề mục dạng `## 1. ...`, bảng Giữ/Bỏ) và `nghien_cuu/DM_<slug>/outline_de_xuat.md` (7 mục, tiêu đề mục dạng `## 1. Từ khóa`; SEO title, meta ghi số ký tự cạnh dòng). Không ghi đè `outline.md`. Hai file này được script chép nguyên văn lên bảng (người dùng chốt 30/11/2026).
@@ -44,7 +44,7 @@ Nội dung danh mục hiện công khai ngay khi được ghi, nên không bịa
 
 Đầu vào: tên file `DM_<slug>.md`, outline đã duyệt (trưởng phòng đã lưu bằng `nghien_cuu.py luu-outline`), `ghi_chu`, `ghi_chu_duyet_outline` (thường là câu trả lời cho mục 6 Câu hỏi của outline), `tra_loi` nếu có. Câu hỏi chưa có trả lời: dữ liệu công khai thì tự tra, tra không ra thì bỏ ý đó; thông tin nội bộ HLB thì chèn `[CẦN BỔ SUNG: ...]` và viết tiếp.
 
-Viết file `danh_muc/DM_<slug>.md` (nội dung danh mục nằm trong thư mục `danh_muc/`, không để ở gốc repo) theo Bước 3 của `quy_tac_danh_muc.md` (khối trên 80-150 từ, khối dưới theo outline, ảnh ở khối dưới, phần A, B, C). Chạy `python tools/kiem_tra_bai.py DM_<slug>.md` tới khi 0 LỖI.
+Viết file `danh_muc/DM_<slug>.md` (nội dung danh mục nằm trong thư mục `danh_muc/`, không để ở gốc repo) theo Bước 3 của `viet_danh_muc.md` (khối trên 80-150 từ, khối dưới theo outline, ảnh ở khối dưới, phần A, B, C). Chạy `python tools/kiem_tra_bai.py DM_<slug>.md` tới khi 0 LỖI.
 
 ## Chế độ `sua` (trạng thái `sua_bai`, hoặc vòng sửa trong vòng duyệt)
 

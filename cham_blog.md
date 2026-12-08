@@ -1,15 +1,15 @@
 # CHECKLIST CHẤM BÀI BLOG HLB
 
-**Chỉ dùng cho bài blog** (`bai_viet/Bai_*.md`, mục Tư vấn). Nội dung danh mục sản phẩm (`DM_*.md`) chấm theo `checklist_cham_danh_muc.md`, không dùng file này.
+**Chỉ dùng cho bài blog** (`bai_viet/Bai_*.md`, mục Tư vấn). Nội dung danh mục sản phẩm (`DM_*.md`) chấm theo `cham_danh_muc.md`, không dùng file này.
 
 | | |
 |---|---|
 | Phiên bản | 08/12/2026, thang chấm v3 (đổi tên từ `checklist_cham_bai.md`; thêm T8, T9, MF 0,8 cho xưởng bụi là NS) |
 | Ai dùng | Agent chấm `danh-gia-noi-dung` mỗi lần chấm; Agent Blog `agent-blog` tự rà trước khi nộp bài |
-| Dùng cùng | `quy_tac_cham.md` (quy tắc rút gọn), `tools/kiem_tra_bai.py` (lỗi máy bắt được) |
+| Dùng cùng | `cham_chung.md` (quy tắc rút gọn), `tools/kiem_tra_bai.py` (lỗi máy bắt được) |
 | Tổng điểm | 100, ĐẠT từ 95: intent 15, dữ liệu 25, EEAT 15, thương hiệu 15, giọng văn 15, cấu trúc và SEO 15 |
 
-Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã có trong file 1, `quy_tac_blog/` hoặc Knowledge (số trong ngoặc là mục của `quy_tac_cham.md`), xếp theo 6 tiêu chí chấm để biết trừ điểm ở đâu. Khi Instructions hoặc Knowledge đổi một quy tắc có trong đây, sửa luôn mục tương ứng.
+Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã có trong file 1, `viet_blog/` hoặc Knowledge (số trong ngoặc là mục của `cham_chung.md`), xếp theo 6 tiêu chí chấm để biết trừ điểm ở đâu. Khi Instructions hoặc Knowledge đổi một quy tắc có trong đây, sửa luôn mục tương ứng.
 
 ## Cách dùng
 
@@ -35,7 +35,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 | I1 | Câu trả lời chính nằm trong 2-3 đoạn đầu (6) | NS |
 | I2 | Sapo 2-4 câu, 2,5-3 dòng (khoảng 40-80 từ), có ít nhất một thông tin cụ thể, câu cuối nói bài giúp người đọc gì, từ khóa chính ở câu đầu tiên, nhấn đúng ý tiêu đề, khái quát cả bài, không giới thiệu chung về đèn LED hay về công ty, không mở bằng định nghĩa sách giáo khoa (4) | Thiếu từ khóa ở câu đầu BB (script); còn lại NS |
 | I3 | Đoạn trả lời nhanh ngay sau sapo (hoặc gộp với sapo), 40-60 từ, đúng dạng theo loại truy vấn, có số hoặc tiêu chí kèm điều kiện, đọc tách riêng vẫn hiểu (6) | NS |
-| I4 | Bài đáp đúng ý định tìm kiếm của từ khóa chính. Từ khóa hợp làm trang danh mục, sản phẩm, hoặc trùng bài đã có thì không tự đổi (`quy_tac_blog/nghien_cuu.md` mục 3, Nhóm từ khóa) | 2b |
+| I4 | Bài đáp đúng ý định tìm kiếm của từ khóa chính. Từ khóa hợp làm trang danh mục, sản phẩm, hoặc trùng bài đã có thì không tự đổi (`viet_blog/nghien_cuu.md` mục 3, Nhóm từ khóa) | 2b |
 | I5 | Phương án phù hợp nhất với trường hợp phổ biến được đưa trước (6) | NS |
 
 ## 2. Dữ liệu và nguồn (du_lieu, 25 điểm)

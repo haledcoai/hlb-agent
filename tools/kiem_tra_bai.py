@@ -5,15 +5,15 @@ Cach dung:
   python tools/kiem_tra_bai.py <file_bai.md> --gon      # chi in LOI, CANH BAO va mot dong tom tat (agent danh gia dung)
   python tools/kiem_tra_bai.py <file_bai.md> --csv du_lieu_san_pham_HLB_26-10-2026.csv
   python tools/kiem_tra_bai.py --tra 16.500             # tra CSV: model, quang thong, gia, cong suat; dem so dong khop
-  python tools/kiem_tra_bai.py --cap-nhat-quy-tac       # ghi lai ma file goc vao quy_tac_cham.md sau khi da cap nhat file nay
-  python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc   # tuong tu cho checklist_cham_danh_muc.md
+  python tools/kiem_tra_bai.py --cap-nhat-quy-tac       # ghi lai ma file goc vao cham_chung.md sau khi da cap nhat file nay
+  python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc   # tuong tu cho cham_danh_muc.md
 
 Chi bat loi may kiem tra duoc: dau gach, emoji, tu cam, link, do dai SEO, dinh dang so,
 doi chieu so lieu voi file CSV san pham, ma tieu chuan voi tieu_chuan_da_kiem.csv,
 heading voi outline da chot va doan trung voi bai top SERP (tools/nghien_cuu.py). Chat luong noi dung do agent danh-gia-noi-dung (bai blog) hoac danh-gia-danh-muc (DM_*.md) danh gia.
 Ma thoat: 0 = khong co LOI, 1 = co LOI can sua, 2 = file sai cau truc.
 
-File DM_<slug>.md (noi dung danh muc, Agent Danh muc, quy_tac_danh_muc.md) kiem theo che do danh muc: khong co H1,
+File DM_<slug>.md (noi dung danh muc, Agent Danh muc, viet_danh_muc.md) kiem theo che do danh muc: khong co H1,
 phan B chia [KHỐI TRÊN] / [KHỐI DƯỚI], khoi tren 80-150 tu co tu khoa chinh, model nhac trong bai phai thuoc danh muc
 (nghien_cuu/DM_<slug>/san_pham.json do tools/danh_muc.py doc ghi), link noi bo 2-6, khong link ve chinh danh muc.
 """
@@ -33,13 +33,13 @@ import duong_dan  # noqa: E402
 import nghien_cuu  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-QUY_TAC = os.path.join(ROOT, "quy_tac_cham.md")
-# Tu 08/12/2026 file 1 la quy tac chung (blog va danh muc), quy_tac_blog/ chi phan rieng cua blog
-NGUON_QUY_TAC = ("1_Project_Instructions_HLB.md", "quy_tac_blog/nghien_cuu.md", "quy_tac_blog/viet.md",
+QUY_TAC = os.path.join(ROOT, "cham_chung.md")
+# Tu 08/12/2026 file 1 la quy tac chung (blog va danh muc), viet_blog/ chi phan rieng cua blog
+NGUON_QUY_TAC = ("1_Project_Instructions_HLB.md", "viet_blog/nghien_cuu.md", "viet_blog/viet.md",
                  "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
-# Tu 08/12/2026 quy_tac_cham_danh_muc.md gop vao checklist_cham_danh_muc.md
-QUY_TAC_DM = os.path.join(ROOT, "checklist_cham_danh_muc.md")
-NGUON_QUY_TAC_DM = ("1_Project_Instructions_HLB.md", "quy_tac_danh_muc.md", "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
+# Tu 08/12/2026 quy_tac_cham_danh_muc.md gop vao cham_danh_muc.md
+QUY_TAC_DM = os.path.join(ROOT, "cham_danh_muc.md")
+NGUON_QUY_TAC_DM = ("1_Project_Instructions_HLB.md", "viet_danh_muc.md", "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
 DA_KIEM = os.path.join(ROOT, ".danh_gia", "_da_kiem.json")
 SITE_HOST = "denlednhaxuongcaocap.com"
 HOTLINES = {"0967569588", "02437918122"}
@@ -1043,7 +1043,7 @@ def ma_nguon(dm=False):
 
 
 def check_quy_tac(rep):
-    """quy_tac_cham.md phai duoc lam tu dung ban file 1, quy_tac_blog, Knowledge hien tai (dong 'Ma nguon:')."""
+    """cham_chung.md phai duoc lam tu dung ban file 1, viet_blog, Knowledge hien tai (dong 'Ma nguon:')."""
     path = QUY_TAC_DM if DM else QUY_TAC
     if not os.path.isfile(path):
         return
@@ -1119,7 +1119,7 @@ def main():
     ap.add_argument("--gon", action="store_true", help="chi in LOI, CANH BAO va dong tom tat")
     ap.add_argument("--tra", help="tra CSV theo ma model hoac so")
     ap.add_argument("--cap-nhat-quy-tac", action="store_true")
-    ap.add_argument("--danh-muc", action="store_true", help="voi --cap-nhat-quy-tac: cap nhat checklist_cham_danh_muc.md")
+    ap.add_argument("--danh-muc", action="store_true", help="voi --cap-nhat-quy-tac: cap nhat cham_danh_muc.md")
     ap.add_argument("--khong-mang", action="store_true", help="khong mo link de kiem tra (khi khong co mang)")
     args = ap.parse_args()
     if args.cap_nhat_quy_tac:
