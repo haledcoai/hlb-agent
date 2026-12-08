@@ -804,6 +804,71 @@ def check_lap_y(rep, body):
         rep.warn(None, "Còn %d câu khác có thể lặp ý" % (len(nhom) - 8))
 
 
+BANG_Y_TOI_DA = 2  # y chinh nam o qua 2 H2 noi dung (goc + 1 cho dan ngan) thi canh bao (chot 08/12/2026)
+
+
+def doc_bang_y(notes):
+    """Bang y o phan C (Knowledge muc 10, diem 10): bang co cot "Cụm nhận diện".
+    Tra ve [(dong, y chinh, [cum], heading giu y)] hoac None neu khong co bang."""
+    cot, out = None, []
+    for no, line in notes:
+        s = line.strip()
+        if not s.startswith("|"):
+            if cot is not None and out:
+                break
+            continue
+        cells = [c.strip() for c in s.strip("|").split("|")]
+        if cot is None:
+            ten = [norm(c) for c in cells]
+            if "cụm nhận diện" in ten:
+                cot = (0, ten.index("cụm nhận diện"),
+                       next((i for i, t in enumerate(ten) if "heading" in t), len(cells) - 1))
+            continue
+        if set("".join(cells)) <= set("-: ") or len(cells) <= max(cot):
+            continue
+        cum = [norm(strip_markup(x)).strip("\"' ") for x in re.split(r"[;,]", cells[cot[1]])]
+        cum = [x for x in cum if len(x) >= 2]
+        if cum:
+            out.append((no, cells[cot[0]], cum, cells[cot[2]]))
+    return out if cot is not None else None
+
+
+def check_bang_y(rep, body, notes):
+    """Y chinh trai qua nhieu H2 (cung y, khac chu, check_lap_y khong bat duoc): dem H2 co cum nhan dien
+    trong bang y o phan C. Bo sapo, doan tra loi nhanh, ket bai (cho tom tat duoc nhac y chinh), bang va anh."""
+    if DM:
+        return
+    bang = doc_bang_y(notes)
+    if bang is None:
+        rep.warn(None, "Phần C chưa có bảng ý (Knowledge mục 10, điểm 10): mỗi ý chính một dòng, cột Ý chính | "
+                       "Cụm nhận diện | Heading giữ ý. Script dùng bảng này để đếm ý lặp giữa các H2")
+        return
+    if not bang:
+        rep.warn(None, "Bảng ý ở phần C không có dòng nào có cụm nhận diện")
+        return
+    muc = muc_h2(body)
+    i_faq = [i for i, (_, ten, _) in enumerate(muc) if FAQ_H.search(ten)]
+    i_ket = (i_faq[0] - 1) if i_faq and i_faq[-1] == len(muc) - 1 else len(muc) - 1
+    van = []  # (dong H2, tieu de, [(no, dong da chuan hoa)])
+    for i, (no, ten, lines) in enumerate(muc):
+        if i == i_ket:
+            continue
+        ls = [(n, norm(strip_markup(IMAGE.sub(" ", l)))) for n, l in lines
+              if l.strip() and not l.strip().startswith("|")]
+        van.append((no, ten, ls))
+    for no_y, y, cum, giu in bang:
+        gap, mau = [], re.compile("|".join(r"(?<!\w)" + re.escape(c) for c in cum))
+        for no, ten, ls in van:
+            dong = [n for n, l in ls if mau.search(l)]
+            if dong:
+                gap.append((ten, dong))
+        if len(gap) > BANG_Y_TOI_DA:
+            rep.warn(no_y, "Ý \"%s\" (cụm %s) nằm ở %d H2: %s. Giữ ở \"%s\", chỗ khác xóa hoặc dẫn ngắn nửa câu"
+                     % (short(y, 50), ", ".join("\"%s\"" % c for c in cum), len(gap),
+                        "; ".join("%s (dòng %s)" % (short(t, 35), ", ".join(map(str, d))) for t, d in gap),
+                        short(giu, 50)))
+
+
 def check_quick_answer(rep, body):
     """Doan tra loi nhanh 40-60 tu (Knowledge 8.1): khoi cuoi truoc H2 dau tien (gop voi mo bai neu chi co 1 khoi)."""
     blocks, cur = [], []
@@ -1169,6 +1234,7 @@ def main():
     check_trinh_bay(rep, b, seo.get("Focus keyword", (None, ""))[1])
     check_faq(rep, b)
     check_lap_y(rep, b)
+    check_bang_y(rep, b, c)
     if not DM:
         check_quick_answer(rep, b)
     check_price_note(rep, b)

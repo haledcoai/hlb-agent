@@ -82,7 +82,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 | Mã | Kiểm tra | Mức |
 |---|---|---|
 | G1 | Đọc như chuyên gia 7-10 năm: câu cụ thể, không câu rỗng, câu lấp chỗ, không quảng cáo quá đà (6) | NS |
-| G2 | Không lặp ý giữa các phần; mỗi phần đúng phạm vi của heading (6). Soi kỹ mục "Lỗi hay gặp" và FAQ (hay lặp thân bài nhất), ý an toàn nhắc nhiều lần. Ghi đủ mọi vị trí và nói rõ bản nào giữ (heading đúng phạm vi), bản nào xóa | NS |
+| G2 | Không lặp ý giữa các phần; mỗi phần đúng phạm vi của heading (6). Soi kỹ mục "Lỗi hay gặp" và FAQ (hay lặp thân bài nhất), ý an toàn nhắc nhiều lần. Ghi đủ mọi vị trí và nói rõ bản nào giữ (heading đúng phạm vi), bản nào xóa. Đối chiếu bảng ý ở phần C (Knowledge mục 10, chốt 08/12/2026) và cảnh báo bảng ý của script; ý bị lặp mà bảng ý không có dòng thì ghi thêm vào vấn đề để Agent Blog bổ sung | NS |
 | G3 | Thuật ngữ theo Knowledge mục 7, giải thích ngắn ở lần đầu, thống nhất cả bài (6) | NS |
 | G4 | Xưng "chúng tôi" hoặc "HLB", gọi người đọc là "bạn" ("khách hàng" khi nói chính sách, báo giá; nhóm B2B gọi đích danh); không "quý khách", "mình", "HLB chúng tôi"; tiếng Việt đơn giản, không dịch gượng (6) | NS |
 | G5 | Câu 15-30 từ (từ 35 từ phải ngắt); đoạn 2-4 câu, 2,5-3 dòng, không quá 4 dòng (khoảng 80 từ); quan hệ từ dùng đa dạng để nối mạch, không dồn vào một kiểu; câu nối "Điều này", "Ngoài ra", "Bên cạnh đó", "Việc...", "Không chỉ... mà còn" mỗi kiểu không quá 1-2 lần ("nhưng", "tuy nhiên", "vì vậy" không giới hạn số lần); định dạng số đúng (4) | NS |

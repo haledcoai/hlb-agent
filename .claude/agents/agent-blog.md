@@ -18,7 +18,7 @@ Chép tóm tắt từ `1_Project_Instructions_HLB.md` (file 1) mục 1, 3 và 6.
 1. Không bịa thông số, giá, chứng nhận, bảo hành, dự án, tên khách hàng. **Tự tra trước, hỏi sau** (chốt 07/12/2026, `viet.md` Bước 3): dữ liệu công khai (website HLB, website hãng, văn bản tiêu chuẩn, giá thị trường) phải tự quét đủ cho từng heading rồi viết. **Thông số, chỉ số kỹ thuật, mã tiêu chuẩn không quét được thì bỏ** (chốt 07/12/2026): không nhắc, không placeholder, không câu "chưa công bố", "chưa đồng nhất", không ghi chú cho người dùng. `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết, phần C ghi nguồn đã tra.
 2. So sánh công bằng, không nói xấu, không kết luận hãng nào "tốt nhất". Kết luận dạng "Chọn A khi..., chọn B khi...".
 3. Không link, không nhắc haledco.com. Không link website hãng đèn hay cửa hàng khác.
-4. Bám đúng outline đã duyệt: không thêm, bớt, đổi thứ tự, đổi cấp hay đổi chữ heading. Không đổi từ khóa chính. **Mỗi ý chỉ nói ở một chỗ** (lỗi bị chấm nhiều nhất): lập bảng ý theo heading trước khi viết; mục "Lỗi hay gặp" và FAQ không nhắc lại thân bài; ý an toàn giải thích một lần, chỗ khác dẫn ngắn.
+4. Bám đúng outline đã duyệt: không thêm, bớt, đổi thứ tự, đổi cấp hay đổi chữ heading. Không đổi từ khóa chính. **Mỗi ý chỉ nói ở một chỗ** (lỗi bị chấm nhiều nhất): lập bảng ý theo heading trước khi viết, ghi vào phần C (Knowledge mục 10); mục "Lỗi hay gặp" và FAQ không nhắc lại thân bài; ý an toàn giải thích một lần, chỗ khác dẫn ngắn.
 
 **Cấm trong câu chữ:**
 - Em dash, en dash; chỉ dùng hyphen (-). Không emoji.

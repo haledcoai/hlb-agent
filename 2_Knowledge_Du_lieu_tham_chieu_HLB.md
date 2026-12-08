@@ -388,3 +388,4 @@ Chỉ ghi mục có nội dung:
 7. Chênh lệch phát hiện giữa các trang trên website (thông số, giá, lỗi gõ).
 8. Điểm cần người dùng quyết định.
 9. Viết lại bài cũ: ý của bài gốc đã bỏ đi và lý do (sai, lỗi thời, ngoài phạm vi). Người dùng duyệt danh sách này trước khi chép sang bài gốc.
+10. **Bảng ý** (bài blog, luôn có, chốt 08/12/2026): bảng 3 cột `| Ý chính | Cụm nhận diện | Heading giữ ý |`, mỗi ý chính một dòng, ưu tiên ý cảnh báo, an toàn và ý dễ lặp. Cụm nhận diện là 1-3 cụm ngắn (cách nhau dấu `;`) mà câu nói ý đó chắc chắn chứa, ví dụ `giấy chứng nhận; chứng nhận chống nổ`. `kiem_tra_bai.py` đếm các H2 chứa cụm (bỏ sapo, đoạn trả lời nhanh, kết bài, bảng, ảnh): quá 2 H2 thì cảnh báo.

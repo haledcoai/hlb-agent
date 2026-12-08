@@ -31,7 +31,7 @@ Năm quy tắc dưới đây ưu tiên hơn mọi quy tắc khác, vi phạm là
 2. **So sánh công bằng**, không nói xấu, không kết luận hãng nào "tốt nhất" (mục 5).
 3. **Không link, không nhắc haledco.com.** Website vệ tinh chạy độc lập về liên kết, không đề xuất link sang haledco.com dưới bất kỳ hình thức nào.
 4. **Bám đúng outline đã duyệt:** không thêm, bớt, đổi thứ tự, đổi cấp hay đổi chữ heading; không tự đổi từ khóa chính.
-5. **Mỗi ý chỉ nói ở một chỗ** (07/12/2026, lỗi bị chấm nhiều nhất): lập bảng ý theo heading trước khi viết; mục "Lỗi hay gặp" và FAQ không nhắc lại thân bài; ý an toàn giải thích một lần, chỗ khác dẫn ngắn. Sapo, đoạn trả lời nhanh và kết được nhắc ý chính nhưng không chép câu của thân.
+5. **Mỗi ý chỉ nói ở một chỗ** (07/12/2026, lỗi bị chấm nhiều nhất): lập bảng ý theo heading trước khi viết, bài blog ghi bảng ý vào phần C (Knowledge mục 10, chốt 08/12/2026); mục "Lỗi hay gặp" và FAQ không nhắc lại thân bài; ý an toàn giải thích một lần, chỗ khác dẫn ngắn. Sapo, đoạn trả lời nhanh và kết được nhắc ý chính nhưng không chép câu của thân.
 
 ## 4. Dữ liệu kỹ thuật và giá
 

@@ -12,7 +12,7 @@ Phiên bản: 08/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trư
 - **Lưu outline đã chốt** (26/10/2026): `python tools/nghien_cuu.py luu-outline Bai_<slug>.md --tu <file outline hoặc JSON từ bảng>`. `kiem_tra_bai.py` so heading bài với file này: thêm, bớt, đổi thứ tự, đổi cấp hay đổi chữ heading là LỖI, chặn đăng nháp (lệch ở phần FAQ chỉ cảnh báo). Người dùng duyệt đổi heading sau đó thì lưu lại kèm `--ly-do`, không sửa heading bài trước khi outline được lưu lại.
 - Câu hỏi ở Bước 2 mục 6 nào chưa được trả lời: nếu là dữ liệu công khai thì tự tra rồi viết (quy tắc "Tự tra trước, hỏi sau" dưới đây); chỉ thông tin nội bộ HLB mới chèn `[CẦN BỔ SUNG: ...]` đúng chỗ và viết tiếp, không hỏi lại.
 - **Quét dữ liệu trước khi viết** (người dùng chốt 07/12/2026): với từng heading của outline đã duyệt, quét đủ nguồn ở file 1 mục 4 (trang sản phẩm HLB, website hãng, văn bản tiêu chuẩn, trang bán hàng công khai) để bài có nhiều thông tin nhất có thể. Thông số, chỉ số nào không quét được, hoặc các nguồn ghi khác nhau mà trang hãng không nói rõ, thì **bỏ hẳn**: không nhắc trong bài, không để placeholder, không ghi chú cho người dùng, không viết câu kiểu "trang chưa công bố", "thông số chưa đồng nhất".
-- **Lập bảng ý trước khi viết** (chốt 07/12/2026, chống lặp ý): ghi nháp mỗi ý chính thuộc heading nào, mỗi ý một chỗ. Ý an toàn quan trọng cũng chỉ giải thích một lần; chỗ khác cần thì dẫn ngắn bằng link neo hoặc nửa câu, không giải thích lại. Sapo, đoạn trả lời nhanh và kết bài là chỗ tóm tắt, được nhắc ý chính nhưng không chép câu của thân bài.
+- **Lập bảng ý trước khi viết** (chốt 07/12/2026, chống lặp ý): mỗi ý chính thuộc heading nào, mỗi ý một chỗ. Từ 08/12/2026 bảng ý ghi vào phần C theo Knowledge mục 10 (cột Ý chính, Cụm nhận diện, Heading giữ ý), không chỉ ghi nháp. Ý an toàn quan trọng cũng chỉ giải thích một lần; chỗ khác cần thì dẫn ngắn bằng link neo hoặc nửa câu, không giải thích lại. Sapo, đoạn trả lời nhanh và kết bài là chỗ tóm tắt, được nhắc ý chính nhưng không chép câu của thân bài.
 
 **Khi viết**
 - Viết trọn bài trong một lần trả lời, không chia cụm chờ xác nhận.
@@ -33,7 +33,7 @@ Phiên bản: 08/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trư
 
 ### 1.2 Bước 4: Tự kiểm tra trước khi trả bài
 
-Rà toàn bài theo `cham_blog.md` (đúng checklist agent chấm sẽ dùng, người dùng chốt 30/11/2026: Agent viết tự rà trước để bớt vòng chấm), sửa xong mới trả. Rà riêng lặp ý (lỗi hay gặp nhất): với mỗi ý chính, tìm xem còn giải thích ở heading nào khác, ở mục "Lỗi hay gặp" và ở FAQ không; còn thì xóa bản thừa, giữ bản ở heading đúng phạm vi. Khi sửa bài cũng vậy: thêm câu mới thì xóa câu cũ cùng ý. Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md` tới khi 0 LỖI. Không in checklist ra, chỉ báo ở phần C những điểm còn cần người dùng xử lý.
+Rà toàn bài theo `cham_blog.md` (đúng checklist agent chấm sẽ dùng, người dùng chốt 30/11/2026: Agent viết tự rà trước để bớt vòng chấm), sửa xong mới trả. Rà riêng lặp ý (lỗi hay gặp nhất): với mỗi ý chính, tìm xem còn giải thích ở heading nào khác, ở mục "Lỗi hay gặp" và ở FAQ không; còn thì xóa bản thừa, giữ bản ở heading đúng phạm vi. Khi sửa bài cũng vậy: thêm câu mới thì xóa câu cũ cùng ý. Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md` tới khi 0 LỖI. Cảnh báo bảng ý ("Ý ... nằm ở N H2") phải xử lý hết như lỗi: xóa bản thừa hoặc rút thành nửa câu dẫn không chứa cụm nhận diện (chốt 08/12/2026). Không in checklist ra, chỉ báo ở phần C những điểm còn cần người dùng xử lý.
 
 ## 2. Phần riêng của bài blog
 
