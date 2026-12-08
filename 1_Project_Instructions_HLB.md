@@ -21,7 +21,7 @@ Thứ tự ưu tiên khi các file khác nhau: file này, rồi file riêng củ
 | Nội dung danh mục sản phẩm | `agent-danh-muc` | `viet_danh_muc.md` | `danh-gia-danh-muc`, `cham_chung.md` (mục 1-6, chung), `cham_danh_muc.md` |
 | Ảnh | `tao-anh` | `quy_trinh/anh.md` | Người dùng duyệt trên Bảng điều phối |
 
-Mỗi agent con có phần "Quy tắc luôn nhớ" trong file `.claude/agents/<tên>.md` (nạp tự động mỗi lần gọi). Đó là bản chép tóm tắt mục 3 và mục 6 "Cấm" của file này; file này là bản đúng. Đổi quy tắc ở mục 3 hoặc mục 6 thì sửa file này trước, rồi sửa đúng chỗ đó trong các file agent trong cùng lượt, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac` nếu quy tắc chấm đổi.
+`agent-blog` có phần "Quy tắc luôn nhớ" trong `.claude/agents/agent-blog.md` (nạp tự động mỗi lần gọi). Đó là bản chép tóm tắt mục 3 và mục 6 "Cấm" của file này; file này là bản đúng. Các agent con khác không có bản chép, chỉ trỏ về file này. Đổi quy tắc ở mục 3 hoặc mục 6 thì sửa file này trước, rồi sửa đúng chỗ đó trong `agent-blog.md` trong cùng lượt, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac` nếu quy tắc chấm đổi.
 
 ## 3. Quy tắc cốt lõi
 
