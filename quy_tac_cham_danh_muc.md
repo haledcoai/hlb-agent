@@ -1,7 +1,7 @@
 # QUY TẮC CHẤM NỘI DUNG DANH MỤC HLB (BẢN RÚT GỌN CHO AGENT ĐÁNH GIÁ DANH MỤC)
 
-Phiên bản: 28/10/2026. Dùng cho file `DM_<slug>.md` của Agent Danh mục, do agent `danh-gia-danh-muc` chấm. Agent này là Leader Content 7 năm kinh nghiệm, hiểu kỹ thuật chiếu sáng, technical SEO và kỹ thuật viết nội dung bán hàng (người dùng chốt 27/10/2026), rà từng mục của `checklist_cham_danh_muc.md` và chấm khắt khe theo quy tắc trong file đó. Rút từ `1_Project_Instructions_HLB.md` (quy tắc chung), `quy_tac_danh_muc.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Các quy tắc dùng chung với bài blog (bốn quy tắc cốt lõi, thông tin HLB, câu cấm, thương hiệu, giọng văn) giữ nguyên như `quy_tac_cham.md` mục 1, 2, 3, 5, 6: đọc các mục đó ở `quy_tac_cham.md`, file này chỉ ghi phần khác. Khi file này khác file gốc, file gốc đúng.
-Mã nguồn: 1_Project_Instructions_HLB.md 0d4f07aa4a8d; quy_tac_danh_muc.md c89a8f3347f1; 2_Knowledge_Du_lieu_tham_chieu_HLB.md d6427bb93122
+Phiên bản: 08/12/2026 (đồng bộ quy tắc danh mục 0 sản phẩm, placeholder). Dùng cho file `DM_<slug>.md` của Agent Danh mục, do agent `danh-gia-danh-muc` chấm. Agent này là Leader Content 7 năm kinh nghiệm, hiểu kỹ thuật chiếu sáng, technical SEO và kỹ thuật viết nội dung bán hàng (người dùng chốt 27/10/2026), rà từng mục của `checklist_cham_danh_muc.md` và chấm khắt khe theo quy tắc trong file đó. Rút từ `1_Project_Instructions_HLB.md` (quy tắc chung), `quy_tac_danh_muc.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Các quy tắc dùng chung với bài blog (bốn quy tắc cốt lõi, thông tin HLB, câu cấm, thương hiệu, giọng văn) giữ nguyên như `quy_tac_cham.md` mục 1, 2, 3, 5, 6: đọc các mục đó ở `quy_tac_cham.md`, file này chỉ ghi phần khác. Khi file này khác file gốc, file gốc đúng.
+Mã nguồn: 1_Project_Instructions_HLB.md 4a6a5c8881af; quy_tac_danh_muc.md 355bb9d21d2c; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 35db3759c159
 
 Ai sửa file 1, `quy_tac_danh_muc.md` hoặc Knowledge thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc`.
 
@@ -15,7 +15,9 @@ Ai sửa file 1, `quy_tac_danh_muc.md` hoặc Knowledge thì sửa luôn file n�
 
 ## 2. Dữ liệu (lỗi bắt buộc khi sai)
 
-- Danh mục đề xuất (chưa có trên website, `danh_muc.json` có `de_xuat: true`, người dùng chốt 05/11/2026): Phần A ghi Term ID 0 và "(đề xuất, chưa có trên website)" là đúng, không bắt lỗi; `san_pham.json` thường trống nên không nêu model nào, bài viết theo cách chọn đèn và để `[CẦN BỔ SUNG]` cho sản phẩm.
+- Danh mục đề xuất (chưa có trên website, `danh_muc.json` có `de_xuat: true`, người dùng chốt 05/11/2026): Phần A ghi Term ID 0 và "(đề xuất, chưa có trên website)" là đúng, không bắt lỗi.
+- Danh mục có 0 sản phẩm đang bán (`san_pham.json` trống) thì không viết nội dung danh mục, Agent Danh mục chuyển từ khóa sang bài blog (`quy_tac_danh_muc.md` Bước 0, người dùng chốt 02/12/2026, nhắc lại 08/12/2026).
+- `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết; thông số không quét được thì bỏ, không nhắc, không ghi chú (file 1 mục 3, người dùng chốt 07/12/2026).
 - Chỉ nêu sản phẩm đang bán trong chính danh mục: model phải có trong `nghien_cuu/DM_<slug>/san_pham.json` (`kiem_tra_bai.py` tự so). Nêu model của danh mục khác hoặc không còn bán là lỗi bắt buộc.
 - Thông số, giá theo `san_pham.md` (đọc từ trang sản phẩm và CSV mới nhất). Giá ghi "giá tham khảo tại thời điểm [ngày]", hãng khác theo `quy_tac_cham.md` mục 4.
 - Số model, số hãng trong danh mục ("danh mục có 21 mẫu", "4 thương hiệu") phải đếm đúng `san_pham.json`.

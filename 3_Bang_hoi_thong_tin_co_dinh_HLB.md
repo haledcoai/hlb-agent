@@ -1,6 +1,6 @@
 # BẢNG HỎI THÔNG TIN CỐ ĐỊNH CỦA HLB
 
-Phiên bản: 21/10/2026, cập nhật câu 2.4, 2.5 ngày 04/11/2026; ghi lại các câu đã trả lời ở nhóm 1, 2, 3 ngày 11/11/2026 (nội dung gốc ở Knowledge mục 1, 1.1). Điền một lần, Agent đưa vào file Knowledge và dùng cho mọi bài sau.
+Phiên bản: 21/10/2026, cập nhật câu 2.4, 2.5 ngày 04/11/2026; ghi lại các câu đã trả lời ở nhóm 1, 2, 3 ngày 11/11/2026; cập nhật nhóm 2, 3 ngày 08/12/2026 (nội dung gốc ở Knowledge mục 1, 1.1). Điền một lần, Agent đưa vào file Knowledge và dùng cho mọi bài sau
 
 **Cách điền:** ghi vào cột "Trả lời". Ô nào Agent đã điền sẵn từ website thì chỉ cần ghi "Đúng" hoặc sửa lại. Không biết hoặc không muốn công khai thì ghi "Không nêu", Agent sẽ tránh nội dung đó thay vì để placeholder. Phần nào chưa có thông tin có thể bỏ trống, điền sau cũng được.
 
