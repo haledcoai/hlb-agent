@@ -1,166 +1,84 @@
 # DỮ LIỆU THAM CHIẾU HLB (FILE KNOWLEDGE)
 
-Phiên bản: 11/11/2026. Dùng kèm "Project Instructions: Viết blog cho denlednhaxuongcaocap.com".
+Phiên bản: 08/12/2026 (thu gọn: bỏ danh sách cũ đã có công cụ tra, bỏ ý lặp, bỏ quy tắc đã có ở file khác). Dùng kèm `1_Project_Instructions_Auto_Blog_HLB.md`.
 
 Khi file này và Instructions khác nhau, làm theo Instructions. Khi file này khác với thông tin đang đăng trên website, làm theo website (đã mở kiểm tra trong phiên) và ghi chênh lệch vào phần C.
 
-## Mục lục
-
-1. Thông tin HLB được phép dùng
-2. Danh mục sản phẩm, URL và bài viết đã có
-3. Cách đọc trang sản phẩm
-4. Phạm vi chủ đề của website
-5. Thông tin trên website cần thận trọng
-6. Kiến thức chung được dùng
-7. Thuật ngữ dùng thống nhất
-8. Quy tắc viết chi tiết
-9. Chuẩn SEO on-page
-10. Đầu ra
-
-Checklist tự kiểm tra (Bước 4) nằm ở `checklist_cham_bai.md`.
+Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách đọc trang sản phẩm · 4. Phạm vi · 5. Thông tin cần thận trọng · 6. Kiến thức chung · 7. Thuật ngữ · 8. Quy tắc viết chi tiết · 9. SEO on-page · 10. Đầu ra. Checklist tự kiểm tra: `checklist_cham_bai.md`.
 
 ---
 
 ## 1. Thông tin HLB được phép dùng
 
-Đã kiểm tra trên website ngày 21/10/2026.
-
 **Được dùng ngay:**
 - Tên: Đèn LED Nhà Xưởng HLB (gọi tắt HLB), website denlednhaxuongcaocap.com.
 - Pháp nhân: trực thuộc Công ty TNHH Công nghệ và Xúc tiến Thương mại HALEDCO.
-- **Vai trò (người dùng chốt 23/10/2026):** **HLB phân phối đèn LED của nhiều thương hiệu, gồm HALEDCO, Philips, Rạng Đông, Điện Quang.** **HALEDCO là đơn vị sản xuất và phân phối đèn LED** (người dùng nhắc lại 26/10/2026), và là một trong các thương hiệu HLB phân phối. Viết "đèn HALEDCO", "đèn do HALEDCO sản xuất" cho sản phẩm thương hiệu HALEDCO là đúng. Người sản xuất là HALEDCO, không phải HLB: không viết "HLB sản xuất", "HLB lắp ráp", "nhà máy của chúng tôi". Không dùng khái niệm "dòng cao cấp", "dòng đèn cao cấp HLB" (người dùng chốt 11/11/2026). Website ghi "Hãng sản xuất: Đèn led nhà xưởng cao cấp" cho 85 model BUFO1-4, B1-B11, B8 DX: đây không phải tên thương hiệu, không chép vào bài. Các model này của nhiều hãng: gọi theo tên dòng (BUFO, B-series, B8 DX) và không gán hãng sản xuất.
-- Văn phòng: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Hà Nội. Trụ sở chính: Số 42 Phùng Hưng, Phường Sơn Tây, Thành phố Hà Nội. Bán hàng và giao hàng toàn quốc, hàng vận chuyển trực tiếp từ kho Hà Nội (người dùng xác nhận 11/11/2026; không viết có kho hoặc văn phòng phía Nam).
-- **Liên hệ (người dùng xác nhận 21/10/2026):**
+- **Vai trò:** **HLB phân phối đèn LED của nhiều thương hiệu, gồm HALEDCO, Philips, Rạng Đông, Điện Quang.** **HALEDCO là đơn vị sản xuất và phân phối đèn LED**, và là một trong các thương hiệu HLB phân phối. Viết "đèn HALEDCO", "đèn do HALEDCO sản xuất" cho sản phẩm thương hiệu HALEDCO là đúng. Không viết "HLB sản xuất", "HLB lắp ráp", "nhà máy của chúng tôi". Không dùng "dòng cao cấp", "dòng đèn cao cấp HLB". Website ghi "Hãng sản xuất: Đèn led nhà xưởng cao cấp" cho các model BUFO1-4, B1-B11, B8 DX: đây không phải tên thương hiệu, không chép vào bài. Các model này của nhiều hãng: gọi theo tên dòng (BUFO, B-series, B8 DX) và không gán hãng sản xuất.
+- Văn phòng: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Hà Nội. Trụ sở chính: Số 42 Phùng Hưng, Phường Sơn Tây, Thành phố Hà Nội. Bán hàng và giao hàng toàn quốc, hàng vận chuyển trực tiếp từ kho Hà Nội (không viết có kho hoặc văn phòng phía Nam).
+- **Liên hệ:**
   - Hotline bán hàng, ưu tiên dùng trong bài và CTA: 0967569588 (có Zalo cùng số).
   - Hotline kỹ thuật và bảo hành: 02437 918 122. Dùng trong phần nói về bảo hành, sự cố, hỗ trợ kỹ thuật.
   - Email: denlednhaxuongcaocap@gmail.com.
-- **Mốc thời gian (người dùng xác nhận 21/10/2026):** HALEDCO sản xuất đèn LED từ năm 2011; HLB phân phối đèn LED nhà xưởng từ năm 2018. Luôn gắn mỗi mốc với đúng chủ thể. Không viết "HLB có kinh nghiệm từ 2011" hay cộng gộp số năm. Không tự tính "X năm kinh nghiệm" vì con số đổi theo năm, ghi năm bắt đầu.
-- **Bảo hành (người dùng xác nhận 21/10/2026):**
-  - Dòng BUFO, B-series, B8 DX: 2 năm, bảo hành linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành.
-  - Đèn thương hiệu HALEDCO: 2 năm (người dùng xác nhận 26/10/2026).
-  - Các hãng khác (Philips, Rạng Đông, Điện Quang) thường bảo hành 2 năm (người dùng 26/10/2026), chi tiết theo chính sách của từng hãng ở mục 1.1: Rạng Đông, Điện Quang 24 tháng; Philips theo từng model. Viết chung "các hãng thường bảo hành 2 năm" được, nhưng không gán 24 tháng cho một model Philips khi chưa tra. Không dùng dòng "Bảo hành 24 tháng" trên trang sản phẩm của các hãng này.
-  - Mức lỗi khi chấm (26/10/2026): sai thời hạn bảo hành là lỗi bắt buộc; thêm điều kiện không có trong nguồn (ví dụ "do nhà sản xuất") là nên sửa.
-- **Đổi trả và giao hàng:** xem mục 1.1.
+- **Mốc thời gian:** HALEDCO sản xuất đèn LED từ năm 2011; HLB phân phối đèn LED nhà xưởng từ năm 2018. Gắn mỗi mốc với đúng chủ thể. Không viết "HLB có kinh nghiệm từ 2011", không cộng gộp, không tự tính "X năm kinh nghiệm", ghi năm bắt đầu.
+- **Bảo hành, đổi trả, giao hàng:** mục 1.1.
 - **Chiết khấu:** được nhắc "có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu". Không nêu mức cụ thể.
-- **Dịch vụ (người dùng xác nhận 11/11/2026):** gửi hàng mẫu miễn phí cho dự án; có khảo sát tại công trình. HLB **không nhận lắp đặt**: bài chỉ nói khảo sát công trình và bán đèn, không nhắc dịch vụ lắp đặt, không viết "HLB lắp đặt", "thi công trọn gói". Hướng dẫn kỹ thuật lắp đặt cho khách tự làm vẫn viết được.
-- Dịch vụ công bố trên trang sản phẩm dòng BUFO, B-series: cung cấp hàng mẫu miễn phí cho dự án, kiểm định chất lượng tại nhà máy, đặt hàng theo yêu cầu, giao hàng toàn quốc, tính toán bố trí đèn bằng phần mềm DIALux khi khách gửi kích thước nhà xưởng và độ rọi yêu cầu.
-- Dòng BUFO, B-series (theo trang sản phẩm BUFO4-50): khách có thể chọn hãng chip LED và hãng driver theo dự án. Chỉ áp dụng cho model nào có ghi trên trang sản phẩm của model đó.
-
-### 1.1 Bảo hành, đổi trả, giao hàng
-
-**Đổi mới, bảo hành tại HLB (người dùng xác nhận 21/10/2026, 11/11/2026). Áp dụng chung cho mọi thương hiệu HLB bán; thời hạn bảo hành vẫn theo từng hãng ở bảng dưới:**
-- Phạm vi bảo hành: linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành.
-- Trong 15 ngày đầu: sản phẩm lỗi, còn mới 100%, chưa qua sử dụng, còn nguyên tem nhãn thì được đổi mới.
-- Sau 15 ngày, trong thời hạn bảo hành: thay thế linh kiện bị lỗi, hư hỏng.
-- Hàng lỗi do nhà sản xuất: đổi trả hoàn toàn miễn phí, không tính phí 10% (11/11/2026).
-- Thời gian xử lý bảo hành: khoảng 10-15 ngày (11/11/2026).
-
-**Đổi trả theo nhu cầu khách hàng (áp dụng chung mọi thương hiệu, 11/11/2026):** khách chịu phí đổi trả 10% giá trị hàng hóa. Thời gian hỗ trợ đổi trả hàng theo yêu cầu khách hàng ví dụ như đổi công suất, model, đổi linh kiện,... trong vòng 15 ngày (người dùng xác nhận 04/11/2026).
-
-**Giao hàng:** giao toàn quốc, thời gian tùy khu vực (không nêu số ngày cụ thể trong bài). Miễn phí giao hàng khi đơn hàng trên 5 triệu đồng và trong bán kính 10 km tính từ văn phòng Xuân Đỉnh (người dùng xác nhận 04/11/2026).
-
-**Thương hiệu khác: bảo hành theo chính sách của hãng (đã tra ngày 21/10/2026):**
-
-| Hãng | Thời hạn với đèn nhà xưởng | Nguồn | Ghi chú |
-|---|---|---|---|
-| Rạng Đông | 24 tháng | Bài "7 lợi ích của đèn LED Highbay" trên rangdong.com.vn ghi đèn highbay bảo hành 2 năm. Trang chính sách trên rangdong.vn (do Vinalight vận hành) ghi đèn LED highbay, lowbay 24 tháng | Hàng công trình, dự án áp dụng điều khoản bảo hành của hợp đồng |
-| Điện Quang | 24 tháng | https://dienquang.com/blogs/news/chinh-sach-bao-hanh: "Đèn LED các loại: 24 tháng", trừ các sản phẩm được liệt kê riêng | Tra hạn bảo hành bằng mã QR trên tem, trang qr.dienquang.info |
-| Philips (Signify) | **Khác nhau theo từng model** | https://www.signify.com/vi-vn/resources/warranties và mục "Thời hạn bảo hành" trên trang sản phẩm của từng model tại signify.com | Không viết chung một con số cho Philips. Khi bài nêu model cụ thể, mở trang model đó trên signify.com để lấy thời hạn. Dòng OEM có chính sách riêng |
-
-Khi viết: nêu "bảo hành theo chính sách của hãng" kèm thời hạn ở bảng trên. Không dùng dòng "Bảo hành 24 tháng" trên trang sản phẩm của website cho hàng Philips.
+- **Dịch vụ:** gửi hàng mẫu miễn phí cho dự án; khảo sát tại công trình; tính toán bố trí đèn bằng DIALux khi khách gửi kích thước nhà xưởng và độ rọi yêu cầu; đặt hàng theo yêu cầu, kiểm định chất lượng tại nhà máy (công bố trên trang sản phẩm dòng BUFO, B-series). HLB **không nhận lắp đặt**: không viết "HLB lắp đặt", "thi công trọn gói". Hướng dẫn kỹ thuật lắp đặt cho khách tự làm vẫn viết được.
+- Dòng BUFO, B-series: khách có thể chọn hãng chip LED và hãng driver theo dự án. Chỉ áp dụng cho model có ghi trên trang sản phẩm của model đó.
 
 **Chỉ dùng khi người dùng cung cấp hoặc đã kiểm tra lại trên website:**
 - Số dự án, tên công trình, tên khách hàng. Trang Dự án hiện có rất ít bài, không tự suy ra quy mô.
 - Chứng nhận, kết quả thử nghiệm của từng model.
-- Chiết khấu, giá đại lý, giá dự án.
+- Giá đại lý, giá dự án.
 - Quy mô, năng lực sản xuất, thời gian giao hàng cụ thể.
 - Thông tin người viết, người duyệt kỹ thuật.
 
-**Không dùng:** các lời nhận xét của khách hàng ở trang chủ (chưa kiểm chứng được), các câu ở mục 5.
+**Không dùng:** các câu ở mục 5.
 
-Thông tin HLB cần cho bài mà thiếu thì để `[CẦN BỔ SUNG: ...]` (đây là thông tin nội bộ), không viết vòng cho đủ ý.
+Thông tin HLB cần cho bài mà thiếu thì để `[CẦN BỔ SUNG: ...]` (thông tin nội bộ), không viết vòng cho đủ ý.
+
+### 1.1 Bảo hành, đổi trả, giao hàng
+
+**Đổi mới, bảo hành tại HLB (áp dụng chung cho mọi thương hiệu HLB bán; thời hạn theo bảng dưới):**
+- Phạm vi bảo hành: linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành.
+- Trong 15 ngày đầu: sản phẩm lỗi, còn mới 100%, chưa qua sử dụng, còn nguyên tem nhãn thì được đổi mới.
+- Sau 15 ngày, trong thời hạn bảo hành: thay thế linh kiện bị lỗi, hư hỏng.
+- Hàng lỗi do nhà sản xuất: đổi trả hoàn toàn miễn phí, không tính phí 10%.
+- Thời gian xử lý bảo hành: khoảng 10-15 ngày.
+
+**Đổi trả theo nhu cầu khách hàng:** đổi công suất, model, linh kiện... trong vòng 15 ngày, khách chịu phí 10% giá trị hàng hóa.
+
+**Giao hàng:** giao toàn quốc, thời gian tùy khu vực (không nêu số ngày cụ thể). Miễn phí giao hàng khi đơn trên 5 triệu đồng và trong bán kính 10 km tính từ văn phòng Xuân Đỉnh.
+
+**Thời hạn bảo hành theo thương hiệu:**
+
+| Hãng | Thời hạn với đèn nhà xưởng | Nguồn | Ghi chú |
+|---|---|---|---|
+| Dòng BUFO, B-series, B8 DX | 2 năm | Người dùng xác nhận | |
+| HALEDCO | 2 năm | Người dùng xác nhận | |
+| Rạng Đông | 24 tháng | rangdong.com.vn (bài "7 lợi ích của đèn LED Highbay"), trang chính sách rangdong.vn | Hàng công trình áp dụng điều khoản của hợp đồng |
+| Điện Quang | 24 tháng | https://dienquang.com/blogs/news/chinh-sach-bao-hanh | Tra hạn bằng mã QR trên tem |
+| Philips (Signify) | **Theo từng model** | https://www.signify.com/vi-vn/resources/warranties và trang model trên signify.com | Không viết một con số chung cho Philips; không dùng dòng "Bảo hành 24 tháng" trên trang sản phẩm của website cho hàng Philips. Dòng OEM có chính sách riêng |
+
+Viết chung "các hãng thường bảo hành 2 năm" được; nêu model cụ thể thì ghi đúng thời hạn ở bảng.
 
 ---
 
 ## 2. Danh mục sản phẩm, URL và bài viết đã có
 
-### 2.1 Danh mục theo công suất (đã kiểm tra trên menu ngày 21/10/2026)
+Không ghi danh sách cố định ở đây vì website đổi thường xuyên. Tra bằng công cụ trong phiên, không đoán hay tự ghép URL.
 
-| Danh mục | URL |
-|---|---|
-| Đèn LED nhà xưởng 30W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-30w/ (không có trên menu, có sản phẩm B8 DX-30) |
-| Đèn LED nhà xưởng 50W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/ |
-| Đèn LED nhà xưởng 80W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-80w/ |
-| Đèn LED nhà xưởng 100W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-100w/ |
-| Đèn LED nhà xưởng 120W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-120w/ |
-| Đèn LED nhà xưởng 150W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/ |
-| Đèn LED nhà xưởng 180W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-180w/ |
-| Đèn LED nhà xưởng 200W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/ |
-| Đèn LED nhà xưởng 240W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-240w/ |
-| Đèn LED nhà xưởng 250W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/ |
-| Đèn LED nhà xưởng 300W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-300w/ |
+### 2.1 Danh mục theo công suất
+- Tra: `python tools/danh_muc.py tim "<từ khóa>"`. Các mức đang có: 30W (không có trên menu), 50W, 80W, 100W, 120W, 150W, 180W, 200W, 240W, 250W, 300W, dạng `https://denlednhaxuongcaocap.com/den-led-nha-xuong-[công suất]w/`.
 
 ### 2.2 Danh mục con theo thương hiệu
+- Thương hiệu HLB đang bán: HALEDCO, Philips, Rạng Đông, Điện Quang, và các dòng BUFO, B-series, B8 DX (nhiều hãng).
+- Một số mức công suất có danh mục con `/den-led-nha-xuong-[công suất]w/[hãng]-[công suất]w/`, `[hãng]` là `cao-cap`, `philips`, `rang-dong`, `dien-quang`. Chỉ dùng sau khi đã mở được trang.
 
-Các mức 50W, 100W, 120W, 150W, 200W, 250W có 4 danh mục con theo cấu trúc `/den-led-nha-xuong-[công suất]w/[hãng]-[công suất]w/`, với `[hãng]` là `cao-cap`, `philips`, `rang-dong`, `dien-quang`. Ví dụ:
+### 2.3 Model đang bán
+- Lọc bằng `python tools/loc_san_pham.py "<từ khóa>"` (mục lục model và đường dẫn). Thông số và giá lấy từ trang sản phẩm mở trong phiên (mục 3).
 
-| Danh mục con | URL |
-|---|---|
-| Đèn LED nhà xưởng cao cấp 150W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/ |
-| Đèn LED nhà xưởng Philips 150W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/philips-150w/ |
-| Đèn LED nhà xưởng Rạng Đông 150W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/rang-dong-150w/ |
-| Đèn LED nhà xưởng Điện Quang 150W | https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/dien-quang-150w/ |
-
-Các mức 80W, 180W, 240W, 300W chưa thấy danh mục con trên menu. Chỉ dùng URL danh mục con sau khi đã mở được trang, không tự ghép URL.
-
-### 2.3 Một số model đang bán (đã thấy trên trang chủ ngày 21/10/2026)
-
-Dùng để biết website có gì. Thông số và giá phải mở trang sản phẩm để lấy, không dùng bảng này thay trang sản phẩm.
-
-| Công suất | BUFO, B-series | Philips | Rạng Đông | Điện Quang |
-|---|---|---|---|---|
-| 50W | BUFO4-50, BUFO3-50 | BNX-50 | BD HB02L 350/50W | BĐQ LEDBU10-50 |
-| 100W | | BNX-100 | BD HB03L 230/100W, BD HB03L 290/100W, BD HB02L 430/100W, BD HB01L 500/100W | |
-| 150W | | BY239P LED180 PSU GM G2, BPLCE-150, BNX-150 | BD HB03L 350/150W, BD HB03L 310/150W | |
-| 200W | | BY218P-200, BPLCE-200 | BD HB03L 360/200W, BD HB03L 390/200W, BD HB02L 500/200W | |
-| 250W | BUFO2-250, B8-250, B5-250 | BPLCE-250 | BD HB03L 390/250W | |
-
-Ô trống nghĩa là trang chủ không hiển thị, không có nghĩa là website không bán. Mở trang danh mục để kiểm tra.
-
-### 2.4 Bài viết đã có trên mục Tư vấn (đã kiểm tra ngày 21/10/2026)
-
-Dùng cho Bước 1 (kiểm tra trùng chủ đề) và gợi ý link. Bài mới hơn ngày này thì tìm bằng ô tìm kiếm của website: `https://denlednhaxuongcaocap.com/?s=chủ đề&post_type=post` (lệnh `site:` trên Google không trả kết quả đúng cho website này). Không đoán URL theo cấu trúc slug.
-
-| Chủ đề | URL |
-|---|---|
-| Lợi ích của đèn LED nhà xưởng | https://denlednhaxuongcaocap.com/tu-van/loi-ich-cua-den-led-nha-xuong/ |
-| Bảng giá đèn LED nhà xưởng 150W | https://denlednhaxuongcaocap.com/tu-van/bang-gia-den-led-nha-xuong-150w/ |
-| Báo giá đèn LED nhà xưởng 200W | https://denlednhaxuongcaocap.com/tu-van/bao-gia-den-led-nha-xuong-200w/ |
-| Độ rọi là gì | https://denlednhaxuongcaocap.com/tu-van/do-roi-la-gi-11-thong-tin-chi-tiet/ |
-| Quy chuẩn độ rọi theo không gian | https://denlednhaxuongcaocap.com/tu-van/do-roi-tieu-chuan-quy-dinh-moi/ |
-| Quang thông (lumen) là gì | https://denlednhaxuongcaocap.com/tu-van/quang-thong-la-gi-lumen-la-gi/ |
-| Hiệu suất chiếu sáng đèn LED | https://denlednhaxuongcaocap.com/tu-van/hieu-suat-chieu-sang-den-led/ |
-| Chỉ số hoàn màu CRI là gì | https://denlednhaxuongcaocap.com/tu-van/cri-la-gi-5-chi-tiet-ve-chi-so-hoan-mau/ |
-| Nhiệt độ màu là gì | https://denlednhaxuongcaocap.com/tu-van/nhiet-do-mau-la-gi/ |
-| Chỉ số IP là gì | https://denlednhaxuongcaocap.com/tu-van/chi-so-ip-19-thong-tin-quan-trong/ |
-| LED Driver là gì | https://denlednhaxuongcaocap.com/tu-van/led-driver-la-gi/ |
-| Chip LED là gì | https://denlednhaxuongcaocap.com/tu-van/chip-led-la-gi/ |
-| LED SMD là gì | https://denlednhaxuongcaocap.com/tu-van/led-smd-la-gi-9-thong-tin-chi-tiet/ |
-| LED COB là gì | https://denlednhaxuongcaocap.com/tu-van/led-cob-la-gi-uu-nhuoc-diem/ |
-| LED là gì | https://denlednhaxuongcaocap.com/tu-van/led-la-gi-cau-tao-va-ung-dung/ |
-| LED RGB là gì | https://denlednhaxuongcaocap.com/tu-van/led-rgb-la-gi-led-da-sac/ |
-| RoHS là gì | https://denlednhaxuongcaocap.com/tu-van/rohs-la-gi-chi-thi-han-che-chat-nguy-hiem/ |
-| Bột huỳnh quang là gì | https://denlednhaxuongcaocap.com/tu-van/bot-huynh-quang-la-gi/ |
-| Bóng đèn cao áp trực tiếp | https://denlednhaxuongcaocap.com/tu-van/bong-den-cao-ap-truc-tiep/ |
-| Đèn chống cháy nổ là gì | https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-la-gi/ |
-| Đèn LED highbay chống cháy nổ | https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-chong-chay-no/ |
-| Đèn chống cháy nổ giá rẻ | https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-gia-re/ |
-| Mua đèn phòng chống cháy nổ ở đâu | https://denlednhaxuongcaocap.com/tu-van/mua-den-phong-chong-chay-no/ |
-| Bảng báo giá đèn LED chống cháy nổ | https://denlednhaxuongcaocap.com/tu-van/bang-bao-gia-den-led-chong-chay-no/ |
-| Chóa đèn chống cháy nổ | https://denlednhaxuongcaocap.com/tu-van/choa-den-chong-chay-no/ |
-| Máng đèn chống cháy nổ | https://denlednhaxuongcaocap.com/tu-van/mang-den-chong-chay-no/ |
-| Đèn tuýp LED chống cháy nổ | https://denlednhaxuongcaocap.com/tu-van/den-tuyp-led-chong-chay-no/ |
-| Đèn UV công nghiệp | https://denlednhaxuongcaocap.com/tu-van/den-uv-cong-nghiep/ |
+### 2.4 Bài viết đã có trên mục Tư vấn
+- Dùng cho Bước 1 (kiểm tra trùng chủ đề) và gợi ý link. Tìm bằng API `https://denlednhaxuongcaocap.com/wp-json/wp/v2/posts?search=<chủ đề>&_fields=id,title,link` hoặc ô tìm kiếm `https://denlednhaxuongcaocap.com/?s=<chủ đề>&post_type=post` (lệnh `site:` trên Google không trả kết quả đúng cho website này).
 
 ### 2.5 Trang chung
 
@@ -179,25 +97,22 @@ Dùng cho Bước 1 (kiểm tra trùng chủ đề) và gợi ý link. Bài mớ
 ### 3.1 Các trường thường có
 - Đầu trang: mã sản phẩm, giá niêm yết (có thể có giá gốc gạch ngang và giá khuyến mãi), hãng sản xuất, bảo hành, xuất xứ, tiêu chuẩn.
 - Bảng "Thông số kỹ thuật": công suất, điện áp vào, hệ số công suất, quang thông, tuổi thọ, nhiệt độ màu, chỉ số hoàn màu, cấp bảo vệ IP, chứng nhận, góc chiếu, kích thước, cân nặng.
-- Một số sản phẩm ghi "Giá: Liên hệ". Khi đó không nêu giá, viết "liên hệ để nhận báo giá".
-
-Ví dụ trang BUFO4-50 (kiểm tra 21/10/2026): 50W, 85-265 VAC, PF 0,98, quang thông 6.500 lm, tuổi thọ 65.000 giờ, Ra 90, IP54, CE, RoHS, góc chiếu 60/90/120 độ, Ø230 x H250 mm, 1,3 kg, bảo hành 24 tháng.
+- Sản phẩm ghi "Giá: Liên hệ" thì không nêu giá, viết "liên hệ để nhận báo giá".
 
 ### 3.2 Cách dùng số liệu
 - Thông số là của **một model**. Không áp cho cả dòng hoặc cả mức công suất.
-- Hiệu suất phát quang của model: được tính bằng quang thông chia công suất nếu trang có đủ hai số, ghi "tính từ thông số công bố" (ví dụ 6.500 lm / 50W = 130 lm/W).
-- Giá: dùng giá đang bán (giá sau khuyến mãi nếu có), ghi "giá tham khảo tại thời điểm [ngày]". Không nhắc phần trăm giảm giá trong blog vì thay đổi thường xuyên.
-- Chỉ lấy giá ở khối thông tin đầu trang của chính sản phẩm. Trang sản phẩm có khối "Sản phẩm liên quan" với giá của model khác, rất dễ đọc nhầm. Nguồn giá tin cậy nhất là API công khai `https://denlednhaxuongcaocap.com/wp-json/wc/store/v1/products?slug=[slug sản phẩm]`, trường `prices.price`.
+- Hiệu suất phát quang: được tính bằng quang thông chia công suất nếu trang có đủ hai số, ghi "tính từ thông số công bố".
+- Giá: dùng giá đang bán (giá sau khuyến mãi nếu có), ghi "giá tham khảo tại thời điểm [ngày]". Không nhắc phần trăm giảm giá.
+- Chỉ lấy giá ở khối thông tin đầu trang của chính sản phẩm, không lấy ở khối "Sản phẩm liên quan". Nguồn giá tin cậy nhất: `https://denlednhaxuongcaocap.com/wp-json/wc/store/v1/products?slug=[slug sản phẩm]`, trường `prices.price`.
 - File gốc dùng dấu chấm thập phân (0.98). Khi viết đổi sang dấu phẩy (0,98).
-- Trường trống hoặc không có: không điền thay, không nhắc trong bài (người dùng chốt 07/12/2026). Trong bảng: tiêu chí nhiều model thiếu thì bỏ cột hoặc dòng đó, ô lẻ để dấu "-".
-- File `du_lieu_san_pham_HLB_*.csv` (lọc bằng `loc_san_pham.py`) chỉ là mục lục model và đường dẫn (chốt 07/12/2026); số liệu đưa vào bài lấy từ trang sản phẩm mở trong phiên.
+- Trường trống hoặc không có: không điền thay, không nhắc trong bài. Trong bảng: tiêu chí nhiều model thiếu thì bỏ cột hoặc dòng đó, ô lẻ để dấu "-".
 - Trang sản phẩm có lỗi gõ (ví dụ "130/lm"): dùng giá trị đúng trong bảng thông số, ghi chênh lệch vào phần C.
 
 ---
 
 ## 4. Phạm vi chủ đề của website
 
-**Trọng tâm:** chọn đèn nhà xưởng theo công suất, chiều cao lắp, diện tích, môi trường; tính số lượng đèn; báo giá theo công suất và thương hiệu; so sánh thương hiệu đang bán; lắp đặt, bảo trì, xử lý sự cố đèn nhà xưởng; tiêu chuẩn độ rọi nhà xưởng; thay đèn cao áp, đèn metal halide bằng LED; tiết kiệm điện cho nhà xưởng.
+**Trọng tâm:** chọn đèn nhà xưởng theo công suất, chiều cao lắp, diện tích, môi trường; tính số lượng đèn; báo giá theo công suất và thương hiệu; so sánh thương hiệu đang bán; lắp đặt, bảo trì, xử lý sự cố đèn nhà xưởng; tiêu chuẩn độ rọi nhà xưởng; thay đèn cao áp, metal halide bằng LED; tiết kiệm điện cho nhà xưởng.
 
 **Chủ đề phụ đã có bài:** kiến thức LED cơ bản, đèn chống cháy nổ, đèn UV công nghiệp. Viết thêm được nếu gắn với nhà xưởng, nhà máy.
 
@@ -207,18 +122,18 @@ Ví dụ trang BUFO4-50 (kiểm tra 21/10/2026): 50W, 85-265 VAC, PF 0,98, quang
 
 ## 5. Thông tin trên website cần thận trọng
 
-Website hiện có một số câu quảng cáo và điểm chưa thống nhất. Không chép lại vào bài, gặp khi cần thì đánh dấu `[CẦN KIỂM TRA: ...]` và ghi vào phần C.
+Website có một số câu quảng cáo và điểm chưa thống nhất. Không chép lại vào bài.
 
 | Nội dung trên website | Vấn đề | Cách xử lý |
 |---|---|---|
-| "Tiết kiệm 70% điện năng" | Không nêu so với loại đèn nào, điều kiện nào | Được ghi (người dùng chốt 08/12/2026), kèm mốc so sánh trong cùng câu: "tiết kiệm khoảng 70% điện so với đèn cao áp (metal halide, sodium) hoặc huỳnh quang cùng độ sáng". Không ghi trơn "tiết kiệm 70% điện". Có ví dụ cụ thể thì tự tính (mục 8.2) |
+| "Tiết kiệm 70% điện năng" | Không nêu so với loại đèn nào | Được ghi (người dùng chốt 08/12/2026), kèm mốc so sánh trong cùng câu: "tiết kiệm khoảng 70% điện so với đèn cao áp (metal halide, sodium) hoặc huỳnh quang cùng độ sáng". Không ghi trơn "tiết kiệm 70% điện". Có ví dụ cụ thể thì tự tính (mục 8.2) |
 | "Tăng hiệu quả làm mát lên 30%" | Không có nguồn thử nghiệm | Không dùng |
 | "Chất lượng hoàn hảo", "hàng đầu", "tốt nhất", "rẻ nhất", "HOT nhất" | Từ tuyệt đối | Không dùng |
-| "Không nên chiếu sáng liên tục quá 10 tiếng" (trang BUFO4-50) | Mâu thuẫn với thực tế nhà xưởng chạy 2-3 ca | Không dùng. Hỏi người dùng nếu bài cần nói về thời gian hoạt động |
-| "Chứng nhận phù hợp tiêu chuẩn ISO 9001:2015: TCVN 7722-1:2009/IEC 60598-1:2008" | Ghép hệ thống quản lý chất lượng với tiêu chuẩn sản phẩm trong một câu | Chỉ nêu khi người dùng xác nhận chứng nhận cụ thể |
-| "Công nghệ tản nhiệt độc quyền Graphene và TCPlus 5s" | Chưa có tài liệu kỹ thuật | Chỉ nêu dạng "theo công bố trên trang sản phẩm", không diễn giải thêm |
-| "Đổi trả hàng trong vòng tuần" (trang bảo hành) | Không rõ số ngày | Viết "trong vòng 15 ngày" theo mục 1.1 (người dùng xác nhận 04/11/2026) |
-| "Bảo hành 24 tháng" trên trang sản phẩm Philips | Philips bảo hành theo từng model | Lấy thời hạn trên signify.com (mục 1.1) |
+| "Không nên chiếu sáng liên tục quá 10 tiếng" (trang BUFO4-50) | Mâu thuẫn với nhà xưởng chạy 2-3 ca | Không dùng. Hỏi người dùng nếu bài cần nói về thời gian hoạt động |
+| "Chứng nhận phù hợp tiêu chuẩn ISO 9001:2015: TCVN 7722-1:2009/IEC 60598-1:2008" | Ghép hệ thống quản lý chất lượng với tiêu chuẩn sản phẩm | Chỉ nêu khi người dùng xác nhận chứng nhận cụ thể |
+| "Công nghệ tản nhiệt độc quyền Graphene và TCPlus 5s" | Chưa có tài liệu kỹ thuật | Chỉ nêu dạng "theo công bố trên trang sản phẩm", không diễn giải |
+| "Đổi trả hàng trong vòng tuần" (trang bảo hành) | Không rõ số ngày | Viết theo mục 1.1 (15 ngày) |
+| "Bảo hành 24 tháng" trên trang sản phẩm Philips | Philips bảo hành theo từng model | Theo mục 1.1 |
 | Lời nhận xét khách hàng ở trang chủ | Không kiểm chứng được | Không dùng |
 
 ---
@@ -228,15 +143,15 @@ Website hiện có một số câu quảng cáo và điểm chưa thống nhất
 Được viết từ hiểu biết chuyên môn, không cần nguồn riêng, nhưng phải đúng:
 
 - **Cấp bảo vệ IP (theo IEC 60529):** số thứ nhất là chống bụi (5 là chống bụi một phần, 6 là kín bụi), số thứ hai là chống nước. IP54 chịu nước bắn tóe, IP65 chịu tia nước, IP66 chịu tia nước mạnh. Đèn IP54 phù hợp trong nhà xưởng khô, không dùng ngoài trời.
-- **Hiệu suất phát quang (lm/W):** đơn vị đo hiệu suất phát sáng của đèn, là số lumen (lượng ánh sáng) tạo ra trên mỗi watt điện. Cùng công suất, hiệu suất cao hơn thì sáng hơn.
+- **Hiệu suất phát quang (lm/W):** số lumen tạo ra trên mỗi watt điện. Cùng công suất, hiệu suất cao hơn thì sáng hơn.
 - **Chỉ số hoàn màu (Ra):** khả năng hiển thị đúng màu vật thể, thang tới 100. Nhà kho, xưởng cơ khí thô thường chấp nhận Ra trên 70; xưởng cần phân biệt màu (in ấn, may mặc, kiểm tra sản phẩm) nên chọn trên 80.
-- **Hệ số công suất (PF):** càng gần 1 càng ít tổn hao trên lưới điện. Nhà xưởng nhiều đèn, PF thấp làm tăng dòng điện và có thể bị phạt công suất phản kháng tùy hợp đồng mua điện.
+- **Hệ số công suất (PF):** càng gần 1 càng ít tổn hao trên lưới điện. PF thấp làm tăng dòng điện và có thể bị phạt công suất phản kháng tùy hợp đồng mua điện.
 - **Tuổi thọ:** số giờ đèn hoạt động trước khi quang thông giảm xuống mức quy định, không phải số giờ tới khi đèn tắt hẳn.
 - **Góc chiếu:** treo cao thì góc hẹp hơn để ánh sáng xuống tới sàn; treo thấp thì góc rộng để phủ đều. Góc cụ thể cho từng chiều cao chỉ nêu dạng kinh nghiệm phổ biến, không trình bày như tiêu chuẩn.
-- **Kiểu dáng:** đèn UFO (tròn, gọn, phổ biến cho xưởng cao vừa), đèn highbay dạng chuông, đèn dạng module. "Highbay" và "UFO" chỉ dùng khi nói kiểu dáng.
+- **Kiểu dáng:** đèn UFO (tròn, gọn, phổ biến cho xưởng cao vừa), đèn highbay dạng chuông, đèn dạng module.
 
-**Phải có nguồn, không tra được thì bỏ khỏi bài (chốt 07/12/2026):**
-- Mã số và năm ban hành tiêu chuẩn (TCVN, QCVN, IEC). Mã đã tra nguồn nằm ở `tieu_chuan_da_kiem.csv` (26/10/2026: TCVN 7114-1:2008, QCVN 22:2016/BYT, TCVN 4255:2025 thay bản 2008, TCVN 7722-1:2017, QCVN 19:2019/BKHCN, TCVN 10885-1, 10885-2-1:2015, QCVN 09:2017/BXD chỉ cho công trình dân dụng). Mã mới thêm vào file đó kèm nguồn.
+**Phải có nguồn, không tra được thì bỏ khỏi bài:**
+- Mã số và năm ban hành tiêu chuẩn (TCVN, QCVN, IEC): mã đã tra nằm ở `tieu_chuan_da_kiem.csv`; mã mới thêm vào file đó kèm nguồn.
 - Giá trị độ rọi yêu cầu theo tiêu chuẩn cho từng loại không gian.
 - Biểu giá điện, chính sách nhà nước.
 - Mọi số liệu thị trường, thống kê.
@@ -248,7 +163,7 @@ Website hiện có một số câu quảng cáo và điểm chưa thống nhất
 | Dùng | Không dùng xen kẽ | Ghi chú |
 |---|---|---|
 | đèn LED nhà xưởng | đèn highbay, đèn công nghiệp | "highbay", "UFO" chỉ dùng khi nói kiểu dáng. Tên model giữ nguyên như hãng đặt |
-| hiệu suất phát quang (lm/W) | hiệu suất chiếu sáng, hiệu quả phát sáng | người dùng chốt 07/12/2026 (trước đó dùng "hiệu suất chiếu sáng"); website đang dùng lẫn, bài mới dùng thống nhất |
+| hiệu suất phát quang (lm/W) | hiệu suất chiếu sáng, hiệu quả phát sáng | website đang dùng lẫn, bài mới dùng thống nhất |
 | quang thông | lumen, độ sáng | đơn vị viết lm |
 | độ rọi | cường độ sáng | đơn vị lux |
 | chỉ số hoàn màu (Ra) | CRI, độ trung thực màu | có thể ghi "Ra (còn gọi CRI)" một lần |
@@ -268,7 +183,7 @@ Website hiện có một số câu quảng cáo và điểm chưa thống nhất
 
 Mục đích: người đọc có câu trả lời ngay, Google và công cụ AI dễ trích dẫn.
 
-- **Vị trí:** ngay sau đoạn mở đầu (sapo, Instructions mục 4), trước H2 đầu tiên. Nếu sapo đã trả lời thẳng câu hỏi chính thì gộp làm một.
+- **Vị trí:** ngay sau sapo, trước H2 đầu tiên. Sapo đã trả lời thẳng câu hỏi chính thì gộp làm một.
 - **Độ dài:** 40-60 từ.
 - **Nội dung:** trả lời đúng câu hỏi của từ khóa chính, có con số hoặc tiêu chí cụ thể kèm điều kiện áp dụng. Đọc tách riêng vẫn hiểu.
 - **Hình thức theo loại truy vấn:**
@@ -300,8 +215,8 @@ N = (E x S) / (Φ x UF x MF)
 - E: độ rọi trung bình cần đạt (lux)
 - S: diện tích cần chiếu sáng (m²)
 - Φ: quang thông một đèn (lm)
-- UF: hệ số sử dụng, phụ thuộc chiều cao, kích thước phòng, màu tường trần. Khi ước tính thường giả định khoảng 0,8 (người dùng chốt 26/10/2026).
-- MF: hệ số duy trì, tính tới bụi bẩn và suy giảm quang thông. Chọn theo môi trường (người dùng chốt 07/12/2026, thay mức chung 0,8 chốt 26/10/2026), ghi lý do chọn trong ví dụ:
+- UF: hệ số sử dụng, phụ thuộc chiều cao, kích thước phòng, màu tường trần. Khi ước tính giả định khoảng 0,8.
+- MF: hệ số duy trì, tính tới bụi bẩn và suy giảm quang thông. Chọn theo môi trường, ghi lý do chọn trong ví dụ:
 
 | Môi trường | MF |
 |---|---|
@@ -324,7 +239,7 @@ Nhà kho hàng thông thường 400 m², trần cao 5 m, giả sử cần độ 
 
 Tiền điện = công suất (kW) x số giờ dùng mỗi ngày x số ngày x đơn giá điện.
 
-Đơn giá điện phải lấy theo biểu giá hiện hành có ghi nguồn và ngày, hoặc ghi rõ là giả định. Khi so sánh với đèn cao áp cũ, ghi rõ công suất đèn cũ là giả định hay do người dùng cung cấp.
+Đơn giá điện lấy theo biểu giá hiện hành có ghi nguồn và ngày, hoặc ghi rõ là giả định. Khi so sánh với đèn cao áp cũ, ghi rõ công suất đèn cũ là giả định hay do người dùng cung cấp.
 
 ### 8.3 Cách viết số và đơn vị
 
@@ -342,56 +257,30 @@ Tiền điện = công suất (kW) x số giờ dùng mỗi ngày x số ngày x
 | Giá | đồng, dấu chấm nghìn | 1.599.000 đồng hoặc khoảng 1,6 triệu đồng |
 | Diện tích, thể tích | ký hiệu mũ | m², m³ |
 
-Không dùng em dash, en dash cho khoảng giá trị. Chỉ dùng hyphen (-).
-
 ### 8.4 Cụm văn mẫu kiểu AI cần tránh
 
 **Không dùng:**
 - Mở bài: "Trong thời đại công nghệ phát triển", "Ngày nay", "Hiện nay, ... ngày càng phổ biến", "... không còn xa lạ", "Bạn đang băn khoăn", "Hãy cùng tìm hiểu", "Bài viết dưới đây sẽ giúp bạn", "Trong bài viết này".
 - Thân bài: "đóng vai trò quan trọng", "không thể phủ nhận", "có thể nói", "đáng chú ý là", "một cách hiệu quả", "đáp ứng mọi nhu cầu", "giải pháp tối ưu", "lựa chọn hàng đầu", "mang lại hiệu quả vượt trội", "nâng tầm", "trải nghiệm tuyệt vời", "xu hướng tất yếu", "chìa khóa", "bí quyết", "khám phá", "tất tần tật".
-- Kết bài: "Tóm lại", "Nhìn chung", "Như vậy có thể thấy", "Hy vọng bài viết đã giúp bạn", "Đừng ngần ngại liên hệ". Kết bài vẫn tóm tắt, đánh giá cả bài (người dùng chốt 28/10/2026), nhưng vào thẳng các điểm chính, không mở bằng các cụm này.
+- Kết bài: "Tóm lại", "Nhìn chung", "Như vậy có thể thấy", "Hy vọng bài viết đã giúp bạn", "Đừng ngần ngại liên hệ". Kết bài vẫn tóm tắt, đánh giá cả bài, nhưng vào thẳng các điểm chính.
 - Câu kết mỗi H2 dẫn sang H2 sau phải có thông tin, không dùng "Hãy cùng tìm hiểu ở phần tiếp theo", "Vậy ... là gì? Cùng xem ngay".
-- Từ tuyệt đối: danh sách ở `quy_tac_blog/viet.md` mục 5, "Cấm".
-- Diễn đạt dịch gượng: "rửa sáng bề mặt", "chiếu sáng mạnh mẽ".
+- Từ tuyệt đối, câu nối giới hạn số lần: `quy_tac_blog/viet.md` mục 5, "Cấm".
 
 **Thay bằng:** vào thẳng ý, nêu số liệu hoặc tình huống cụ thể. Ví dụ:
 - Thay "Đèn LED nhà xưởng đóng vai trò quan trọng trong sản xuất" bằng "Xưởng thiếu sáng làm công nhân dễ thao tác sai và mỏi mắt khi làm ca đêm."
 - Thay "tiết kiệm điện vượt trội" bằng con số tính được ở ví dụ 8.2.
 
-**Câu nối và quan hệ từ:** giới hạn số lần theo `quy_tac_blog/viet.md` mục 5 "Cấm", cách dùng quan hệ từ theo mục 4.
-
 ### 8.5 Bài toplist, bài so sánh, bài báo giá
 
-**Bài so sánh thương hiệu đang bán (Philips, Rạng Đông, Điện Quang, các dòng BUFO, B-series):**
-- Được dùng bảng đặt thông số và giá cạnh nhau, tối đa 5 cột, cột đầu là tiêu chí hoặc tên model.
-- So sánh cùng mức công suất, cùng loại đèn. Ghi nguồn (URL trang sản phẩm) và ngày kiểm tra ở phần C.
-- Mỗi hãng nêu cả điểm mạnh và giới hạn theo số liệu, không dùng từ cảm tính ("kém", "yếu", "đắt vô lý").
-- Không chọn lọc tiêu chí để một hãng trông yếu hơn. Dùng cùng bộ tiêu chí cho mọi hãng.
-- Kết luận "Chọn A khi ..., chọn B khi ...", không có người thắng chung cuộc.
+Quy tắc so sánh thương hiệu (nguồn, cùng điều kiện, công bằng, "Chọn A khi ..., chọn B khi ...", tối đa 5 cột): `quy_tac_blog/viet.md` mục 7. Riêng theo loại bài:
 
-**Bài toplist (ví dụ "top đèn LED nhà xưởng 150W"):**
-- Mỗi mục cùng cấu trúc: thông số chính, giá tham khảo, phù hợp với loại nhà xưởng nào, lưu ý khi chọn.
-- Không chấm điểm, không xếp hạng kiểu "tốt nhất", "đứng đầu". Số thứ tự chỉ để đánh mục, nói rõ trong bài nếu cần.
-- Vị trí các dòng BUFO, B-series trong danh sách: hỏi người dùng ở Bước 2.
-- Phần cuối hướng dẫn cách chọn theo nhu cầu, không kết luận hãng nào hơn.
-
-**Bài báo giá:**
-- Giá lấy từ trang sản phẩm trên website, ghi ngày kiểm tra ngay trong bài ("giá tham khảo tháng 10/2026").
-- Nói rõ giá thay đổi theo số lượng, thời điểm và cấu hình (hãng chip, hãng driver với model có ghi tùy chọn này).
-- Bảng giá nhóm theo công suất hoặc thương hiệu, tối đa 5 cột.
-
-**Bài so sánh công nghệ:** LED và đèn cao áp, chip COB và chip SMD, UFO và highbay chuông. Nêu công bằng ưu và nhược của từng phương án, kể cả phương án website không bán.
+- **Toplist:** mỗi mục cùng cấu trúc (thông số chính, giá tham khảo, hợp loại nhà xưởng nào, lưu ý khi chọn). Không chấm điểm, không xếp hạng kiểu "tốt nhất", "đứng đầu"; số thứ tự chỉ để đánh mục. Vị trí các dòng BUFO, B-series trong danh sách: hỏi người dùng ở Bước 2. Cuối bài hướng dẫn chọn theo nhu cầu.
+- **Báo giá:** giá lấy từ trang sản phẩm, ghi ngày kiểm tra ngay trong bài ("giá tham khảo tháng 12/2026"); nói rõ giá đổi theo số lượng, thời điểm và cấu hình (hãng chip, driver với model có tùy chọn này); bảng giá nhóm theo công suất hoặc thương hiệu.
+- **So sánh công nghệ** (LED và đèn cao áp, COB và SMD, UFO và highbay chuông): nêu công bằng ưu, nhược của từng phương án, kể cả phương án website không bán.
 
 ### 8.6 CTA
 
-- Mọi bài đều có (người dùng chốt 28/10/2026), nội dung chốt ở Bước 2 mục 8.
-- Đặt ở cuối kết bài, 1-2 câu, nói rõ khách gửi gì và nhận được gì, dùng từ gợi hành động (gửi, gọi, nhận, xem).
-- Ví dụ:
-  - "Gửi kích thước nhà xưởng, chiều cao lắp và độ rọi mong muốn, HLB tính số lượng đèn bằng DIALux cho bạn."
-  - "Liên hệ hotline hoặc Zalo 0967569588 để nhận báo giá theo số lượng và cấu hình chip, driver."
-  - "Với dự án, HLB có thể gửi đèn mẫu để bạn thử trước khi đặt hàng."
-- Chỉ nhắc dịch vụ đã xác nhận ở mục 1.
-- Link CTA về trang Liên hệ hoặc trang danh mục liên quan.
+Nội dung chốt ở Bước 2 mục 8, cách viết ở `quy_tac_blog/viet.md` phần Kết bài. Đặt cuối kết bài, 1-2 câu, nói rõ khách gửi gì và nhận gì, chỉ nhắc dịch vụ ở mục 1, link về trang Liên hệ hoặc danh mục liên quan. Ví dụ: "Gửi kích thước nhà xưởng, chiều cao lắp và độ rọi mong muốn, HLB tính số lượng đèn bằng DIALux cho bạn."
 
 ---
 
@@ -401,7 +290,7 @@ Không dùng em dash, en dash cho khoảng giá trị. Chỉ dùng hyphen (-).
 - Từ khóa chính có trong: SEO title, H1, câu đầu tiên của sapo, 100 chữ đầu, ít nhất một H2, meta description (ở phần đầu), slug, và nên có ở kết bài.
 - Không đặt tỷ lệ mật độ. Đọc thành tiếng thấy lặp thì bỏ bớt.
 - Từ khóa phụ (tối đa 5, đã chốt ở Bước 2) đặt ở H2, H3 hoặc đoạn văn có nội dung liên quan, không ép vào câu.
-- Website có nhiều trang danh mục nhắm từ khóa "đèn LED nhà xưởng [công suất]". Bài blog không nhắm trùng các từ khóa này, trừ khi intent khác rõ (ví dụ "giá", "cách chọn"), để tránh cạnh tranh với trang danh mục.
+- Website có nhiều trang danh mục nhắm "đèn LED nhà xưởng [công suất]". Bài blog không nhắm trùng các từ khóa này, trừ khi intent khác rõ (ví dụ "giá", "cách chọn"), để tránh cạnh tranh với trang danh mục.
 
 ### 9.2 Heading
 - Một H1 duy nhất, chứa từ khóa chính, dài 55-65 ký tự.
@@ -424,29 +313,26 @@ Anchor text:
 - URL chưa kiểm tra thì dùng `[LINK: tên trang]`.
 
 ### 9.4 SEO title, meta description, slug
-- **SEO title:** 55-65 ký tự (người dùng chốt 28/10/2026, như H1), từ khóa chính càng gần đầu càng tốt. Có thể thêm "| HLB" nếu còn chỗ. Không dùng từ tuyệt đối.
-- **Meta description** (người dùng chốt 28/10/2026, blog và danh mục): **150-155 ký tự** (khoảng xanh của Rank Math, Yoast). Từ khóa chính đặt ở phần đầu (trong 30 ký tự đầu), không lặp quá 2 lần. Nên trả lời theo 5W1H: cái gì (What), khi nào (When), ở đâu (Where), vì sao (Why), như thế nào (How), chọn những ý hợp với intent. Viết hấp dẫn, có từ gợi hành động (xem, tham khảo, nhận báo giá, so sánh, liên hệ). Ví dụ: "Đèn LED nhà xưởng 150W: so sánh 6 mẫu UFO đang bán, quang thông, giá theo hãng và cách chọn theo chiều cao trần. Xem bảng chọn nhanh, nhận báo giá ngay."
-- **Slug:** không dấu, chữ thường, nối bằng hyphen, 3-6 từ, chứa từ khóa chính. Từ khóa chính dài hơn 6 từ thì slug lấy 3-6 từ lõi của từ khóa, giữ đúng thứ tự (ví dụ "thay đèn cao áp nhà xưởng bằng đèn LED" dùng `thay-den-cao-ap-nha-xuong`). Ví dụ: `cach-tinh-so-luong-den-nha-xuong`. Không gắn năm vào slug.
+- **SEO title:** 55-65 ký tự, từ khóa chính càng gần đầu càng tốt. Có thể thêm "| HLB" nếu còn chỗ. Không dùng từ tuyệt đối.
+- **Meta description** (blog và danh mục): **150-155 ký tự**. Từ khóa chính trong 30 ký tự đầu, không lặp quá 2 lần. Trả lời theo 5W1H, chọn ý hợp intent. Có từ gợi hành động (xem, tham khảo, nhận báo giá, so sánh, liên hệ). Ví dụ: "Đèn LED nhà xưởng 150W: so sánh 6 mẫu UFO đang bán, quang thông, giá theo hãng và cách chọn theo chiều cao trần. Xem bảng chọn nhanh, nhận báo giá ngay."
+- **Slug:** không dấu, chữ thường, nối bằng hyphen, 3-6 từ, chứa từ khóa chính. Từ khóa dài hơn 6 từ thì lấy 3-6 từ lõi, giữ thứ tự (ví dụ "thay đèn cao áp nhà xưởng bằng đèn LED" dùng `thay-den-cao-ap-nha-xuong`). Không gắn năm vào slug.
 
 ### 9.5 Ảnh
-- Số lượng (người dùng chốt 28/10/2026): tối thiểu 1 ảnh cho mỗi phần nội dung, linh động. H2 không có H3 cần 1 ảnh; H2 chia H3 thì mỗi H3 ưu tiên 1 ảnh. FAQ, kết bài không cần.
-- Vị trí: ảnh cần đọc kèm hướng dẫn, giải thích đặt phía trên hoặc ngay cạnh đoạn mô tả; ảnh minh họa, chứng minh kết quả (biểu đồ, ảnh công trình) đặt sau đoạn nội dung.
-- Đề xuất ảnh theo phần cần minh họa (bảng thông số, sơ đồ bố trí, ảnh công trình, ảnh sản phẩm).
-- Mỗi ảnh ghi: vị trí, nội dung, alt text, tên file gợi ý.
-- Alt text dưới 125 ký tự, mô tả đúng ảnh, có từ khóa khi tự nhiên.
-- **Đúng ngữ nghĩa ảnh (người dùng chốt 02/12/2026):** nội dung ảnh, alt, tên file trong `[ẢNH]` chỉ nói điều một bức ảnh nhìn thấy được. Không ghi điều ảnh không chứng minh được: "lắp kín đúng cách", "đạt chuẩn", vật liệu ("hợp kim nhôm", "kính cường lực") hay kiểu thân ("thân máng") khi chưa biết ảnh thật trông thế nào. Viết theo hình dạng, bộ phận nhìn thấy: `dau-cap-dong-tren-than-den-chong-no.jpg`, không phải `dau-cap-chong-no-lap-kin-dung-cach.jpg`.
-- Tên file không dấu, nối bằng hyphen, đuôi `.jpg` (website chỉ dùng ảnh JPG). Tên này được dùng nguyên văn làm tên file ảnh.
-- Tên ảnh (bỏ `.jpg`) không được trùng slug của bài đang viết, và không trùng slug bài, trang, sản phẩm, danh mục, ảnh đã có trên website (người dùng chốt 22/10/2026). WordPress tạo trang đính kèm theo tên file, trùng slug thì link bài có thể bị chuyển hướng sang ảnh. Thêm từ mô tả nội dung ảnh: bài `den-chong-chay-no-gia-re` dùng `den-chong-chay-no-gia-re-lap-kho-hoa-chat.jpg`, không dùng `den-chong-chay-no-gia-re.jpg`.
-- Kích thước ảnh tạo ra (người dùng chốt 21/10/2026): rộng 800-850 px, cao 400-800 px. Dung lượng tối đa 200 KB (người dùng chốt 16/11/2026).
-- Mô tả ảnh theo đúng ý của đoạn văn chứa ảnh (ảnh minh họa điều đoạn đó nói), không mô tả chung chung.
-- Phần "nội dung ảnh" và alt trong `[ẢNH]` là gợi ý cho agent `tao-anh`, viết như một câu cho người đọc, **viết hoa chữ đầu**. Từ 01/12/2026 (người dùng chốt) alt, chú thích hiển thị dưới ảnh và mô tả Media do `tao-anh` viết lại theo nội dung ảnh thật và ngữ cảnh đoạn văn; `wp_draft.py` chỉ dùng phần trong `[ẢNH]` cho ảnh cũ chưa có chú thích riêng.
-- **Ưu tiên ảnh thật (người dùng chốt 01/12/2026):** ảnh sản phẩm thật (website HLB, trang chính hãng đã cắt bỏ logo bên trung gian), ảnh công trình, cảnh lắp đặt thật (khung video). Chỉ sơ đồ, bảng, biểu đồ, nhãn thông số mới vẽ. Vì vậy khi đặt `[ẢNH]`: chỉ đặt chỗ ảnh có thể là ảnh thật (một sản phẩm, một loại đèn, một cảnh lắp đặt) hoặc sơ đồ, bảng có số trong bài. **Không đặt chỗ ảnh không thể có ảnh thật** như "trang kết quả tìm kiếm Google", "danh sách nguồn đã đọc", ảnh khái niệm trừu tượng. **Ảnh đại diện** (ảnh đầu bài) là ảnh sản phẩm hoặc cảnh thật, không phải bảng, sơ đồ. Chưa có ảnh công trình thật thì ghi trong phần C để thay bằng ảnh thật khi có. Chú thích trên website không tự thêm "(ảnh minh họa)" (người dùng chốt 01/12/2026), nhưng alt, chú thích chỉ tả đúng cái ảnh cho thấy.
+
+Người viết chỉ đặt chỗ `[ẢNH]`; chọn, cắt, kích thước ảnh và chú thích là việc của `tao-anh` (`quy_trinh/anh.md`).
+
+- **Số lượng:** tối thiểu 1 ảnh cho mỗi phần nội dung. H2 không có H3 cần 1 ảnh; H2 chia H3 thì mỗi H3 ưu tiên 1 ảnh. FAQ, kết bài không cần.
+- **Vị trí:** ảnh cần đọc kèm hướng dẫn đặt phía trên hoặc ngay cạnh đoạn mô tả; ảnh minh họa, chứng minh kết quả đặt sau đoạn nội dung.
+- **Chỉ đặt chỗ ảnh có thể là ảnh thật** (một sản phẩm, một loại đèn, một cảnh lắp đặt) hoặc sơ đồ, bảng có số trong bài. Không đặt ảnh "trang kết quả tìm kiếm Google", "danh sách nguồn", ảnh khái niệm trừu tượng. **Ảnh đại diện** là ảnh sản phẩm hoặc cảnh thật, không phải bảng, sơ đồ.
+- **Cách ghi:** `[ẢNH: nội dung ảnh | alt: ... | tên file: ...]`. Nội dung và alt viết như câu cho người đọc, **viết hoa chữ đầu**, mô tả đúng ý đoạn chứa ảnh. Alt dưới 125 ký tự, có từ khóa khi tự nhiên.
+- **Đúng ngữ nghĩa ảnh:** nội dung, alt, tên file chỉ nói điều một bức ảnh nhìn thấy được. Không ghi "lắp kín đúng cách", "đạt chuẩn", vật liệu ("hợp kim nhôm", "kính cường lực") hay kiểu thân khi chưa biết ảnh thật trông thế nào. Ví dụ: `dau-cap-dong-tren-than-den-chong-no.jpg`, không phải `dau-cap-chong-no-lap-kin-dung-cach.jpg`.
+- **Tên file:** không dấu, chữ thường, nối bằng hyphen, đuôi `.jpg`. Tên (bỏ `.jpg`) không trùng slug bài đang viết hay slug bài, trang, sản phẩm, danh mục, ảnh đã có trên website (WordPress tạo trang đính kèm theo tên file, trùng slug thì link bài có thể bị chuyển hướng sang ảnh). Thêm từ mô tả nội dung: bài `den-chong-chay-no-gia-re` dùng `den-chong-chay-no-gia-re-lap-kho-hoa-chat.jpg`.
 
 ### 9.6 FAQ
 - 3-5 câu, ít hơn nếu không đủ câu có giá trị.
 - Lấy từ câu hỏi thật (mục "Mọi người cũng hỏi" trên Google, truy vấn mở rộng).
-- Không lặp nội dung thân bài: chỉ chọn câu hỏi mà thân bài chưa trả lời. Câu "Mọi người cũng hỏi" đã được thân bài trả lời thì bỏ, không viết lại thành FAQ. Mỗi câu trả lời 40-80 từ, trả lời thẳng ở câu đầu.
-- Vị trí mặc định: **cuối bài, sau kết bài** (người dùng chốt 07/12/2026, thay "trước phần kết").
+- Chỉ chọn câu hỏi thân bài chưa trả lời. Mỗi câu trả lời 40-80 từ, trả lời thẳng ở câu đầu.
+- Vị trí: **cuối bài, sau kết bài**.
 
 ### 9.7 Schema
 Đề xuất trong phần C: Article cho mọi bài, FAQPage khi có FAQ. Không tự viết mã schema trừ khi người dùng yêu cầu.
@@ -470,11 +356,11 @@ Anchor text:
 ### Phần B. Nội dung bài viết
 
 - Markdown, bắt đầu bằng H1.
-- Thứ tự mặc định (người dùng chốt 07/12/2026): sapo, đoạn trả lời nhanh, các H2 theo outline, kết bài có CTA, FAQ cuối bài.
+- Thứ tự: sapo, đoạn trả lời nhanh, các H2 theo outline, kết bài có CTA, FAQ cuối bài.
 - Link đã xác minh viết dạng `[anchor](URL)`. Chưa xác minh dùng `[LINK: tên trang]`.
 - Ảnh: `[ẢNH: nội dung ảnh | alt: ... | tên file: ...]`.
-- Thông số, chỉ số kỹ thuật không quét được thì bỏ, không placeholder (chốt 07/12/2026). `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết.
-- Khi người dùng yêu cầu HTML: chỉ dùng thẻ h2, h3, h4, p, ul, ol, li, table, thead, tbody, tr, th, td, strong, a, img. Không style inline, không class, trừ ảnh: mỗi ảnh căn giữa và có chú thích hiển thị bên dưới, theo kiểu các bài cũ trên website: `[caption id="attachment_<ID>" align="aligncenter" width="<rộng>"]<img class="size-full wp-image-<ID>" ...> <chú thích>[/caption]` (người dùng chốt 21/10/2026). Chú thích do `tao-anh` viết theo ảnh thật, không tự thêm "(ảnh minh họa)" (mục 9.5). `wp_draft.py` tự tạo khi đăng. Website chạy WordPress, CMS tự tạo H1 từ tiêu đề nên bỏ H1 khỏi HTML.
+- Thông số, chỉ số kỹ thuật không quét được thì bỏ, không placeholder. `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết.
+- HTML (khi đăng nháp) do `wp_draft.py` tự tạo từ Markdown, kể cả khung ảnh có chú thích.
 
 ### Phần C. Ghi chú cho người duyệt
 
@@ -487,4 +373,4 @@ Chỉ ghi mục có nội dung:
 6. Đề xuất schema.
 7. Chênh lệch phát hiện giữa các trang trên website (thông số, giá, lỗi gõ).
 8. Điểm cần người dùng quyết định.
-9. Viết lại bài cũ: ý của bài gốc đã bỏ đi và lý do (sai, lỗi thời, ngoài phạm vi), theo Instructions Bước 1. Người dùng duyệt danh sách này trước khi chép sang bài gốc.
+9. Viết lại bài cũ: ý của bài gốc đã bỏ đi và lý do (sai, lỗi thời, ngoài phạm vi). Người dùng duyệt danh sách này trước khi chép sang bài gốc.

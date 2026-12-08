@@ -1,7 +1,7 @@
 # QUY TẮC CHẤM BÀI HLB (BẢN RÚT GỌN CHO AGENT ĐÁNH GIÁ)
 
 Phiên bản: 02/12/2026. Rút từ `1_Project_Instructions_Auto_Blog_HLB.md` (Instructions; từ 30/11/2026 gồm file gốc ngắn và `quy_tac_blog/nghien_cuu.md`, `viet.md`, số mục giữ như cũ) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
-Mã nguồn: 1_Project_Instructions_Auto_Blog_HLB.md 553b24efe524; quy_tac_blog/nghien_cuu.md e6eaec194c26; quy_tac_blog/viet.md 4243f4b914bc; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 2fdabe3956c7
+Mã nguồn: 1_Project_Instructions_Auto_Blog_HLB.md 553b24efe524; quy_tac_blog/nghien_cuu.md a84a27884cf5; quy_tac_blog/viet.md 4243f4b914bc; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 914799b20239
 
 Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "quy_tac_cham.md làm từ bản Instructions/Knowledge cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
