@@ -13,7 +13,7 @@ doi chieu so lieu voi file CSV san pham, ma tieu chuan voi tieu_chuan_da_kiem.cs
 heading voi outline da chot va doan trung voi bai top SERP (tools/nghien_cuu.py). Chat luong noi dung do agent danh-gia-noi-dung (bai blog) hoac danh-gia-danh-muc (DM_*.md) danh gia.
 Ma thoat: 0 = khong co LOI, 1 = co LOI can sua, 2 = file sai cau truc.
 
-File DM_<slug>.md (noi dung danh muc, Agent Danh muc, 6_Agent_Danh_muc_HLB.md) kiem theo che do danh muc: khong co H1,
+File DM_<slug>.md (noi dung danh muc, Agent Danh muc, quy_tac_danh_muc.md) kiem theo che do danh muc: khong co H1,
 phan B chia [KHỐI TRÊN] / [KHỐI DƯỚI], khoi tren 80-150 tu co tu khoa chinh, model nhac trong bai phai thuoc danh muc
 (nghien_cuu/DM_<slug>/san_pham.json do tools/danh_muc.py doc ghi), link noi bo 2-6, khong link ve chinh danh muc.
 """
@@ -38,7 +38,7 @@ QUY_TAC = os.path.join(ROOT, "quy_tac_cham.md")
 NGUON_QUY_TAC = ("1_Project_Instructions_HLB.md", "quy_tac_blog/nghien_cuu.md", "quy_tac_blog/viet.md",
                  "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
 QUY_TAC_DM = os.path.join(ROOT, "quy_tac_cham_danh_muc.md")
-NGUON_QUY_TAC_DM = ("1_Project_Instructions_HLB.md", "6_Agent_Danh_muc_HLB.md", "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
+NGUON_QUY_TAC_DM = ("1_Project_Instructions_HLB.md", "quy_tac_danh_muc.md", "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
 DA_KIEM = os.path.join(ROOT, ".danh_gia", "_da_kiem.json")
 SITE_HOST = "denlednhaxuongcaocap.com"
 HOTLINES = {"0967569588", "02437918122"}

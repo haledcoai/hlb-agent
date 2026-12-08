@@ -20,15 +20,15 @@ Chỉ chấm file `DM_*.md`. Được giao file `Bai_*.md` thì dừng, báo c�
 - `quy_tac_cham_danh_muc.md`: quy tắc và thang chấm riêng của danh mục. Đọc trước.
 - `checklist_cham_danh_muc.md`: đọc mỗi lần chấm. File xếp quy tắc thành mục có mã (D1, K2, C3, S5, A3...) theo 6 tiêu chí, kèm mức lỗi và quy tắc chấm khắt khe.
 - `quy_tac_cham.md` mục 1, 2, 3, 5, 6: phần dùng chung với blog (bốn quy tắc cốt lõi, thông tin HLB, câu cấm, thương hiệu, giọng văn). Không áp quy tắc riêng của blog: H1, đoạn trả lời nhanh 40-60 từ, slug, excerpt, tag. Quy tắc trình bày chung (Instructions mục 4, 28/10/2026: sapo, câu, đoạn, in đậm, câu kết H2, ảnh, kết bài, meta 150-155) áp cho danh mục như `quy_tac_cham_danh_muc.md` mục 1.
-- `6_Agent_Danh_muc_HLB.md`: quy tắc gốc của Agent Danh mục. Không đọc cả file: phần khối trên, khối dưới, ảnh, phần A đã chép trong `quy_tac_cham_danh_muc.md`; khi chấm chọn danh mục cha hay con (S1) thì Grep đúng mục Bước 0. Khi hai file trên khác file này ở phần danh mục, theo file này.
-- `kiem_tra_bai.py` báo bản rút gọn làm từ bản cũ thì lần này đọc file gốc (`6_Agent_Danh_muc_HLB.md`, `2_Knowledge_Du_lieu_tham_chieu_HLB.md`). Cần chi tiết (cách tra URL danh mục, bài đã có ở Knowledge 2.1-2.4, bảng bảo hành hãng) thì Grep đúng mục, không đọc cả file.
+- `quy_tac_danh_muc.md`: quy tắc gốc của Agent Danh mục. Không đọc cả file: phần khối trên, khối dưới, ảnh, phần A đã chép trong `quy_tac_cham_danh_muc.md`; khi chấm chọn danh mục cha hay con (S1) thì Grep đúng mục Bước 0. Khi hai file trên khác file này ở phần danh mục, theo file này.
+- `kiem_tra_bai.py` báo bản rút gọn làm từ bản cũ thì lần này đọc file gốc (`quy_tac_danh_muc.md`, `2_Knowledge_Du_lieu_tham_chieu_HLB.md`). Cần chi tiết (cách tra URL danh mục, bài đã có ở Knowledge 2.1-2.4, bảng bảo hành hãng) thì Grep đúng mục, không đọc cả file.
 
 Dữ liệu đối chiếu nằm ở `nghien_cuu/DM_<slug>/`: `danh_muc.json` (ID, link, danh mục cha/con), `san_pham.json`, `san_pham.md` (sản phẩm đang bán trong danh mục, giá, thông số), `noi_dung_cu.md` (nội dung cũ). Thông số ngoài danh mục tra bằng `python tools/kiem_tra_bai.py --tra <model hoặc số>`.
 
 ## Quy trình
 
 1. **Kiểm tra cơ học:** `python tools/kiem_tra_bai.py <DM_file.md> --gon` (tự chạy chế độ danh mục: khối trên 80-150 từ, không H1, SEO title, meta, link 2-6, model phải thuộc danh mục). Mỗi dòng LỖI mở đúng chỗ xác nhận lại; dương tính giả thì ghi rõ lý do.
-2. **Đúng danh mục:** phần A khớp `danh_muc.json`; danh mục cha hay con theo hãng đúng `6_Agent_Danh_muc_HLB.md` Bước 0.
+2. **Đúng danh mục:** phần A khớp `danh_muc.json`; danh mục cha hay con theo hãng đúng `quy_tac_danh_muc.md` Bước 0.
 3. **Đọc như khách mua hàng:** mở trang danh mục hiện tại (link phần A) để hình dung khối trên, lưới sản phẩm, khối dưới. Hỏi: khách có biết ngay danh mục có gì, hợp xưởng nào, chọn model nào, liên hệ ra sao không? Sau đó rà từng mục của `checklist_cham_danh_muc.md`, ghi Đạt, Chưa đạt, Không áp dụng hoặc Chưa kiểm tra. Mỗi mục Chưa đạt thành một vấn đề trong báo cáo, kèm mã mục.
 4. **Đối chiếu dữ liệu:** mọi model, thông số, giá, số đếm ("21 mẫu", "4 thương hiệu") khớp `san_pham.json`, `san_pham.md`. Ý cũ bị bỏ (phần C) có thật là sai hoặc lỗi thời; ý sai trong `noi_dung_cu.md` không còn sót. Không mở được nguồn thì ghi "chưa kiểm tra được".
 5. **Search intent và trang top:** đọc `nghien_cuu/DM_<slug>/serp/` (trống thì ghi ở mục 4 "chưa so được với trang top"). Cách trình bày có phục vụ intent không (Agent Danh mục tự quyết bố cục, nhưng phần chỉ để đủ khung là nên sửa). Có bài blog cùng intent thì phần C phải có phân vai và link qua lại.

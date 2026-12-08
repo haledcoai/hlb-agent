@@ -15,7 +15,7 @@ Agent nhận bộ từ khóa, nghiên cứu SERP, lập outline gửi duyệt, v
 | quy_tac_blog/nghien_cuu.md, viet.md, sua.md | Phần riêng của bài blog: `nghien_cuu.md` (nhóm từ khóa, SERP, outline), `viet.md` (quy trình viết, sapo, kết bài, SEO, đầu ra), `sua.md` (sửa bài) |
 | 2_Knowledge_Du_lieu_tham_chieu_HLB.md | Thông tin HLB đã xác nhận (mục 1, 1.1), URL danh mục và bài Tư vấn, cách đọc trang sản phẩm, chuẩn SEO, checklist. Tải lên Project Knowledge |
 | 3_Bang_hoi_thong_tin_co_dinh_HLB.md | Bảng hỏi thông tin cố định (8 nhóm). Câu còn chờ: mục 9 dưới đây |
-| 6_Agent_Danh_muc_HLB.md | Quy tắc Agent Danh mục (27/10/2026): viết lại nội dung danh mục sản phẩm đã có, file `danh_muc/DM_<slug>.md`, chỉ đưa lên Trang nháp (từ 26/11/2026 Agent không ghi lên danh mục) |
+| quy_tac_danh_muc.md | Quy tắc Agent Danh mục (27/10/2026): viết lại nội dung danh mục sản phẩm đã có, file `danh_muc/DM_<slug>.md`, chỉ đưa lên Trang nháp (từ 26/11/2026 Agent không ghi lên danh mục) |
 | DIEU_PHOI.md, dieu_phoi/ | Quy trình Agent điều phối. `dieu_phoi/TRANG_THAI.md` (lịch, bảng đang dùng), `luu_tru.md` (từ khóa cũ, lịch cũ, lịch sử bảng), `danh_muc.md`, `xoa.md`, `tam_dung.md`, `anh.md`, `loi_dang_nhap.md` (phần hiếm dùng), `prompt_lich_phien_rieng.md` (prompt lịch cloud), `bang-dieu-phoi.html` (mã Bảng điều phối, sửa thì đăng lại bảng) |
 | dieu_phoi/*_len_bang.py, doi_chieu_bang.py | Đưa dữ liệu lên bảng: `outline_len_bang.py` (SERP, outline, có `--kiem`), `bai_len_bang.py`, `cham_len_bang.py`, `anh_len_bang.py` (ảnh chờ duyệt, bắt buộc `--tren-bang`); `doi_chieu_bang.py` so bảng với repo |
 | .claude/agents/agent-blog.md, agent-danh-muc.md | Agent con viết: nghiên cứu, viết, sửa bài blog và nội dung danh mục |
@@ -78,6 +78,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **Đổi tên file 6 (08/12/2026, người dùng chốt):** `6_Agent_Danh_muc_HLB.md` thành `quy_tac_danh_muc.md`, cho cùng kiểu với `quy_tac_blog/` (file 1 là quy tắc chung, mỗi loại nội dung có file quy tắc riêng). Sửa mọi chỗ trỏ, kể cả `kiem_tra_bai.py`, `bang-dieu-phoi.html`; nội dung không đổi.
 - **Rà file 6 (08/12/2026, người dùng chốt):** mục Ranh giới theo quy tắc 26/11 (chỉ Trang nháp, không ghi vào danh mục); chỗ trỏ cũ `viet.md` đổi sang file 1 mục 3, 4.2; cho Agent Danh mục đọc `nghien_cuu.md` Bước 1; số liệu lấy từ trang sản phẩm, CSV chỉ là mục lục; bỏ `[CẦN KIỂM TRA]` ở phần C; hotline trỏ về Knowledge mục 1; danh mục có 0 sản phẩm thì dừng, Agent Danh mục trả `CHUYEN_BLOG`, giao Agent Blog (thay quy tắc 05/11 "vẫn viết danh mục đề xuất khi chưa có sản phẩm"; sửa file 6, `agent-danh-muc.md`, `dieu_phoi/danh_muc.md`); rút đoạn trình bày chung lặp Bước 3; ghi chú quyền tài khoản chuyển sang `tools/HUONG_DAN_DANG_NHAP.md`.
 - **Checklist blog đổi tên (08/12/2026, người dùng chốt):** `checklist_cham_bai.md` thành `checklist_cham_blog.md`, đầu file ghi rõ chỉ dùng cho bài blog, ai dùng, tổng điểm; sửa mọi chỗ trỏ tới.
 - **Mã tiêu chuẩn lấy đúng thông tin sản phẩm (08/12/2026, người dùng chốt):** tiêu chuẩn sản phẩm đạt lấy đúng như trang sản phẩm, catalog, datasheet; không tra được thì bỏ, không ghi chú là không có, kể cả phần C (file 1 mục 4). Agent chấm không còn gợi ý `[CẦN KIỂM TRA]` cho mã tiêu chuẩn.

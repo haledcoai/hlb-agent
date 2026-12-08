@@ -15,7 +15,7 @@ HLB là đơn vị trung gian phân phối đèn LED nhà xưởng của nhiều
 | Dữ liệu tham chiếu: công ty, chính sách, URL danh mục, chuẩn SEO | `2_Knowledge_Du_lieu_tham_chieu_HLB.md` |
 | Danh sách file, việc dở, lịch sử thay đổi quy tắc | `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md` |
 | Quy trình Agent điều phối | `DIEU_PHOI.md`, rồi `dieu_phoi/TRANG_THAI.md` |
-| Viết nội dung danh mục sản phẩm | `6_Agent_Danh_muc_HLB.md` |
+| Viết nội dung danh mục sản phẩm | `quy_tac_danh_muc.md` |
 
 ## Cấu trúc thư mục
 

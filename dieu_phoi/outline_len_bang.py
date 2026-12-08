@@ -10,7 +10,7 @@ Dùng:
 Đọc nghien_cuu/<tên bài>/serp_bao_cao.md và outline_de_xuat.md, chép nguyên văn vào JSON: không qua tay AI
 nên outline trên bảng đúng bản Agent con viết. Với kết luận có lập outline (VIET_BLOG, VIET_DANH_MUC,
 CHUA_CO_DANH_MUC; mặc định theo tên file), outline phải đủ 9 mục
-(bài blog, quy_tac_blog/nghien_cuu.md Bước 2) hoặc 7 mục (danh mục, 6_Agent_Danh_muc_HLB.md Bước 2) và qua các phép kiểm
+(bài blog, quy_tac_blog/nghien_cuu.md Bước 2) hoặc 7 mục (danh mục, quy_tac_danh_muc.md Bước 2) và qua các phép kiểm
 máy đo được. Các kết luận khác chỉ cần serp_bao_cao.md, outline (nếu có) chép nguyên văn, không kiểm.
 """
 import argparse

@@ -1,9 +1,9 @@
 # QUY TẮC CHẤM NỘI DUNG DANH MỤC HLB (BẢN RÚT GỌN CHO AGENT ĐÁNH GIÁ DANH MỤC)
 
-Phiên bản: 28/10/2026. Dùng cho file `DM_<slug>.md` của Agent Danh mục, do agent `danh-gia-danh-muc` chấm. Agent này là Leader Content 7 năm kinh nghiệm, hiểu kỹ thuật chiếu sáng, technical SEO và kỹ thuật viết nội dung bán hàng (người dùng chốt 27/10/2026), rà từng mục của `checklist_cham_danh_muc.md` và chấm khắt khe theo quy tắc trong file đó. Rút từ `1_Project_Instructions_HLB.md` (quy tắc chung), `6_Agent_Danh_muc_HLB.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Các quy tắc dùng chung với bài blog (bốn quy tắc cốt lõi, thông tin HLB, câu cấm, thương hiệu, giọng văn) giữ nguyên như `quy_tac_cham.md` mục 1, 2, 3, 5, 6: đọc các mục đó ở `quy_tac_cham.md`, file này chỉ ghi phần khác. Khi file này khác file gốc, file gốc đúng.
-Mã nguồn: 1_Project_Instructions_HLB.md 0d4f07aa4a8d; 6_Agent_Danh_muc_HLB.md c89a8f3347f1; 2_Knowledge_Du_lieu_tham_chieu_HLB.md d6427bb93122
+Phiên bản: 28/10/2026. Dùng cho file `DM_<slug>.md` của Agent Danh mục, do agent `danh-gia-danh-muc` chấm. Agent này là Leader Content 7 năm kinh nghiệm, hiểu kỹ thuật chiếu sáng, technical SEO và kỹ thuật viết nội dung bán hàng (người dùng chốt 27/10/2026), rà từng mục của `checklist_cham_danh_muc.md` và chấm khắt khe theo quy tắc trong file đó. Rút từ `1_Project_Instructions_HLB.md` (quy tắc chung), `quy_tac_danh_muc.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Các quy tắc dùng chung với bài blog (bốn quy tắc cốt lõi, thông tin HLB, câu cấm, thương hiệu, giọng văn) giữ nguyên như `quy_tac_cham.md` mục 1, 2, 3, 5, 6: đọc các mục đó ở `quy_tac_cham.md`, file này chỉ ghi phần khác. Khi file này khác file gốc, file gốc đúng.
+Mã nguồn: 1_Project_Instructions_HLB.md 0d4f07aa4a8d; quy_tac_danh_muc.md c89a8f3347f1; 2_Knowledge_Du_lieu_tham_chieu_HLB.md d6427bb93122
 
-Ai sửa file 1, `6_Agent_Danh_muc_HLB.md` hoặc Knowledge thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc`.
+Ai sửa file 1, `quy_tac_danh_muc.md` hoặc Knowledge thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc`.
 
 ## 1. Khác bài blog
 
@@ -31,7 +31,7 @@ Ai sửa file 1, `6_Agent_Danh_muc_HLB.md` hoặc Knowledge thì sửa luôn fil
 
 - Mở bằng 1-2 câu dẫn, rồi các H2 đúng outline đã chốt (lệch là lỗi bắt buộc). Không nhảy cấp.
 - Cách trình bày phải phục vụ search intent (Agent quyết, không theo khung cứng): người tìm chọn mua thì có chỗ chọn model, giá, đặt hàng; phần chỉ để đủ khung mà không phục vụ intent là nên sửa (tiêu chí gon, chon_mua).
-- Đúng danh mục: danh mục cha hay con theo hãng chọn đúng `6_Agent_Danh_muc_HLB.md` Bước 0; từ khóa có tên hãng mà viết cho danh mục cha (hoặc ngược lại) là lỗi bắt buộc.
+- Đúng danh mục: danh mục cha hay con theo hãng chọn đúng `quy_tac_danh_muc.md` Bước 0; từ khóa có tên hãng mà viết cho danh mục cha (hoặc ngược lại) là lỗi bắt buộc.
 - Ngắn hơn bài blog, mỗi phần đúng phạm vi. Phần giải thích dài (cách tính số đèn, tiêu chuẩn độ rọi) chỉ tóm 1-2 câu rồi link sang bài blog. Chép lại cả đoạn bài blog là nên sửa.
 - Phương án hợp trường hợp phổ biến nói trước. Bảng so sánh dùng đúng sản phẩm trong danh mục, tối đa 5 cột, ô thiếu để "-", tiêu chí nhiều sản phẩm thiếu thì bỏ. Thông số không có nguồn bị bỏ khỏi bài, không placeholder, không câu "chưa công bố" (người dùng chốt 07/12/2026).
 - FAQ (nếu có) 3-5 câu, là H2 cuối trang (chốt 07/12/2026), chỉ hỏi điều phần trên chưa trả lời.

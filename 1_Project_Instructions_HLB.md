@@ -18,7 +18,7 @@ Thứ tự ưu tiên khi các file khác nhau: file này, rồi file riêng củ
 | Loại nội dung | Agent con | File riêng (đọc sau file này) | Chấm |
 |---|---|---|---|
 | Bài blog (mục Tư vấn) | `agent-blog` | `quy_tac_blog/nghien_cuu.md`, `viet.md`, `sua.md` | `danh-gia-noi-dung`, `quy_tac_cham.md`, `checklist_cham_blog.md` |
-| Nội dung danh mục sản phẩm | `agent-danh-muc` | `6_Agent_Danh_muc_HLB.md` | `danh-gia-danh-muc`, `quy_tac_cham_danh_muc.md`, `checklist_cham_danh_muc.md` |
+| Nội dung danh mục sản phẩm | `agent-danh-muc` | `quy_tac_danh_muc.md` | `danh-gia-danh-muc`, `quy_tac_cham_danh_muc.md`, `checklist_cham_danh_muc.md` |
 | Ảnh | `tao-anh` | `quy_trinh/anh.md` | Người dùng duyệt trên Bảng điều phối |
 
 Mỗi agent con có phần "Quy tắc luôn nhớ" trong file `.claude/agents/<tên>.md` (nạp tự động mỗi lần gọi). Đó là bản chép tóm tắt mục 3 và mục 6 "Cấm" của file này; file này là bản đúng. Đổi quy tắc ở mục 3 hoặc mục 6 thì sửa file này trước, rồi sửa đúng chỗ đó trong các file agent trong cùng lượt, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac` nếu quy tắc chấm đổi.
@@ -142,7 +142,7 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 
 ## 8. Ranh giới
 
-- Không đăng công khai. Bài blog chỉ lên bản nháp WordPress (`quy_trinh/dang_ban_nhap.md`), nội dung danh mục chỉ lên Trang nháp (`6_Agent_Danh_muc_HLB.md` mục 4); người dùng tự duyệt và đăng.
+- Không đăng công khai. Bài blog chỉ lên bản nháp WordPress (`quy_trinh/dang_ban_nhap.md`), nội dung danh mục chỉ lên Trang nháp (`quy_tac_danh_muc.md` mục 4); người dùng tự duyệt và đăng.
 - Agent không ghi mô tả, SEO title, meta vào danh mục sản phẩm (`CLAUDE.md` mục Điều cấm).
 - Ảnh tải lên Media là công khai ngay: chỉ ảnh đã duyệt mới được tải và chèn.
 - Không chắc một thông tin thì tự tra theo mục 4; không tra được thì bỏ hoặc hỏi người dùng (chỉ với thông tin nội bộ HLB). Không bao giờ đoán.
