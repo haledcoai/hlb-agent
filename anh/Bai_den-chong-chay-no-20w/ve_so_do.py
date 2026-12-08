@@ -245,11 +245,10 @@ def anh_10():
     m.luu(fig, THU_MUC, "nhan-den-chong-no-ky-hieu-ex-ip-chu-thich-tung-phan.jpg")
 
 
-# ---------- 11. So do bo tri 2 den 4 x 6 m ----------
+# ---------- 11. So do bo tri 3 den 4 x 6 m ----------
 def anh_11():
-    fig = m.luoi_bo_tri(6, 4, 2, 1, "Hai đèn 20W trong phòng 4 x 6 m",
-                        phu_de="Mặt bằng, hai đèn đặt đều theo chiều dài 6 m")
-    m.luu(fig, THU_MUC, "so-do-bo-tri-2-den-chong-no-20w-phong-4x6m.jpg")
+    fig = m.luoi_bo_tri(6, 4, 3, 1, "Ba đèn 20W trong phòng 4 x 6 m")
+    m.luu(fig, THU_MUC, "so-do-bo-tri-3-den-chong-no-20w-phong-4x6m.jpg")
 
 
 # ---------- 12. Dau cap chong no ----------

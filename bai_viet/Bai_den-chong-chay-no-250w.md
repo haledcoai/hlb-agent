@@ -15,14 +15,13 @@
 
 # Đèn chống cháy nổ 250W: hướng dẫn chọn đèn LED cho kho, xưởng
 
-Đèn chống cháy nổ 250W là mức công suất lớn của đèn chống nổ, dùng cho kho, xưởng trần cao có khí, hơi dung môi dễ cháy. Bài này là hướng dẫn chọn, không phải bảng xếp hạng. Bạn sẽ biết cách đọc nhãn Ex, chọn highbay hay đèn pha, tính công suất và hỏi gì khi mua.
+Đèn chống cháy nổ 250W là mức công suất lớn của đèn chống nổ, thường dùng cho kho, xưởng trần cao có khí, hơi dung môi dễ cháy trong không khí. Bài này là hướng dẫn chọn theo thông số và nhãn trên đèn, không phải bảng xếp hạng. Qua bài, bạn sẽ biết cách đọc nhãn Ex, chọn highbay hay đèn pha, tính công suất và hỏi gì khi mua.
 
-Trước khi chốt mẫu, bạn kiểm tra 4 điểm:
+Trước khi chốt mẫu, bạn kiểm tra 3 điểm:
 
-- **Công suất 250W** hợp khi trần cao hoặc cần độ rọi lớn.
-- **Dạng đèn:** highbay treo trần, đèn pha gắn tường hoặc cột.
-- **Ký hiệu Ex** ghi đúng model, khớp vùng nguy hiểm của khu lắp.
-- **Giấy chứng nhận** ghi đúng model đèn bạn mua.
+- **Công suất 250W** hợp khi trần cao hoặc cần độ rọi lớn, còn khu nhỏ thường cần mức thấp hơn.
+- **Dạng đèn** hợp vị trí lắp và hướng chiếu cần có: treo trần hay gắn tường, cột.
+- **Nhãn Ex** trên thân đèn, đọc theo phần cách chọn bên dưới, và giấy tờ đi kèm đúng model.
 
 ## Đèn chống cháy nổ 250W dùng khi nào và cho khu vực nào
 
@@ -54,13 +53,11 @@ Mẫu **Soho Lighting SH-HB5-250SMD** (hậu tố SMD trong tên model là loạ
 
 - Công suất 250W, đường kính 320 mm.
 - Cấp bảo vệ IP65, bảo hành 24 tháng.
-- Giá "Liên hệ", chưa công bố giá.
-
-Trang không công bố quang thông, điện áp, ký hiệu Ex, vật liệu và chứng nhận. Vì vậy bạn không nên mặc định mẫu này dùng được cho nhóm khí hay vùng nguy hiểm nào.
+- Giá "Liên hệ".
 
 Để so sánh, trang của nhà cung cấp Crown Extra (đọc ngày 07/12/2026) đăng dòng highbay chống nổ **GYD620** với thông số đầy đủ hơn. Trang đăng chung cả dòng, các mức 50-250W, không tách số theo từng công suất. Các thông tin chung gồm: ký hiệu Ex d e mb IIC T6 cho vùng 1, 2, 21, 22; IP66; vỏ hợp kim nhôm.
 
-Trang không ghi quang thông và số giấy chứng nhận. HLB không phân phối dòng này, chúng tôi nêu để bạn thấy một trang công bố ký hiệu Ex rõ ràng hơn hai mẫu Soho.
+HLB không phân phối dòng này, chúng tôi nêu để bạn có ví dụ về một ký hiệu Ex đầy đủ.
 
 [ẢNH: Đèn highbay chống nổ treo dưới kèo thép kho hóa chất, nhìn rõ nhãn thông số trên thân (ảnh minh họa, không phải ảnh của model Soho) | alt: Đèn highbay chống cháy nổ 250W treo dưới kèo kho | tên file: den-highbay-chong-chay-no-250w-kho-hoa-chat.jpg]
 
@@ -68,14 +65,13 @@ Trang không ghi quang thông và số giấy chứng nhận. HLB không phân p
 
 Đèn pha chống cháy nổ 250W gắn tường, cột hoặc khung giá, chiếu bồn bể, sân bãi và mặt bằng ngoài trời. Chùm sáng định hướng nên dễ chiếu tập trung vào một mặt, nhưng cũng dễ chói và để lại vùng tối sau vật cản. Cách chọn góc chiếu cho đèn pha chống nổ có trong bài [đèn pha chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-pha-chong-chay-no/).
 
-Mẫu **Soho Lighting SH-FL1EX-250W** trên trang bán hàng: công suất 250W, đường kính 330 mm, IP65, bảo hành 24 tháng, giá "Liên hệ". Cũng như mẫu highbay, trang không ghi quang thông, ký hiệu Ex, vật liệu.
+Mẫu **Soho Lighting SH-FL1EX-250W** trên trang bán hàng: công suất 250W, đường kính 330 mm, IP65, bảo hành 24 tháng, giá "Liên hệ".
+
 [ẢNH: Đèn pha chống nổ gắn trên cột thép chiếu về phía bồn chứa ngoài trời (ảnh minh họa, không phải ảnh của model Soho) | alt: Đèn pha chống cháy nổ 250W chiếu bồn chứa | tên file: den-pha-chong-chay-no-250w-chieu-bon-be.jpg]
 
 ### Bộ đèn chống nổ dùng bóng cao áp 250W và khi nào thay bằng LED
 
-Bộ đèn chống nổ dùng bóng cao áp 250W là vỏ chống nổ lắp bóng truyền thống (metal halide, sodium). Dạng này vẫn chạy ở nhiều nhà máy, nhưng bóng có tuổi thọ ngắn hơn bóng LED, tốn điện hơn và phải thay bóng định kỳ. Mỗi lần mở vỏ thay bóng trong khu nguy hiểm là một lần phát sinh rủi ro.
-
-Bạn cũng hay gặp tên "BCD 250" trên các trang bán hàng. Đó thường là mã vỏ bộ đèn, số 250 không phải lúc nào cũng là công suất của đèn LED. Vì vậy hãy xem công suất ghi trên bóng hoặc trên nhãn thay vì chỉ nhìn tên mẫu. Chi tiết về loại bộ đèn này nằm ở bài [đèn cao áp chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-cao-ap-chong-chay-no/).
+Bộ đèn chống nổ dùng bóng cao áp 250W là vỏ chống nổ lắp bóng truyền thống (metal halide, sodium). Dạng này vẫn chạy ở nhiều nhà máy, nhưng bóng có tuổi thọ ngắn hơn bóng LED, tốn điện hơn và phải thay bóng định kỳ. Mỗi lần mở vỏ thay bóng trong khu nguy hiểm là một lần phát sinh rủi ro. Chi tiết về loại bộ đèn này nằm ở bài [đèn cao áp chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-cao-ap-chong-chay-no/).
 
 Ví dụ ước tính điện năng, chạy 16 giờ mỗi ngày, 26 ngày mỗi tháng. Công suất cả bộ cao áp gồm chấn lưu giả định là 280W, không phải số công bố:
 
@@ -104,7 +100,7 @@ Việt Nam có TCVN 10888-0 và TCVN 10888-1 tương đương phần 0 và phầ
 - **Cấp nhiệt độ:** T1 đến T6, cho biết nhiệt độ bề mặt cao nhất của đèn. Nhiệt độ này phải thấp hơn nhiệt độ tự bốc cháy của chất có trong khu.
 - **Mức bảo vệ thiết bị:** chữ cuối như "Gb" cho biết đèn dùng được ở vùng nào.
 
-Bảng đầy đủ các ký hiệu có ở bài [tiêu chuẩn đèn chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/tieu-chuan-den-chong-chay-no/). Chúng tôi không gán ký hiệu Ex cho mẫu nào ở trên, vì trang bán hàng không công bố. Khi mua, bạn xin bản sao giấy chứng nhận ghi đúng ký hiệu Ex của model.
+Bảng đầy đủ các ký hiệu có ở bài [tiêu chuẩn đèn chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/tieu-chuan-den-chong-chay-no/).
 
 [ẢNH: Sơ đồ giải thích từng phần của ký hiệu Ex trên nhãn đèn chống nổ | alt: Cách đọc ký hiệu Ex trên nhãn đèn chống cháy nổ | tên file: cach-doc-ky-hieu-ex-tren-nhan-den-chong-no.jpg]
 
@@ -126,22 +122,22 @@ Giả định (ước tính ban đầu):
 
 - Kho 20 x 30 m, diện tích S = 600 m², trần cao, đèn treo cao.
 - Giả sử cần độ rọi trung bình E = 200 lux (giả định, không phải giá trị trích từ tiêu chuẩn).
-- Hệ số sử dụng UF = 0,8, hệ số duy trì MF = 0,8 (giả định, xưởng nhiều bụi nên lấy thấp hơn).
+- Hệ số sử dụng UF = 0,8 (giả định). Hệ số duy trì MF = 0,7: kho hàng có bụi mức trung bình, và đèn trong khu nguy hiểm không lau thường xuyên được.
 - Quang thông mỗi đèn là **giả định minh họa**, không phải của model nào: 250W cho 30.000 lm, 150W cho 18.000 lm.
 
 Tính theo công thức N = (E x S) / (Φ x UF x MF):
 
-1. Tổng quang thông cần có: (200 x 600) / (0,8 x 0,8) = 187.500 lm.
-2. Dùng đèn 250W: 187.500 / 30.000 = 6,25, làm tròn lên **7 bộ**, tổng công suất 7 x 250W = 1.750W.
-3. Dùng đèn 150W: 187.500 / 18.000 = 10,42, làm tròn lên **11 bộ**, tổng công suất 11 x 150W = 1.650W.
+1. Tổng quang thông cần có: (200 x 600) / (0,8 x 0,7) = 214.286 lm.
+2. Dùng đèn 250W: 214.286 / 30.000 = 7,14, làm tròn lên **8 bộ**, tổng công suất 8 x 250W = 2.000W.
+3. Dùng đèn 150W: 214.286 / 18.000 = 11,9, làm tròn lên **12 bộ**, tổng công suất 12 x 150W = 1.800W.
 
 Theo kinh nghiệm thiết kế phổ biến: ít bộ 250W thì ít điểm đấu nối trong khu nguy hiểm. Đổi lại, sàn giữa các bộ dễ tối hơn và một bộ hỏng thì mất nhiều sáng hơn.
 
-Nhiều bộ 100W-150W phủ đều hơn, nhưng phải đi thêm cáp và đầu cáp chống nổ. Bạn thay quang thông giả định bằng quang thông ghi trên nhãn của đúng model, vì hai mẫu Soho ở trên chưa công bố quang thông nên chưa tính được cho mẫu thật.
+Nhiều bộ 100W-150W phủ đều hơn, nhưng phải đi thêm cáp và đầu cáp chống nổ. Bạn thay quang thông giả định bằng quang thông ghi trên nhãn của đúng model.
 
 Kết quả trên chỉ để ước lượng ban đầu. Số lượng và vị trí chính xác cần tính bằng phần mềm mô phỏng (ví dụ DIALux) theo mặt bằng, màu tường và vị trí kệ thật. Giá trị độ rọi theo công việc bạn tra trong bảng của TCVN 7114-1:2008 rồi thay vào công thức thay cho mức 200 lux giả định.
 
-[ẢNH: Sơ đồ mặt bằng kho 20 x 30 m bố trí 7 bộ đèn theo hai hàng so le (ảnh minh họa) | alt: Sơ đồ bố trí đèn chống cháy nổ 250W trong kho 20 x 30 m | tên file: so-do-bo-tri-7-den-chong-no-kho-20x30m.jpg]
+[ẢNH: Sơ đồ mặt bằng kho 20 x 30 m bố trí 8 bộ đèn theo hai hàng so le, mỗi hàng 4 bộ (ảnh minh họa) | alt: Sơ đồ bố trí đèn chống cháy nổ 250W trong kho 20 x 30 m | tên file: so-do-bo-tri-8-den-chong-no-kho-20x30m.jpg]
 
 Chọn xong loại đèn và số bộ, bước tiếp theo là dự trù chi phí và hỏi nhà cung cấp đủ giấy tờ.
 
@@ -151,17 +147,17 @@ Giá đèn chống cháy nổ 250W phụ thuộc hãng, ký hiệu Ex, chứng n
 
 Để có mốc tham khảo, dòng Crown Extra GYD620 nói ở trên đăng khoảng 80-130 USD trên trang của nhà cung cấp (đọc ngày 07/12/2026), chưa tách theo công suất. Đây không phải giá bán tại Việt Nam.
 
-Trước khi đặt hàng, bạn dùng bảng dưới để hỏi nhà cung cấp. Cột "Soho" ghi thông tin hai mẫu đã đọc trên trang bán hàng ngày 25/11/2026:
+Trước khi đặt hàng, bạn dùng bảng dưới để hỏi nhà cung cấp:
 
-| Nên hỏi | Vì sao | SH-HB5-250SMD | SH-FL1EX-250W |
-|---|---|---|---|
-| Ký hiệu Ex đúng model | Khớp vùng nguy hiểm | Chưa công bố | Chưa công bố |
-| Bản sao giấy chứng nhận | Chứng minh ghi đúng model | Chưa công bố | Chưa công bố |
-| Quang thông (lm) | Tính số bộ cần dùng | Chưa công bố | Chưa công bố |
-| Cấp IP | Hợp bụi, nước | IP65 | IP65 |
-| Bảo hành | So sánh giữa các nhà cung cấp | 24 tháng | 24 tháng |
-| Giá | So sánh báo giá | "Liên hệ" | "Liên hệ" |
-| Thời gian giao | Lên kế hoạch lắp | Hỏi nhà cung cấp | Hỏi nhà cung cấp |
+| Nên hỏi | Vì sao |
+|---|---|
+| Ký hiệu Ex đúng model | Khớp vùng nguy hiểm, nhóm khí, cấp nhiệt độ |
+| Bản sao giấy chứng nhận | Chứng minh ghi đúng model |
+| Quang thông (lm) | Tính số bộ cần dùng |
+| Cấp IP | Hợp bụi, nước |
+| Bảo hành | So sánh giữa các nhà cung cấp |
+| Giá | So sánh báo giá cùng điều kiện |
+| Thời gian giao | Lên kế hoạch lắp |
 
 [ẢNH: Bảng kiểm các câu hỏi cần hỏi nhà cung cấp trước khi mua đèn chống nổ, đặt cạnh giấy chứng nhận (ảnh minh họa) | alt: Bảng kiểm hỏi nhà cung cấp khi mua đèn chống cháy nổ 250W | tên file: bang-kiem-hoi-nha-cung-cap-den-chong-no-250w.jpg]
 
@@ -179,66 +175,53 @@ Việc đấu nối và kiểm tra trong vùng nguy hiểm nên giao cho thợ �
 
 [ẢNH: Thợ điện siết đầu cáp chống nổ trên thân bộ đèn trước khi đóng nắp (ảnh minh họa) | alt: Siết đầu cáp khi lắp đèn chống cháy nổ 250W | tên file: siet-dau-cap-khi-lap-den-chong-no-250w.jpg]
 
-Nắm được cách chọn và lắp, phần dưới trả lời nhanh các câu bạn hay hỏi nhà cung cấp.
-
-## Câu hỏi thường gặp về đèn chống cháy nổ 250W
-
-**Đèn chống cháy nổ 250W giá khoảng bao nhiêu?**
-
-Giá thay đổi theo hãng, ký hiệu Ex và số lượng. Hai mẫu Soho đọc ngày 25/11/2026 chỉ ghi "Liên hệ", còn dòng Crown Extra GYD620 đăng khoảng 80-130 USD, chưa tách theo công suất, không phải giá bán tại Việt Nam (ngày 07/12/2026). Bạn nên xin báo giá kèm bản sao giấy chứng nhận và so cùng điều kiện.
-
-**Đèn LED nhà xưởng 250W thường có thay đèn chống nổ được không?**
-
-Không. Nếu khu của bạn có phân vùng nguy hiểm. Đèn nhà xưởng thường không có ký hiệu Ex, dù IP có cao. Khi khu không có khí, hơi hay bụi dễ cháy, bạn xem [đèn LED nhà xưởng 250W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/) là phương án đơn giản hơn.
-
-**Nên chọn đèn highbay hay đèn pha chống cháy nổ 250W?**
-
-Chọn highbay khi lắp dưới trần hoặc kèo cần phủ sáng xuống sàn, chọn đèn pha khi gắn tường, cột để chiếu một mặt cụ thể như bồn bể, sân bãi. Dù chọn dạng nào, bạn vẫn đối chiếu chiều cao lắp và vùng nguy hiểm của khu với ký hiệu Ex trên nhãn trước khi chốt mẫu.
-
-**Đèn chống cháy nổ 250W chạy 2 ca tốn bao nhiêu điện mỗi tháng?**
-
-Khoảng 104 kWh, tương đương khoảng 208.000 đồng mỗi bộ theo đơn giá giả định 2.000 đồng/kWh (250W, 16 giờ mỗi ngày, 26 ngày mỗi tháng, chưa tính hao hụt driver). Bạn thay bằng đơn giá trong hợp đồng điện của nhà máy.
+Nắm được cách chọn và lắp, phần kế tiếp gợi ý chọn đèn theo từng khu vực.
 
 ## Chọn đèn chống cháy nổ 250W theo từng khu vực
 
-Đèn chống cháy nổ 250W hợp với khu có khí, hơi dễ cháy cần chiếu sáng diện rộng. Điểm quyết định không nằm ở công suất mà ở ký hiệu Ex khớp vùng nguy hiểm và giấy chứng nhận ghi đúng model. Gợi ý theo khu:
+Đèn chống cháy nổ 250W hợp với khu có khí, hơi dễ cháy cần chiếu sáng diện rộng. Điểm quyết định không nằm ở công suất mà ở ký hiệu Ex khớp vùng nguy hiểm. Gợi ý theo khu:
 
-- **Kho, xưởng trần cao:** chọn highbay, tính số bộ theo quang thông ghi trên nhãn.
+- **Kho, xưởng trần cao:** chọn highbay.
 - **Bồn bể, sân bãi, mặt tường:** chọn đèn pha, chú ý góc chiếu và vùng tối sau vật cản.
 - **Xưởng đang dùng bộ đèn bóng cao áp:** cân nhắc thay bằng LED khi bạn tính được độ rọi đủ ở công suất phù hợp.
-- **Khu nhỏ, trần thấp:** các mức công suất thấp hơn thường hợp hơn 250W.
 
-Giữa các hãng, bạn chọn mẫu có ký hiệu Ex đúng vùng, thông số và giấy tờ công bố rõ. Chúng tôi không kết luận hãng nào hơn.
+Giữa các hãng, bạn chọn mẫu theo ký hiệu Ex đúng vùng. Chúng tôi không kết luận hãng nào hơn.
 
 Bạn gửi HLB loại khu vực, kích thước khu và chiều cao lắp qua [trang Liên hệ](https://denlednhaxuongcaocap.com/lien-he/) hoặc hotline, Zalo 0967569588. Chúng tôi gợi ý công suất, số lượng và cách bố trí cho đèn chống cháy nổ 250W.
+
+## Câu hỏi thường gặp về đèn chống cháy nổ 250W
+
+### Đèn LED nhà xưởng 250W thường có thay đèn chống nổ được không?
+
+Không. Đèn nhà xưởng thường không có ký hiệu Ex, dù cấp IP cao, nên không dùng thay đèn chống nổ ở khu có phân vùng nguy hiểm. Khi khu không có khí, hơi hay bụi dễ cháy, bạn xem [đèn LED nhà xưởng 250W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-250w/) là phương án đơn giản hơn.
+
+### Nhãn T4 và T6 khác nhau thế nào khi chọn đèn?
+
+Theo bộ IEC 60079, T4 giới hạn nhiệt độ bề mặt đèn tối đa 135 độ C, T6 tối đa 85 độ C. Số T càng lớn thì bề mặt đèn càng mát, nên T6 hợp khu có chất bốc cháy ở nhiệt độ thấp. Bạn lấy nhiệt độ tự bốc cháy trong bảng dữ liệu an toàn của hóa chất để đối chiếu với cấp T của đèn.
+
+### Khu có hydro hoặc axetylen thì chọn đèn nhóm khí nào?
+
+Chọn đèn nhóm IIC. Nhóm khí được phân theo khí đại diện: IIC là hydro và axetylen, IIB là etylen, IIA là propan. Bạn xác nhận khí cụ thể trong khu với đơn vị thiết kế hoặc bộ phận an toàn trước khi chọn.
+
+
 # C. GHI CHÚ CHO NGƯỜI DUYỆT
 
-**1. Placeholder (phần B)**
-
-Phần B không còn [CẦN BỔ SUNG] hay [CẦN KIỂM TRA]. Cách xử lý 8 chỗ cũ (07/12/2026, theo quy tắc tự tra trước, hỏi sau):
-
-| Chỗ cũ | Xử lý |
-|---|---|
-| Catalogue highbay 250W | Dữ liệu công khai: đã tra, thêm dòng Crown Extra GYD620 (trang nhà cung cấp, đăng chung cả dòng 50-250W; nguồn mục 2) |
-| Catalogue đèn pha 250W | Đã tra 2M EXLP8260-250 và Crown Extra, không có trang công khai đủ thông số 250W (PDF 2M không đọc được, trang 2M không ghi thông số riêng). Bỏ placeholder, giữ ví dụ Soho |
-| Bảng "3W" trên SH-FL1EX-250W | Đã mở lại trang: bảng chi phí mẫu chung, 3 cột giống nhau, 3W/160.000 đ/"274 kg", không khớp 250W. Không dùng, đã xóa khỏi thân bài, chỉ ghi ở phần C |
-| Mã IEC 60079, TCVN | Dùng mã trong `tieu_chuan_da_kiem.csv`: IEC 60079 phần 0, 1, 7, 10-1; TCVN 10888-0, 10888-1. Không ghi năm |
-| Bảng lux kho hóa chất TCVN 7114-1:2008 | Đã thử mở văn bản (thuvien.rangdong.com.vn), ECONNREFUSED. Không trích lux; ví dụ 200 lux ghi "giả định, không phải giá trị trích từ tiêu chuẩn", bài chỉ dẫn người đọc tra bảng |
-| Trọng lượng từng model | Quan trọng vừa phải: trang GYD620 ghi 8 kg không theo công suất nên không dùng; bài chỉ dặn hỏi trọng lượng đúng model |
-| Giá, khoảng giá 250W | Dòng GYD620 đăng 80-130 USD (trang nhà cung cấp, chưa tách theo công suất, ngày 07/12/2026), bài ghi rõ không phải giá Việt Nam. Đã tìm giá bán lẻ ở Việt Nam, không có nguồn công khai cho 250W Ex |
-| HLB có nhận báo giá dự án không | Thông tin nội bộ, bỏ placeholder, CTA viết trung lập (mời gửi thông tin để tư vấn công suất, số lượng, bố trí). Câu hỏi nội bộ ở mục 8 |
+**1. Đã sửa theo quy tắc 07/12/2026 (lượt 08/12/2026)**
+- FAQ chuyển xuống cuối bài, sau kết bài; còn 3 câu (bỏ câu giá, highbay hay đèn pha, điện năng vì thân bài đã trả lời; thêm câu cấp T và nhóm khí).
+- Bỏ các câu "chưa công bố" về Soho (đã mở lại trang ledmart 08/12/2026, chỉ có công suất, kích thước, IP65, bảo hành 24 tháng); bảng câu hỏi khi mua bỏ hai cột Soho; bỏ đoạn "BCD 250" vì không kiểm được nguồn.
+- Ví dụ kho 20 x 30 m dùng MF 0,7 (kho bụi trung bình, Knowledge 8.2): 214.286 lm, 8 bộ 250W (2.000W) hoặc 12 bộ 150W (1.800W).
+- Bỏ lặp ý chứng nhận, ký hiệu Ex, quang thông, giá không phải giá Việt Nam.
 
 **2. Nguồn đã dùng** (đọc ngày 25/11/2026, theo xác minh của outline; không đặt link trong bài)
 - Soho Lighting SH-HB5-250SMD: https://ledmart.vn/den-led-highbay-phong-chay-no-250w-soholighting-sh-hb5-250smd.html (250W, D320 mm, IP65, bảo hành 24 tháng, giá "Liên hệ"). Là trang bán hàng, không phải trang hãng, và HLB không phân phối mẫu này.
 - Soho Lighting SH-FL1EX-250W: https://ledmart.vn/den-pha-phong-chay-no-250w-soholighting-sh-fl1ex-250w.html (250W, D330 mm, IP65, bảo hành 24 tháng, giá "Liên hệ").
-- Crown Extra GYD620: https://www.crownextra.com/sale-53487531-250w-explosion-proof-led-high-bay-light-atex-certified-ex-d-e-mb-iic-t6-ip66-waterproof.html, đọc 07/12/2026. Trang đăng chung cả dòng (công suất 50-250W), chỉ ghi Brand Name "CROWN EXTRA", nhiều khả năng là nhà cung cấp trên sàn B2B nên bài không gọi là "hãng". Bài chỉ dùng Ex d e mb IIC T6 vùng 1, 2, 21, 22, IP66, hợp kim nhôm và khoảng giá 80-130 USD (chưa tách theo công suất). Không dùng 8 kg, 125-130 lm/W vì không gắn riêng cho 250W; không tính quang thông. Trang ghi điện áp mâu thuẫn nên bài không nêu điện áp; không có quang thông, số giấy chứng nhận, bảo hành.
+- Crown Extra GYD620: https://www.crownextra.com/sale-53487531-250w-explosion-proof-led-high-bay-light-atex-certified-ex-d-e-mb-iic-t6-ip66-waterproof.html, đọc 07/12/2026. Trang đăng chung cả dòng (công suất 50-250W), chỉ ghi Brand Name "CROWN EXTRA", nhiều khả năng là nhà cung cấp trên sàn B2B nên bài không gọi là "hãng". Bài chỉ dùng Ex d e mb IIC T6 vùng 1, 2, 21, 22, IP66, hợp kim nhôm và khoảng giá 80-130 USD (chưa tách theo công suất). Không dùng 8 kg, 125-130 lm/W vì không gắn riêng cho 250W; không tính quang thông. Bài không nêu điện áp, quang thông, số giấy chứng nhận, bảo hành.
 - Ledmart SH-FL1EX-250W mở lại 07/12/2026: trang có bảng chi phí ghi 3W, là bảng mẫu chung không khớp 250W (trang SH-HB5 cũng có bảng này), bài chỉ lấy khối thông số sản phẩm.
 - Tiêu chuẩn Ex lấy từ `tieu_chuan_da_kiem.csv` (IEC 60079-0, -1, -7, -10-1; TCVN 10888-0:2015, 10888-1:2015; ngày kiểm 07/12/2026).
 - CSV `du_lieu_san_pham_HLB_25-11-2026.csv`: 0 model chống nổ, website HLB chưa có danh mục hay sản phẩm chống nổ.
 - Cấp IP theo TCVN 4255:2025 / IEC 60529:2013 và độ rọi theo TCVN 7114-1:2008 (`tieu_chuan_da_kiem.csv`). Bài không trích giá trị lux từ tiêu chuẩn.
-- "BCD 250 thường là mã vỏ": dựa vào kết quả SERP (hasoco.vn, elmall.vn, shopee.vn) mà phiên này không mở được, nên đoạn viết thận trọng, người duyệt cân nhắc.
 
-Phép tính đã kiểm bằng Python: 200 x 600 / 0,64 = 187.500 lm; 187.500 / 30.000 = 6,25 (7 bộ, 1.750W); 187.500 / 18.000 = 10,42 (11 bộ, 1.650W); 280 x 16 x 26 / 1.000 = 116,48 kWh; 250 x 16 x 26 / 1.000 = 104 kWh, chênh 12,48 kWh; 104 x 2.000 = 208.000 đồng.
+Phép tính đã kiểm bằng Python: 200 x 600 / (0,8 x 0,7) = 214.286 lm; 214.286 / 30.000 = 7,14 (8 bộ, 2.000W); 214.286 / 18.000 = 11,9 (12 bộ, 1.800W); 280 x 16 x 26 / 1.000 = 116,48 kWh; 250 x 16 x 26 / 1.000 = 104 kWh, chênh 12,48 kWh.
 
 **3. Link chưa xác minh:** không có. 5 link nội bộ đã kiểm HTTP 200 ngày 25/11/2026 theo outline: /tu-van/tieu-chuan-den-chong-chay-no/, /tu-van/den-led-highbay-chong-chay-no/, /tu-van/den-pha-chong-chay-no/, /tu-van/den-cao-ap-chong-chay-no/, danh mục /den-led-nha-xuong-250w/, thêm trang /lien-he/ ở CTA. Không có link ngoài.
 
@@ -252,9 +235,9 @@ Phép tính đã kiểm bằng Python: 200 x 600 / 0,64 = 187.500 lm; 187.500 / 
 | /tu-van/den-pha-chong-chay-no/ (4018) | Đoạn đèn pha 250W | đèn pha chống cháy nổ 250W |
 | /tu-van/den-led-chong-chay-no-100w/ (3874) | Phần chọn công suất | đèn chống nổ 250W |
 
-**5. Ảnh cần chuẩn bị:** 9 vị trí [ẢNH], đều là ảnh minh họa hoặc sơ đồ. Ảnh ở H3 highbay và đèn pha không dùng ảnh gắn tên Soho (không có nguồn ảnh model); ghi "(ảnh minh họa)" trên chú thích. Sơ đồ Ex, IP, bố trí 7 bộ có thể vẽ.
+**5. Ảnh cần chuẩn bị:** 9 vị trí [ẢNH], đều là ảnh minh họa hoặc sơ đồ. Ảnh ở H3 highbay và đèn pha không dùng ảnh gắn tên Soho (không có nguồn ảnh model); ghi "(ảnh minh họa)" trên chú thích. Sơ đồ Ex, IP, bố trí 8 bộ có thể vẽ.
 
-**6. Schema:** Article và FAQPage (4 câu).
+**6. Schema:** Article và FAQPage (3 câu).
 
 **7. Ghi chú nguồn giá:** bài không dùng các mức giá cũ của bài trước vì không có nguồn và ngày kiểm tra.
 

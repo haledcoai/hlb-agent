@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-04T06:26; lý do: góp ý ngày 04/12/2026. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-08T08:44; lý do: Người dùng chốt 07/12/2026: FAQ là H2 cuối bài; bỏ câu FAQ trùng thân bài (08/12). Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 # Top 10 đèn chống cháy nổ 0.6m đang lên Google và cách chọn
 ## Cách chúng tôi lập danh sách đèn chống cháy nổ 0.6m
@@ -20,9 +20,8 @@
 ### Đọc nhãn Ex, IP và hồ sơ chứng nhận
 ### Ví dụ tính số bộ cho phòng nhỏ
 ### Lỗi hay gặp khi mua và lắp
+## Chọn đèn chống cháy nổ 0.6m theo từng trường hợp
 ## Câu hỏi thường gặp (FAQ)
 ### Đèn chống cháy nổ 0.6m thay bóng tuýp huỳnh quang thường được không?
 ### Đèn chống cháy nổ 0.6m 9W, 20W sáng cỡ nào, chiếu được bao nhiêu mét vuông?
 ### Đèn chống cháy nổ 0.6m có dùng được nơi ẩm, ngoài trời không?
-### Làm sao biết bộ đèn 0.6m có đúng chiều dài và đủ hồ sơ chứng nhận?
-## Chọn đèn chống cháy nổ 0.6m theo từng trường hợp

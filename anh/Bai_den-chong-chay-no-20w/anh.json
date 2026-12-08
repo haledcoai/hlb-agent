@@ -222,26 +222,24 @@
       "chu_thich_da_ghi": "Cách đọc từng phần của một nhãn Ex và IP ví dụ, không phải nhãn của model nào"
     },
     {
-      "ten": "so-do-bo-tri-2-den-chong-no-20w-phong-4x6m.jpg",
-      "file": "anh/Bai_den-chong-chay-no-20w/so-do-bo-tri-2-den-chong-no-20w-phong-4x6m.jpg",
+      "ten": "so-do-bo-tri-3-den-chong-no-20w-phong-4x6m.jpg",
+      "file": "anh/Bai_den-chong-chay-no-20w/so-do-bo-tri-3-den-chong-no-20w-phong-4x6m.jpg",
       "nguon": "python",
-      "alt": "Sơ đồ bố trí 2 đèn chống cháy nổ 20W trong phòng 4 x 6 m",
-      "chu_thich": "Mặt bằng ước lượng hai đèn 20W trong phòng 4 x 6 m; vị trí chính xác cần tính bằng DIALux.",
+      "alt": "Sơ đồ bố trí 3 đèn chống cháy nổ 20W trong phòng 4 x 6 m",
+      "chu_thich": "Mặt bằng ước lượng ba đèn 20W đặt đều theo chiều dài 6 m trong phòng 4 x 6 m, cách nhau 2 m.",
       "mo_ta_media": "",
-      "mo_ta": "Sơ đồ bố trí 2 đèn 20W trong phòng 4 x 6 m",
+      "ghi_chu_duoi_anh": "Ước tính để hình dung, vị trí chính xác cần tính bằng DIALux.",
+      "mo_ta": "Sơ đồ bố trí 3 đèn 20W trong phòng 4 x 6 m",
       "url_website": null,
-      "media_id": 8594,
+      "media_id": null,
       "dai_dien": false,
-      "ghi_chu": "Sơ đồ vẽ bằng Python từ ví dụ trong bài (2 đèn, phòng 24 m2).",
+      "ghi_chu": "Sơ đồ vẽ bằng Python từ ví dụ trong bài (3 đèn 2.000 lm, MF 0,7, phòng 24 m2).",
       "prompt": "",
       "tac_gia": "",
       "url_nguon": "",
       "kieu": "so-do",
-      "trang_thai": "duyet",
-      "ghi_chu_duyet": "",
-      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-bo-tri-2-den-chong-no-20w-phong-4x6m.jpg",
-      "sha_da_tai": "0e43f538957b842c6364623dbd277402f9b8423317c7a715dae07f9b0d0ed2ef",
-      "chu_thich_da_ghi": "Mặt bằng ước lượng hai đèn 20W trong phòng 4 x 6 m; vị trí chính xác cần tính bằng DIALux"
+      "ly_do_doi_ten": "",
+      "trang_thai": "cho_duyet"
     }
   ]
 }
