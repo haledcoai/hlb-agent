@@ -60,7 +60,7 @@ Khi chọn đèn nhà xưởng theo chiều cao trần, điều cần nhớ là 
 
 ### Bảng chọn nhanh công suất và góc chiếu theo chiều cao lắp
 
-Bảng sau là khoảng tham khảo phổ biến khi tư vấn cho nhà xưởng mặt bằng rộng, độ rọi mục tiêu khoảng 200-300 lux. Đèn giả định có hiệu suất chiếu sáng (lượng ánh sáng trên mỗi watt, xem bước 3) khoảng 130 lm/W. Đây không phải tiêu chuẩn, số lượng và công suất chính xác cần tính theo mặt bằng thực tế.
+Bảng sau là khoảng tham khảo phổ biến khi tư vấn cho nhà xưởng mặt bằng rộng, độ rọi mục tiêu khoảng 200-300 lux. Đèn giả định có hiệu suất phát quang (lượng ánh sáng trên mỗi watt, giải thích ở bước 3) khoảng 130 lm/W. Đây không phải tiêu chuẩn, số lượng và công suất chính xác cần tính theo mặt bằng thực tế.
 
 | Chiều cao lắp | Công suất gợi ý mỗi đèn | Góc chiếu | Kiểu đèn phù hợp |
 |---|---|---|---|
@@ -78,11 +78,11 @@ Góc chiếu hẹp (60 độ) gom ánh sáng thành chùm, giúp ánh sáng đi 
 
 Làm ngược lại đều có hậu quả. Dùng góc 120 độ cho trần 10 m thì phần lớn ánh sáng rơi lên tường và kệ cao, sàn bị thiếu sáng. Dùng góc 60 độ cho trần 5 m thì dưới mỗi đèn có một vệt sáng tròn, giữa hai đèn bị tối, buộc phải lắp dày hơn mức cần.
 
-## Bước 3: Xem quang thông và hiệu suất chiếu sáng thay vì chỉ nhìn số W
+## Bước 3: Xem quang thông và hiệu suất phát quang thay vì chỉ nhìn số W
 
-Số W chỉ cho biết đèn tiêu thụ bao nhiêu điện, không cho biết đèn sáng bao nhiêu. Thứ quyết định độ sáng là quang thông (đơn vị lm, tổng lượng ánh sáng đèn phát ra). Tỷ lệ giữa hai số này gọi là hiệu suất chiếu sáng (lm/W), cho biết mỗi watt điện tạo ra bao nhiêu ánh sáng.
+Số W chỉ cho biết đèn tiêu thụ bao nhiêu điện, không cho biết đèn sáng bao nhiêu. Thứ quyết định độ sáng là quang thông (đơn vị lm, tổng lượng ánh sáng đèn phát ra). Tỷ lệ giữa hai số này gọi là hiệu suất phát quang (lm/W), cho biết mỗi watt điện tạo ra bao nhiêu ánh sáng.
 
-Ví dụ, đèn BUFO4-150 có quang thông công bố 19.500 lm, tức hiệu suất khoảng 130 lm/W (tính từ thông số công bố). Giả sử một đèn 150W khác chỉ đạt 100 lm/W, quang thông ước tính 15.000 lm. Để đạt cùng độ rọi trên cùng diện tích, đèn thứ hai cần nhiều hơn khoảng 30% số đèn, kéo theo thêm tiền điện, thêm điểm treo và thêm chi phí lắp đặt.
+Ví dụ, đèn BUFO4-150 có quang thông công bố 19.500 lm, tức hiệu suất khoảng 130 lm/W (tính từ thông số công bố). Giả sử một đèn 150W khác chỉ đạt 100 lm/W, quang thông ước tính 15.000 lm. Để đạt cùng độ rọi trên cùng diện tích, đèn thứ hai cần nhiều hơn khoảng 30% số đèn. Số đèn tăng kéo theo thêm tiền điện, thêm điểm treo và thêm chi phí lắp đặt.
 
 Khi xem bảng thông số, hãy kiểm tra quang thông được công bố là quang thông của cả bộ đèn hay của riêng chip LED. Quang thông của chip luôn cao hơn quang thông thực tế phát ra sau khi qua kính, chóa và tổn hao nhiệt. Nếu nhà cung cấp không ghi rõ, nên hỏi lại trước khi so sánh.
 
@@ -114,11 +114,9 @@ Môi trường ít bụi và không có nước, đèn IP40 hoặc IP54 là đ�
 
 Bụi bám vào mặt đèn và cánh tản nhiệt làm đèn tối đi và nóng lên nhanh. Nên chọn đèn kín bụi, cấp bảo vệ từ IP65 trở lên, mặt kính phẳng để lau nhanh. Đèn IP54 như dòng BUFO4 chỉ chống bụi một phần nên chỉ hợp với xưởng ít bụi, không hợp với môi trường này.
 
-Khi tính số đèn cho xưởng bụi, nên lấy hệ số duy trì thấp (khoảng 0,7) để bù phần ánh sáng bị giảm giữa hai lần vệ sinh.
-
 Các dòng BUFO, B-series HLB phân phối hiện ở mức IP40 hoặc IP54. Với xưởng bụi, trên website HLB có Philips BPLCE-200w (200W) và BPLCE-250 (250W) ghi IP65.
 
-Chọn nhóm này khi trần từ 8 m trở lên cần công suất lớn. Trần thấp hơn thì nên nhờ HLB tư vấn model IP65 công suất nhỏ hơn. Với mọi model, hãy hỏi HLB bản thông số của hãng trước khi đặt, vì thông số trên trang sản phẩm có thể chưa đồng nhất giữa các mục.
+Chọn nhóm này khi trần từ 8 m trở lên cần công suất lớn. Trần thấp hơn thì nên nhờ HLB tư vấn model IP65 công suất nhỏ hơn.
 
 ### Xưởng nóng (nhựa, luyện kim, sấy)
 
@@ -139,7 +137,7 @@ Chip LED hiếm khi là bộ phận hỏng đầu tiên. Đèn nhà xưởng h�
 - **Hệ số công suất (PF):** càng gần 1 càng ít tổn hao trên lưới điện. Nhà xưởng lắp hàng chục, hàng trăm đèn nên chọn PF từ 0,9 trở lên. Ví dụ BUFO4-150 công bố PF 0,98.
 - **Driver:** hỏi rõ hãng driver và điện áp làm việc. Với BUFO4-150, trang sản phẩm cho phép chọn hãng chip LED và hãng driver theo ngân sách dự án.
 - **Tản nhiệt:** thân nhôm đúc, cánh tản nhiệt đủ dày và có khe thoát khí. Đèn nhẹ bất thường so với công suất thường là dấu hiệu tản nhiệt mỏng.
-- **Bảo hành:** hỏi bảo hành có gồm driver không, đổi mới hay sửa chữa, và ai chịu chi phí tháo lắp. Các dòng BUFO, B-series HLB phân phối được bảo hành 2 năm cho driver (bộ nguồn) và chip LED, cần giữ giấy tờ bảo hành. Đèn HALEDCO bảo hành 2 năm. Philips, Rạng Đông, Điện Quang thường bảo hành 2 năm, thời hạn cụ thể theo chính sách của từng hãng và từng model. Hỗ trợ kỹ thuật và bảo hành qua số 02437 918 122.
+- **Bảo hành:** hỏi bảo hành có gồm driver không, đổi mới hay sửa chữa, và ai chịu chi phí tháo lắp. Dòng BUFO, B-series bảo hành 2 năm cho driver (bộ nguồn) và chip LED, cần giữ giấy tờ bảo hành. Đèn HALEDCO bảo hành 2 năm. Philips, Rạng Đông, Điện Quang thường bảo hành 2 năm, thời hạn cụ thể theo chính sách của từng hãng và từng model. Hỗ trợ kỹ thuật và bảo hành qua số 02437 918 122.
 
 Đèn rẻ trở thành đắt khi phải thay sớm. Với đèn treo 9-10 m, mỗi lần thay thường cần xe nâng hoặc giàn giáo, chi phí nhân công và dừng sản xuất có khi cao hơn tiền mua một bộ đèn.
 
@@ -148,53 +146,49 @@ Chip LED hiếm khi là bộ phận hỏng đầu tiên. Đèn nhà xưởng h�
 Giả định: nhà xưởng cơ khí kích thước 30 m x 40 m, trần cao 9 m, giả sử cần độ rọi trung bình 300 lux trên toàn mặt bằng.
 
 1. Theo bảng ở bước 2, trần 9 m chọn đèn khoảng 150W, góc chiếu 60-90 độ. Chọn đèn BUFO4-150, quang thông công bố 19.500 lm.
-2. Giả định hệ số sử dụng UF = 0,8 (tỷ lệ ánh sáng của đèn thực sự rơi xuống mặt làm việc), hệ số duy trì MF = 0,8 (phần ánh sáng còn lại sau thời gian sử dụng và bám bụi), áp cho xưởng cơ khí bụi mức trung bình.
-3. Số đèn: N = (300 x 1.200) / (19.500 x 0,8 x 0,8) = 360.000 / 12.480 = 28,85
-4. Làm tròn lên: 29 đèn.
-5. Bố trí theo lưới đều: 5 hàng x 6 đèn = 30 đèn, khoảng cách khoảng 6 m theo chiều rộng và 6,7 m theo chiều dài.
-6. Tổng công suất: 30 x 150W = 4.500W, tương đương 3,75 W/m².
+2. Giả định hệ số sử dụng UF = 0,8 (tỷ lệ ánh sáng của đèn thực sự rơi xuống mặt làm việc), hệ số duy trì MF = 0,7 (phần ánh sáng còn lại sau thời gian sử dụng và bám bụi). Chọn 0,7 vì xưởng cơ khí thuộc mức bụi trung bình; xưởng sạch dùng 0,8, xưởng bụi nhiều dùng 0,6.
+3. Số đèn: N = (300 x 1.200) / (19.500 x 0,8 x 0,7) = 360.000 / 10.920 = 32,97
+4. Làm tròn lên: 33 đèn.
+5. Bố trí theo lưới đều: 5 hàng x 7 đèn = 35 đèn, khoảng cách khoảng 6 m theo chiều rộng và 5,7 m theo chiều dài.
+6. Tổng công suất: 35 x 150W = 5.250W, tương đương khoảng 4,4 W/m².
 
-Nếu dùng đèn 150W hiệu suất 100 lm/W (quang thông ước tính 15.000 lm) cho cùng xưởng, số đèn tính ra là 360.000 / 9.600 = 37,5, làm tròn lên 38 đèn, nhiều hơn 9 bộ so với 29 đèn tính ra ở trên.
+Với đèn 150W hiệu suất 100 lm/W ở bước 3, cùng cách tính cho 43 đèn, nhiều hơn 10 bộ so với 33 đèn ở trên.
 
 Kết quả trên chỉ để ước lượng ban đầu. Số lượng và vị trí đèn chính xác cần tính bằng phần mềm mô phỏng như DIALux theo mặt bằng, màu tường trần và vị trí máy móc thực tế.
 
-[ẢNH: Sơ đồ bố trí lưới 5 hàng x 6 đèn cho nhà xưởng 30 x 40 m | alt: Sơ đồ bố trí 30 đèn LED nhà xưởng cho mặt bằng 1.200 m² | tên file: so-do-bo-tri-den-nha-xuong-1200m2.jpg]
+[ẢNH: Sơ đồ bố trí lưới 5 hàng x 7 đèn cho nhà xưởng 30 x 40 m | alt: Sơ đồ bố trí 35 đèn LED nhà xưởng cho mặt bằng 1.200 m² | tên file: so-do-bo-tri-den-nha-xuong-1200m2.jpg]
 
 ## 5 lỗi hay gặp khi chọn đèn LED nhà xưởng
 
 Dưới đây là những lỗi thường gặp khi chọn đèn cho nhà xưởng, kèm cách tránh.
 
 1. **Chọn số W lớn cho chắc.** Đèn quá sáng so với chiều cao gây chói và tốn điện, trong khi vấn đề thật thường là bố trí thưa. Hãy tính từ độ rọi cần đạt, không tăng W theo cảm tính.
-2. **Dùng góc chiếu 120 độ cho trần cao.** Lỗi này hay gặp ở xưởng mái tôn cao 8-10 m, cách chọn góc theo chiều cao xem ở bước 2.
+2. **Nghiệm thu bằng mắt, không đo độ rọi.** Mắt thích nghi nhanh nên khó phát hiện xưởng thiếu sáng. Nên đo bằng máy đo lux tại các điểm trên mặt bằng sau khi lắp và so với mức đã tính.
 3. **Treo đèn ngay trên kệ cao hoặc dưới đường chạy cầu trục.** Kệ và dầm cầu trục chắn ánh sáng, lối đi bên dưới vẫn tối dù tổng số đèn đủ. Nên đặt đèn vào khoảng trống giữa các dãy kệ và kiểm tra cao độ cầu trục trước khi chốt vị trí treo.
 4. **Trộn nhiều nhiệt độ màu trong một xưởng.** Mua bổ sung đèn khác lô, khác hãng dễ thành nửa xưởng ánh sáng vàng, nửa xưởng ánh sáng trắng. Ghi rõ nhiệt độ màu khi đặt hàng thêm.
 5. **Không tính tới chói cho người lái xe nâng.** Ở kho kệ cao, tài xế thường phải ngẩng nhìn lên tầng kệ trên cùng, đèn công suất lớn treo thấp dễ làm lóa mắt. Tránh treo đèn ngay trên vị trí nâng hạ hàng, chọn đèn có chao hoặc chụp chống chói phù hợp.
+
+## Cách chọn đèn LED nhà xưởng cho từng trường hợp
+
+Cách chọn đèn LED nhà xưởng còn phụ thuộc từng trường hợp cụ thể. Với đa số xưởng khô, mặt bằng rộng, đèn UFO IP54 chọn theo bảng chiều cao ở bước 2 là phương án gọn và tiết kiệm.
+
+Xưởng bụi, ẩm hoặc có rửa sàn nên chốt cấp bảo vệ IP65, IP66 trước rồi mới so giá. Xưởng nóng nên chọn đèn công bố rõ dải nhiệt độ làm việc và tránh treo trên nguồn nhiệt. Kho kệ cao lối đi hẹp nên cân nhắc đèn dạng dài treo dọc lối đi.
+
+Gửi kích thước, chiều cao lắp và độ rọi mong muốn qua trang [liên hệ HLB](https://denlednhaxuongcaocap.com/lien-he/) hoặc hotline, Zalo 0967569588. Chúng tôi tính số lượng và vị trí đèn bằng DIALux cho bạn.
 
 ## Câu hỏi thường gặp khi chọn đèn LED nhà xưởng
 
 ### Có nên thay đèn metal halide bằng đèn LED cùng công suất không?
 
-Không nên. Đèn metal halide (đèn cao áp kim loại halogen, loại đèn xưởng đời cũ) có hiệu suất chiếu sáng thấp hơn nhiều so với đèn LED, nên thay cùng công suất thường làm xưởng sáng quá mức cần và tốn điện không cần thiết. Hãy chọn đèn LED có quang thông tương đương hoặc tính lại theo độ rọi, sau đó tận dụng vị trí treo cũ nếu khoảng cách phù hợp.
+Không nên. Đèn metal halide (đèn cao áp kim loại halogen, loại đèn xưởng đời cũ) có hiệu suất phát quang thấp hơn nhiều so với đèn LED. Thay cùng công suất thường làm xưởng sáng quá mức cần và tốn điện. Hãy chọn đèn LED có quang thông tương đương hoặc tính lại theo độ rọi, sau đó tận dụng vị trí treo cũ nếu khoảng cách phù hợp.
 
 ### Có nên dùng một công suất cho toàn bộ nhà xưởng?
 
-Thường nên gom về 2-3 mức công suất thay vì một loại cho cả xưởng. Ít loại đèn thì dễ dự phòng và thay thế, nhưng phần văn phòng, kho hoặc gác lửng thấp hơn khu sản xuất mà dùng chung đèn với khu trần cao sẽ bị thừa sáng. Chỉ dùng một công suất khi cả xưởng cùng chiều cao trần và cùng mức độ rọi yêu cầu.
+Thường nên gom về 2-3 mức công suất thay vì một loại cho cả xưởng. Ít loại đèn thì dễ dự phòng và thay thế. Nhưng phần văn phòng, kho hoặc gác lửng thấp hơn khu sản xuất mà dùng chung đèn với khu trần cao sẽ bị thừa sáng. Chỉ dùng một công suất khi cả xưởng cùng chiều cao trần và cùng mức độ rọi yêu cầu.
 
 ### Đèn treo trên 10 m có cần tời nâng hạ không?
 
 Nên cân nhắc nếu xưởng không có sẵn xe nâng người hoặc giàn giáo. Tời nâng hạ cho phép hạ đèn xuống sàn để vệ sinh và bảo trì, giảm rủi ro làm việc trên cao và thời gian dừng máy. Với xưởng nhiều bụi phải vệ sinh đèn định kỳ, chi phí lắp tời thường sớm được bù lại.
-
-### Đèn LED nhà xưởng IP54 có dùng cho mái hiên, khu bốc xếp được không?
-
-Chỉ dùng được ở vị trí có mái che kín, không bị mưa tạt trực tiếp. IP54 chịu được nước bắn tóe nhưng không chịu được tia nước và mưa hắt liên tục. Mái hiên, cửa xuất hàng hở hoặc khu rửa xe nên chọn đèn từ IP65 trở lên.
-
-## Cách chọn đèn LED nhà xưởng cho từng trường hợp
-
-Với đa số xưởng khô, mặt bằng rộng, đèn UFO IP54 chọn theo bảng chiều cao ở bước 2 là phương án gọn và tiết kiệm nhất. Xưởng bụi, ẩm hoặc có rửa sàn nên chốt cấp bảo vệ IP65, IP66 trước rồi mới so giá. Xưởng nóng nên chọn đèn công bố rõ dải nhiệt độ làm việc và tránh treo trên nguồn nhiệt.
-
-Kho kệ cao lối đi hẹp nên cân nhắc đèn dạng dài treo dọc lối đi.
-
-Gửi kích thước nhà xưởng, chiều cao lắp và độ rọi mong muốn qua trang [liên hệ HLB](https://denlednhaxuongcaocap.com/lien-he/) hoặc hotline, Zalo 0967569588, chúng tôi tính số lượng và vị trí đèn bằng DIALux cho bạn.
 
 ---
 
@@ -239,11 +233,11 @@ Phần B còn 0 placeholder. Không còn câu hỏi nội bộ HLB cho bài này
 
 1. Toàn cảnh nhà xưởng đã lắp đèn UFO (ưu tiên ảnh công trình thật của HLB, cần bạn cung cấp; câu hỏi 6 chưa trả lời).
 2. Bảng minh họa cách đọc cấp bảo vệ IP (thiết kế mới).
-3. Sơ đồ bố trí lưới 5 x 6 đèn cho mặt bằng 30 x 40 m (thiết kế mới, có thể xuất từ DIALux).
+3. Sơ đồ bố trí lưới 5 x 7 đèn cho mặt bằng 30 x 40 m (thiết kế mới, có thể xuất từ DIALux).
 
 ## 5. Schema
 
-Article cho toàn bài, FAQPage cho 4 câu hỏi thường gặp.
+Article cho toàn bài, FAQPage cho 3 câu hỏi thường gặp.
 
 ## 6. Chênh lệch phát hiện trên website
 
@@ -252,7 +246,7 @@ Article cho toàn bài, FAQPage cho 4 câu hỏi thường gặp.
 
 ## 7. Điểm cần bạn quyết định
 
-- H2 kết bài đã đổi thành "Cách chọn đèn LED nhà xưởng cho từng trường hợp" theo đồng ý của người dùng 26/10/2026. Ví dụ tính dùng UF = 0,8, MF = 0,8 theo mức người dùng chốt 26/10/2026; sơ đồ bố trí đã vẽ lại thành 5 x 6 = 30 đèn.
+- H2 kết bài đã đổi thành "Cách chọn đèn LED nhà xưởng cho từng trường hợp" theo đồng ý của người dùng 26/10/2026. Ví dụ tính dùng UF = 0,8, MF = 0,8 theo mức người dùng chốt 26/10/2026; MF đổi thành 0,7 ngày 08/12/2026 theo Knowledge 8.2 (bụi trung bình), sơ đồ đổi thành 5 x 7 = 35 đèn (cần vẽ lại).
 - Phần B dài khoảng 3.050 từ (tính cả placeholder và ghi chú ảnh), cao hơn mức dự kiến 2.200-2.600 từ. Phần dài nhất là bước 5 (4 môi trường), đây cũng là góc khác biệt của bài.
 - Slug giữ nguyên `chon-den-led-cho-nha-xuong` để không mất URL cũ, dù không chứa đủ từ khóa chính "cách chọn".
 - Khi đăng, xóa các mục cũ đã bỏ khỏi bài (giá qua mạng xã hội, đơn vị uy tín, đèn phòng sạch, hãng nào tốt) và đặt chuyển hướng nếu có anchor nội bộ trỏ vào các mục đó.

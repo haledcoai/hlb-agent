@@ -1,13 +1,13 @@
 {
   "file": "Bai_cach-chon-den-led-nha-xuong.md",
-  "sha256": "29fc56b4c9b8ac96abfcd7a3e8bf4e0669267f05c842252f65a1b7df9a1c9e67",
-  "diem": 95,
-  "diem_cho_nguoi_dung": 1,
-  "diem_tinh": 96,
+  "sha256": "997a4429bba6b8f54e6d4e29eb23aba3a6a7fa21166a6cffcb30101b296fde93",
+  "diem": 92,
+  "diem_cho_nguoi_dung": 0,
+  "diem_tinh": 92,
   "loi_bat_buoc": 0,
   "nguong": 95,
-  "ket_luan": "DAT",
+  "ket_luan": "CAN_SUA",
   "vong": 1,
   "che_do": "du",
-  "thoi_gian": "2026-12-07T15:10:03+07:00"
+  "thoi_gian": "2026-12-08T08:54:42+07:00"
 }

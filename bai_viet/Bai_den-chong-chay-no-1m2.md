@@ -15,13 +15,13 @@
 
 # Đèn chống cháy nổ 1m2: tổng hợp mẫu theo hãng, cách chọn và giá
 
-Đèn chống cháy nổ 1m2 là bộ đèn dùng bóng tuýp dài 1,2 m đặt trong vỏ kín chống nổ, có loại đơn (1 bóng) và loại đôi (2 bóng). Đèn hay lắp ở kho hóa chất, kho sơn, phòng pha chế trần 3-5 m. Bài này tổng hợp mẫu của HALEDCO, Rạng Đông, Philips, Điện Quang, Duhal, Paragon, Athaco theo cùng một bộ tiêu chí, kèm cách chọn và giá tham khảo.
+Đèn chống cháy nổ 1m2 có loại đơn (1 bóng) và loại đôi (2 bóng), hay lắp ở kho hóa chất, kho sơn, phòng pha chế trần 3-5 m. Bộ đèn dùng bóng tuýp dài 1,2 m đặt trong vỏ kín chống nổ. Bài này tổng hợp mẫu của HALEDCO, Rạng Đông, Philips, Điện Quang, Duhal, Paragon, Athaco theo cùng một bộ tiêu chí, kèm cách chọn và giá tham khảo.
 
 Trước khi đặt mua, bạn kiểm tra 4 điểm sau trên nhãn đèn và báo giá:
 
 - **Ký hiệu Ex** ghi đủ kiểu bảo vệ, nhóm khí, cấp nhiệt độ, khớp vùng nguy hiểm của khu lắp.
 - **Đơn hay đôi:** hành lang, phòng nhỏ dùng đơn; kho có kệ, trần 4-6 m dùng đôi.
-- **Giá cả bộ** hay giá máng chưa gồm bóng.
+- **Giá** là cả bộ hay chỉ máng.
 - **Bóng thay thế** đúng loại hãng quy định.
 
 ## Đèn chống cháy nổ 1m2 là gì, khác đèn tuýp kín nước thế nào
@@ -30,7 +30,9 @@ Trước khi đặt mua, bạn kiểm tra 4 điểm sau trên nhãn đèn và b�
 
 Nhiều người nghĩ đèn tuýp kín nước IP65 dùng được ở kho hóa chất vì "đã kín". Cấp bảo vệ IP (theo IEC 60529) chỉ nói đèn chống bụi và chống nước tới mức nào: IP65 là kín bụi và chịu được tia nước. Mã IP không nói gì về việc tia lửa ở công tắc, đầu nối hay bề mặt bóng nóng có làm bắt cháy hơi xăng, dung môi bên ngoài hay không.
 
-Đèn chống nổ được thử theo bộ tiêu chuẩn riêng cho thiết bị dùng trong môi trường khí nổ. Đó là bộ IEC 60079: phần 0 là yêu cầu chung, phần 1 là vỏ chịu nổ "d", phần 7 là tăng cường an toàn "e". Việt Nam có bộ TCVN 10888 dựa trên bản IEC cũ hơn. Đèn đạt chuẩn mang ký hiệu Ex trên nhãn. Đèn chống nổ thường có IP cao, nhưng đèn IP cao chưa chắc là đèn chống nổ.
+Đèn chống nổ được thử theo bộ tiêu chuẩn riêng cho thiết bị dùng trong môi trường khí nổ. Đó là bộ IEC 60079: phần 0 là yêu cầu chung, phần 1 là vỏ chịu nổ "d", phần 7 là tăng cường an toàn "e".
+
+Việt Nam có bộ TCVN 10888 dựa trên bản IEC cũ hơn. Đèn đạt chuẩn mang ký hiệu Ex trên nhãn.
 
 ### Loại đơn và loại đôi
 
@@ -63,11 +65,11 @@ Phần này liệt kê mẫu của 4 hãng HLB phân phối. Thứ tự trình b
 - **Giá tham khảo:** cả bộ hay chỉ máng, ngày kiểm tra.
 - **Phù hợp khu nào** và **lưu ý khi chọn**.
 
-Bảng tóm tắt theo trang của từng hãng, đọc ngày 30/10/2026 (riêng Philips đọc ngày 07/12/2026):
+Bảng tóm tắt theo trang của từng hãng, đọc ngày 08/12/2026 (riêng Philips đọc ngày 07/12/2026):
 
 | Hãng và model | Loại | Công suất | Ex và IP | Giá tham khảo |
 |---|---|---|---|---|
-| HALEDCO HLEP TL3-18 | Đơn | 18W | Ex de II CT6 Gb, IP66 | Liên hệ |
+| HALEDCO HLEP TL3-18 | Đơn | 18W | Ex de II CT6 Gb, IP66 | 1.137.345-2.067.900 đồng |
 | HALEDCO HLEP TL2-60 | Đôi | 60W | Ex de II CT6 Gb, IP66 | 4.906.688-8.921.250 đồng |
 | HALEDCO HLEP TL2-80 | Đôi | 80W | Ex de II CT6 Gb, IP66 | 5.284.125-9.607.500 đồng |
 | Rạng Đông CN01 1200/40W.PLUS | - | 40W | -, IP54 | 2.461.000 đồng |
@@ -79,7 +81,7 @@ Bảng tóm tắt theo trang của từng hãng, đọc ngày 30/10/2026 (riêng
 
 HALEDCO là một trong các thương hiệu HLB phân phối. Đèn chống nổ 1m2 của hãng là đèn do HALEDCO sản xuất. Website HLB hiện chưa có trang sản phẩm riêng cho mẫu 1m2, nên thông số dưới đây lấy theo trang sản phẩm của HALEDCO:
 
-- **HLEP TL3-18, loại đơn:** 18W, quang thông 2.340 lm, kích thước 1.295 x 100 mm, IP66, giá liên hệ.
+- **HLEP TL3-18, loại đơn:** 18W, quang thông 2.340 lm, kích thước 1.295 x 100 mm, IP66, giá bán lẻ đề xuất 1.137.345-2.067.900 đồng.
 - **HLEP TL2-60, loại đôi:** 60W, quang thông 7.800 lm, IP66, giá bán lẻ đề xuất 4.906.688-8.921.250 đồng.
 - **HLEP TL2-80, loại đôi:** 80W, quang thông 10.400 lm, IP66, giá bán lẻ đề xuất 5.284.125-9.607.500 đồng.
 
@@ -93,7 +95,7 @@ Cả ba mẫu ghi ký hiệu "Ex de II CT6 Gb" (cách đọc ở mục đọc k�
 
 Trong nhóm "Bộ đèn LED chống nổ" trên website Rạng Đông, mẫu dài khoảng 1,2 m là CN01 1200/40W.PLUS. Theo trang hãng, đèn có công suất 40W, quang thông 4.000 lm, dài 1.320 mm, IP54, giá bán lẻ đề xuất 2.461.000 đồng. Hiệu suất phát quang (số lm phát ra trên mỗi W điện) là 100 lm/W.
 
-Với IP54, mẫu này hợp lắp trong nhà, xem thêm câu hỏi về dùng ngoài trời ở cuối bài.
+Với IP54, mẫu này hợp lắp trong nhà, xem thêm câu hỏi về dùng ngoài trời ở cuối bài. Bảng bên trên để "-" ở ô Ex vì trang hãng không ghi ký hiệu Ex. Khu có khí, hơi dễ cháy thì bạn xin chứng nhận Ex của đúng model trước khi mua.
 
 [ẢNH: Bộ đèn LED chống nổ 1m2 Rạng Đông lắp trên trần kho | alt: Đèn chống cháy nổ 1m2 Rạng Đông lắp trong kho | tên file: den-chong-no-1m2-rang-dong-lap-kho.jpg]
 
@@ -119,7 +121,7 @@ Các hãng trên là hàng HLB phân phối. Người mua 1m2 cũng hay hỏi m�
 
 ## Mẫu đèn chống nổ 1m2 của Duhal, Paragon, Athaco
 
-Ba hãng này không bán trên website HLB. Nội dung dưới đây ghi theo thông tin công bố trên trang của từng hãng (đọc ngày 30/10/2026), cùng bộ tiêu chí như phần trên. Chúng tôi không so sánh với nhóm hãng HLB phân phối và không đánh giá hãng nào hơn.
+Ba hãng này không bán trên website HLB. Nội dung dưới đây ghi theo thông tin công bố trên trang của từng hãng (Duhal SLSC140 và Athaco đọc ngày 08/12/2026, các mẫu còn lại đọc ngày 30/10/2026), cùng bộ tiêu chí như phần trên. Chúng tôi không so sánh với nhóm hãng HLB phân phối và không đánh giá hãng nào hơn.
 
 ### Đèn chống nổ 1m2 Duhal
 
@@ -146,7 +148,7 @@ Thân máng dòng BYS làm bằng polycarbonate, hãng ghi dùng được ở v�
 
 ### Đèn chống nổ 1m2 Athaco
 
-Trang sản phẩm của Athaco (mã MCN1M2) ghi máng chống nổ 1m2 dùng 1 hoặc 2 bóng LED T8, thân hợp kim nhôm, IP54, ký hiệu "Exd II BT", bảo hành 24 tháng. Giá máng đơn 500.000 đồng, máng đôi 650.000 đồng, **chưa gồm bóng** và VAT 8%.
+Trang sản phẩm của Athaco (mã MCN1M2) ghi máng chống nổ 1m2 dùng 1 hoặc 2 bóng LED T8, thân hợp kim nhôm, IP54, ký hiệu "Exd II BT", bảo hành 24 tháng. Giá máng đơn 500.000 đồng, máng đôi 650.000 đồng, **chưa gồm bóng** và VAT.
 
 [ẢNH: Máng đèn chống nổ 1m2 loại đôi chưa lắp bóng, nắp mở | alt: Máng đèn chống nổ 1m2 đôi chưa lắp bóng | tên file: mang-den-chong-no-1m2-doi-chua-lap-bong.jpg]
 
@@ -224,27 +226,27 @@ Khi đã chốt được loại đèn và số bộ, phần còn lại là dự 
 
 Giá đèn chống cháy nổ 1m2 chênh nhiều giữa các hãng, và chênh ngay trong một hãng tùy cấu hình. Các yếu tố chính làm đổi giá:
 
-- **Cả bộ hay chỉ máng:** nhiều báo giá chỉ là máng, chưa gồm bóng LED.
+- **Cả bộ hay chỉ máng:** nhiều báo giá chỉ là máng, chưa gồm bóng LED (Athaco ghi rõ như vậy).
 - **Đơn hay đôi** và vật liệu thân (nhôm đúc, thép, ống thủy tinh).
 - **Kiểu bảo vệ và nhóm khí:** đèn đạt nhóm IIC thường có giá cao hơn đèn IIB cùng kích thước.
 - **Phụ kiện:** đầu cáp, giá treo, nút bịt lỗ thừa có thể tính riêng.
 
-Bảng dưới là giá tham khảo tại thời điểm 30/10/2026 (Philips: 07/12/2026), lấy theo trang của từng hãng. Cấu hình khác nhau (cả bộ hay chỉ máng, đã gồm VAT hay chưa), nên bảng chỉ để dự trù, không dùng để so hãng nào rẻ hơn.
+Bảng dưới là giá tham khảo tại thời điểm 08/12/2026 (Philips: 07/12/2026; Paragon và Duhal SLSC240: 30/10/2026), lấy theo trang của từng hãng. Cấu hình khác nhau (cả bộ hay chỉ máng, đã gồm VAT hay chưa), nên bảng chỉ để dự trù, không dùng để so hãng nào rẻ hơn.
 
 | Nhóm | Hãng | Mẫu | Giá tham khảo | Ghi chú |
 |---|---|---|---|---|
-| HLB phân phối | HALEDCO | HLEP TL3-18 (đơn) | Liên hệ | Hãng không niêm yết |
+| HLB phân phối | HALEDCO | HLEP TL3-18 (đơn) | 1.137.345-2.067.900 đồng | Giá bán lẻ đề xuất |
 | HLB phân phối | HALEDCO | HLEP TL2-60 (đôi) | 4.906.688-8.921.250 đồng | Giá bán lẻ đề xuất |
 | HLB phân phối | HALEDCO | HLEP TL2-80 (đôi) | 5.284.125-9.607.500 đồng | Giá bán lẻ đề xuất |
 | HLB phân phối | Rạng Đông | CN01 1200/40W.PLUS | 2.461.000 đồng | Giá bán lẻ đề xuất |
-| HLB phân phối | Philips | Pacific LED Gen5 ATEX 2/22 (WT492C L1200) | Theo báo giá | Hãng không niêm yết |
+| HLB phân phối | Philips | Pacific LED Gen5 ATEX 2/22 (WT492C L1200) | Theo báo giá | - |
 | Không bán trên website HLB | Duhal | SLSC140 (đơn) | 1.652.000 đồng | Đã gồm VAT |
 | Không bán trên website HLB | Duhal | SLSC240 (đôi) | 2.666.000 đồng | Đã gồm VAT |
 | Không bán trên website HLB | Paragon (EEW) | BYS1x36W (1 bóng) | 6.478.000 đồng | Giá trên trang hãng |
 | Không bán trên website HLB | Paragon (EEW) | BYS-LED2x18 (2 bóng) | 7.616.000 đồng | Giá trên trang hãng |
 | Không bán trên website HLB | Paragon (EEW) | BHY-LED2X18X (2 bóng) | 11.847.000 đồng | Giá trên trang hãng |
-| Không bán trên website HLB | Athaco | MCN1M2 đơn | 500.000 đồng | Chỉ máng, chưa gồm bóng, VAT |
-| Không bán trên website HLB | Athaco | MCN1M2 đôi | 650.000 đồng | Chỉ máng, chưa gồm bóng, VAT |
+| Không bán trên website HLB | Athaco | MCN1M2 đơn | 500.000 đồng | Chỉ máng, chưa gồm VAT |
+| Không bán trên website HLB | Athaco | MCN1M2 đôi | 650.000 đồng | Chỉ máng, chưa gồm VAT |
 
 Với mẫu Philips WT492C L1200, bạn gửi mã sản phẩm cho HLB để nhận báo giá.
 
@@ -264,13 +266,13 @@ Giá đúng mới là một nửa. Phần lớn sự cố với đèn chống n�
 
 **An toàn khi thay bóng:** ngắt nguồn và khóa cầu dao của mạch đèn, treo biển cảnh báo. Chờ đèn nguội theo thời gian ghi trên nhãn trước khi mở nắp. Làm việc trên thang hoặc giàn phải có người giữ và dây an toàn khi đứng cao. Việc đấu nối, kiểm tra đầu cáp trong vùng nguy hiểm nên giao cho thợ điện có chuyên môn về thiết bị chống nổ.
 
-Phần lớn các lỗi trên tránh được nếu nhà cung cấp gửi kèm tài liệu của đúng mã đèn và đúng mã bóng.
+Phần lớn các lỗi trên tránh được nếu nhà cung cấp gửi kèm tài liệu của đúng mã đèn và đúng mã bóng. Biết các lỗi này rồi, bước cuối là chốt mẫu theo từng khu vực.
 
 ## Chọn đèn chống cháy nổ 1m2 theo từng khu vực
 
 Đèn chống cháy nổ 1m2 hợp với khu có khí, hơi dễ cháy và trần thấp. Điểm quyết định không nằm ở chiều dài bóng mà ở ký hiệu Ex khớp vùng nguy hiểm. Chọn loại đơn hay đôi theo bảng ở mục cách chọn. Kho thường không có khí, hơi dễ cháy thì không cần đèn chống nổ, [đèn LED nhà xưởng 50W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/) là phương án đơn giản và rẻ hơn.
 
-Giữa các hãng, bạn chọn mẫu có ký hiệu Ex đúng vùng, thông số công bố rõ và bóng thay thế dễ đặt. Không có hãng nào hợp với mọi khu.
+Chọn mẫu ghi Ex de IIC T6 Gb (kiểu HALEDCO ghi) khi khu xếp vùng 1; chọn mẫu ATEX vùng 2 và 22 (như Philips WT492C) khi chỉ có vùng 2 hoặc vùng 22. Giữa các hãng, bạn ưu tiên mẫu có thông số công bố rõ và bóng thay thế dễ đặt. Không có hãng nào hợp với mọi khu.
 
 Gửi HLB loại khu vực (khí, hơi, bụi, vùng nguy hiểm nếu có), kích thước phòng và chiều cao lắp qua điện thoại hoặc Zalo 0967569588. Chúng tôi gợi ý loại đơn hay đôi, số bộ, cách bố trí và báo giá các mẫu HLB phân phối.
 
@@ -278,7 +280,7 @@ Gửi HLB loại khu vực (khí, hơi, bụi, vùng nguy hiểm nếu có), kí
 
 ### Đèn chống cháy nổ 1m2 gắn sát trần hay treo thấp xuống?
 
-Tùy kết cấu trần. Trần bê tông phẳng thì gắn sát trần bằng giá đi kèm của hãng. Trần kèo thép có ống, máng cáp chắn thì treo thấp xuống bằng giá treo hãng cho phép, để kệ hàng không che sáng. Khoảng cách giữa các bộ nên bố trí đều theo cả hai chiều, tránh để sàn giữa hai bộ bị tối.
+Trần bê tông phẳng thì gắn sát trần, trần kèo có ống, máng cáp chắn thì treo thấp. Với trần phẳng, bạn gắn bằng giá đi kèm của hãng. Với trần kèo thép, bạn treo bằng giá treo hãng cho phép, để kệ hàng không che sáng. Khoảng cách giữa các bộ nên bố trí đều theo cả hai chiều, tránh để sàn giữa hai bộ bị tối.
 
 ### Đèn chống nổ 1m2 có dùng ngoài trời được không?
 
@@ -292,7 +294,7 @@ Bộ đôi HALEDCO HLEP TL2-60 (60W theo trang hãng) chạy 12 giờ mỗi ngà
 
 **1. Đã sửa theo 6 quy tắc chốt 07/12/2026 (rà ngày 08/12/2026)**
 
-- Phần B không có `[CẦN BỔ SUNG]` hay `[CẦN KIỂM TRA]`. Philips đã tra signify.com (07/12/2026): mẫu WT492C L1200, 40W, 6.400 lm, IP66, vùng 2 và 22, bảo hành 5 năm; không niêm yết giá tại Việt Nam nên bảng ghi "Theo báo giá".
+- Phần B không có `[CẦN BỔ SUNG]` hay `[CẦN KIỂM TRA]`. Philips đã tra signify.com (07/12/2026): mẫu WT492C L1200, 40W, 6.400 lm, IP66, vùng 2 và 22, bảo hành 5 năm; trang không có giá nên bảng ghi "Theo báo giá".
 - FAQ chuyển xuống cuối bài, sau H2 kết bài. FAQ còn 3 câu (bỏ câu bóng thường vì đã có ở mục Lỗi hay gặp, câu chiều cao lắp đổi thành "gắn sát trần hay treo thấp xuống" vì bảng chọn đã trả lời chiều cao).
 - Đã bỏ các ý thông số không có nguồn: Ex và đơn/đôi của Rạng Đông (trang hãng không ghi Ex, đã mở lại 08/12/2026), Ra của Rạng Đông (trang ghi cả 80 và 82), Ex đầy đủ Philips, quang thông Paragon, công suất Athaco, IP và cấp nhiệt độ mâu thuẫn của Paragon BYS, BHY, giá báo giá cũ 2021 của Athaco, mẫu HALEDCO TL3-36. Bảng dùng "-" cho ô thiếu.
 - Giảm lặp ý: ý xin bản chứng nhận chỉ còn ở mục đọc ký hiệu Ex; IP so với Ex chỉ ở H2 đầu; mục Lỗi hay gặp bỏ 2 mục trùng thân bài (IP65, cấp nhiệt độ); kết bài bỏ danh sách theo khu trùng bảng chọn.
@@ -302,8 +304,8 @@ Bộ đôi HALEDCO HLEP TL2-60 (60W theo trang hãng) chạy 12 giờ mỗi ngà
 
 **Ghi chú đọc dữ liệu**
 - HALEDCO ghi ký hiệu "Ex de II CT6 Gb" (viết liền của Ex de IIC T6 Gb), ô "Chứng nhận" ghi gọn "Exd II". Bài ghi nguyên ký hiệu hãng ghi.
-- Giá HALEDCO là "giá bán lẻ đề xuất" dạng khoảng: mức thấp là giá sau ưu đãi, mức cao là giá niêm yết; bài ghi nguyên khoảng. HLEP TL3-18 ghi "Liên hệ". HLEP TL1-20, TL1-40 dài 0,6 m nên không đưa vào bài.
-- Athaco: dùng trang sản phẩm MCN1M2 (bảo hành 24 tháng, máng đơn 500.000, đôi 650.000 đồng, chưa gồm bóng, VAT 8%).
+- Giá HALEDCO là "giá bán lẻ đề xuất" dạng khoảng: mức thấp là giá sau ưu đãi, mức cao là giá niêm yết; bài ghi nguyên khoảng. HLEP TL3-18 mở lại 08/12/2026: 1.137.345-2.067.900 đồng. HLEP TL1-20, TL1-40 dài 0,6 m nên không đưa vào bài.
+- Athaco: dùng trang sản phẩm MCN1M2 (bảo hành 24 tháng, máng đơn 500.000, đôi 650.000 đồng, chưa gồm bóng và VAT; trang không ghi tỷ lệ VAT nên bài không ghi "8%", mở lại 08/12/2026).
 - Điện Quang: rà sitemap dienquang.com ngày 30/10/2026 và ô tìm kiếm "chống nổ" ngày 07/12/2026: không có sản phẩm chống nổ. DQ LEDMF02 36 là bộ đèn LED mica thông thường.
 - Philips: mã "64S" trong tên đặt hàng không được trang giải thích nên bài không diễn giải.
 
@@ -313,7 +315,7 @@ Bộ đôi HALEDCO HLEP TL2-60 (60W theo trang hãng) chạy 12 giờ mỗi ngà
 - HALEDCO: https://haledco.com/den-led/den-led-chong-chay-no/hlep-tl3-18.html, .../hlep-tl3-36.html, .../hlep-tl2-60.html, .../hlep-tl2-80.html (danh sách lấy từ sitemap sản phẩm haledco.com). Không đặt link trong bài.
 - Rạng Đông: https://rangdong.com.vn/bo-den-led-chong-no-pr1928.html
 - Điện Quang: https://dienquang.com/sitemap.xml (sitemap sản phẩm, bộ sưu tập, bài viết), https://dienquang.com/products/bo-den-led-mica-dien-quang-dq-ledmf02-36-nguon-tich-hop
-- Philips (đọc 07/12/2026): https://www.signify.com/global/prof/indoor-luminaires/waterproof-and-cleanroom/waterproof-luminaires/philips-pacific-led-gen5/910925868704_EU/product và https://www.docs.signify.com/assets/NTD/Tender_Text_910925868706_en_AE.txt (mã 910925868706, cùng dòng, dùng cho chiều dài tổng thể, bảo hành, nhiệt độ). Đã xem nhưng không dùng: https://congtydenled.com.vn/blog/tu-van/den-chong-no/den-chong-no-philips.html (bán hàng, đăng 2021, không có mã Philips đáng tin)
+- Philips (đọc 07/12/2026): https://www.signify.com/global/prof/indoor-luminaires/waterproof-and-cleanroom/waterproof-luminaires/philips-pacific-led-gen5/910925868704_EU/product (trang mã 704 tự ghi chiều dài tổng thể 1.248 mm, bảo hành 5 năm, nhiệt độ -25 đến +45 độ C). Đã xem nhưng không dùng: https://congtydenled.com.vn/blog/tu-van/den-chong-no/den-chong-no-philips.html (bán hàng, đăng 2021, không có mã Philips đáng tin)
 - IEC/TCVN: `tieu_chuan_da_kiem.csv` (IEC 60079-0, -1, -7, -10-1, TCVN 10888-0, -1, ngày kiểm 07/12/2026)
 - Duhal: https://duhal.com.vn/den-led-chong-no-slsc140, https://duhal.com.vn/den-led-chong-no-2x18w-slsc240 (tìm bằng https://duhal.com.vn/tim-kiem&keywords=chống nổ)
 - Paragon: https://paragon.com.vn/shop/den-phong-chong-no-eew-bys1x36w/, https://paragon.com.vn/shop/den-phong-chong-no-eew-bys2x36/, https://paragon.com.vn/shop/den-phong-chong-no-hieu-eew-bhy-x/
