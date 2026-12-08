@@ -86,7 +86,7 @@ GIONG_CANH_BAO = {
 
 # Cau quang cao chua kiem chung tren website (Knowledge muc 5)
 UNVERIFIED = {
-    r"70\s*%.{0,20}điện": "\"tiết kiệm 70% điện\" không nêu so với đèn nào",
+    r"70\s*%.{0,20}điện(?![^.\n]{0,80}so với)": "\"tiết kiệm 70% điện\" phải ghi kèm so với đèn nào (ví dụ đèn cao áp, huỳnh quang cùng độ sáng)",
     r"làm mát.{0,20}30\s*%": "\"tăng hiệu quả làm mát 30%\" không có nguồn",
     r"chiếu sáng liên tục quá 10": "câu \"không nên chiếu sáng quá 10 tiếng\" mâu thuẫn thực tế",
     r"trong vòng tuần": "\"đổi trả trong vòng tuần\" thiếu số ngày",

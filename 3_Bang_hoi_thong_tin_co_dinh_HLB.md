@@ -96,7 +96,7 @@ Ghi chú: bảng 6 cột vì đây là bảng hỏi nội bộ, không đưa và
 | 5.3 | Đèn đã thử nghiệm theo TCVN 7722-1:2009 (IEC 60598-1) chưa? Ở đâu? | Trang BUFO4-50 có nhắc | |
 | 5.4 | Có báo cáo đo quang thông thực tế, file IES cho DIALux không? | Chưa thấy | |
 | 5.5 | Được nêu "công nghệ tản nhiệt Graphene, TCPlus 5s" không? Nếu có, mô tả ngắn công nghệ này là gì | Trang BUFO có ghi "độc quyền của HALEDCO" | |
-| 5.6 | Câu "tiết kiệm 70% điện năng" so với loại đèn nào? Có số liệu đo không? Nếu không, Agent sẽ không dùng câu này | Nhiều trang có câu này | |
+| 5.6 | Câu "tiết kiệm 70% điện năng" so với loại đèn nào? Có số liệu đo không? Nếu không, Agent sẽ không dùng câu này | Nhiều trang có câu này | 08/12/2026: được ghi, kèm "so với đèn cao áp, huỳnh quang cùng độ sáng" |
 
 ## 6. Thương hiệu khác đang bán
 

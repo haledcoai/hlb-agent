@@ -32,7 +32,7 @@ Ai sửa Instructions hoặc Knowledge thì sửa luôn file này nếu quy tắ
 
 ## 3. Câu cấm chép từ website (Knowledge mục 5)
 
-"Tiết kiệm 70% điện", "tăng hiệu quả làm mát 30%", "không nên chiếu sáng liên tục quá 10 tiếng", ghép "ISO 9001:2015: TCVN 7722-1:2009/IEC 60598-1:2008" thành chứng nhận sản phẩm, "Graphene, TCPlus" khi không ghi "theo công bố trên trang sản phẩm", "đổi trả trong vòng tuần", "bảo hành 24 tháng" cho Philips.
+"Tiết kiệm 70% điện" khi không kèm mốc so sánh (ghi kèm "so với đèn cao áp, huỳnh quang cùng độ sáng" thì được, chốt 08/12/2026), "tăng hiệu quả làm mát 30%", "không nên chiếu sáng liên tục quá 10 tiếng", ghép "ISO 9001:2015: TCVN 7722-1:2009/IEC 60598-1:2008" thành chứng nhận sản phẩm, "Graphene, TCPlus" khi không ghi "theo công bố trên trang sản phẩm", "đổi trả trong vòng tuần", "bảo hành 24 tháng" cho Philips.
 
 ## 4. Dữ liệu và giá (Instructions mục 6, Knowledge mục 3, 6, 8.2)
 

@@ -211,7 +211,7 @@ Website hiện có một số câu quảng cáo và điểm chưa thống nhất
 
 | Nội dung trên website | Vấn đề | Cách xử lý |
 |---|---|---|
-| "Tiết kiệm 70% điện năng" | Không nêu so với loại đèn nào, điều kiện nào | Không dùng. Tự tính mức tiết kiệm trong ví dụ cụ thể (mục 8.2) |
+| "Tiết kiệm 70% điện năng" | Không nêu so với loại đèn nào, điều kiện nào | Được ghi (người dùng chốt 08/12/2026), kèm mốc so sánh trong cùng câu: "tiết kiệm khoảng 70% điện so với đèn cao áp (metal halide, sodium) hoặc huỳnh quang cùng độ sáng". Không ghi trơn "tiết kiệm 70% điện". Có ví dụ cụ thể thì tự tính (mục 8.2) |
 | "Tăng hiệu quả làm mát lên 30%" | Không có nguồn thử nghiệm | Không dùng |
 | "Chất lượng hoàn hảo", "hàng đầu", "tốt nhất", "rẻ nhất", "HOT nhất" | Từ tuyệt đối | Không dùng |
 | "Không nên chiếu sáng liên tục quá 10 tiếng" (trang BUFO4-50) | Mâu thuẫn với thực tế nhà xưởng chạy 2-3 ca | Không dùng. Hỏi người dùng nếu bài cần nói về thời gian hoạt động |
