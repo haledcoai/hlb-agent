@@ -11,7 +11,7 @@ Cach dung:
                                                                  # --vung: cat vung (px tren anh goc) truoc khi doi ve 820 px
   python tools/tao_anh.py ghi <file_bai.md> --ten <ten file trong [ANH]> --file <anh.jpg> --nguon python|canva|website|nguoi-dung|video|nha-san-xuat
                          [--kieu so-do|ghep-anh-that]                 # bat buoc voi anh python
-                         --alt "..." --chu-thich "..." [--mo-ta-media "..."]
+                         --alt "..." --chu-thich "..." --khop-ngu-canh "<doan van can gi, anh cho thay gi>" [--mo-ta-media "..."]
                          [--url-website URL] [--media-id ID] [--dai-dien] [--ghi-chu "..."] [--prompt "..."] [--tac-gia "..."]
                                                                  # alt, chu thich, mo ta Media do agent viet theo noi dung anh that
                                                                  # va ngu canh doan van (nguoi dung chot 01/12/2026)
@@ -19,7 +19,7 @@ Cach dung:
                                                                  # anh canva bat buoc --prompt (prompt da dung)
                                                                  # anh video bat buoc --url-nguon, --kenh, --nen (tools/anh_video.py)
   python tools/tao_anh.py thu-vien "<tu khoa tieng Viet>"           # anh da duyet, da tai len o bai khac, dung lai duoc
-  python tools/tao_anh.py dung-lai <file_bai.md> --ten <ten> --tu <bai>--<ten file> --alt "..." --chu-thich "..." [--dai-dien]
+  python tools/tao_anh.py dung-lai <file_bai.md> --ten <ten> --tu <bai>--<ten file> --alt "..." --chu-thich "..." --khop-ngu-canh "..." [--dai-dien]
                                                                  # dung lai media co san, khong tai lai
   python tools/tao_anh.py kiem <file_bai.md> [--khong-web]       # du anh, dung chuan, alt hop le, ten anh khong trung slug
   python tools/tao_anh.py duyet <file_bai.md> --ten <ten file> --trang-thai duyet|lam_lai|loai_bo|cho_duyet [--ghi-chu "..."]
@@ -430,6 +430,7 @@ def ghi(args):
         "url_nguon": args.url_nguon or "",
         "kieu": args.kieu or "",
         "ly_do_doi_ten": ly_do_doi_ten,
+        "khop_ngu_canh": args.khop_ngu_canh.strip(),
         "trang_thai": "cho_duyet",
     })
     os.makedirs(thu_muc(args.article), exist_ok=True)
@@ -449,6 +450,9 @@ def kiem_chu(args):
         sys.exit("--alt trống hoặc quá %d ký tự" % MAX_ALT)
     if not args.chu_thich.strip():
         sys.exit("--chu-thich trống")
+    if len((getattr(args, "khop_ngu_canh", None) or "").strip()) < 20:
+        sys.exit("--khop-ngu-canh phải nói đoạn văn cần gì và ảnh thật cho thấy gì (người dùng chốt 08/12/2026: ảnh phải "
+                 "đúng ngữ cảnh). Ảnh không đúng ý đoạn văn thì không ghi, để trống chỗ ảnh và báo người dùng")
 
 
 def duyet(args):
@@ -515,7 +519,8 @@ def dung_lai(args):
                                    "ghi_chu", "prompt", "tac_gia", "url_nguon")}
     moi.update(ten=args.ten, alt=args.alt.strip(), chu_thich=args.chu_thich.strip(), mo_ta_media="",
                mo_ta=cho[args.ten]["mo_ta"], url_website=None,
-               dai_dien=bool(args.dai_dien), dung_lai_tu=args.tu, trang_thai="cho_duyet")
+               dai_dien=bool(args.dai_dien), dung_lai_tu=args.tu, khop_ngu_canh=args.khop_ngu_canh.strip(),
+               trang_thai="cho_duyet")
     m["anh"].append(moi)
     os.makedirs(thu_muc(args.article), exist_ok=True)
     with open(manifest_path(args.article), "w", encoding="utf-8") as f:
@@ -582,6 +587,9 @@ def kiem(args):
             loi.append("%s nguồn website nhưng thiếu url_website" % c["ten"])
     if sum(1 for a in m.values() if a.get("dai_dien")) > 1:
         loi.append("Có hơn một ảnh đại diện")
+    chua = [t for t, a in m.items() if not a.get("khop_ngu_canh")]
+    if chua:  # anh ghi truoc 08/12/2026: chi nhac, khong chan
+        print("Chưa ghi đối chiếu ngữ cảnh (--khop-ngu-canh), xem lại ảnh có đúng ý đoạn văn: " + ", ".join(chua))
     if loi:
         print("CHƯA ĐỦ ẢNH: %d/%d chỗ [ẢNH] đã có ảnh" % (co, len(cho)))
         for x in loi:
@@ -626,8 +634,10 @@ def main():
     p.add_argument("--alt", required=True, help="alt theo noi dung anh that va doan van, toi da 125 ky tu")
     p.add_argument("--chu-thich", required=True, help="chu thich hien duoi anh, dung noi dung anh va ngu canh doan van")
     p.add_argument("--mo-ta-media", help="mo ta trong thu vien Media; bo trong thi dung chu thich")
-    p.add_argument("--ghi-chu-duoi-anh", help="dong ghi chu hien duoi anh, tach khoi chu thich: nguon, ngay lay so lieu, "
-                   "luu y (so chung ca dong, uoc tinh). Khong viet ghi chu vao trong anh (chot 02/12/2026)")
+    p.add_argument("--ghi-chu-duoi-anh", help="luu y cho nguoi dung ve anh (nguon, ngay lay so lieu, nghi van). Khong vao "
+                   "ban nhap: wp_draft in o muc LUU Y truoc khi dang (chot 08/12/2026). Khong viet ghi chu vao trong anh")
+    p.add_argument("--khop-ngu-canh", required=True, help="doi chieu: doan van chua anh noi gi, anh that cho thay gi, vi sao "
+                   "khop. Anh khong dung y doan van (khac model, khac canh) thi khong ghi, de trong va bao nguoi dung")
     p.add_argument("--ly-do-doi-ten", help="ten goi y trong bai ta dieu anh khong the hien: dat ten file moi theo noi dung "
                    "anh, ghi ly do o day")
     p.add_argument("--dai-dien", action="store_true"); p.add_argument("--ghi-chu"); p.add_argument("--prompt")
@@ -643,6 +653,7 @@ def main():
     p.add_argument("--tu", required=True, help="<bai>--<ten file> lay tu lenh thu-vien")
     p.add_argument("--alt", required=True, help="alt theo noi dung anh va doan van cua bai nay")
     p.add_argument("--chu-thich", required=True, help="chu thich theo ngu canh doan van cua bai nay")
+    p.add_argument("--khop-ngu-canh", required=True, help="doan van bai nay noi gi, anh cho thay gi, vi sao khop")
     p.add_argument("--dai-dien", action="store_true", help="dat lam anh dai dien"); p.set_defaults(func=dung_lai)
     p = sub.add_parser("kiem"); p.add_argument("article")
     p.add_argument("--khong-web", action="store_true", help="bo qua so ten anh voi slug tren website (khi khong co mang)")

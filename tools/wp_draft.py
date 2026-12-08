@@ -4,12 +4,15 @@ Cach dung:
   python tools/wp_draft.py <file_bai.md> --new                 # bai moi, chi tao file xem truoc
   python tools/wp_draft.py <file_bai.md> --update 2323         # viet lai bai cu ID 2323, chi xem truoc
   them --post de gui len website (luon o trang thai draft, khong bao gio dang cong khai)
-  them --khong-anh de bo qua anh trong anh/<ten bai>/anh.json (giu nguyen cho [ANH: ...])
+  them --khong-anh de bo qua anh trong anh/<ten bai>/anh.json (bo cac cho [ANH: ...] khoi ban nhap)
   --post chi chay khi bai co phieu DAT khop noi dung (tools/phieu_duyet.py kiem); --bo-qua-phieu chi nguoi dung tu dung
 
 Neu co anh/<ten bai>/anh.json (do tools/tao_anh.py ghi): xem truoc chen anh trong may;
 --post tai anh len thu vien Media (anh nguon website thi dung lai URL co san), dien alt,
 chen vao dung cho [ANH] va dat anh dai dien. Anh da tai luu media_id vao anh.json de khong tai lai.
+
+Ban nhap chi co noi dung bai (nguoi dung chot 08/12/2026): xuat khoi Gutenberg, anh la khoi Image can giua
+kem chu thich; moi luu y (anh thieu, placeholder, ghi chu ve anh) in o muc LUU Y de bao nguoi dung truoc khi --post.
 
 Thong tin dang nhap doc tu bien moi truong WP_USER va WP_APP_PASSWORD
 (Application Password tao trong wp-admin > Nguoi dung > Ho so).
@@ -46,24 +49,45 @@ def inline(text):
     return out
 
 
-def md_to_html(lines, headings=True):
-    """headings=False: bien heading thanh doan in dam (dung cho khoi ghi chu bien tap)."""
+def blk(name, inner, attrs=None):
+    """Mot khoi Gutenberg (WordPress 6.3 tren website): comment mo, HTML, comment dong."""
+    a = " " + json.dumps(attrs, ensure_ascii=False) if attrs else ""
+    return "<!-- wp:%s%s -->\n%s\n<!-- /wp:%s -->" % (name, a, inner, name)
+
+
+def md_to_html(lines, headings=True, blocks=False):
+    """headings=False: bien heading thanh doan in dam (khoi ghi chu cua Trang nhap danh muc).
+    blocks=True: xuat khoi Gutenberg (doan, heading, danh sach, bang) de ban nhap bai blog mo ra trong trinh soan
+    thao la cac khoi rieng, anh la khoi Image can giua (nguoi dung chot 08/12/2026). Danh muc giu HTML thuong."""
     out, para, items, list_tag, table = [], [], [], None, []
 
     def flush():
         nonlocal para, items, list_tag, table
         if para:
-            out.append("<p>%s</p>" % inline(" ".join(para)))
+            text = " ".join(para)
+            if blocks and re.fullmatch(r"@@ANH:[^@]+@@", text):
+                out.append(text)  # cho anh, insert_images thay bang khoi Image
+            elif blocks:
+                out.append(blk("paragraph", "<p>%s</p>" % inline(text)))
+            else:
+                out.append("<p>%s</p>" % inline(text))
             para = []
         if items:
-            out.append("<%s>%s</%s>" % (list_tag, "".join("<li>%s</li>" % inline(i) for i in items), list_tag))
+            if blocks:
+                li = "".join(blk("list-item", "<li>%s</li>" % inline(i)) for i in items)
+                out.append(blk("list", "<%s>%s</%s>" % (list_tag, li, list_tag),
+                               {"ordered": True} if list_tag == "ol" else None))
+            else:
+                out.append("<%s>%s</%s>" % (list_tag, "".join("<li>%s</li>" % inline(i) for i in items), list_tag))
             items, list_tag = [], None
         if table:
             rows = [r for r in table if not re.fullmatch(r"\|[\s:|-]+\|", r)]
             cells = [[c.strip() for c in r.strip("|").split("|")] for r in rows]
             head = "".join("<th>%s</th>" % inline(c) for c in cells[0])
             body = "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % inline(c) for c in r) for r in cells[1:])
-            out.append("<table><thead><tr>%s</tr></thead><tbody>%s</tbody></table>" % (head, body))
+            t = "<table><thead><tr>%s</tr></thead><tbody>%s</tbody></table>" % (head, body)
+            out.append(blk("table", '<figure class="wp-block-table">%s</figure>' % t, {"hasFixedLayout": False})
+                       if blocks else t)
             table = []
 
     for raw in lines:
@@ -73,11 +97,14 @@ def md_to_html(lines, headings=True):
             flush()
         elif m:
             flush()
-            if headings:
-                level = len(m.group(1))
-                out.append("<h%d>%s</h%d>" % (level, inline(m.group(2)), level))
-            else:
+            level = len(m.group(1))
+            if not headings:
                 out.append("<p><strong>%s</strong></p>" % inline(m.group(2)))
+            elif blocks:
+                out.append(blk("heading", '<h%d class="wp-block-heading">%s</h%d>' % (level, inline(m.group(2)), level),
+                               {"level": level} if level != 2 else None))
+            else:
+                out.append("<h%d>%s</h%d>" % (level, inline(m.group(2)), level))
         elif line.startswith("|"):
             if para or items:
                 flush()
@@ -97,7 +124,7 @@ def md_to_html(lines, headings=True):
                 flush()
             para.append(line.strip())
     flush()
-    return "\n".join(out)
+    return "\n\n".join(out) if blocks else "\n".join(out)
 
 
 # ---------- Doc file bai viet (phan A, B, C) ----------
@@ -251,38 +278,54 @@ def image_caption(a):
     return hoa_dau(a.get("chu_thich") or a["mo_ta"]).rstrip(".")
 
 
-def insert_images(content, images, src_of, preview=False):
-    """Chen anh can giua kem chu thich ben duoi, theo kieu [caption] cac bai cu tren website dang dung
-    (theme co CSS .aligncenter va .wp-caption). Xem truoc trong may thi doi sang <figure>."""
+def caption_html(a):
+    cap = html.escape(image_caption(a), quote=False)
+    if a["nguon"] == "video" and a.get("url_nguon") and a.get("tac_gia"):
+        # Anh cat tu video: chu thich ghi nguon anh, link toi video (nguoi dung chot 30/11/2026)
+        cap += ' (Nguồn ảnh: <a href="%s" target="_blank" rel="nofollow noopener">%s</a>)' % (
+            html.escape(a["url_nguon"]), html.escape(a["tac_gia"], quote=False))
+    return cap
+
+
+def image_size(a):
+    if a["nguon"] == "website":
+        return None, None
+    try:
+        from PIL import Image
+        with Image.open(os.path.join(ROOT, a["file"])) as im:
+            return im.size
+    except (OSError, ImportError):
+        return None, None
+
+
+def insert_images(content, images, src_of, preview=False, blocks=False):
+    """Chen anh can giua kem chu thich ta anh ben duoi, khong gi khac: ghi chu cho nguoi dung (ghi_chu_duoi_anh,
+    nghi van ve anh) khong vao ban nhap, wp_draft in o phan LUU Y truoc khi dang (nguoi dung chot 08/12/2026,
+    thay quy tac 02/12/2026 in "Ghi chu: ..." duoi anh).
+    blocks=True (bai blog): khoi Image cua Gutenberg, align center, co id media, alt, chu thich.
+    blocks=False (danh muc): kieu [caption] cu (theme co CSS .aligncenter, .wp-caption); preview doi sang <figure>."""
     def repl(m):
         a = images[m.group(1)]
-        w = h = None
-        if a["nguon"] != "website":
-            try:
-                from PIL import Image
-                with Image.open(os.path.join(ROOT, a["file"])) as im:
-                    w, h = im.size
-            except (OSError, ImportError):
-                pass
-        size = ' width="%d" height="%d"' % (w, h) if w else ""
-        cap = html.escape(image_caption(a))
-        if a["nguon"] == "video" and a.get("url_nguon") and a.get("tac_gia"):
-            # Anh cat tu video: chu thich ghi nguon anh, link toi video (nguoi dung chot 30/11/2026)
-            cap += ' (Nguồn ảnh: <a href="%s" target="_blank" rel="nofollow noopener">%s</a>)' % (
-                html.escape(a["url_nguon"]), html.escape(a["tac_gia"]))
-        # Ghi chu duoi anh (nguon, ngay lay so lieu, luu y) tach khoi chu thich mo ta anh, khong ve vao anh (chot 02/12/2026)
-        note = a.get("ghi_chu_duoi_anh", "").strip()
-        note = ('\n<p style="text-align:center;font-size:14px"><em>Ghi chú: %s</em></p>'
-                % html.escape(hoa_dau(note).rstrip(".") + ".")) if note else ""
-        if preview:
-            return ('<figure class="aligncenter"><img src="%s" alt="%s"%s><figcaption>%s</figcaption></figure>%s'
-                    % (html.escape(src_of(a)), html.escape(hoa_dau(a["alt"])), size, cap, note))
+        alt = html.escape(hoa_dau(a["alt"]))
+        cap = caption_html(a)
         mid = a.get("media_id")
+        if blocks:
+            attrs = {"id": mid} if mid else {}
+            attrs.update(sizeSlug="full", linkDestination="none", align="center")
+            img = '<img src="%s" alt="%s"%s/>' % (html.escape(src_of(a)), alt,
+                                                  ' class="wp-image-%d"' % mid if mid else "")
+            return blk("image", '<figure class="wp-block-image aligncenter size-full">%s'
+                                '<figcaption class="wp-element-caption">%s</figcaption></figure>' % (img, cap), attrs)
+        w, h = image_size(a)
+        size = ' width="%d" height="%d"' % (w, h) if w else ""
+        if preview:
+            return ('<figure class="aligncenter"><img src="%s" alt="%s"%s><figcaption>%s</figcaption></figure>'
+                    % (html.escape(src_of(a)), alt, size, cap))
         img = '<img class="size-full%s" src="%s" alt="%s"%s>' % (
-            " wp-image-%d" % mid if mid else "", html.escape(src_of(a)), html.escape(hoa_dau(a["alt"])), size)
-        return '[caption id="%s" align="aligncenter" width="%d"]%s %s[/caption]%s' % (
-            "attachment_%d" % mid if mid else "", w or 820, img, cap, note)
-    return re.sub(r"<p>@@ANH:([^@]+)@@</p>", repl, content)
+            " wp-image-%d" % mid if mid else "", html.escape(src_of(a)), alt, size)
+        return '[caption id="%s" align="aligncenter" width="%d"]%s %s[/caption]' % (
+            "attachment_%d" % mid if mid else "", w or 820, img, cap)
+    return re.sub(r"(?:<p>)?@@ANH:([^@]+)@@(?:</p>)?", repl, content)
 
 
 def split_images(images, body_lines):
@@ -310,58 +353,62 @@ def split_images(images, body_lines):
     return valid, missing
 
 
-def note_missing(content, missing):
-    if not missing:
-        return content
-    items = "".join("<li>%s</li>" % html.escape(t) for t in missing)
-    note = ("<p><strong>ẢNH CÒN THIẾU (%d):</strong> giữ nguyên chỗ [ẢNH] in đậm trong bài, cần chuẩn bị:</p><ul>%s</ul>\n"
-            % (len(missing), items))
-    marker = "<p><strong>NỘI DUNG BÀI BẮT ĐẦU TỪ ĐÂY</strong></p>"
-    return content.replace(marker, note + marker, 1)
+# ---------- Luu y cho nguoi dung truoc khi dang ----------
+
+def luu_y(body_lines, images, missing):
+    """Nhung dieu nguoi dung can biet truoc khi len nhap (nguoi dung chot 08/12/2026): agent de xuat truoc,
+    ban nhap chi co noi dung bai. Gom cho [ANH] thieu, placeholder con trong phan B, ghi chu ve tung anh
+    (nguon, nghi van, doi ten), anh chua ghi doi chieu ngu canh."""
+    ds = []
+    if missing:
+        ds.append("Cho [ẢNH] chua co anh da duyet, khong dua vao nhap: " + ", ".join(missing))
+    for l in body_lines:
+        if PLACEHOLDER.search(l) and not IMAGE_LINE.match(l.strip()):
+            ds.append("Phan B con cho can bo sung (se in dam trong nhap): " + l.strip()[:160])
+    chua_doi_chieu = []
+    for ten, a in images.items():
+        if a.get("ghi_chu_duoi_anh"):
+            ds.append("Anh %s: %s" % (ten, a["ghi_chu_duoi_anh"]))
+        if a.get("ly_do_doi_ten"):
+            ds.append("Anh %s khac goi y trong bai: %s" % (ten, a["ly_do_doi_ten"]))
+        if not a.get("khop_ngu_canh"):
+            chua_doi_chieu.append(ten)
+    if chua_doi_chieu:
+        ds.append("Anh chua ghi doi chieu ngu canh (tao_anh.py ghi --khop-ngu-canh), xem lai anh co dung y doan van: "
+                  + ", ".join(chua_doi_chieu))
+    return ds
+
+
+def bo_sung_media_website(a, auth):
+    """Anh lay tu thu vien Media co san cua website: dien truong con trong (alt, chu thich, mo ta) va doi tieu de
+    dang ten file (khong co dau cach) thanh alt, de anh nao trong bai cung du ten, alt, chu thich, mo ta.
+    Khong ghi de truong da co vi media co the dang dung o bai khac."""
+    mid = a.get("media_id")
+    if not mid or a.get("bo_sung_media_da_ghi"):
+        return
+    m = call("GET", "/wp/v2/media/%d?context=edit&_fields=title,alt_text,caption,description" % mid, auth=auth)
+    moi = {}
+    if " " not in m["title"]["raw"].strip():
+        moi["title"] = hoa_dau(a["alt"])
+    if not m["alt_text"].strip():
+        moi["alt_text"] = hoa_dau(a["alt"])
+    if not m["caption"]["raw"].strip():
+        moi["caption"] = image_caption(a)
+    if not re.sub(r"<[^>]+>", "", m["description"]["raw"]).strip():
+        moi["description"] = media_description(a)
+    if moi:
+        call("POST", "/wp/v2/media/%d" % mid, moi, auth=auth)
+        print("Bo sung Media %d: %s" % (mid, ", ".join(moi)))
+    a["bo_sung_media_da_ghi"] = True
 
 
 # ---------- Ghep noi dung ban nhap ----------
 
 def build(seo, title, body_lines, notes_lines, mode, original):
     """Noi dung ban nhap chi gom phan B (nguoi dung chot 08/12/2026: bo khoi ghi chu bien tap phia tren,
-    chi giu noi dung bai dang). SEO title, meta, focus keyword da dien vao Rank Math; phan C o file bai va Bang dieu phoi."""
-    return md_to_html(body_lines)
-
-
-def build_co_ghi_chu(seo, title, body_lines, notes_lines, mode, original):
-    """Ban cu (truoc 08/12/2026): them khoi GHI CHU BIEN TAP o dau ban nhap. Khong con dung."""
-    rows = [
-        ("Focus keyword", seo.get("Focus keyword", "")),
-        ("SEO title", seo.get("SEO title", "")),
-        ("Meta description", seo.get("Meta description", "")),
-        ("Slug", seo.get("Slug", "")),
-        ("Tag đề xuất", seo.get("Tag", "")),
-    ]
-    if mode == "update":
-        kind = (
-            "<p><strong>LOẠI: CẬP NHẬT BÀI CŨ.</strong> Bài gốc ID %d: <a href=\"%s\">%s</a>, "
-            "tiêu đề hiện tại \"%s\".</p>"
-            "<p><strong>Cách đăng:</strong> không bấm Đăng bản nháp này. Mở bài gốc ID %d, thay toàn bộ nội dung "
-            "bằng phần dưới dòng NỘI DUNG BÀI, sửa tiêu đề thành tiêu đề mới, cập nhật SEO title và meta "
-            "description trong Rank Math, bấm Cập nhật, rồi chuyển bản nháp này vào thùng rác.</p>"
-            % (original["id"], original["link"], original["link"], html.escape(original["title"]), original["id"])
-        )
-        rows.insert(0, ("Tiêu đề mới cho bài gốc", title))
-    else:
-        kind = (
-            "<p><strong>LOẠI: BÀI MỚI.</strong> Chủ đề chưa có trên website.</p>"
-            "<p><strong>Cách đăng:</strong> xử lý hết các chỗ in đậm [CẦN BỔ SUNG], [CẦN KIỂM TRA], [LINK], [ẢNH], "
-            "xóa toàn bộ phần ghi chú này, bỏ tiền tố [MỚI] ở tiêu đề, rồi bấm Đăng.</p>"
-        )
-    seo_table = "<table><tbody>%s</tbody></table>" % "".join(
-        "<tr><td><strong>%s</strong></td><td>%s</td></tr>" % (html.escape(k), inline(v)) for k, v in rows
-    )
-    note = (
-        "<p><strong>GHI CHÚ BIÊN TẬP. XÓA TOÀN BỘ PHẦN NÀY TRƯỚC KHI ĐĂNG.</strong></p>\n%s\n%s\n%s\n"
-        "<p><strong>NỘI DUNG BÀI BẮT ĐẦU TỪ ĐÂY</strong></p>\n<hr>\n"
-        % (kind, seo_table, md_to_html(notes_lines, headings=False))
-    )
-    return note + md_to_html(body_lines)
+    chi giu noi dung bai dang). SEO title, meta, focus keyword da dien vao Rank Math; phan C o file bai va Bang dieu phoi.
+    Xuat khoi Gutenberg de anh la khoi Image can giua khi mo ban nhap."""
+    return md_to_html(body_lines, blocks=True)
 
 
 def fill_rank_math(post_id, seo, auth):
@@ -413,6 +460,9 @@ def main():
     all_images = images
     body = bo_anh_loai(body, images)
     images, missing = split_images(images, body) if images else ({}, [])
+    if not images:  # bai chua co anh.json: moi cho [ANH] deu thieu
+        missing = [m.group(1) for l in body if (m := IMAGE_LINE.match(l.strip()))]
+    can_luu_y = luu_y(body, images, missing)
     body = mark_images(body, images)
     mode = "update" if args.update else "new"
 
@@ -429,7 +479,7 @@ def main():
         draft_title = "[MỚI] " + title
         draft_slug = slug
 
-    # 08/12/2026: khong chen ghi chu anh thieu vao ban nhap; cho [ANH] thieu da bi bo khi in (xem in ra man hinh)
+    # 08/12/2026: ban nhap chi co noi dung bai; cho [ANH] thieu, ghi chu ve anh in o LUU Y ben duoi
     content = build(seo, title, body, notes, mode, original)
     preview = os.path.splitext(args.article)[0] + ".preview.html"
     preview_dir = os.path.dirname(os.path.abspath(preview))
@@ -442,14 +492,18 @@ def main():
     with open(preview, "w", encoding="utf-8", newline="\n") as f:
         f.write("<!doctype html><meta charset=utf-8><title>%s</title>"
                 "<style>img{max-width:100%%;height:auto}.aligncenter{display:block;margin:1em auto;text-align:center}"
-                "figcaption{font-size:14px;color:#555;margin-top:6px}</style><h1>%s</h1>\n%s"
-                % (html.escape(draft_title), html.escape(draft_title), insert_images(content, images, local_src, preview=True)))
+                "figure.aligncenter{display:table}figcaption{font-size:14px;color:#555;margin-top:6px;text-align:center}"
+                "</style><h1>%s</h1>\n%s"
+                % (html.escape(draft_title), html.escape(draft_title),
+                   insert_images(content, images, local_src, blocks=True)))
     print("Tieu de ban nhap:", draft_title)
     print("File xem truoc:", preview)
     if all_images:
         print("Anh: chen %d anh tu %s" % (len(images), os.path.relpath(manifest_path(args.article), ROOT)))
-    if missing:
-        print("Anh con thieu hoac sai chuan (khong dua vao ban nhap, can bo sung roi chay lai):", ", ".join(missing))
+    if can_luu_y:
+        print("\nLUU Y CHO NGUOI DUNG (bao truoc khi --post, KHONG nam trong ban nhap):")
+        for i, x in enumerate(can_luu_y, 1):
+            print("%d. %s" % (i, x))
 
     if not args.post:
         print("Chua gui len website. Them --post de tao ban nhap.")
@@ -462,7 +516,9 @@ def main():
     if images:
         import hashlib
         for a in images.values():
-            if a["nguon"] != "website":
+            if a["nguon"] == "website":
+                bo_sung_media_website(a, auth)
+            else:
                 path = os.path.join(ROOT, a["file"])
                 with open(path, "rb") as f:
                     digest = hashlib.sha256(f.read()).hexdigest()
@@ -486,7 +542,7 @@ def main():
         manifest["anh"] = [images.get(t, a) for t, a in all_images.items()]
         with open(manifest_path(args.article), "w", encoding="utf-8", newline="\n") as f:
             json.dump(manifest, f, ensure_ascii=False, indent=2)
-        content = insert_images(content, images, lambda a: a.get("url_da_tai") or a["url_website"])
+        content = insert_images(content, images, lambda a: a.get("url_da_tai") or a["url_website"], blocks=True)
 
     if args.draft_id:
         cur = call("GET", "/wp/v2/posts/%d?context=edit&_fields=id,status" % args.draft_id, auth=auth)

@@ -73,7 +73,7 @@ def hinh(cao_in):
 
 def tieu_de(fig, chu, phu=None):
     # Khong ghi chu, phu de, chan trang trong anh (nguoi dung chot 02/12/2026): nguon, gia dinh, luu y ghi o
-    # tao_anh.py ghi --ghi-chu-duoi-anh, wp_draft in thanh dong "Ghi chú: ..." duoi anh.
+    # tao_anh.py ghi --ghi-chu-duoi-anh (luu y cho nguoi dung, wp_draft in o muc LUU Y, khong vao ban nhap; chot 08/12/2026).
     if phu:
         raise SystemExit("Không ghi phụ đề trong ảnh: \"%s\". Ghi ở --ghi-chu-duoi-anh hoặc --chu-thich khi tao_anh.py ghi" % phu)
     h = fig.get_figheight()
