@@ -47,6 +47,7 @@ Mỗi khi viết xong một bài mới hoặc sửa một file bài (`Bai_*.md`)
 4. **Chấm lại:** quay về bước 1 với số vòng tăng thêm 1. **Tối đa 2 vòng chấm** (người dùng chốt 30/11/2026, trước đó 3 vòng).
 5. **Dừng và báo người dùng** khi bài ĐẠT, hoặc hết 2 vòng mà vẫn chưa đạt, hoặc chỉ còn các điểm ở mục 2b. Trước khi báo, cập nhật Lịch sử chấm và đồng bộ Bảng điều phối theo `quy_trinh/nhat_ky_cham_va_bang.md`. Báo gồm:
    - Điểm từng vòng.
+   - Hết 2 vòng chưa đạt (người dùng chốt 08/12/2026): **lý do chưa đạt** lấy từ báo cáo vòng cuối, gồm điểm tính ngưỡng so với 95, từng lỗi bắt buộc còn lại, các mục nên sửa còn lại và điểm bị trừ, bằng lời dễ hiểu (không chỉ ghi mã tiêu chí). Kèm câu hỏi: sửa tiếp hay đăng tạm nháp.
    - Những gì đã sửa.
    - Những điểm agent đánh giá nói sai và đã bỏ qua.
    - Câu hỏi cho người dùng (mục 2b), đánh số để trả lời một lần.
@@ -68,6 +69,6 @@ Mô hình phòng ban: người dùng giao việc qua Bảng điều phối hoặ
 ## Điều cấm
 
 - **Không tự chạy `tools/phieu_duyet.py ghi`.** Phiếu chỉ do agent đánh giá (`danh-gia-noi-dung` hoặc `danh-gia-danh-muc`) ghi sau khi chấm. Khi bị hook chặn, chạy lại vòng duyệt, không tìm cách vượt hook.
-- Chỉ chạy `python tools/wp_draft.py <file_bai.md> ... --post` khi người dùng đã đồng ý đăng và bài có phiếu ĐẠT. Agent không bao giờ dùng `--bo-qua-phieu` (chỉ người dùng tự chạy trong terminal của họ).
+- Chỉ chạy `python tools/wp_draft.py <file_bai.md> ... --post` khi người dùng đã đồng ý đăng và bài có phiếu ĐẠT. Ngoại lệ (người dùng chốt 08/12/2026): bài chưa ĐẠT mà người dùng báo đăng tạm nháp (trong chat hoặc trên Bảng điều phối, nói rõ bài nào) thì làm theo, thêm `--bo-qua-phieu --nguoi-dung-cho-phep "<nguyên văn lời người dùng>"`; script ghi lại vào `.danh_gia/dang_tam.jsonl`. Không tự suy ra lời cho phép từ câu khác, không dùng cờ này cho bài người dùng chưa nhắc tới. Vẫn chỉ là bản nháp.
 - **Không ghi lên danh mục (người dùng chốt 26/11/2026).** Nội dung danh mục sau khi duyệt chỉ để ở Trang nháp (`danh_muc.py nhap --post`). Agent không ghi mô tả, SEO title, meta vào danh mục sản phẩm; `danh_muc.py ap-dung --post` đã tắt. Người dùng tự chép từ Trang nháp vào danh mục trong wp-admin.
 - Ảnh tải lên thư viện Media của WordPress là công khai ngay, dù bài còn ở trạng thái nháp. Chỉ ảnh có `trang_thai: "duyet"` trong `anh.json` được chèn vào bài.

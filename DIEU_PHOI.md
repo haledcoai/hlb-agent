@@ -157,7 +157,8 @@ Khi người dùng trả lời ở `can_xu_ly`, bảng đã tự đưa từ khó
 
 ## 5. Ranh giới
 
-- Điều cấm chung (không đăng công khai, không ghi lên danh mục, không chạy `phieu_duyet.py ghi` bằng tay, không `--bo-qua-phieu`): `CLAUDE.md` mục Điều cấm. Không vượt hook.
+- Điều cấm chung (không đăng công khai, không ghi lên danh mục, không chạy `phieu_duyet.py ghi` bằng tay, `--bo-qua-phieu` chỉ khi người dùng báo đăng tạm nháp bài chưa ĐẠT): `CLAUDE.md` mục Điều cấm. Không vượt hook.
+- Hết 2 vòng chưa ĐẠT (người dùng chốt 08/12/2026): `can_xu_ly` ghi `ly_do` là lý do chưa đạt bằng lời dễ hiểu (điểm tính ngưỡng so với 95, lỗi bắt buộc còn lại, mục nên sửa còn lại), `cau_hoi` hỏi sửa tiếp hay đăng tạm nháp. Người dùng ghi trên bảng đăng tạm thì chạy `wp_draft.py ... --post --bo-qua-phieu --nguoi-dung-cho-phep "<nguyên văn ghi chú của người dùng>"`.
 - Phiên chạy theo lịch và phiên thread trên cloud không nạp hook trong `.claude/settings.json` (kiểm bằng `tools/kiem_hook.py`). Quy tắc hook vẫn áp dụng: tự chạy vòng duyệt sau mỗi lần sửa bài. Các chặn quan trọng đã nằm trong script (`wp_draft.py --post` tự kiểm phiếu, `bai_len_bang.py` dừng khi phiếu không khớp).
 - Không đưa mật khẩu, token vào bảng hay file.
 - Thread làm việc qua PR được tự merge PR vào `main`.

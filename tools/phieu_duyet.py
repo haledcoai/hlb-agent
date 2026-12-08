@@ -414,8 +414,12 @@ def hook(_args):
               "(người dùng chốt 26/11/2026); người dùng tự chạy lệnh này trong terminal.", file=sys.stderr)
         sys.exit(2)
     if re.search(r"--bo-qua-phieu", phang):
-        print("Chặn: --bo-qua-phieu chỉ người dùng tự chạy trong terminal của họ (CLAUDE.md, Điều cấm).", file=sys.stderr)
-        sys.exit(2)
+        # Nguoi dung chot 08/12/2026: agent dang tam nhap bai chua DAT khi nguoi dung bao, kem nguyen van loi cho phep
+        if not re.search(r"--nguoi-dung-cho-phep[\s=]+\S", phang) or not re.search(r"wp_draft(\.py)?", phang):
+            print("Chặn: --bo-qua-phieu chỉ dùng với wp_draft.py khi người dùng đã báo đăng tạm nháp, kèm "
+                  "--nguoi-dung-cho-phep \"<nguyên văn lời người dùng>\" (CLAUDE.md, Điều cấm).", file=sys.stderr)
+            sys.exit(2)
+        return
     if not re.search(r"wp_draft(\.py)?|danh_muc(\.py)?\s+(nhap|ap-dung)", phang) or not re.search(r"(^|\s)--post(\s|$)", phang):
         return
     m = re.search(r"(?:wp_draft\.py|danh_muc\.py[\"']?\s+(?:nhap|ap-dung))[\"']?\s+(\"[^\"]+\.md\"|'[^']+\.md'|\S+\.md)", cmd)

@@ -5,7 +5,9 @@ Cach dung:
   python tools/wp_draft.py <file_bai.md> --update 2323         # viet lai bai cu ID 2323, chi xem truoc
   them --post de gui len website (luon o trang thai draft, khong bao gio dang cong khai)
   them --khong-anh de bo qua anh trong anh/<ten bai>/anh.json (bo cac cho [ANH: ...] khoi ban nhap)
-  --post chi chay khi bai co phieu DAT khop noi dung (tools/phieu_duyet.py kiem); --bo-qua-phieu chi nguoi dung tu dung
+  --post chi chay khi bai co phieu DAT khop noi dung (tools/phieu_duyet.py kiem)
+  Bai chua DAT ma nguoi dung bao dang tam nhap (trong chat hoac tren Bang dieu phoi, chot 08/12/2026):
+  --bo-qua-phieu --nguoi-dung-cho-phep "<nguyen van loi nguoi dung>", script ghi vao .danh_gia/dang_tam.jsonl
 
 Neu co anh/<ten bai>/anh.json (do tools/tao_anh.py ghi): xem truoc chen anh trong may;
 --post tai anh len thu vien Media (anh nguon website thi dung lai URL co san), dien alt,
@@ -438,11 +440,31 @@ def main():
     ap.add_argument("--draft-id", type=int, help="ghi de noi dung len ban nhap da tao (chi ap dung cho ban nhap)")
     ap.add_argument("--khong-anh", action="store_true", help="bo qua anh trong anh/<ten bai>/anh.json")
     ap.add_argument("--bo-qua-phieu", action="store_true",
-                    help="chi nguoi dung tu chay: dang du bai chua co phieu DAT (agent khong duoc dung)")
+                    help="dang tam nhap khi bai chua co phieu DAT; agent chi dung khi nguoi dung bao, kem --nguoi-dung-cho-phep")
+    ap.add_argument("--nguoi-dung-cho-phep", metavar="LOI_NGUOI_DUNG",
+                    help="nguyen van loi nguoi dung bao dang tam nhap (chat hoac Bang dieu phoi), bat buoc voi --bo-qua-phieu")
     args = ap.parse_args()
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import duong_dan
     args.article = duong_dan.tim_bai(args.article)
+
+    if args.bo_qua_phieu and args.post:
+        # Nguoi dung chot 08/12/2026: bai het 2 vong chua DAT, nguoi dung bao dang tam nhap thi agent lam theo.
+        # Ghi lai loi cho phep va ly do chua dat de truy lai; van chi la ban nhap.
+        loi = (args.nguoi_dung_cho_phep or "").strip()
+        if len(loi) < 5:
+            sys.exit("--bo-qua-phieu can --nguoi-dung-cho-phep \"<nguyen van loi nguoi dung bao dang tam nhap>\"")
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import datetime
+        import phieu_duyet
+        chua_dat = phieu_duyet.kiem(os.path.abspath(args.article))
+        os.makedirs(os.path.join(ROOT, ".danh_gia"), exist_ok=True)
+        with open(os.path.join(ROOT, ".danh_gia", "dang_tam.jsonl"), "a", encoding="utf-8", newline="\n") as f:
+            f.write(json.dumps({"bai": os.path.basename(args.article), "luc": datetime.datetime.now().isoformat(timespec="seconds"),
+                                "nguoi_dung_cho_phep": loi, "ly_do_chua_dat": chua_dat}, ensure_ascii=False) + "\n")
+        print("DANG TAM NHAP theo loi nguoi dung: %s" % loi)
+        for r in chua_dat:
+            print("- Chua dat: " + r)
 
     if args.post and not args.bo_qua_phieu:
         # Kiem tra ngay trong script, khong chi dua vao hook PreToolUse: phien cloud co the khong nap hook
@@ -453,7 +475,8 @@ def main():
             print("Chua duoc dang ban nhap:", file=sys.stderr)
             for r in reasons:
                 print("- " + r, file=sys.stderr)
-            sys.exit("Lam theo vong duyet trong CLAUDE.md. Nguoi dung muon dang khi bai chua dat thi tu chay lenh voi --bo-qua-phieu.")
+            sys.exit("Lam theo vong duyet trong CLAUDE.md. Het 2 vong chua dat: bao nguoi dung ly do; nguoi dung bao dang tam "
+                     "thi chay lai voi --bo-qua-phieu --nguoi-dung-cho-phep \"<loi nguoi dung>\".")
 
     seo, title, body, notes = parse_article(args.article)
     images = {} if args.khong_anh else load_images(args.article)
