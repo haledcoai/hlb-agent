@@ -47,6 +47,10 @@ python tools/wp_draft.py Bai_xxx.md --new --post
 - Bài luôn ở trạng thái **Bản nháp**, script không có lệnh đăng công khai.
 - Script tự chặn: dùng `--new` cho slug đã có bài thì dừng lại, tạo trùng bản nháp cùng tiêu đề thì dừng lại.
 
+## Quyền tài khoản cho Agent Danh mục
+
+`tools/danh_muc.py` cần tài khoản có quyền Quản lý cửa hàng để đọc danh mục và tạo Trang nháp (người dùng đã cấp cho `quoc-viet` ngày 27/10/2026).
+
 ## Cách nhận biết bản nháp trong wp-admin
 
 Vào **Bài viết**, lọc **Bản nháp**.

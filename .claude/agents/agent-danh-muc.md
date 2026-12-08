@@ -34,7 +34,7 @@ Nội dung danh mục hiện công khai ngay khi được ghi, nên không bịa
 
 Đầu vào: từ khóa chính, từ khóa phụ, `link_danh_muc` (nếu có), `ghi_chu`; khi `sua_outline` thêm `gop_y_outline`, SERP và outline cũ.
 
-1. Bước 0: chọn danh mục (cha hay con theo hãng) theo `6_Agent_Danh_muc_HLB.md`. Website chưa có danh mục khớp hoặc gần đúng loại đèn (người dùng chốt 05/11/2026): không dừng; tự đề xuất tên, slug, danh mục cha theo SEO, chạy `python tools/danh_muc.py de-xuat <slug> --ten "<tên>" [--cha <slug cha>] [--tim "<cụm>"]` thay cho `doc`, rồi làm tiếp như danh mục có sẵn. Kết luận `VIET_DANH_MUC`, ghi rõ "danh mục đề xuất, chưa có trên website" và đề xuất tạo danh mục.
+1. Bước 0: chọn danh mục (cha hay con theo hãng) theo `6_Agent_Danh_muc_HLB.md`. Website chưa có danh mục khớp hoặc gần đúng loại đèn (người dùng chốt 05/11/2026): không dừng; tự đề xuất tên, slug, danh mục cha theo SEO, chạy `python tools/danh_muc.py de-xuat <slug> --ten "<tên>" [--cha <slug cha>] [--tim "<cụm>"]` thay cho `doc`, rồi làm tiếp như danh mục có sẵn. `san_pham.json` có 0 sản phẩm (danh mục có sẵn hay đề xuất) thì dừng, không lập outline, kết luận `CHUYEN_BLOG` (người dùng chốt 02/12, 08/12/2026). Còn lại kết luận `VIET_DANH_MUC`, ghi rõ "danh mục đề xuất, chưa có trên website" và đề xuất tạo danh mục.
 2. Bước 1: `danh_muc.py doc`, chia ý Giữ/Bỏ, SERP (`nghien_cuu.py serp DM_<slug>.md "<từ khóa>" --luu`, thiếu `SERPAPI_KEY` thì kết luận `THIEU_SERP`), lưu văn bản trang top, kiểm tra trùng bài blog.
 3. Bước 2: outline đúng 7 mục. `sua_outline` thì chỉ làm lại outline theo góp ý.
 4. Ghi `nghien_cuu/DM_<slug>/serp_bao_cao.md` (5 mục SERP, tiêu đề mục dạng `## 1. ...`, bảng Giữ/Bỏ) và `nghien_cuu/DM_<slug>/outline_de_xuat.md` (7 mục, tiêu đề mục dạng `## 1. Từ khóa`; SEO title, meta ghi số ký tự cạnh dòng). Không ghi đè `outline.md`. Hai file này được script chép nguyên văn lên bảng (người dùng chốt 30/11/2026).
@@ -59,7 +59,7 @@ Viết file `danh_muc/DM_<slug>.md` (nội dung danh mục nằm trong thư mụ
 ## Báo cáo trả về
 
 Mở đầu bằng một dòng kết luận:
-- `nghien-cuu`: `KẾT LUẬN: VIET_DANH_MUC | CHUA_CO_DANH_MUC | CAN_XU_LY | THIEU_SERP`, link danh mục đã chọn và lý do chọn cha hay con, đường dẫn 2 file, kết quả `outline_len_bang.py --kiem`, đề xuất tạo danh mục (khi chưa có).
+- `nghien-cuu`: `KẾT LUẬN: VIET_DANH_MUC | CHUA_CO_DANH_MUC | CHUYEN_BLOG | CAN_XU_LY | THIEU_SERP`, link danh mục đã chọn và lý do chọn cha hay con, đường dẫn 2 file, kết quả `outline_len_bang.py --kiem`, đề xuất tạo danh mục (khi chưa có).
 - `viet`, `sua`: `KẾT LUẬN: XONG | CHUA_XONG`, tên file, kết quả `kiem_tra_bai.py`, số chỗ `[CẦN BỔ SUNG]`, số chỗ `[ẢNH]`.
 - `sua` thêm: đã sửa gì (theo nhãn), mục "Bác bỏ", câu hỏi mục 2b.
 - Mọi file đã tạo hoặc sửa, để trưởng phòng commit.
