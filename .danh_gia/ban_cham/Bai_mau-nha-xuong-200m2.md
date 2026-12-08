@@ -15,13 +15,13 @@
 
 # Mẫu nhà xưởng 200m2: 8 kiểu phổ biến, chi phí và cách bố trí đèn
 
-Với mẫu nhà xưởng 200m2, phương án được chọn nhiều nhất là khung thép tiền chế 1 tầng, mái tôn, kích thước khoảng 10 x 20 m. Kiểu này dựng nhanh, chi phí dễ kiểm soát và đủ chỗ cho một dây chuyền nhỏ hoặc một kho hàng. Phần khó nằm ở các chi tiết làm sau mới thấy tốn: mái nóng, nền yếu, đèn bố trí sai làm xưởng tối.
+Với mẫu nhà xưởng 200m2, phương án được chọn nhiều nhất là khung thép tiền chế 1 tầng, mái tôn, kích thước khoảng 10 x 20 m. Kiểu này dựng nhanh, chi phí dễ kiểm soát. Phần khó nằm ở chi tiết làm sau mới thấy tốn: mái nóng, nền yếu, đèn bố trí sai. Bài này gồm 8 kiểu nhà xưởng, chi phí tham khảo và ví dụ tính số đèn cho xưởng 10 x 20 m.
 
 Chọn nhanh theo nhu cầu:
 
 - Kết cấu: dựng nhanh thì khung thép 1 tầng, cần văn phòng thì thêm gác lửng, đất hẹp thì làm 2 tầng.
 
-- Chiếu sáng: xưởng 10 x 20 m trần 5 m, cần độ rọi (lượng ánh sáng chiếu xuống mặt làm việc) 300 lux thì cần khoảng 20-21 đèn 50W; kho trần 7-8 m, 150 lux cần khoảng 5-6 đèn 100W (ví dụ tính ở phần cuối bài).
+- Chiếu sáng: độ rọi là lượng ánh sáng chiếu xuống mặt làm việc. Xưởng 10 x 20 m, trần 5 m, 300 lux, môi trường sạch cần khoảng 20-21 đèn 50W. Kho trần 7-8 m, 150 lux, bụi trung bình cần khoảng 6 đèn 100W (ví dụ tính ở phần cuối bài).
 
 ## Nhà xưởng 200m2 thường có kích thước và kết cấu thế nào
 
@@ -46,6 +46,8 @@ Phần lớn xưởng 200m2 được xây mới dùng khung thép tiền chế v
 | Mở rộng, tháo dỡ | Dễ nối thêm nhịp, có thể tháo dời | Khó thay đổi sau khi xây |
 | Bảo trì | Cần sơn chống gỉ định kỳ | Ít bảo trì phần kết cấu |
 | Phù hợp | Xưởng 1 tầng, kho, xưởng thuê đất ngắn hạn | Xưởng 2 tầng, xưởng có tải sàn lớn |
+
+Chọn xong kết cấu và kích thước, bạn xem tiếp 8 mẫu cụ thể và lưu ý chiếu sáng riêng của từng mẫu.
 
 ## 8 mẫu nhà xưởng 200m2 phổ biến
 
@@ -81,7 +83,7 @@ Lưu ý chiếu sáng: khu dưới gác trần thấp, chỉ khoảng 2,5-3 m, k
 
 Khối văn phòng 1-2 tầng đặt ở mặt trước, phía sau là xưởng. Hợp với doanh nghiệp nhỏ cần tiếp khách, làm hồ sơ ngay tại xưởng. Cần ngăn bụi và tiếng ồn giữa hai khu.
 
-Lưu ý chiếu sáng: theo QCVN 22:2016/BYT, phòng làm việc chung cần độ rọi duy trì tối thiểu 300 lux, phòng đánh máy, xử lý dữ liệu cần 500 lux. Ánh sáng văn phòng nên dịu, ít chói. Tách mạch điện chiếu sáng văn phòng và xưởng để tắt riêng từng khu.
+Lưu ý chiếu sáng: theo QCVN 22:2016/BYT, phòng làm việc chung cần độ rọi duy trì tối thiểu 300 lux, phòng đánh máy, xử lý dữ liệu cần 500 lux. Ánh sáng văn phòng nên dịu, ít chói.
 
 **[ẢNH: Nhà xưởng có khối văn phòng phía trước | alt: Mẫu nhà xưởng 200m2 kết hợp văn phòng | tên file: nha-xuong-200m2-ket-hop-van-phong.jpg]**
 
@@ -89,7 +91,7 @@ Lưu ý chiếu sáng: theo QCVN 22:2016/BYT, phòng làm việc chung cần đ�
 
 Tổng diện tích sàn 400m2 trên 200m2 đất. Tầng 1 đặt máy nặng, nhập xuất hàng; tầng 2 làm kho nhẹ, khu đóng gói hoặc may. Cần thang hàng hoặc tời nâng, kết cấu thường là bê tông cốt thép hoặc khung thép sàn deck.
 
-Lưu ý chiếu sáng: tầng 1 thường cao 3,5-4,5 m nên dùng đèn công suất nhỏ, góc chiếu rộng. Tầng 2 sát mái tôn nóng, vì vậy càng cần chú ý khoảng cách từ đèn tới mái.
+Lưu ý chiếu sáng: tầng 1 thường cao 3,5-4,5 m nên dùng đèn công suất nhỏ, góc chiếu rộng. Tầng 2 sát mái tôn nên áp dụng cùng lưu ý về khoảng cách từ đèn tới mái như mẫu khung thép.
 
 **[ẢNH: Nhà xưởng 2 tầng | alt: Mẫu nhà xưởng 200m2 2 tầng | tên file: nha-xuong-200m2-2-tang.jpg]**
 
@@ -127,7 +129,7 @@ Mái tôn xưởng nhỏ cần đủ độ dốc để thoát nước nhanh, đ�
 
 Cách làm hay gặp là bố trí tấm lấy sáng thành dải xen kẽ, tránh đặt ngay trên bàn thao tác hoặc máy có màn hình.
 
-Không có một tỷ lệ diện tích cố định dùng chung cho mọi xưởng. Diện tích tấm lấy sáng nên để đơn vị thiết kế tính theo hệ số ánh sáng ban ngày, tức tỷ lệ giữa độ rọi trong xưởng và độ rọi ngoài trời. Hướng mái của từng công trình cũng cần được tính tới.
+Diện tích tấm lấy sáng nên để đơn vị thiết kế tính theo hệ số ánh sáng ban ngày. Đó là tỷ lệ giữa độ rọi trong xưởng và độ rọi ngoài trời, kèm hướng mái của từng công trình.
 
 ### Nền và móng theo tải trọng hàng hóa, máy móc
 
@@ -139,7 +141,7 @@ Hãy báo trước cho đơn vị thiết kế loại máy, trọng lượng và
 
 Xưởng mái tôn 200m2 vào mùa hè dễ nóng hơn nhiều so với ngoài trời nếu không có lớp chống nóng. Các cách thường dùng là tôn cách nhiệt (tôn xốp, tôn PU), quạt hút trên mái hoặc tường, cửa chớp lấy gió ở hai đầu hồi.
 
-Nhiệt độ trong xưởng cũng ảnh hưởng tới đèn. Đèn LED tỏa nhiệt qua thân nhôm, xưởng càng nóng thì tản nhiệt càng khó, nên thông gió tốt cũng giúp đèn bền hơn.
+Thông gió tốt cũng giúp đèn bền hơn, vì xưởng bớt nóng thì đèn LED tản nhiệt qua thân nhôm dễ hơn.
 
 ### Phòng cháy chữa cháy với xưởng quy mô nhỏ
 
@@ -162,7 +164,9 @@ Không thuộc diện thẩm định không có nghĩa là bỏ qua phòng cháy
 
 Khi thiết kế điện, cộng đủ công suất máy móc, chiếu sáng, quạt hút và dự phòng cho máy mua thêm sau này. Tủ điện nên đặt gần cửa ra vào, ở chỗ khô ráo, dễ tiếp cận.
 
-Chiếu sáng nên chia ít nhất 2-3 mạch theo dãy đèn. Như vậy ban ngày có thể tắt dãy gần tấm lấy sáng, khi sửa chữa cũng không phải cắt điện cả xưởng.
+Chiếu sáng nên chia ít nhất 2-3 mạch theo dãy đèn, và tách riêng mạch khối văn phòng nếu có. Như vậy ban ngày có thể tắt dãy gần tấm lấy sáng, khi sửa chữa cũng không phải cắt điện cả xưởng. Quyết định việc này ngay từ lúc đi dây, vì thêm mạch sau khi hoàn thiện phải đục tường và đi lại dây.
+
+Các điểm kỹ thuật trên quyết định phần lớn ngân sách, nên bạn xem tiếp chi phí tham khảo ở mục sau.
 
 ## Chi phí xây nhà xưởng 200m2 tham khảo
 
@@ -247,11 +251,15 @@ Công thức thường dùng là phương pháp quang thông:
 
 N = (E x S) / (Φ x UF x MF)
 
-Trong đó N là số đèn, E là độ rọi cần đạt (lux), S là diện tích (m²), Φ là quang thông một đèn (lm). UF là hệ số sử dụng, MF là hệ số duy trì (tính tới bụi bẩn và suy giảm ánh sáng theo thời gian).
+Trong đó N là số đèn, E là độ rọi cần đạt (lux), S là diện tích (m²), Φ là quang thông một đèn (lm). UF là hệ số sử dụng, MF là hệ số duy trì (tính tới bụi bám và suy giảm ánh sáng theo thời gian).
+
+Bài chọn MF theo môi trường: 0,8 cho xưởng sạch, có lau đèn định kỳ; 0,7 cho xưởng bụi trung bình; 0,6 cho xưởng nhiều bụi. Bụi càng nhiều thì quang thông thực tế tới sàn càng giảm, nên MF càng thấp và cần thêm đèn. Nếu bỏ MF, sau một thời gian xưởng sẽ thiếu sáng so với yêu cầu.
+
+Cả hai ví dụ lấy UF = 0,6, thấp hơn mức 0,8 thường giả định. Lý do là xưởng chỉ rộng 10 m mà trần cao 5-8 m nên chỉ số phòng nhỏ. Chỉ số phòng là tỷ lệ giữa diện tích sàn và chiều cao treo đèn, càng nhỏ thì càng nhiều ánh sáng lên tường thay vì xuống sàn.
 
 Hai ví dụ dưới đây dùng đèn dòng BUFO4 do HLB phân phối, với quang thông lấy theo trang sản phẩm.
 
-**Trường hợp 1: xưởng mộc hoặc cơ khí nhỏ, trần 5 m, cần 300 lux**
+**Trường hợp 1: xưởng cơ khí nhỏ hoặc lắp ráp sạch, trần 5 m, cần 300 lux**
 
 1. Giả định: S = 200m², E = 300 lux, UF = 0,6, MF = 0,8.
 
@@ -259,19 +267,19 @@ Hai ví dụ dưới đây dùng đèn dòng BUFO4 do HLB phân phối, với qu
 
 3. N = (300 x 200) / (6.500 x 0,6 x 0,8) = 60.000 / 3.120 = 19,23.
 
-4. Làm tròn lên: 20 đèn. Hệ số MF 0,8 phù hợp xưởng sạch, có lau đèn định kỳ. Xưởng mộc nhiều bụi nên lấy MF 0,7: N = 60.000 / (6.500 x 0,6 x 0,7) = 21,98, tức 22 đèn. Để chia lưới đều trên mặt bằng 10 x 20 m, chọn 3 hàng x 7 đèn = 21 đèn, khoảng cách khoảng 3,3 m theo chiều rộng và 2,9 m theo chiều dài.
+4. Làm tròn lên: 20 đèn. Để chia lưới đều trên mặt bằng 10 x 20 m, chọn 3 hàng x 7 đèn = 21 đèn, khoảng cách khoảng 3,3 m theo chiều rộng và 2,9 m theo chiều dài. Cùng xưởng này nếu bụi trung bình (MF 0,7) cần 22 đèn, nếu nhiều bụi như xưởng mộc (MF 0,6) cần 26 đèn.
 
 5. Tổng công suất: 21 x 50W = 1.050W, khoảng 5,25 W/m².
 
 **Trường hợp 2: kho có giá kệ, trần 7-8 m, cần 150 lux**
 
-1. Giả định: S = 200m², E = 150 lux, UF = 0,6, MF = 0,8.
+1. Giả định: S = 200m², E = 150 lux, UF = 0,6, MF = 0,7 (kho có xe nâng chạy, bụi trung bình).
 
 2. Đèn: BUFO4-100, công suất 100W, quang thông công bố 13.000 lm, góc chiếu 90 độ.
 
-3. N = (150 x 200) / (13.000 x 0,6 x 0,8) = 30.000 / 6.240 = 4,81.
+3. N = (150 x 200) / (13.000 x 0,6 x 0,7) = 30.000 / 5.460 = 5,49.
 
-4. Làm tròn lên: 5 đèn. Chia lưới đều chọn 2 hàng x 3 đèn = 6 đèn, khoảng cách khoảng 5 m theo chiều rộng và 6,7 m theo chiều dài. Nếu kho có kệ cao, dời đèn về trên các lối đi giữa kệ.
+4. Làm tròn lên: 6 đèn, vừa khớp lưới đều 2 hàng x 3 đèn, khoảng cách khoảng 5 m theo chiều rộng và 6,7 m theo chiều dài. Nếu kho có kệ cao, dời đèn về trên các lối đi giữa kệ.
 
 5. Tổng công suất: 6 x 100W = 600W, khoảng 3 W/m².
 
@@ -283,19 +291,19 @@ Kết quả trên chỉ để ước lượng ban đầu. Số lượng và vị
 
 Khi tư vấn chiếu sáng cho các xưởng 200-300m2, chúng tôi hay gặp những lỗi dưới đây. Phần lớn có thể tránh nếu tính từ lúc thiết kế.
 
-1. **Dùng góc chiếu không hợp chiều cao.** Xưởng trần 8 m dùng đèn góc 120 độ thì phần lớn ánh sáng rơi lên tường và nóc kệ. Xưởng trần 4-5 m dùng đèn góc 60 độ thì sàn có những vệt sáng tối xen kẽ. Cùng một model như BUFO4-50 có các góc chiếu 60, 90 và 120 độ, nên khi đặt hàng cần ghi rõ góc chiếu theo chiều cao trần.
+1. **Quên ghi góc chiếu khi đặt hàng.** Cùng một model như BUFO4-50 có các góc chiếu 60, 90 và 120 độ. Nếu đặt hàng không nêu góc theo chiều cao trần, đèn giao về có thể không khớp với bảng chọn ở trên.
 
-2. **Chọn đèn theo số W thay vì theo quang thông.** Hai đèn cùng 100W có thể chênh nhau nhiều về lượng ánh sáng phát ra. Ví dụ tính ở trên dùng quang thông (lm) của từng model, không dùng công suất, vì độ rọi trên sàn phụ thuộc vào số lumen chứ không phụ thuộc số W.
+2. **Chọn đèn theo số W thay vì theo quang thông.** Hai đèn cùng 100W có thể chênh nhau nhiều về lượng ánh sáng phát ra, vì độ rọi trên sàn phụ thuộc vào số lumen chứ không phụ thuộc số W.
 
-3. **Tính vừa đủ lux cho ngày đầu.** Quang thông của đèn giảm dần theo thời gian, bụi bám chao đèn làm tối thêm. Nếu tính không có hệ số duy trì (MF), sau một thời gian xưởng sẽ thiếu sáng so với yêu cầu. Ví dụ trong bài dùng MF 0,8 cho lý do này.
+3. **Tính đủ lux cho ngày đầu rồi không dự phòng.** Quang thông đèn giảm dần theo thời gian và bụi bám chao đèn làm tối thêm, nên cần chọn đúng MF ngay từ đầu.
 
 4. **Trộn nhiều nhiệt độ màu trong cùng một khu.** Thay đèn hỏng bằng loại có màu ánh sáng khác làm sàn loang lổ vàng trắng, công nhân dễ mỏi mắt và khó nhận màu sản phẩm. Khi mua, nên ghi lại nhiệt độ màu đang dùng để thay thế cho đồng bộ.
 
-Các cách treo và khoảng cách lắp được hướng dẫn chi tiết trong bài [cách bố trí đèn nhà xưởng](https://denlednhaxuongcaocap.com/tu-van/3-cach-treo-den-nha-xuong/).
+Các cách treo và khoảng cách lắp được hướng dẫn chi tiết trong bài [cách bố trí đèn nhà xưởng](https://denlednhaxuongcaocap.com/tu-van/3-cach-treo-den-nha-xuong/). Nếu đất của bạn không đúng 200m2, phần sau cho số đèn ước tính ở vài quy mô gần nhất.
 
 ## Mẫu nhà xưởng nhỏ diện tích khác: 100m2, 300m2, 500m2
 
-Nếu diện tích đất khác 200m2, các mẫu kết cấu ở trên vẫn dùng được, chỉ thay đổi kích thước và số đèn. Số đèn trong bảng tính cùng giả định với ví dụ trên: 300 lux, UF 0,6, MF 0,8.
+Nếu diện tích đất khác 200m2, các mẫu kết cấu ở trên vẫn dùng được, chỉ thay đổi kích thước và số đèn. Số đèn trong bảng tính theo giả định của trường hợp 1 (xưởng sạch).
 
 | Diện tích | Kích thước hay gặp | Đèn gợi ý | Số đèn ước tính |
 |---|---|---|---|
@@ -303,19 +311,19 @@ Nếu diện tích đất khác 200m2, các mẫu kết cấu ở trên vẫn d�
 | 300m2 | 12 x 25 m, 15 x 20 m | BUFO4-100 (13.000 lm), trần 6-8 m | 15 đèn |
 | 500m2 | 20 x 25 m | BUFO4-100 (13.000 lm), trần 6-8 m | 25 đèn |
 
-**[ẢNH: Bảng so sánh số đèn cho xưởng 100m2, 300m2, 500m2 | alt: Bảng số đèn gợi ý cho nhà xưởng nhỏ 100m2, 300m2 và 500m2 | tên file: bang-so-den-nha-xuong-100-300-500m2.jpg]**
-
 Bản vẽ mặt bằng, mặt cắt cho từng kích thước có trong bài [bản vẽ nhà xưởng nhỏ](https://denlednhaxuongcaocap.com/tu-van/ban-ve-nha-xuong-nho/).
+
+## Nên chọn mẫu nào và bố trí đèn ra sao
+
+Với mẫu nhà xưởng 200m2 sản xuất nhẹ trên đất rộng, chọn khung thép 1 tầng kích thước 10 x 20 m, trần 5-6 m, dùng đèn 50W bố trí dày. Đất hẹp hoặc cần văn phòng tại chỗ, chọn xưởng 2 tầng hoặc thêm gác lửng, và tách loại đèn theo từng khu cao thấp. Kho hàng có kệ, ưu tiên trần 7-8 m, dùng đèn 100W đặt trên lối đi.
+
+Gửi kích thước nhà xưởng, chiều cao trần và loại công việc, HLB tính số lượng và vị trí đèn bằng DIALux cho bạn. Liên hệ hotline hoặc Zalo 0967569588 để được tư vấn.
 
 ## Câu hỏi thường gặp
 
 ### Chiếu sáng cho xưởng 200m2 tốn bao nhiêu điện?
 
-Theo ví dụ trong bài, xưởng 10 x 20 m trần 5 m dùng 21 đèn 50W, tổng khoảng 1.050W. Nếu bật 8 giờ mỗi ngày, mức tiêu thụ là khoảng 8,4 kWh mỗi ngày (ước tính). Kho trần 7-8 m dùng 6 đèn 100W, tổng 600W, khoảng 4,8 kWh cho 8 giờ (ước tính). Khi tính tải điện cho cả xưởng, cộng thêm công suất máy móc và quạt hút theo thực tế từng xưởng.
-
-### Xưởng nhỏ có nên chia nhiều công tắc cho hệ đèn không?
-
-Có, và nên quyết định ngay từ lúc đi dây. Thêm mạch sau khi đã hoàn thiện thường phải đục tường và đi lại dây, tốn hơn nhiều so với làm từ đầu. Nên đặt công tắc theo đường đi của người làm. Khu thao tác đặt công tắc cạnh cửa chính, kho hoặc gác lửng đặt cạnh lối vào khu đó, để người cuối ca tắt đúng khu không dùng.
+Theo ví dụ trong bài, nếu bật 8 giờ mỗi ngày, xưởng 10 x 20 m khoảng 1.050W tiêu thụ khoảng 8,4 kWh mỗi ngày (ước tính). Kho trần 7-8 m khoảng 600W, khoảng 4,8 kWh cho 8 giờ (ước tính). Khi tính tải điện cho cả xưởng, cộng thêm công suất máy móc và quạt hút theo thực tế từng xưởng.
 
 ### Xây nhà xưởng 200m2 mất bao lâu?
 
@@ -327,17 +335,11 @@ Tùy vị trí đất và loại công trình.
 
 Theo quy định hiện hành về miễn giấy phép xây dựng, công trình cấp IV có thể được miễn giấy phép trong một số trường hợp. Điều kiện phụ thuộc quy mô cùng vị trí xây. Xưởng trong khu đã có quy hoạch thường vẫn phải xin phép. Bạn nên hỏi cơ quan quản lý xây dựng địa phương hoặc ban quản lý khu công nghiệp nơi xây trước khi thiết kế.
 
-## Nên chọn mẫu nào và bố trí đèn ra sao
-
-Với mẫu nhà xưởng 200m2 sản xuất nhẹ trên đất rộng, chọn khung thép 1 tầng kích thước 10 x 20 m, trần 5-6 m, dùng đèn 50W bố trí dày. Đất hẹp hoặc cần văn phòng tại chỗ, chọn xưởng 2 tầng hoặc thêm gác lửng, và tách loại đèn theo từng khu cao thấp. Kho hàng có kệ, ưu tiên trần 7-8 m, dùng đèn 100W đặt trên lối đi.
-
-Gửi kích thước nhà xưởng, chiều cao trần và loại công việc, HLB tính số lượng và vị trí đèn bằng DIALux cho bạn. Liên hệ hotline hoặc Zalo 0967569588 để được tư vấn.
-
 # C. GHI CHÚ CHO NGƯỜI DUYỆT
 
 **1. Placeholder còn lại**
 
-Bài không còn placeholder. Đợt rà 07/12/2026 xử lý 2 chỗ cuối như bảng dưới, 5 chỗ trước đó đã xử lý ngày 21/10/2026.
+Bài không còn placeholder và không có câu "chưa công bố". Các chỗ dưới đây đã xử lý bằng nguồn hoặc bỏ ý. Đợt rà 08/12/2026: bỏ câu FAQ về công tắc (trùng mục Hệ thống điện, gộp ý vào đó), đổi MF ví dụ theo môi trường (0,8 / 0,7 / 0,6), đặt kết bài ngay trước FAQ.
 
 | Vị trí | Đã điền | Mức chắc chắn |
 |---|---|---|
@@ -346,9 +348,8 @@ Bài không còn placeholder. Đợt rà 07/12/2026 xử lý 2 chỗ cuối như
 | H3 "Chi phí thiết kế" | Ví dụ 30.000 đồng/m² của Wedo (đơn giá do Wedo giả định) | Số liệu doanh nghiệp, đã ghi rõ là ví dụ |
 | FAQ "Xây nhà xưởng 200m2 mất bao lâu?" | 2-3 tuần cho nhà tiền chế 200m2, theo công bố của Wedo | Số liệu doanh nghiệp, đã ghi tên nguồn |
 | FAQ "giấy phép xây dựng" | Đã bỏ số điều, khoản (không mở được bản gốc hay trang chính thức xác nhận điểm nào của khoản 2 Điều 43). Bài đã bỏ số hiệu luật và điều kiện cụ thể, chỉ nêu chung công trình cấp IV có thể được miễn giấy phép tùy quy mô và vị trí. Nguồn thứ cấp (hticlaw.vn, lsvn.vn, thuvienphapluat.vn qua tìm kiếm, moj.gov.vn, moc.gov.vn) thống nhất nội dung; thuvienphapluat.vn trả 403, moc.gov.vn chỉ thấy qua kết quả tìm kiếm, chưa mở được bản gốc | Nội dung chung chắc; không ghi điều khoản. Bài vẫn dặn người đọc hỏi cơ quan quản lý địa phương |
-| FAQ "chia nhiều công tắc" | Đã mở trang BUFO4-50 (07/12/2026) và dữ liệu CSV: không có thông tin dimming hay cảm biến. Bỏ ý này khỏi bài, không đề cập tính năng | Chắc chắn (không nêu tính năng không có nguồn) |
 
-Ảnh: 11 vị trí **[ẢNH]** (1 ảnh tổng hợp, 8 ảnh mẫu, 1 sơ đồ, 1 bảng so sánh mới thêm ở vòng sửa 07/12/2026, cần làm ảnh). Mô tả ảnh chỉ ghi điều nhìn thấy, tên file giữ nguyên.
+Ảnh: 10 vị trí **[ẢNH]** (1 ảnh tổng hợp, 8 ảnh mẫu, 1 sơ đồ; đã bỏ ảnh bảng số đèn 100/300/500m2 vì lặp bảng chữ, cần làm ảnh). Mô tả ảnh chỉ ghi điều nhìn thấy, tên file giữ nguyên.
 
 **2. Nguồn đã dùng (truy cập 21/10/2026, rà lại 07/12/2026)**
 
@@ -368,7 +369,7 @@ Bài không còn placeholder. Đợt rà 07/12/2026 xử lý 2 chỗ cuối như
 
 - Tấm lấy sáng: đã tìm, không có nguồn chính thống nêu tỷ lệ diện tích cố định.
 
-- Các ví dụ tính đã kiểm tra lại bằng công cụ: 60.000 / 3.120 = 19,23; 30.000 / 6.240 = 4,81. Số đèn ở bảng 100m2, 300m2, 500m2 cũng tính lại bằng công cụ.
+- Các ví dụ tính đã kiểm tra lại bằng Python (08/12/2026): 60.000 / 3.120 = 19,23 (MF 0,8); 60.000 / 2.730 = 21,98 (MF 0,7); 60.000 / 2.340 = 25,64 (MF 0,6); kho 30.000 / 5.460 = 5,49 (MF 0,7). Số đèn ở bảng 100m2, 300m2, 500m2 cũng tính lại bằng công cụ.
 
 **3. Link chưa xác minh:** không có. Năm link nội bộ trong bài đều đã mở được.
 
@@ -391,7 +392,7 @@ Bài không còn placeholder. Đợt rà 07/12/2026 xử lý 2 chỗ cuối như
 
 - Bài có đủ 10 placeholder ảnh, mỗi mẫu một ảnh đặt ngay dưới đoạn lưu ý chiếu sáng của mẫu đó.
 
-**6. Schema:** Article và FAQPage (4 câu).
+**6. Schema:** Article và FAQPage (3 câu).
 
 **7. Chênh lệch phát hiện trên website**
 
