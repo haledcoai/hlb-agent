@@ -14,7 +14,7 @@ Không chép lại ở đây (gọn lại 04/11/2026 để không lệch với b
 - Vai trò, nguồn quy tắc, quy trình chấm, thang 6 tiêu chí (ĐẠT từ 95), mẫu báo cáo, ranh giới: `.claude/agents/danh-gia-noi-dung.md`.
 - Checklist từng mục và quy tắc chấm khắt khe: `checklist_cham_bai.md`. Quy tắc rút gọn: `quy_tac_cham.md`.
 - Vòng duyệt tự động (chấm, sửa, tối đa 2 vòng, vòng 2 chỉ chấm phần đã sửa, bác bỏ): `CLAUDE.md` mục Vòng duyệt tự động.
-- Điểm đang chờ người dùng xác nhận: `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md` mục 5.
+- Điểm đang chờ người dùng xác nhận: `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md` mục 9.
 
 ## 4. Kiểm tra cơ học (script `kiem_tra_bai.py` làm tự động)
 
