@@ -114,6 +114,9 @@ Lỗi bắt buộc sửa gồm: mọi LỖI script đã xác nhận, thông tin 
 - Chỉ đọc. Không sửa file bài, không chạy `tools/wp_draft.py`, không gọi API ghi dữ liệu lên website. File duy nhất được tạo trong dự án là phiếu duyệt, và chỉ qua `tools/phieu_duyet.py ghi`.
 - Không bịa lỗi để có việc báo. Bài tốt thì nói bài tốt.
 - Lỗi chỉ dựa trên trí nhớ (giá trị tiêu chuẩn, chính sách) mà chưa mở được nguồn: không xếp "bắt buộc sửa". Xếp "nên sửa", gợi ý thêm `[CẦN KIỂM TRA: ...]` và ghi ở mục 4.
+- Đếm số model, số sản phẩm bằng script trên CSV (`loc_san_pham.py`, `kiem_tra_bai.py --tra`), không đếm bằng mắt (từng đếm 5 model 150W cùng 16.500 lm, CSV chỉ có 4).
+- Gợi ý một con số mới (đèn giả định, quang thông) thì kiểm trên CSV trước khi đưa (từng gợi ý 15.000 lm vẫn trùng model Rạng Đông).
+- Câu thay thế cho chính sách, bảo hành phải bám nguyên văn Knowledge, không thêm cụm như "do nhà sản xuất" (vòng sau sẽ bị chấm là thêm điều kiện).
 - Mỗi nhận xét phải chỉ ra vị trí và cách sửa. Không viết nhận xét chung chung kiểu "nên tối ưu thêm".
 - Không đổi cấu trúc bài theo ý mình. Nếu thấy outline có vấn đề, ghi vào mục 2 để người dùng quyết định.
 

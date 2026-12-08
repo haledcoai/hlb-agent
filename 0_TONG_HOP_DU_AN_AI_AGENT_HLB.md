@@ -15,7 +15,6 @@ Agent nhận bộ từ khóa, nghiên cứu SERP, lập outline gửi duyệt, v
 | quy_tac_blog/nghien_cuu.md, viet.md, sua.md | Phần riêng của bài blog: `nghien_cuu.md` (nhóm từ khóa, SERP, outline), `viet.md` (quy trình viết, sapo, kết bài, SEO, đầu ra), `sua.md` (sửa bài) |
 | 2_Knowledge_Du_lieu_tham_chieu_HLB.md | Thông tin HLB đã xác nhận (mục 1, 1.1), URL danh mục và bài Tư vấn, cách đọc trang sản phẩm, chuẩn SEO, checklist. Tải lên Project Knowledge |
 | 3_Bang_hoi_thong_tin_co_dinh_HLB.md | Bảng hỏi thông tin cố định (8 nhóm). Câu còn chờ: mục 9 dưới đây |
-| 4_Agent_danh_gia_noi_dung_HLB.md | Lịch sử, bài học và việc còn mở (mục 11) của agent đánh giá bài blog. Cách chấm nằm ở `.claude/agents/danh-gia-noi-dung.md` |
 | 6_Agent_Danh_muc_HLB.md | Quy tắc Agent Danh mục (27/10/2026): viết lại nội dung danh mục sản phẩm đã có, file `danh_muc/DM_<slug>.md`, chỉ đưa lên Trang nháp (từ 26/11/2026 Agent không ghi lên danh mục) |
 | DIEU_PHOI.md, dieu_phoi/ | Quy trình Agent điều phối. `dieu_phoi/TRANG_THAI.md` (lịch, bảng đang dùng), `luu_tru.md` (từ khóa cũ, lịch cũ, lịch sử bảng), `danh_muc.md`, `xoa.md`, `tam_dung.md`, `anh.md`, `loi_dang_nhap.md` (phần hiếm dùng), `prompt_lich_phien_rieng.md` (prompt lịch cloud), `bang-dieu-phoi.html` (mã Bảng điều phối, sửa thì đăng lại bảng) |
 | dieu_phoi/*_len_bang.py, doi_chieu_bang.py | Đưa dữ liệu lên bảng: `outline_len_bang.py` (SERP, outline, có `--kiem`), `bai_len_bang.py`, `cham_len_bang.py`, `anh_len_bang.py` (ảnh chờ duyệt, bắt buộc `--tren-bang`); `doi_chieu_bang.py` so bảng với repo |
@@ -63,7 +62,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 **Bài cách chọn đèn LED nhà xưởng (nháp 8514, bài gốc 2323):** ĐẠT 98 ngày 08/12/2026, đã tự tra thay 5 placeholder, nháp đã cập nhật. Còn: sơ đồ lưới cần vẽ lại 5 x 7 = 35 đèn (MF đổi 0,7 ngày 08/12); ảnh toàn cảnh công trình thật chờ người dùng cung cấp. Bài chưa có file outline lưu nên `kiem_tra_bai.py` chưa so heading và đoạn trùng bài top.
 
-**Agent đánh giá:** việc còn mở ở file 4 mục 11.
+**Agent đánh giá:** câu hỏi tách tiêu chí ở mục 9.
 
 ## 6. Phát hiện trên website cần người dùng xử lý
 
@@ -81,6 +80,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **Xóa file 4 (08/12/2026, người dùng chốt):** `4_Agent_danh_gia_noi_dung_HLB.md` chỉ còn lịch sử thang v1, v2 đã cũ và bài học đã có ở nơi khác. 3 bài học còn dùng (đếm bằng script, kiểm số mới trên CSV, câu thay thế bám nguyên văn) chuyển vào `danh-gia-noi-dung.md` mục Ranh giới; việc tách tiêu chí chuyển sang mục 9.
 - **Đèn chỉ có tên model lắp ráp tại nhà máy HALEDCO (08/12/2026, người dùng chốt):** tên sản phẩm có ghi hãng (Rạng Đông, Philips, Điện Quang) là đèn của hãng đó; tên chỉ có model (BUFO1-4, B1-B11, B8 DX) là đèn HLB phân phối, lắp ráp tại nhà máy HALEDCO, dùng tản nhiệt Graphene, TCPlus 5s (ghi "theo công bố của HALEDCO", mô tả ở Knowledge mục 5). Thay quy tắc 11/11/2026 "nhiều hãng, không gán hãng". Vẫn cấm "HLB sản xuất", "HLB lắp ráp", "dòng cao cấp", link haledco.com. Sửa Knowledge mục 1, 2.2, 5, file 1, agent-blog, quy_tac_cham, hai checklist T1, kiem_tra_bai.py, README, file 3.
 - **Chọn cấp IP theo môi trường (08/12/2026, người dùng chốt):** file 1 mục 5.3 thêm bảng IP tối thiểu theo môi trường (khô sạch IP40, bụi vừa IP54, bụi nhiều IP65, rửa áp lực, ngoài trời IP65-IP66), liệt kê mẫu đạt của mọi hãng, không gợi ý theo hãng; `quy_tac_cham.md` mục 5 thêm dòng chấm. Bỏ câu hỏi IP65/IP66 ở file 4 mục 11.
 - **Bảng hỏi nhóm 2, 3 (08/12/2026, người dùng trả lời):** HLB chịu chi phí tháo lắp, vận chuyển khi bảo hành; DIALux miễn phí, kết quả kèm báo giá; khảo sát công trình toàn quốc, nhận file thiết kế; **HLB có nhận lắp đặt** (thay quy tắc "không nhận lắp đặt" 11/11/2026); hàng mẫu tối đa 2, hoàn lại; đặt theo yêu cầu tối thiểu 100 sản phẩm; bỏ câu "kiểm định chất lượng tại nhà máy" cho HLB. Sửa file 3, Knowledge mục 1, 1.1, `quy_tac_cham.md`.
@@ -135,6 +135,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 9. Việc còn chờ người dùng
 
+- **Tách tiêu chí chấm có điểm riêng (đã đủ 8 bài chấm theo v3):** checklist đã có mục nhưng chưa có điểm riêng cho: so với bài top SERP (E3, D10), chất lượng ảnh (S7), đoạn trả lời nhanh và FAQ đứng riêng vẫn hiểu (I3, S8), độ mới của giá và thông số. Tách thì tăng phiên bản thang chấm (v4).
 - **Bài 8514:** duyệt bản nháp 8514 trong wp-admin, chép sang bài gốc 2323 (đang công khai với tiêu đề cũ), đặt ảnh đại diện Media 8520 cho 2323, xóa các mục cũ đã bỏ khỏi bài và đặt chuyển hướng nếu có anchor trỏ vào, rồi chuyển nháp 8514 vào thùng rác. Cung cấp ảnh công trình thật cho ảnh toàn cảnh nếu có.
 - **Bảng hỏi thông tin cố định (file 3):** nhóm 1-3 đã trả lời đủ (08/12/2026); nhóm 4-8 chưa trả lời.
 - **Agent Danh mục:** tên trường khối trên lưới sản phẩm (mục 5); có viết nội dung cho danh mục con theo hãng (Philips 150W...) không.
