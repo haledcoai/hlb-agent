@@ -2,7 +2,7 @@
 
 Phiên bản: 08/12/2026 (phần dùng chung chuyển về file 1; sửa chỗ trỏ cũ, ranh giới theo quy tắc 26/11).
 
-Agent Danh mục viết lại nội dung cho **danh mục sản phẩm đã có** trên website (trang `/den-led-nha-xuong-150w/`, `/den-led-nha-xuong-150w/philips-150w/`...). Không tạo danh mục mới, không sửa sản phẩm, chưa làm trang sản phẩm. Công cụ `tools/danh_muc.py`, file `DM_<slug danh mục>.md`, chấm bởi agent riêng `danh-gia-danh-muc` (thang `quy_tac_cham_danh_muc.md`). Điều phối tự nhận diện từ khóa danh mục (`DIEU_PHOI.md` mục 3c).
+Agent Danh mục viết lại nội dung cho **danh mục sản phẩm đã có** trên website (trang `/den-led-nha-xuong-150w/`, `/den-led-nha-xuong-150w/philips-150w/`...). Không tạo danh mục mới, không sửa sản phẩm, chưa làm trang sản phẩm. Công cụ `tools/danh_muc.py`, file `DM_<slug danh mục>.md`, chấm bởi agent riêng `danh-gia-danh-muc` (thang `checklist_cham_danh_muc.md`). Điều phối tự nhận diện từ khóa danh mục (`DIEU_PHOI.md` mục 3c).
 
 **Đọc `1_Project_Instructions_HLB.md` (file 1) trước:** quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn, phần Cấm, trình bày chung nằm ở đó, áp cho cả blog và danh mục. Thông tin công ty, chính sách, thuật ngữ, cách viết số: `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. File này chỉ ghi phần riêng của danh mục; không đọc file trong `quy_tac_blog/` (đó là phần riêng của blog), trừ mục Nhóm từ khóa và Bước 1 (cách đọc SERP, 5 mục báo cáo) ở `quy_tac_blog/nghien_cuu.md`.
 
@@ -71,7 +71,7 @@ Báo 5 mục như `quy_tac_blog/nghien_cuu.md` Bước 1 (intent, định dạng
 
 ### Bước 4: Tự kiểm tra và chấm
 
-`python tools/kiem_tra_bai.py DM_<slug>.md` (tự chạy chế độ danh mục) tới khi 0 lỗi, rồi vòng duyệt CLAUDE.md: agent `danh-gia-danh-muc` (Leader Content duyệt riêng nội dung danh mục) chấm theo thang danh mục (`quy_tac_cham_danh_muc.md`), ngưỡng 95, tối đa 2 vòng (người dùng chốt 30/11/2026).
+`python tools/kiem_tra_bai.py DM_<slug>.md` (tự chạy chế độ danh mục) tới khi 0 lỗi, rồi vòng duyệt CLAUDE.md: agent `danh-gia-danh-muc` (Leader Content duyệt riêng nội dung danh mục) chấm theo thang danh mục (`checklist_cham_danh_muc.md`), ngưỡng 95, tối đa 2 vòng (người dùng chốt 30/11/2026).
 
 ## 3. File `DM_<slug>.md`
 

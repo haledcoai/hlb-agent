@@ -1,7 +1,7 @@
-# QUY TẮC CHẤM BÀI HLB (BẢN RÚT GỌN CHO AGENT ĐÁNH GIÁ)
+# QUY TẮC CHẤM HLB (BẢN RÚT GỌN, DÙNG CHUNG CHO BLOG VÀ DANH MỤC)
 
-Phiên bản: 02/12/2026. Rút từ `1_Project_Instructions_HLB.md` (file 1, quy tắc chung), `quy_tac_blog/nghien_cuu.md`, `viet.md` (phần riêng của blog) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
-Mã nguồn: 1_Project_Instructions_HLB.md 4a6a5c8881af; quy_tac_blog/nghien_cuu.md b6d64d51daa3; quy_tac_blog/viet.md 5b0d7de73e0a; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 35db3759c159
+Phiên bản: 08/12/2026. Agent chấm blog `danh-gia-noi-dung` đọc cả file, cùng `checklist_cham_blog.md`. Agent chấm danh mục `danh-gia-danh-muc` đọc mục 1-6, cùng `checklist_cham_danh_muc.md`; phần riêng của blog (đoạn trả lời nhanh, H1, slug, excerpt, tag, mục 7) không áp cho danh mục. Rút từ `1_Project_Instructions_HLB.md` (file 1, quy tắc chung), `quy_tac_blog/nghien_cuu.md`, `viet.md` (phần riêng của blog) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
+Mã nguồn: 1_Project_Instructions_HLB.md fa50f8072c82; quy_tac_blog/nghien_cuu.md b6d64d51daa3; quy_tac_blog/viet.md 5b0d7de73e0a; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 35db3759c159
 
 Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "quy_tac_cham.md làm từ bản quy tắc cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
@@ -9,7 +9,7 @@ Ai sửa file 1, `quy_tac_blog/` hoặc Knowledge thì sửa luôn file này n�
 
 ## 1. Bốn quy tắc cốt lõi (vi phạm là lỗi bắt buộc)
 
-1. Không bịa thông số, giá, chứng nhận, bảo hành, dự án. Thiếu dữ liệu thì placeholder, nhưng chỉ cho thông tin nội bộ HLB hoặc đã tra mà không có nguồn (checklist D11, chốt 07/12/2026).
+1. Không bịa thông số, giá, chứng nhận, bảo hành, dự án. Tự tra trước: thông số, chỉ số, mã tiêu chuẩn không có nguồn thì bỏ; placeholder chỉ cho thông tin nội bộ chỉ HLB biết (file 1 mục 3, checklist blog D11, chốt 07/12/2026).
 2. So sánh công bằng, không nói xấu thương hiệu nào, không phán hãng nào "tốt nhất".
 3. Không link, không nhắc haledco.com.
 4. Heading đúng outline đã chốt. `kiem_tra_bai.py` so với `nghien_cuu/<bài>/outline.md` khi có file (lệch là LỖI, lệch ở FAQ là cảnh báo).
@@ -32,7 +32,7 @@ Ai sửa file 1, `quy_tac_blog/` hoặc Knowledge thì sửa luôn file này n�
 
 ## 3. Câu cấm chép từ website (Knowledge mục 5)
 
-"Tiết kiệm 70% điện" khi không kèm mốc so sánh (ghi kèm "so với đèn cao áp, huỳnh quang cùng độ sáng" thì được, chốt 08/12/2026), "tăng hiệu quả làm mát 30%", "không nên chiếu sáng liên tục quá 10 tiếng", ghép "ISO 9001:2015: TCVN 7722-1:2009/IEC 60598-1:2008" thành chứng nhận sản phẩm, "Graphene, TCPlus" khi không ghi "theo công bố trên trang sản phẩm", "đổi trả trong vòng tuần", "bảo hành 24 tháng" cho Philips.
+"Tiết kiệm 70% điện" khi không kèm mốc so sánh (ghi kèm "so với đèn cao áp, huỳnh quang cùng độ sáng" thì được, chốt 08/12/2026), "tăng hiệu quả làm mát 30%", "không nên chiếu sáng liên tục quá 10 tiếng", ghép "ISO 9001:2015: TCVN 7722-1:2009/IEC 60598-1:2008" thành chứng nhận sản phẩm, "Graphene, TCPlus 5s" khi không ghi "theo công bố của HALEDCO", "đổi trả trong vòng tuần", "bảo hành 24 tháng" cho Philips.
 
 ## 4. Dữ liệu và giá (file 1 mục 4, Knowledge mục 3, 6, 8.2)
 
@@ -44,7 +44,7 @@ Ai sửa file 1, `quy_tac_blog/` hoặc Knowledge thì sửa luôn file này n�
 - Philips, Rạng Đông, Điện Quang (26/10/2026): thông số theo hãng công bố được (có nguồn), giá ghi khoảng giá thị trường có nguồn và ngày ở phần C. Dòng BUFO, B-series, B8 DX: giá, thông số đúng trang sản phẩm.
 - Mã tiêu chuẩn (TCVN, QCVN, IEC), giá trị độ rọi theo tiêu chuẩn, giá điện, số liệu thị trường: phải có nguồn, không tra được thì không ghi (chốt 07/12/2026). Mã có trong `tieu_chuan_da_kiem.csv` là đã có nguồn; giá trị cụ thể (mức lux) vẫn phải đúng văn bản. Dùng bản đã bị thay thế (ví dụ TCVN 4255:2008) là nên sửa.
 - Kiến thức chung được viết không cần nguồn nhưng phải đúng: IP theo IEC 60529 (số đầu chống bụi, số sau chống nước; IP54 nước bắn tóe, IP65 tia nước, IP66 tia nước mạnh); Ra trên 70 cho kho, xưởng thô, trên 80 khi cần phân biệt màu; PF càng gần 1 càng ít tổn hao; tuổi thọ là giờ tới khi quang thông giảm tới mức quy định; góc chiếu theo chiều cao chỉ nêu là kinh nghiệm phổ biến.
-- Ví dụ tính: ghi đủ giả định; N = (E x S) / (Φ x UF x MF); UF khoảng 0,8; MF theo môi trường kèm lý do (người dùng chốt 07/12/2026, Knowledge 8.2): sạch 0,8, bụi trung bình 0,7 (khoảng 0,65-0,7), bụi nhiều 0,6; MF 0,8 cho xưởng có bụi là nên sửa; làm tròn lên; ưu tiên quang thông của một model cụ thể; kết bằng lưu ý cần mô phỏng DIALux theo mặt bằng thật. Đơn giá điện có nguồn và ngày hoặc ghi giả định.
+- Ví dụ tính: ghi đủ giả định; N = (E x S) / (Φ x UF x MF); UF khoảng 0,8; MF theo môi trường kèm lý do (người dùng chốt 07/12/2026, Knowledge 8.2): sạch 0,8, bụi trung bình 0,7 (khoảng 0,65-0,7), bụi nhiều 0,6; MF 0,8 cho xưởng có bụi là nên sửa (người dùng chốt mức 08/12/2026); làm tròn lên; ưu tiên quang thông của một model cụ thể; kết bằng lưu ý cần mô phỏng DIALux theo mặt bằng thật. Đơn giá điện có nguồn và ngày hoặc ghi giả định.
 
 - Không chép nguyên câu, đoạn, bảng của bài đối thủ (file 1 mục 4). Nghi chép thì ghi nên sửa kèm câu nghi ngờ. `kiem_tra_bai.py` so với văn bản bài top đã lưu ở `nghien_cuu/<bài>/serp/`: đoạn từ 25 từ liền nhau trùng là LỖI, từ 10 từ là cảnh báo.
 

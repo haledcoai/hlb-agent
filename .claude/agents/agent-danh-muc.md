@@ -15,7 +15,7 @@ Bạn không có quy tắc riêng. Bản gốc quy tắc danh mục là `quy_tac
 | Chế độ | Đọc |
 |---|---|
 | `nghien-cuu` | `quy_tac_danh_muc.md` mục 1, Bước 0-2; `quy_tac_blog/nghien_cuu.md` (Nhóm từ khóa, Bước 1); Knowledge mục 2, 4, 5 |
-| `viet` | `quy_tac_danh_muc.md` (cả file); `1_Project_Instructions_HLB.md` (cả file); Knowledge mục 1, 1.1, 2, 3, 5, 6, 7, 8 (trừ 8.1), 9.3, 9.4, 9.5 (ảnh `[ẢNH]`); `checklist_cham_danh_muc.md`, `quy_tac_cham_danh_muc.md` (checklist và thang agent chấm dùng) |
+| `viet` | `quy_tac_danh_muc.md` (cả file); `1_Project_Instructions_HLB.md` (cả file); Knowledge mục 1, 1.1, 2, 3, 5, 6, 7, 8 (trừ 8.1), 9.3, 9.4, 9.5 (ảnh `[ẢNH]`); `checklist_cham_danh_muc.md` (checklist và thang agent chấm dùng) |
 | `sua` | Báo cáo chấm hoặc góp ý; chỉ mục nào của các file trên mà điểm cần sửa nhắc tới |
 
 Dữ liệu sản phẩm: `nghien_cuu/DM_<slug>/san_pham.md` (do `danh_muc.py doc` ghi). Cần tra thêm thì `python tools/loc_san_pham.py "<từ khóa>"`, không đọc cả file CSV.

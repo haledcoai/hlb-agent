@@ -2,7 +2,7 @@
 
 Quy tắc nội dung chung (cốt lõi, dữ liệu, thương hiệu, giọng văn, trình bày) cho mọi loại nội dung nằm ở `1_Project_Instructions_HLB.md` (file 1, người dùng chốt 08/12/2026); phần riêng: bài blog ở `quy_tac_blog/` (`nghien_cuu.md`, `viet.md`, `sua.md`), danh mục ở `quy_tac_danh_muc.md`, ảnh ở `quy_trinh/anh.md`. Dữ liệu tham chiếu ở `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Dữ liệu sản phẩm lọc bằng `python tools/loc_san_pham.py "<từ khóa>"`, không đọc cả file CSV. Trạng thái từng từ khóa nằm trên Bảng điều phối và `dieu_phoi/TRANG_THAI.md`; danh sách file, chi tiết việc dở và lịch sử nằm ở `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md`. Đọc file 1, file 2 trước khi làm việc với nội dung. Thông tin công ty và chính sách (bảo hành, đổi trả, giao hàng) chỉ ghi ở file 2 mục 1, 1.1; file khác trỏ về đó, không chép lại.
 
-**Một nguồn quy tắc (người dùng chốt 26/10/2026, chỉ dùng Claude Code từ 08/12/2026):** file 1 là bản gốc; phần "Quy tắc luôn nhớ" trong file agent chỉ là bản chép. Đổi quy tắc thì sửa file 1 trước rồi bản chép trong file agent (và `quy_tac_cham.md`, `quy_tac_cham_danh_muc.md` nếu quy tắc chấm đổi).
+**Một nguồn quy tắc (người dùng chốt 26/10/2026, chỉ dùng Claude Code từ 08/12/2026):** file 1 là bản gốc; phần "Quy tắc luôn nhớ" trong file agent chỉ là bản chép. Đổi quy tắc thì sửa file 1 trước rồi bản chép trong file agent (và `quy_tac_cham.md`, hai checklist chấm nếu quy tắc chấm đổi).
 
 **Thư mục file bài (người dùng chốt 30/11/2026):** bài blog ở `bai_viet/Bai_<slug>.md`, nội dung danh mục ở `danh_muc/DM_<slug>.md`. Viết file mới vào đúng thư mục, không để ở gốc repo. Các script nhận cả tên trần (`Bai_<slug>.md`) và tự tìm trong thư mục; Bảng điều phối ghi `file_bai` là tên trần.
 
@@ -30,7 +30,7 @@ Agent điều phối và các Agent con chạy được cả trên máy lẫn cl
 
 ## Vòng duyệt tự động (bắt buộc)
 
-Mỗi khi viết xong một bài mới hoặc sửa một file bài (`Bai_*.md`) hoặc file nội dung danh mục (`DM_*.md`, chấm theo thang danh mục ở `quy_tac_cham_danh_muc.md`), tự chạy vòng sau, không chờ người dùng nhắc. Phiên cloud không có hook nhắc, vẫn phải tự chạy.
+Mỗi khi viết xong một bài mới hoặc sửa một file bài (`Bai_*.md`) hoặc file nội dung danh mục (`DM_*.md`, chấm theo thang danh mục ở `checklist_cham_danh_muc.md`), tự chạy vòng sau, không chờ người dùng nhắc. Phiên cloud không có hook nhắc, vẫn phải tự chạy.
 
 1. **Chấm:** gọi sub agent `danh-gia-noi-dung` cho bài blog `Bai_*.md`, `danh-gia-danh-muc` cho nội dung danh mục `DM_*.md` (người dùng chốt 27/10/2026: danh mục có agent chấm riêng). Truyền: đường dẫn file bài, số vòng (bắt đầu từ 1), outline đã chốt (nếu có), các điểm người dùng đã nói để sau.
 2. **Đọc kết luận** ở đầu báo cáo:

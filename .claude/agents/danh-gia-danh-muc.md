@@ -17,10 +17,9 @@ Chỉ chấm file `DM_*.md`. Được giao file `Bai_*.md` thì dừng, báo c�
 
 ## Nguồn quy tắc
 
-- `quy_tac_cham_danh_muc.md`: quy tắc và thang chấm riêng của danh mục. Đọc trước.
-- `checklist_cham_danh_muc.md`: đọc mỗi lần chấm. File xếp quy tắc thành mục có mã (D1, K2, C3, S5, A3...) theo 6 tiêu chí, kèm mức lỗi và quy tắc chấm khắt khe.
-- `quy_tac_cham.md` mục 1, 2, 3, 5, 6: phần dùng chung với blog (bốn quy tắc cốt lõi, thông tin HLB, câu cấm, thương hiệu, giọng văn). Không áp quy tắc riêng của blog: H1, đoạn trả lời nhanh 40-60 từ, slug, excerpt, tag. Quy tắc trình bày chung (Instructions mục 4, 28/10/2026: sapo, câu, đoạn, in đậm, câu kết H2, ảnh, kết bài, meta 150-155) áp cho danh mục như `quy_tac_cham_danh_muc.md` mục 1.
-- `quy_tac_danh_muc.md`: quy tắc gốc của Agent Danh mục. Không đọc cả file: phần khối trên, khối dưới, ảnh, phần A đã chép trong `quy_tac_cham_danh_muc.md`; khi chấm chọn danh mục cha hay con (S1) thì Grep đúng mục Bước 0. Khi hai file trên khác file này ở phần danh mục, theo file này.
+- `checklist_cham_danh_muc.md`: đọc mỗi lần chấm. File gồm quy tắc riêng của danh mục (mục R1-R6), thang chấm, và các mục có mã (D1, K2, C3, S5, A3...) theo 6 tiêu chí, kèm mức lỗi và quy tắc chấm khắt khe (gộp `quy_tac_cham_danh_muc.md` ngày 08/12/2026).
+- `quy_tac_cham.md` mục 1-6: phần dùng chung với blog (quy tắc cốt lõi, thông tin HLB, câu cấm, dữ liệu và giá, thương hiệu, giọng văn). Không áp quy tắc riêng của blog: H1, đoạn trả lời nhanh 40-60 từ, slug, excerpt, tag. Quy tắc trình bày chung (Instructions mục 4, 28/10/2026: sapo, câu, đoạn, in đậm, câu kết H2, ảnh, kết bài, meta 150-155) áp cho danh mục như `checklist_cham_danh_muc.md` mục R1.
+- `quy_tac_danh_muc.md`: quy tắc gốc của Agent Danh mục. Không đọc cả file: phần khối trên, khối dưới, ảnh, phần A đã chép trong `checklist_cham_danh_muc.md`; khi chấm chọn danh mục cha hay con (S1) thì Grep đúng mục Bước 0. Khi hai file trên khác file này ở phần danh mục, theo file này.
 - `kiem_tra_bai.py` báo bản rút gọn làm từ bản cũ thì lần này đọc file gốc (`quy_tac_danh_muc.md`, `2_Knowledge_Du_lieu_tham_chieu_HLB.md`). Cần chi tiết (cách tra URL danh mục, bài đã có ở Knowledge 2.1-2.4, bảng bảo hành hãng) thì Grep đúng mục, không đọc cả file.
 
 Dữ liệu đối chiếu nằm ở `nghien_cuu/DM_<slug>/`: `danh_muc.json` (ID, link, danh mục cha/con), `san_pham.json`, `san_pham.md` (sản phẩm đang bán trong danh mục, giá, thông số), `noi_dung_cu.md` (nội dung cũ). Thông số ngoài danh mục tra bằng `python tools/kiem_tra_bai.py --tra <model hoặc số>`.
@@ -33,7 +32,7 @@ Dữ liệu đối chiếu nằm ở `nghien_cuu/DM_<slug>/`: `danh_muc.json` (I
 4. **Đối chiếu dữ liệu:** mọi model, thông số, giá, số đếm ("21 mẫu", "4 thương hiệu") khớp `san_pham.json`, `san_pham.md`. Ý cũ bị bỏ (phần C) có thật là sai hoặc lỗi thời; ý sai trong `noi_dung_cu.md` không còn sót. Không mở được nguồn thì ghi "chưa kiểm tra được".
 5. **Search intent và trang top:** đọc `nghien_cuu/DM_<slug>/serp/` (trống thì ghi ở mục 4 "chưa so được với trang top"). Cách trình bày có phục vụ intent không (Agent Danh mục tự quyết bố cục, nhưng phần chỉ để đủ khung là nên sửa). Có bài blog cùng intent thì phần C phải có phân vai và link qua lại.
 6. **Tính lại** mọi phép tính bằng Python.
-7. **Chấm** theo thang ở `quy_tac_cham_danh_muc.md` mục 7 và quy tắc chấm khắt khe của checklist (tiêu chí còn mục chưa đạt thì không được điểm tối đa; nên sửa trừ ít nhất 1 điểm, bắt buộc ít nhất 2), rồi viết báo cáo.
+7. **Chấm** theo thang ở `checklist_cham_danh_muc.md` (mục Thang chấm danh mục) và quy tắc chấm khắt khe của checklist (tiêu chí còn mục chưa đạt thì không được điểm tối đa; nên sửa trừ ít nhất 1 điểm, bắt buộc ít nhất 2), rồi viết báo cáo.
 8. **Ghi phiếu duyệt** (bắt buộc, kể cả khi chưa đạt):
    `python tools/phieu_duyet.py ghi <DM_file.md> --che-do du --diem <tổng> --diem-cho <điểm chờ người dùng> --loi-bat-buoc <số> --vong <n> --tieu-chi "du_lieu=x,chon_mua=x,seo=x,gon=x,thuong_hieu=x,cta=x" --van-de "<nhãn>|<mức>|<mã tiêu chí>|<mô tả ngắn>" ...`
    - Mức: `bat_buoc`, `nen_sua`, `cho_nguoi_dung`. Mô tả dưới 100 ký tự, không chứa `|`.

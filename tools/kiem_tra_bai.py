@@ -6,7 +6,7 @@ Cach dung:
   python tools/kiem_tra_bai.py <file_bai.md> --csv du_lieu_san_pham_HLB_26-10-2026.csv
   python tools/kiem_tra_bai.py --tra 16.500             # tra CSV: model, quang thong, gia, cong suat; dem so dong khop
   python tools/kiem_tra_bai.py --cap-nhat-quy-tac       # ghi lai ma file goc vao quy_tac_cham.md sau khi da cap nhat file nay
-  python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc   # tuong tu cho quy_tac_cham_danh_muc.md
+  python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc   # tuong tu cho checklist_cham_danh_muc.md
 
 Chi bat loi may kiem tra duoc: dau gach, emoji, tu cam, link, do dai SEO, dinh dang so,
 doi chieu so lieu voi file CSV san pham, ma tieu chuan voi tieu_chuan_da_kiem.csv,
@@ -37,7 +37,8 @@ QUY_TAC = os.path.join(ROOT, "quy_tac_cham.md")
 # Tu 08/12/2026 file 1 la quy tac chung (blog va danh muc), quy_tac_blog/ chi phan rieng cua blog
 NGUON_QUY_TAC = ("1_Project_Instructions_HLB.md", "quy_tac_blog/nghien_cuu.md", "quy_tac_blog/viet.md",
                  "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
-QUY_TAC_DM = os.path.join(ROOT, "quy_tac_cham_danh_muc.md")
+# Tu 08/12/2026 quy_tac_cham_danh_muc.md gop vao checklist_cham_danh_muc.md
+QUY_TAC_DM = os.path.join(ROOT, "checklist_cham_danh_muc.md")
 NGUON_QUY_TAC_DM = ("1_Project_Instructions_HLB.md", "quy_tac_danh_muc.md", "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
 DA_KIEM = os.path.join(ROOT, ".danh_gia", "_da_kiem.json")
 SITE_HOST = "denlednhaxuongcaocap.com"
@@ -1118,7 +1119,7 @@ def main():
     ap.add_argument("--gon", action="store_true", help="chi in LOI, CANH BAO va dong tom tat")
     ap.add_argument("--tra", help="tra CSV theo ma model hoac so")
     ap.add_argument("--cap-nhat-quy-tac", action="store_true")
-    ap.add_argument("--danh-muc", action="store_true", help="voi --cap-nhat-quy-tac: cap nhat quy_tac_cham_danh_muc.md")
+    ap.add_argument("--danh-muc", action="store_true", help="voi --cap-nhat-quy-tac: cap nhat checklist_cham_danh_muc.md")
     ap.add_argument("--khong-mang", action="store_true", help="khong mo link de kiem tra (khi khong co mang)")
     args = ap.parse_args()
     if args.cap_nhat_quy_tac:

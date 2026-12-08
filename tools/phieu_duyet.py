@@ -74,7 +74,7 @@ TIEU_CHI = {
     "giong_van": ("Giọng văn", 15),
     "cau_truc": ("Cấu trúc và SEO", 15),
 }
-# Thang cham noi dung danh muc (quy_tac_cham_danh_muc.md, agent danh-gia-danh-muc)
+# Thang cham noi dung danh muc (checklist_cham_danh_muc.md, agent danh-gia-danh-muc)
 TIEU_CHI_DM = {
     "du_lieu": ("Dữ liệu và kỹ thuật", 25),
     "chon_mua": ("Giúp chọn mua", 20),
