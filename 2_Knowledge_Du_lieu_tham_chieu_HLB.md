@@ -72,6 +72,7 @@ Không ghi danh sách cố định ở đây vì website đổi thường xuyên
 
 ### 2.2 Danh mục con theo thương hiệu
 - Thương hiệu HLB đang bán: HALEDCO, Philips, Rạng Đông, Điện Quang, và các dòng BUFO, B-series, B8 DX (nhiều hãng).
+- Sản phẩm HALEDCO trên website đã đổi tên, không trang nào ghi hãng HALEDCO (CSV và `loc_san_pham.py` lọc "haledco" ra 0 dòng). Viết về một sản phẩm thì lấy đúng tên và nội dung website HLB ghi cho sản phẩm đó, không tự gán hay hỏi lại hãng (người dùng chốt 08/12/2026).
 - Một số mức công suất có danh mục con `/den-led-nha-xuong-[công suất]w/[hãng]-[công suất]w/`, `[hãng]` là `cao-cap`, `philips`, `rang-dong`, `dien-quang`. Chỉ dùng sau khi đã mở được trang.
 
 ### 2.3 Model đang bán
@@ -115,6 +116,8 @@ Không ghi danh sách cố định ở đây vì website đổi thường xuyên
 **Trọng tâm:** chọn đèn nhà xưởng theo công suất, chiều cao lắp, diện tích, môi trường; tính số lượng đèn; báo giá theo công suất và thương hiệu; so sánh thương hiệu đang bán; lắp đặt, bảo trì, xử lý sự cố đèn nhà xưởng; tiêu chuẩn độ rọi nhà xưởng; thay đèn cao áp, metal halide bằng LED; tiết kiệm điện cho nhà xưởng.
 
 **Chủ đề phụ đã có bài:** kiến thức LED cơ bản, đèn chống cháy nổ, đèn UV công nghiệp. Viết thêm được nếu gắn với nhà xưởng, nhà máy.
+
+**Đèn chống cháy nổ (người dùng chốt 08/12/2026):** HLB không đăng bán đèn chống cháy nổ, website chỉ có đèn nhà xưởng thường. Bài cần thông tin sản phẩm chống cháy nổ thì Agent tự nghiên cứu nguồn bên ngoài (website hãng, văn bản tiêu chuẩn), không lấy đèn nhà xưởng thường của HLB làm đèn chống cháy nổ.
 
 **Ngoài phạm vi:** đèn dân dụng, đèn trang trí, đèn đường, đèn sân vườn, đèn hồ bơi. Gặp từ khóa loại này thì báo người dùng ở Bước 1.
 

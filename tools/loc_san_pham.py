@@ -57,7 +57,8 @@ def main():
     q = bo_dau(a.tu_khoa)
 
     dk = []
-    watt = re.findall(r"(\d{2,3})\s*w\b", q)
+    # Cong suat: "150w", "150 w", hoac so sau dau gach trong ten model "bufo3-150" (chot 08/12/2026)
+    watt = re.findall(r"(\d{2,3})\s*w\b", q) + re.findall(r"-\s*(\d{2,3})\b", q)
     if watt:
         dk.append(lambda r: r.get("w", "").strip() in watt)
     hang = [k for k, v in HANG.items() if any(x in q for x in v)]
@@ -74,6 +75,12 @@ def main():
     cot = list(rows[0].keys()) if a.tat_ca_cot else (a.cot.split(",") if a.cot else COT_MAC_DINH)
 
     print("Nguồn: %s (%d/%d dòng)" % (os.path.basename(f), len(kq), len(rows)))
+    if "chong chay no" in q or "phong no" in q:
+        print("CẢNH BÁO: HLB không bán đèn chống cháy nổ, các dòng dưới là đèn nhà xưởng thường. "
+              "Thông tin đèn chống cháy nổ tự nghiên cứu nguồn bên ngoài (Knowledge mục 4).")
+    if "haledco" in q:
+        print("LƯU Ý: sản phẩm HALEDCO trên website đã đổi tên, không dòng nào ghi hãng HALEDCO. "
+              "Lấy đúng tên, nội dung website ghi (Knowledge mục 2.2).")
     if not dk:
         print("CẢNH BÁO: từ khóa không có công suất, hãng hay tên dòng để lọc, in tất cả dòng.")
     if not kq:
