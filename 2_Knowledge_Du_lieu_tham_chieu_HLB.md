@@ -22,7 +22,13 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
 - **Mốc thời gian:** HALEDCO sản xuất đèn LED từ năm 2011; HLB phân phối đèn LED nhà xưởng từ năm 2018. Gắn mỗi mốc với đúng chủ thể. Không viết "HLB có kinh nghiệm từ 2011", không cộng gộp, không tự tính "X năm kinh nghiệm", ghi năm bắt đầu.
 - **Bảo hành, đổi trả, giao hàng:** mục 1.1.
 - **Chiết khấu:** được nhắc "có chính sách chiết khấu cho dự án, đại lý và đơn số lượng lớn, mức chiết khấu tùy số lượng, loại sản phẩm và thương hiệu". Không nêu mức cụ thể.
-- **Dịch vụ:** gửi hàng mẫu miễn phí cho dự án; khảo sát tại công trình; tính toán bố trí đèn bằng DIALux khi khách gửi kích thước nhà xưởng và độ rọi yêu cầu; đặt hàng theo yêu cầu, kiểm định chất lượng tại nhà máy (công bố trên trang sản phẩm dòng BUFO, B-series). HLB **không nhận lắp đặt**: không viết "HLB lắp đặt", "thi công trọn gói". Hướng dẫn kỹ thuật lắp đặt cho khách tự làm vẫn viết được.
+- **Dịch vụ:**
+  - Tính toán bố trí đèn bằng DIALux miễn phí khi khách gửi kích thước nhà xưởng và độ rọi yêu cầu; kết quả gửi kèm báo giá.
+  - Đội ngũ kỹ sư HLB khảo sát công trình thực tế trên toàn quốc. Khách có thể gửi file thiết kế để được tư vấn, báo giá ngay.
+  - HLB có nhận lắp đặt.
+  - Hàng mẫu miễn phí cho dự án: tối đa 2 sản phẩm, khách hoàn lại hàng mẫu.
+  - Đặt hàng theo yêu cầu (công suất, nhiệt độ màu, góc chiếu, IP, logo), số lượng tối thiểu 100 sản phẩm.
+  - Không viết "kiểm định chất lượng tại nhà máy" cho HLB: HLB chủ yếu phân phối trung gian, chất lượng được kiểm tra tại nhà máy của hãng sản xuất (HALEDCO, Rạng Đông...).
 - Dòng BUFO, B-series: khách có thể chọn hãng chip LED và hãng driver theo dự án. Chỉ áp dụng cho model có ghi trên trang sản phẩm của model đó.
 
 **Chỉ dùng khi người dùng cung cấp hoặc đã kiểm tra lại trên website:**
@@ -43,6 +49,7 @@ Thông tin HLB cần cho bài mà thiếu thì để `[CẦN BỔ SUNG: ...]` (t
 - Trong 15 ngày đầu: sản phẩm lỗi, còn mới 100%, chưa qua sử dụng, còn nguyên tem nhãn thì được đổi mới.
 - Sau 15 ngày, trong thời hạn bảo hành: thay thế linh kiện bị lỗi, hư hỏng.
 - Hàng lỗi do nhà sản xuất: đổi trả hoàn toàn miễn phí, không tính phí 10%.
+- HLB chịu chi phí tháo lắp, vận chuyển khi bảo hành.
 - Thời gian xử lý bảo hành: khoảng 10-15 ngày.
 
 **Đổi trả theo nhu cầu khách hàng:** đổi công suất, model, linh kiện... trong vòng 15 ngày, khách chịu phí 10% giá trị hàng hóa.

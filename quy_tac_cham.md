@@ -1,7 +1,7 @@
 # QUY TẮC CHẤM BÀI HLB (BẢN RÚT GỌN CHO AGENT ĐÁNH GIÁ)
 
 Phiên bản: 02/12/2026. Rút từ `1_Project_Instructions_HLB.md` (file 1, quy tắc chung), `quy_tac_blog/nghien_cuu.md`, `viet.md` (phần riêng của blog) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
-Mã nguồn: 1_Project_Instructions_HLB.md 0d4f07aa4a8d; quy_tac_blog/nghien_cuu.md a742808ead08; quy_tac_blog/viet.md 359ded524045; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 04e3e07abb4d
+Mã nguồn: 1_Project_Instructions_HLB.md 0d4f07aa4a8d; quy_tac_blog/nghien_cuu.md a742808ead08; quy_tac_blog/viet.md 359ded524045; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 4b9ab848a9da
 
 Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "quy_tac_cham.md làm từ bản quy tắc cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
@@ -23,11 +23,11 @@ Ai sửa file 1, `quy_tac_blog/` hoặc Knowledge thì sửa luôn file này n�
 - Bảo hành dòng BUFO, B-series, B8 DX: 2 năm, linh kiện driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành. Đèn HALEDCO: 2 năm. Các hãng khác thường 2 năm (viết chung được), Philips cụ thể theo từng model.
 - Mức lỗi bảo hành (26/10/2026): sai thời hạn là bắt buộc; thêm điều kiện không có trong nguồn là nên sửa.
 - Rạng Đông, Điện Quang: 24 tháng theo chính sách hãng. Philips: theo từng model trên signify.com, **không viết chung 24 tháng**.
-- Đổi trả theo nhu cầu (đổi công suất, model, linh kiện): trong vòng 15 ngày, khách chịu phí 10% giá trị hàng (người dùng xác nhận 04/11/2026). Áp dụng chung mọi thương hiệu (11/11/2026). Lỗi trong 15 ngày đầu, còn mới, còn tem: đổi mới. Hàng lỗi do nhà sản xuất: đổi trả hoàn toàn miễn phí, không tính 10%. Xử lý bảo hành khoảng 10-15 ngày. Giao từ kho Hà Nội.
-- HLB không nhận lắp đặt (11/11/2026): bài nhắc dịch vụ lắp đặt, "HLB lắp đặt", "thi công trọn gói" là lỗi bắt buộc. Được nhắc khảo sát tại công trình và hàng mẫu miễn phí cho dự án.
+- Đổi trả theo nhu cầu (đổi công suất, model, linh kiện): trong vòng 15 ngày, khách chịu phí 10% giá trị hàng (người dùng xác nhận 04/11/2026). Áp dụng chung mọi thương hiệu (11/11/2026). Lỗi trong 15 ngày đầu, còn mới, còn tem: đổi mới. Hàng lỗi do nhà sản xuất: đổi trả hoàn toàn miễn phí, không tính 10%. HLB chịu chi phí tháo lắp, vận chuyển khi bảo hành. Xử lý bảo hành khoảng 10-15 ngày. Giao từ kho Hà Nội.
+- HLB có nhận lắp đặt (08/12/2026, thay quy tắc 11/11/2026). Khảo sát công trình thực tế trên toàn quốc; khách gửi file thiết kế để được tư vấn, báo giá.
 - Giao hàng toàn quốc, không nêu số ngày. Miễn phí khi đơn trên 5 triệu đồng trong bán kính 10 km tính từ văn phòng Xuân Đỉnh.
 - Chiết khấu: chỉ nói "có chính sách chiết khấu cho dự án, đại lý, đơn số lượng lớn", không nêu mức.
-- Dịch vụ đã công bố trên trang sản phẩm dòng BUFO, B-series: hàng mẫu miễn phí cho dự án, kiểm định chất lượng tại nhà máy (câu công bố của trang, không biến thành "nhà máy của HLB"), đặt hàng theo yêu cầu, giao toàn quốc, tính bố trí đèn bằng DIALux khi khách gửi kích thước. Chọn hãng chip, driver chỉ với model có ghi trên trang sản phẩm.
+- Dịch vụ đã công bố trên trang sản phẩm dòng BUFO, B-series: hàng mẫu miễn phí cho dự án (tối đa 2 sản phẩm, khách hoàn lại), đặt hàng theo yêu cầu (công suất, nhiệt độ màu, góc chiếu, IP, logo; tối thiểu 100 sản phẩm), giao toàn quốc, tính bố trí đèn bằng DIALux miễn phí, kết quả gửi kèm báo giá. Viết "HLB kiểm định chất lượng tại nhà máy" là lỗi bắt buộc: chất lượng kiểm tra tại nhà máy của hãng sản xuất (08/12/2026). Chọn hãng chip, driver chỉ với model có ghi trên trang sản phẩm.
 - Chỉ dùng khi người dùng cung cấp: số dự án, tên công trình, khách hàng, chứng nhận từng model, giá đại lý, năng lực sản xuất, thời gian giao cụ thể. Không dùng nhận xét khách hàng ở trang chủ.
 
 ## 3. Câu cấm chép từ website (Knowledge mục 5)

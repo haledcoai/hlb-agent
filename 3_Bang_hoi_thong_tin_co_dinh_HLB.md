@@ -25,7 +25,7 @@ Các thông tin dưới đây được chọn vì ít thay đổi và lặp lạ
 |---|---|---|---|
 | 2.1 | Bảo hành 24 tháng áp dụng cho cả Philips, Rạng Đông, Điện Quang không? | Tất cả 113 trang sản phẩm ghi "Bảo hành 24 tháng" | Đã trả lời 21/10 và 26/10/2026: dòng BUFO, B-series, B8 DX và HALEDCO 2 năm; Rạng Đông, Điện Quang 24 tháng theo hãng; Philips tra theo từng model trên signify.com, không dùng dòng "24 tháng" chung |
 | 2.2 | Bảo hành gồm driver không? Đổi mới hay sửa chữa? Thời gian xử lý bao lâu? | Trang chính sách: thay chip, nguồn lỗi; không sửa được thì đổi mới hoặc hoàn tiền | Một phần (21/10/2026): bảo hành driver (bộ nguồn) và chip LED, cần giấy tờ bảo hành. Trong 15 ngày đầu, hàng lỗi còn mới 100%, nguyên tem thì đổi mới; sau 15 ngày thì thay linh kiện lỗi. 11/11/2026: thời gian xử lý bảo hành khoảng 10-15 ngày |
-| 2.3 | Ai chịu chi phí tháo lắp, vận chuyển khi bảo hành? Hàng lỗi do nhà sản xuất có mất phí 10% không? | Chưa thấy | 11/11/2026: hàng lỗi do nhà sản xuất được đổi trả hoàn toàn miễn phí, không tính phí 10% |
+| 2.3 | Ai chịu chi phí tháo lắp, vận chuyển khi bảo hành? Hàng lỗi do nhà sản xuất có mất phí 10% không? | Chưa thấy | 11/11/2026: hàng lỗi do nhà sản xuất được đổi trả hoàn toàn miễn phí, không tính phí 10%. 08/12/2026: HLB chịu chi phí tháo lắp, vận chuyển khi bảo hành |
 | 2.4 | Đổi trả trong bao nhiêu ngày kể từ khi nhận hàng? | Trang chính sách ghi "trong vòng tuần" (thiếu số), mô tả trên Google ghi "1 tuần" | Đổi trả theo nhu cầu trong 15 ngày, khách chịu phí 10% (04/11/2026) |
 | 2.5 | Thời gian giao hàng: nội thành Hà Nội, các tỉnh? Miễn phí giao hàng khi nào? | Chưa thấy cụ thể | Miễn phí khi đơn trên 5 triệu đồng, bán kính 10 km tính từ văn phòng Xuân Đỉnh. Thời gian giao không nêu số ngày (04/11/2026) |
 | 2.6 | Bài viết được nhắc "có chiết khấu theo số lượng, dự án, đại lý" không? | Trang sản phẩm có nhắc chiết khấu theo số lượng | Đã trả lời: được nhắc có chiết khấu cho dự án, đại lý, đơn số lượng lớn, mức tùy số lượng, loại sản phẩm, thương hiệu. Không nêu mức cụ thể |
@@ -35,12 +35,12 @@ Các thông tin dưới đây được chọn vì ít thay đổi và lặp lạ
 
 | # | Câu hỏi | Agent thấy trên website | Trả lời |
 |---|---|---|---|
-| 3.1 | Tính toán bằng DIALux có miễn phí không? Bao lâu có kết quả? | Trang sản phẩm: khách để lại kích thước, kỹ thuật viên dùng DIALux | **Chưa trả lời** |
-| 3.2 | Có khảo sát tại công trình không? Khu vực nào? | Chưa thấy | 11/11/2026: có khảo sát tại công trình (khu vực chưa nêu) |
-| 3.3 | Có nhận lắp đặt không, hay chỉ cung cấp đèn? | Chưa thấy | 11/11/2026: không nhận lắp đặt. Bài không nhắc lắp đặt, chỉ nói khảo sát công trình và bán đèn |
-| 3.4 | Hàng mẫu miễn phí cho dự án: điều kiện (số lượng tối thiểu, có hoàn lại không)? | Trang sản phẩm: "Cung cấp hàng mẫu miễn phí cho dự án" | 11/11/2026: gửi hàng mẫu miễn phí cho dự án. Điều kiện (số lượng, hoàn lại) chưa nêu |
-| 3.5 | "Kiểm định chất lượng tại nhà máy" nghĩa là khách đến xem nhà máy được, hay HLB kiểm tra trước khi giao? | Trang sản phẩm có ghi dòng này | |
-| 3.6 | "Đặt hàng theo yêu cầu" gồm những gì: đổi công suất, nhiệt độ màu, góc chiếu, IP, logo? Số lượng tối thiểu? | Trang sản phẩm có ghi dòng này | |
+| 3.1 | Tính toán bằng DIALux có miễn phí không? Bao lâu có kết quả? | Trang sản phẩm: khách để lại kích thước, kỹ thuật viên dùng DIALux | 08/12/2026: miễn phí; kết quả DIALux gửi kèm báo giá cho khách |
+| 3.2 | Có khảo sát tại công trình không? Khu vực nào? | Chưa thấy | 08/12/2026: đội ngũ kỹ sư HLB khảo sát công trình thực tế trên toàn quốc. Khách có thể gửi file thiết kế để được tư vấn, báo giá ngay |
+| 3.3 | Có nhận lắp đặt không, hay chỉ cung cấp đèn? | Chưa thấy | 08/12/2026: có nhận lắp đặt (thay câu trả lời 11/11/2026 "không nhận lắp đặt") |
+| 3.4 | Hàng mẫu miễn phí cho dự án: điều kiện (số lượng tối thiểu, có hoàn lại không)? | Trang sản phẩm: "Cung cấp hàng mẫu miễn phí cho dự án" | 08/12/2026: gửi tối đa 2 sản phẩm mẫu miễn phí cho dự án, khách hoàn lại hàng mẫu |
+| 3.5 | "Kiểm định chất lượng tại nhà máy" nghĩa là khách đến xem nhà máy được, hay HLB kiểm tra trước khi giao? | Trang sản phẩm có ghi dòng này | 08/12/2026: bỏ câu này. HLB chủ yếu phân phối trung gian; chất lượng được kiểm tra tại nhà máy của hãng sản xuất (HALEDCO, Rạng Đông...), không viết HLB kiểm định tại nhà máy |
+| 3.6 | "Đặt hàng theo yêu cầu" gồm những gì: đổi công suất, nhiệt độ màu, góc chiếu, IP, logo? Số lượng tối thiểu? | Trang sản phẩm có ghi dòng này | 08/12/2026: đặt theo yêu cầu công suất, nhiệt độ màu, góc chiếu, IP, logo. Số lượng tối thiểu 100 sản phẩm |
 
 ## 4. Dòng BUFO, B-series, B8 DX (website ghi hãng "Đèn led nhà xưởng cao cấp")
 
