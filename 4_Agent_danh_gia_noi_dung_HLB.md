@@ -29,7 +29,7 @@ Các bài viết trước khi hoàn thiện Agent sẽ được chấm lại the
 
 Lần chấm 98/100 sau đó không được ghi phiếu (bị chặn), và bản bài đã sửa đã quay về bản cũ. Không tính lần này.
 
-**Lỗi lặp lại nhiều nhất** (gợi ý sửa ở gốc, trong Instructions hoặc script):
+**Lỗi lặp lại nhiều nhất** (gợi ý sửa ở gốc, trong file quy tắc hoặc script):
 - Đoạn trả lời nhanh quá dài hoặc thiếu điều kiện.
 - Ý lặp giữa các phần.
 - Thuật ngữ dùng trước khi giải thích.

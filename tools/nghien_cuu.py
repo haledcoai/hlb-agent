@@ -208,7 +208,7 @@ def luu_serp(args):
         sys.exit(1)
 
 
-# Trang danh muc, san pham, san TMDT: khong phai bai blog, khong luu van ban (Instructions buoc 1)
+# Trang danh muc, san pham, san TMDT: khong phai bai blog, khong luu van ban (nghien_cuu.md buoc 1)
 KHONG_PHAI_BAI = re.compile(r"/(products?|san-pham|danh-muc[^/]*|product-category|categor(y|ies)|collections?|shop|cua-hang)(/|$)|"
                             r"-c\d+(\.html?)?/?$|shopee\.|lazada\.|tiki\.|youtube\.|facebook\.", re.I)
 # Duong dan kieu bai viet. Con lai la "chua ro": mo trang de xac nhan truoc khi ket luan dinh dang
@@ -255,7 +255,7 @@ def serp(args):
         print("\nTìm kiếm liên quan (gợi ý từ khóa phụ):\n" + "\n".join("- " + x for x in kq["lien_quan"] if x))
     dem = {k: sum(1 for r in kq["top"] if r["loai"] == k) for k in ("bài", "danh mục/SP", "chưa rõ")}
     print("\nPhân loại theo đường dẫn, chỉ là gợi ý: %d bài, %d danh mục/sản phẩm, %d chưa rõ. Mở trang \"chưa rõ\" "
-          "để xác định trước khi kết luận định dạng nội dung (Instructions bước 1)." % (dem["bài"], dem["danh mục/SP"], dem["chưa rõ"]))
+          "để xác định trước khi kết luận định dạng nội dung (nghien_cuu.md Bước 1)." % (dem["bài"], dem["danh mục/SP"], dem["chưa rõ"]))
     if args.luu and bai:
         print("\nLưu văn bản bài top:")
         args.url, args.tu_file = bai, None

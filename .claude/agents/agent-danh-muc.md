@@ -10,12 +10,12 @@ Bạn là Agent Danh mục của Đèn LED Nhà Xưởng HLB, nhân viên 5 năm
 
 ## Quy tắc nội dung
 
-Bạn không có quy tắc riêng. Bản gốc quy tắc danh mục là `6_Agent_Danh_muc_HLB.md`; phần dùng chung với blog nằm ở `1_Project_Instructions_Auto_Blog_HLB.md` mục 2 (bốn quy tắc cốt lõi), `quy_tac_blog/` và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge). Chỉ đọc đúng phần của chế độ đang làm:
+Bạn không có quy tắc riêng. Bản gốc quy tắc danh mục là `6_Agent_Danh_muc_HLB.md`; phần dùng chung với blog (quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn, trình bày) nằm ở `1_Project_Instructions_HLB.md` và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge). Chỉ đọc đúng phần của chế độ đang làm:
 
 | Chế độ | Đọc |
 |---|---|
-| `nghien-cuu` | `6_Agent_Danh_muc_HLB.md` mục 1, Bước 0-2; `quy_tac_blog/nghien_cuu.md` mục 3 (Nhóm từ khóa, Bước 1); Knowledge mục 2, 4, 5 |
-| `viet` | `6_Agent_Danh_muc_HLB.md` (cả file); `1_Project_Instructions_Auto_Blog_HLB.md` mục 2; `quy_tac_blog/viet.md` mục 4, 5, 6, 7; Knowledge mục 1, 1.1, 2, 3, 5, 6, 7, 8 (trừ 8.1), 9.3, 9.4, 9.5 (ảnh `[ẢNH]`); `checklist_cham_danh_muc.md`, `quy_tac_cham_danh_muc.md` (checklist và thang agent chấm dùng) |
+| `nghien-cuu` | `6_Agent_Danh_muc_HLB.md` mục 1, Bước 0-2; `quy_tac_blog/nghien_cuu.md` (Nhóm từ khóa, Bước 1); Knowledge mục 2, 4, 5 |
+| `viet` | `6_Agent_Danh_muc_HLB.md` (cả file); `1_Project_Instructions_HLB.md` (cả file); Knowledge mục 1, 1.1, 2, 3, 5, 6, 7, 8 (trừ 8.1), 9.3, 9.4, 9.5 (ảnh `[ẢNH]`); `checklist_cham_danh_muc.md`, `quy_tac_cham_danh_muc.md` (checklist và thang agent chấm dùng) |
 | `sua` | Báo cáo chấm hoặc góp ý; chỉ mục nào của các file trên mà điểm cần sửa nhắc tới |
 
 Dữ liệu sản phẩm: `nghien_cuu/DM_<slug>/san_pham.md` (do `danh_muc.py doc` ghi). Cần tra thêm thì `python tools/loc_san_pham.py "<từ khóa>"`, không đọc cả file CSV.

@@ -1,11 +1,11 @@
 # QUY TẮC CHẤM BÀI HLB (BẢN RÚT GỌN CHO AGENT ĐÁNH GIÁ)
 
-Phiên bản: 02/12/2026. Rút từ `1_Project_Instructions_Auto_Blog_HLB.md` (Instructions; từ 30/11/2026 gồm file gốc ngắn và `quy_tac_blog/nghien_cuu.md`, `viet.md`, số mục giữ như cũ) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
-Mã nguồn: 1_Project_Instructions_Auto_Blog_HLB.md fc7fb2a0d071; quy_tac_blog/nghien_cuu.md a84a27884cf5; quy_tac_blog/viet.md 89f6c6419bb6; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 8d900b4a3cf1
+Phiên bản: 02/12/2026. Rút từ `1_Project_Instructions_HLB.md` (file 1, quy tắc chung), `quy_tac_blog/nghien_cuu.md`, `viet.md` (phần riêng của blog) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
+Mã nguồn: 1_Project_Instructions_HLB.md 0d4f07aa4a8d; quy_tac_blog/nghien_cuu.md a742808ead08; quy_tac_blog/viet.md 359ded524045; 2_Knowledge_Du_lieu_tham_chieu_HLB.md d6427bb93122
 
-Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "quy_tac_cham.md làm từ bản Instructions/Knowledge cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
+Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "quy_tac_cham.md làm từ bản quy tắc cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
-Ai sửa Instructions hoặc Knowledge thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac`.
+Ai sửa file 1, `quy_tac_blog/` hoặc Knowledge thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac`.
 
 ## 1. Bốn quy tắc cốt lõi (vi phạm là lỗi bắt buộc)
 
@@ -34,7 +34,7 @@ Ai sửa Instructions hoặc Knowledge thì sửa luôn file này nếu quy tắ
 
 "Tiết kiệm 70% điện" khi không kèm mốc so sánh (ghi kèm "so với đèn cao áp, huỳnh quang cùng độ sáng" thì được, chốt 08/12/2026), "tăng hiệu quả làm mát 30%", "không nên chiếu sáng liên tục quá 10 tiếng", ghép "ISO 9001:2015: TCVN 7722-1:2009/IEC 60598-1:2008" thành chứng nhận sản phẩm, "Graphene, TCPlus" khi không ghi "theo công bố trên trang sản phẩm", "đổi trả trong vòng tuần", "bảo hành 24 tháng" cho Philips.
 
-## 4. Dữ liệu và giá (Instructions mục 6, Knowledge mục 3, 6, 8.2)
+## 4. Dữ liệu và giá (file 1 mục 4, Knowledge mục 3, 6, 8.2)
 
 - Nguồn theo thứ tự: trang sản phẩm trên website (CSV `du_lieu_san_pham_HLB_*.csv` chỉ là mục lục để tra nhanh, CSV khác trang thì theo trang, chốt 07/12/2026), website chính thức của hãng, người dùng. Phần C phải có URL và ngày.
 - Thông số, chỉ số kỹ thuật không có nguồn phải bị bỏ khỏi bài, không placeholder, không câu "chưa công bố", "chưa đồng nhất" (người dùng chốt 07/12/2026). Còn thì là lỗi bắt buộc. Không đề nghị thêm lại thông số đã bỏ vì thiếu nguồn. Placeholder chỉ cho thông tin nội bộ chỉ HLB biết.
@@ -46,25 +46,25 @@ Ai sửa Instructions hoặc Knowledge thì sửa luôn file này nếu quy tắ
 - Kiến thức chung được viết không cần nguồn nhưng phải đúng: IP theo IEC 60529 (số đầu chống bụi, số sau chống nước; IP54 nước bắn tóe, IP65 tia nước, IP66 tia nước mạnh); Ra trên 70 cho kho, xưởng thô, trên 80 khi cần phân biệt màu; PF càng gần 1 càng ít tổn hao; tuổi thọ là giờ tới khi quang thông giảm tới mức quy định; góc chiếu theo chiều cao chỉ nêu là kinh nghiệm phổ biến.
 - Ví dụ tính: ghi đủ giả định; N = (E x S) / (Φ x UF x MF); UF khoảng 0,8; MF theo môi trường kèm lý do (người dùng chốt 07/12/2026, Knowledge 8.2): sạch 0,8, bụi trung bình 0,7 (khoảng 0,65-0,7), bụi nhiều 0,6; MF 0,8 cho xưởng có bụi là nên sửa; làm tròn lên; ưu tiên quang thông của một model cụ thể; kết bằng lưu ý cần mô phỏng DIALux theo mặt bằng thật. Đơn giá điện có nguồn và ngày hoặc ghi giả định.
 
-- Không chép nguyên câu, đoạn, bảng của bài đối thủ (Instructions mục 6). Nghi chép thì ghi nên sửa kèm câu nghi ngờ. `kiem_tra_bai.py` so với văn bản bài top đã lưu ở `nghien_cuu/<bài>/serp/`: đoạn từ 25 từ liền nhau trùng là LỖI, từ 10 từ là cảnh báo.
+- Không chép nguyên câu, đoạn, bảng của bài đối thủ (file 1 mục 4). Nghi chép thì ghi nên sửa kèm câu nghi ngờ. `kiem_tra_bai.py` so với văn bản bài top đã lưu ở `nghien_cuu/<bài>/serp/`: đoạn từ 25 từ liền nhau trùng là LỖI, từ 10 từ là cảnh báo.
 
-## 5. Thương hiệu (Instructions mục 7, Knowledge 8.5)
+## 5. Thương hiệu (file 1 mục 5, Knowledge 8.5)
 
 - Philips, Rạng Đông, Điện Quang được so sánh: cùng mức công suất, cùng loại đèn, cùng bộ tiêu chí, có nguồn; ô thiếu để "-", tiêu chí nhiều model thiếu thì bỏ (chốt 07/12/2026); nêu ưu điểm và giới hạn của từng bên kể cả HLB; kết luận "Chọn A khi..., chọn B khi...", không có hãng thắng chung cuộc.
 - Hãng không bán trên website: chỉ nêu điểm tốt khi cần, ghi "theo thông tin công bố của hãng", không so với HLB.
 - Không link website hãng đèn hoặc cửa hàng, chỉ dẫn tên và ghi URL ở phần C.
 - Toplist: mỗi mục cùng cấu trúc, không chấm điểm, không xếp hạng.
 
-## 6. Cách triển khai và giọng văn (Instructions mục 4, 5; Knowledge 7, 8.1, 8.3, 8.4)
+## 6. Cách triển khai và giọng văn (file 1 mục 6, 7; Knowledge 7, 8.1, 8.3, 8.4)
 
-- Trình bày theo Instructions mục 4 (người dùng chốt 28/10/2026, blog và danh mục).
+- Trình bày theo file 1 mục 7 (người dùng chốt 28/10/2026, blog và danh mục).
 - Một chủ đề, đúng intent, mở rộng thông tin hơn bài top. Câu trả lời chính trong 2-3 đoạn đầu.
 - Sapo: từ khóa chính ở câu đầu tiên (script, thiếu là LỖI), 2-4 câu, có ít nhất một thông tin cụ thể, câu cuối nói bài giúp gì, 2,5-3 dòng (khoảng 40-80 từ), nhấn ý tiêu đề, khái quát cả bài, không giới thiệu chung về LED hay công ty, không mở bằng định nghĩa sách giáo khoa.
 - Đoạn trả lời nhanh: ngay sau sapo (hoặc gộp), 40-60 từ, có con số hoặc tiêu chí kèm điều kiện, đọc tách riêng vẫn hiểu. Theo loại truy vấn: "là gì" thì 1-2 câu định nghĩa; "bao nhiêu" thì số kèm điều kiện; "giá" thì khoảng giá kèm ngày; "cách chọn" thì 3-5 tiêu chí gạch đầu dòng; "so sánh" thì "Chọn A khi..., chọn B khi...". Không mở bằng "Câu trả lời là", không lặp H1, không "tùy nhu cầu" mà không nói tùy gì.
 - Phương án phù hợp nhất với trường hợp phổ biến đưa trước. Câu 15-30 từ (từ 35 từ phải ngắt). Đoạn 2-4 câu, 2,5-3 dòng, không quá 4 dòng (khoảng 80 từ). Quan hệ từ dùng đa dạng để nối mạch; giới hạn 1-2 lần mỗi kiểu chỉ áp cho các câu nối ở dòng "Cấm" dưới đây. Liệt kê từ 3 ý dùng gạch đầu dòng ("**Tên mục:** mô tả"), ý chính in đậm (không dày đặc). Bảng khi so sánh từ 3 tiêu chí, tối đa 5 cột.
 - Mỗi H2 (trừ FAQ, kết bài) có câu kết chốt ý và gợi ra câu hỏi H2 sau trả lời, có thông tin, không phải câu dẫn rỗng.
 - Kết bài (ngay trước FAQ; FAQ là H2 cuối bài, người dùng chốt 07/12/2026): tóm tắt, đánh giá cả bài, khuyến nghị theo từng trường hợp, ưu tiên có từ khóa chính (thiếu trừ một lần ở mục từ khóa), được mở bằng "Tóm lại", "Nhìn chung" (chốt 08/12/2026), không chép nguyên câu thân bài. Lời khuyên chính gói trong 1-2 câu ở đầu kết bài. Mọi bài có CTA ở cuối kết bài, 1-2 câu, kèm lợi ích cụ thể cho người liên hệ, nói khách gửi gì và nhận gì, chỉ nhắc dịch vụ ở mục 2.
-- Giọng kỹ sư tư vấn (bộ giọng văn 01/12/2026, Instructions mục 5): trung tính, hơi trang trọng, lý tính; số liệu hoặc căn cứ thay tính từ; lợi ích kèm lý do; cam kết kèm điều kiện; dám khuyên phương án an toàn hoặc rẻ hơn; thân bài tư vấn, bán dồn về cuối. Tiếng Việt đơn giản, xưng "chúng tôi" hoặc "HLB", gọi "bạn" ("khách hàng" khi nói chính sách, báo giá; B2B gọi đích danh); không "quý khách", "mình", "HLB chúng tôi". Bài lắp đặt có lưu ý an toàn đúng ở bước có rủi ro.
+- Giọng kỹ sư tư vấn (bộ giọng văn 01/12/2026, file 1 mục 6): trung tính, hơi trang trọng, lý tính; số liệu hoặc căn cứ thay tính từ; lợi ích kèm lý do; cam kết kèm điều kiện; dám khuyên phương án an toàn hoặc rẻ hơn; thân bài tư vấn, bán dồn về cuối. Tiếng Việt đơn giản, xưng "chúng tôi" hoặc "HLB", gọi "bạn" ("khách hàng" khi nói chính sách, báo giá; B2B gọi đích danh); không "quý khách", "mình", "HLB chúng tôi". Bài lắp đặt có lưu ý an toàn đúng ở bước có rủi ro.
 - Thuật ngữ: quang thông (lm), độ rọi (lux), hiệu suất phát quang (lm/W, chốt 07/12/2026), chỉ số hoàn màu (Ra), hệ số công suất (PF), cấp bảo vệ IP, driver (bộ nguồn), góc chiếu, chiếu sáng phủ đều, chiếu sáng mạnh. "Highbay", "UFO" chỉ khi nói kiểu dáng. Thuật ngữ kỹ thuật giải thích ngắn ở lần đầu.
 - Cấm (script bắt phần lớn): em dash, en dash, emoji, từ tuyệt đối, cụm văn mẫu AI, từ làm yếu ("khá tốt", "tương đối tốt"), tính từ quảng cáo đứng một mình, FAQ mở bằng "Chắc chắn rồi", "trên >35.000", câu nối "Điều này", "Ngoài ra", "Bên cạnh đó", "Việc...", "Không chỉ... mà còn" quá 1-2 lần mỗi kiểu.
 - Số: 1.000 m², 0,95, 100W, 6500K, IP54, 130 lm/W, 300 lux, 6-8 m, 1.599.000 đồng.

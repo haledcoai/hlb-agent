@@ -10,7 +10,7 @@ Dùng:
 Đọc nghien_cuu/<tên bài>/serp_bao_cao.md và outline_de_xuat.md, chép nguyên văn vào JSON: không qua tay AI
 nên outline trên bảng đúng bản Agent con viết. Với kết luận có lập outline (VIET_BLOG, VIET_DANH_MUC,
 CHUA_CO_DANH_MUC; mặc định theo tên file), outline phải đủ 9 mục
-(bài blog, Instructions Bước 2) hoặc 7 mục (danh mục, 6_Agent_Danh_muc_HLB.md Bước 2) và qua các phép kiểm
+(bài blog, quy_tac_blog/nghien_cuu.md Bước 2) hoặc 7 mục (danh mục, 6_Agent_Danh_muc_HLB.md Bước 2) và qua các phép kiểm
 máy đo được. Các kết luận khác chỉ cần serp_bao_cao.md, outline (nếu có) chép nguyên văn, không kiểm.
 """
 import argparse
@@ -179,7 +179,7 @@ if kiem_outline and outline:
                 loi.append("Mục 7 có %d link nội bộ trong bài mới, cần 3-5 (không tính trang Liên hệ)" % len(urls))
             so_dm = sum(1 for u in urls if not u.startswith("/tu-van/"))
             if not 1 <= so_dm <= 3:
-                canh_bao.append("Mục 7 có %d link về trang danh mục (không thuộc /tu-van/), Instructions yêu cầu 1-3" % so_dm)
+                canh_bao.append("Mục 7 có %d link về trang danh mục (không thuộc /tu-van/), Knowledge 9.3 yêu cầu 1-3" % so_dm)
     if re.search(r"https?://(?:www\.)?haledco\.com", outline):
         loi.append("Outline có link haledco.com")
 

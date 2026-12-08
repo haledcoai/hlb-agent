@@ -1,15 +1,15 @@
 # QUY TẮC CHẤM NỘI DUNG DANH MỤC HLB (BẢN RÚT GỌN CHO AGENT ĐÁNH GIÁ DANH MỤC)
 
-Phiên bản: 28/10/2026. Dùng cho file `DM_<slug>.md` của Agent Danh mục, do agent `danh-gia-danh-muc` chấm. Agent này là Leader Content 7 năm kinh nghiệm, hiểu kỹ thuật chiếu sáng, technical SEO và kỹ thuật viết nội dung bán hàng (người dùng chốt 27/10/2026), rà từng mục của `checklist_cham_danh_muc.md` và chấm khắt khe theo quy tắc trong file đó. Rút từ `6_Agent_Danh_muc_HLB.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Các quy tắc dùng chung với bài blog (bốn quy tắc cốt lõi, thông tin HLB, câu cấm, thương hiệu, giọng văn) giữ nguyên như `quy_tac_cham.md` mục 1, 2, 3, 5, 6: đọc các mục đó ở `quy_tac_cham.md`, file này chỉ ghi phần khác. Khi file này khác file gốc, file gốc đúng.
-Mã nguồn: 6_Agent_Danh_muc_HLB.md f98aabc0c7f1; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 8d900b4a3cf1
+Phiên bản: 28/10/2026. Dùng cho file `DM_<slug>.md` của Agent Danh mục, do agent `danh-gia-danh-muc` chấm. Agent này là Leader Content 7 năm kinh nghiệm, hiểu kỹ thuật chiếu sáng, technical SEO và kỹ thuật viết nội dung bán hàng (người dùng chốt 27/10/2026), rà từng mục của `checklist_cham_danh_muc.md` và chấm khắt khe theo quy tắc trong file đó. Rút từ `1_Project_Instructions_HLB.md` (quy tắc chung), `6_Agent_Danh_muc_HLB.md` (quy tắc riêng của danh mục) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Các quy tắc dùng chung với bài blog (bốn quy tắc cốt lõi, thông tin HLB, câu cấm, thương hiệu, giọng văn) giữ nguyên như `quy_tac_cham.md` mục 1, 2, 3, 5, 6: đọc các mục đó ở `quy_tac_cham.md`, file này chỉ ghi phần khác. Khi file này khác file gốc, file gốc đúng.
+Mã nguồn: 1_Project_Instructions_HLB.md 0d4f07aa4a8d; 6_Agent_Danh_muc_HLB.md c89a8f3347f1; 2_Knowledge_Du_lieu_tham_chieu_HLB.md d6427bb93122
 
-Ai sửa `6_Agent_Danh_muc_HLB.md` hoặc Knowledge thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc`.
+Ai sửa file 1, `6_Agent_Danh_muc_HLB.md` hoặc Knowledge thì sửa luôn file này nếu quy tắc chấm đổi, rồi chạy `python tools/kiem_tra_bai.py --cap-nhat-quy-tac --danh-muc`.
 
 ## 1. Khác bài blog
 
 - Không có H1 (theme tự hiện tên danh mục). Phần B gồm `[KHỐI TRÊN]` rồi `[KHỐI DƯỚI]`, không có chữ trước `[KHỐI TRÊN]`.
 - Không có đoạn trả lời nhanh 40-60 từ. Khối trên làm vai trò trả lời nhanh, đoạn đầu khối trên là sapo.
-- Quy tắc trình bày chung (Instructions mục 4, người dùng chốt 28/10/2026) áp như blog: câu 15-30 từ, đoạn 2-4 câu, 2,5-3 dòng (không quá 4 dòng), quan hệ từ nối mạch, gạch đầu dòng, in đậm ý chính, câu kết mỗi H2 dẫn sang H2 sau, ảnh theo phần, kết có tóm tắt, đánh giá, từ khóa chính, CTA.
+- Quy tắc trình bày chung (file 1 mục 7, người dùng chốt 28/10/2026) áp như blog: câu 15-30 từ, đoạn 2-4 câu, 2,5-3 dòng (không quá 4 dòng), quan hệ từ nối mạch, gạch đầu dòng, in đậm ý chính, câu kết mỗi H2 dẫn sang H2 sau, ảnh theo phần, kết có tóm tắt, đánh giá, từ khóa chính, CTA.
 - Không có Slug, Excerpt, Tag, Category. Phần A có Danh mục, Term ID, Link danh mục (khớp `nghien_cuu/DM_<slug>/danh_muc.json`), Focus keyword, SEO title, Meta description.
 - Ảnh (28/10/2026): khối dưới, H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh, trừ FAQ và kết; khối trên không đặt ảnh. Nội dung, alt, tên file trong `[ẢNH]` chỉ nói điều ảnh nhìn thấy được, không ghi "lắp đúng cách", "đạt chuẩn", vật liệu khi chưa biết ảnh thật (Knowledge 9.5, 02/12/2026).
 

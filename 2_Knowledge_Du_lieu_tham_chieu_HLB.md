@@ -1,8 +1,8 @@
 # DỮ LIỆU THAM CHIẾU HLB (FILE KNOWLEDGE)
 
-Phiên bản: 08/12/2026 (thu gọn: bỏ danh sách cũ đã có công cụ tra, bỏ ý lặp, bỏ quy tắc đã có ở file khác). Dùng kèm `1_Project_Instructions_Auto_Blog_HLB.md`.
+Phiên bản: 08/12/2026 (thu gọn: bỏ danh sách cũ đã có công cụ tra, bỏ ý lặp, bỏ quy tắc đã có ở file khác). Dùng kèm `1_Project_Instructions_HLB.md`.
 
-Khi file này và Instructions khác nhau, làm theo Instructions. Khi file này khác với thông tin đang đăng trên website, làm theo website (đã mở kiểm tra trong phiên) và ghi chênh lệch vào phần C.
+Khi file này và file 1 khác nhau, làm theo file 1. Khi file này khác với thông tin đang đăng trên website, làm theo website (đã mở kiểm tra trong phiên) và ghi chênh lệch vào phần C.
 
 Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách đọc trang sản phẩm · 4. Phạm vi · 5. Thông tin cần thận trọng · 6. Kiến thức chung · 7. Thuật ngữ · 8. Quy tắc viết chi tiết · 9. SEO on-page · 10. Đầu ra. Checklist tự kiểm tra: `checklist_cham_bai.md`.
 
@@ -262,7 +262,7 @@ Tiền điện = công suất (kW) x số giờ dùng mỗi ngày x số ngày x
 **Không dùng:**
 - Mở bài: "Trong thời đại công nghệ phát triển", "Ngày nay", "Hiện nay, ... ngày càng phổ biến", "... không còn xa lạ", "Bạn đang băn khoăn", "Bài viết dưới đây sẽ giúp bạn", "Trong bài viết này".
 - Thân bài: "đóng vai trò quan trọng", "không thể phủ nhận", "có thể nói", "đáng chú ý là", "một cách hiệu quả", "đáp ứng mọi nhu cầu", "giải pháp tối ưu", "lựa chọn hàng đầu", "mang lại hiệu quả vượt trội", "nâng tầm", "trải nghiệm tuyệt vời", "xu hướng tất yếu", "chìa khóa", "bí quyết", "khám phá", "tất tần tật".
-- Từ tuyệt đối, câu nối giới hạn số lần: `quy_tac_blog/viet.md` mục 5, "Cấm".
+- Từ tuyệt đối, câu nối giới hạn số lần: `1_Project_Instructions_HLB.md` mục 6.3.
 
 **Được dùng (người dùng chốt 08/12/2026):** cụm mở kết bài ("Tóm lại", "Nhìn chung", "Như vậy có thể thấy"), câu cuối kết bài ("Hy vọng bài viết đã giúp bạn", "Đừng ngần ngại liên hệ") và câu dẫn sang H2 sau ("Hãy cùng tìm hiểu ở phần tiếp theo", "Vậy ... là gì? Cùng xem ngay"). Kết bài vẫn phải tóm tắt, đánh giá cả bài; câu kết H2 vẫn chốt ý của phần đó.
 
@@ -272,7 +272,7 @@ Tiền điện = công suất (kW) x số giờ dùng mỗi ngày x số ngày x
 
 ### 8.5 Bài toplist, bài so sánh, bài báo giá
 
-Quy tắc so sánh thương hiệu (nguồn, cùng điều kiện, công bằng, "Chọn A khi ..., chọn B khi ...", tối đa 5 cột): `quy_tac_blog/viet.md` mục 7. Riêng theo loại bài:
+Quy tắc so sánh thương hiệu (nguồn, cùng điều kiện, công bằng, "Chọn A khi ..., chọn B khi ...", tối đa 5 cột): `1_Project_Instructions_HLB.md` mục 5. Riêng theo loại bài:
 
 - **Toplist:** mỗi mục cùng cấu trúc (thông số chính, giá tham khảo, hợp loại nhà xưởng nào, lưu ý khi chọn). Không chấm điểm, không xếp hạng kiểu "tốt nhất", "đứng đầu"; số thứ tự chỉ để đánh mục. Vị trí các dòng BUFO, B-series trong danh sách: hỏi người dùng ở Bước 2. Cuối bài hướng dẫn chọn theo nhu cầu.
 - **Báo giá:** giá lấy từ trang sản phẩm, ghi ngày kiểm tra ngay trong bài ("giá tham khảo tháng 12/2026"); nói rõ giá đổi theo số lượng, thời điểm và cấu hình (hãng chip, driver với model có tùy chọn này); bảng giá nhóm theo công suất hoặc thương hiệu.
@@ -280,7 +280,7 @@ Quy tắc so sánh thương hiệu (nguồn, cùng điều kiện, công bằng,
 
 ### 8.6 CTA
 
-Nội dung chốt ở Bước 2 mục 8, cách viết ở `quy_tac_blog/viet.md` phần Kết bài. Đặt cuối kết bài, 1-2 câu, nói rõ khách gửi gì và nhận gì, chỉ nhắc dịch vụ ở mục 1, link về trang Liên hệ hoặc danh mục liên quan. Ví dụ: "Gửi kích thước nhà xưởng, chiều cao lắp và độ rọi mong muốn, HLB tính số lượng đèn bằng DIALux cho bạn."
+Nội dung chốt ở Bước 2 mục 8, cách viết ở `1_Project_Instructions_HLB.md` mục 7.2 và `quy_tac_blog/viet.md` mục 2.3. Đặt cuối kết bài, 1-2 câu, nói rõ khách gửi gì và nhận gì, chỉ nhắc dịch vụ ở mục 1, link về trang Liên hệ hoặc danh mục liên quan. Ví dụ: "Gửi kích thước nhà xưởng, chiều cao lắp và độ rọi mong muốn, HLB tính số lượng đèn bằng DIALux cho bạn."
 
 ---
 

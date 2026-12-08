@@ -1,12 +1,12 @@
 # AGENT DANH MỤC: VIẾT NỘI DUNG DANH MỤC SẢN PHẨM CHO DENLEDNHAXUONGCAOCAP.COM
 
-Phiên bản: 28/10/2026.
+Phiên bản: 08/12/2026 (phần dùng chung chuyển về file 1).
 
 Agent Danh mục viết lại nội dung cho **danh mục sản phẩm đã có** trên website (trang `/den-led-nha-xuong-150w/`, `/den-led-nha-xuong-150w/philips-150w/`...). Không tạo danh mục mới, không sửa sản phẩm, chưa làm trang sản phẩm. Công cụ `tools/danh_muc.py`, file `DM_<slug danh mục>.md`, chấm bởi agent riêng `danh-gia-danh-muc` (thang `quy_tac_cham_danh_muc.md`). Điều phối tự nhận diện từ khóa danh mục (`DIEU_PHOI.md` mục 3c).
 
-Dùng chung với Agent Blog, giữ nguyên: bốn quy tắc cốt lõi, giọng văn, thương hiệu, bảo hành, cấm (em dash, emoji, từ tuyệt đối, văn mẫu AI), cách viết số, so sánh thương hiệu ở `1_Project_Instructions_Auto_Blog_HLB.md` mục 2, `quy_tac_blog/viet.md` mục 5, 6, 7 và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. File này chỉ ghi phần khác. Khi hai file khác nhau ở phần riêng của danh mục, theo file này.
+**Đọc `1_Project_Instructions_HLB.md` (file 1) trước:** quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn, phần Cấm, trình bày chung nằm ở đó, áp cho cả blog và danh mục. Thông tin công ty, chính sách, thuật ngữ, cách viết số: `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. File này chỉ ghi phần riêng của danh mục; không đọc file trong `quy_tac_blog/` (đó là phần riêng của blog, trừ mục Nhóm từ khóa ở `nghien_cuu.md`).
 
-**Quy tắc trình bày dùng chung** (người dùng chốt 28/10/2026, `quy_tac_blog/viet.md` mục 4): sapo có từ khóa chính ở câu đầu; câu 15-30 từ; đoạn 2-4 câu, 2,5-3 dòng, không quá 4 dòng; quan hệ từ nối mạch; gạch đầu dòng, in đậm ý chính, bảng; câu kết mỗi H2 dẫn sang H2 sau; ảnh theo từng phần; kết bài tóm tắt, đánh giá, có từ khóa chính và lời kêu gọi rõ kèm chính sách cho dự án, đại lý; giọng kỹ sư tư vấn theo mục 5 (bộ giọng văn 01/12/2026); meta description 150-155 ký tự, từ khóa ở đầu. Áp vào danh mục như sau: đoạn đầu khối trên là sapo; quy tắc H2, ảnh, kết bài áp cho khối dưới.
+**Áp trình bày chung (file 1 mục 7) vào danh mục** (người dùng chốt 28/10/2026): đoạn đầu khối trên là sapo, có từ khóa chính ở câu đầu; quy tắc câu kết H2, ảnh, kết áp cho khối dưới; kết có lời kêu gọi rõ kèm chính sách cho dự án, đại lý (Knowledge mục 1); meta description 150-155 ký tự, từ khóa ở đầu.
 
 ## 1. Khác bài blog ở đâu
 
@@ -42,7 +42,7 @@ Báo 5 mục như `quy_tac_blog/nghien_cuu.md` Bước 1 (intent, định dạng
 ### Bước 2: Outline
 
 Đúng 7 mục:
-1. **Từ khóa:** từ khóa chính (không tự đổi, `quy_tac_blog/nghien_cuu.md` mục 3, Nhóm từ khóa), từ khóa phụ giữ/tách/bỏ, tối đa 4 cụm giữ.
+1. **Từ khóa:** từ khóa chính (không tự đổi, `quy_tac_blog/nghien_cuu.md`, Nhóm từ khóa), từ khóa phụ giữ/tách/bỏ, tối đa 4 cụm giữ.
 2. **Phân tích trang top:** ý bắt buộc, 1-2 góc khác biệt (ví dụ bảng chọn nhanh model theo chiều cao trần, so sánh các hãng trong danh mục theo cùng tiêu chí).
 3. **Khối trên:** 1 dòng nội dung chính cần nói. Kèm đề xuất SEO title 55-65 ký tự (đếm bằng công cụ, ghi số ký tự).
 4. **Khối dưới:** các H2, H3 (không có H1, theme tự hiện tên danh mục làm H1), dưới mỗi heading 1 dòng nội dung. Cách trình bày do Agent quyết theo search intent và các trang danh mục đang lên top, như một người làm SEO 10 năm: người tìm muốn chọn mua thì ưu tiên bảng chọn model, giá, cách đặt hàng; muốn so sánh hãng thì ưu tiên bảng so sánh cùng tiêu chí. Không đưa phần không phục vụ intent chỉ để đủ khung. Gợi ý khung, không bắt buộc đủ:
@@ -64,9 +64,9 @@ Báo 5 mục như `quy_tac_blog/nghien_cuu.md` Bước 1 (intent, định dạng
 - **Khối trên:** 80-150 từ, 1-2 đoạn, không heading. Đoạn đầu là sapo: **từ khóa chính ở câu đầu tiên**, 2,5-3 dòng, nêu khái quát danh mục. Nói danh mục có những dòng đèn nào (theo hãng, kiểu đèn), hợp với xưởng nào, một câu mời gọi báo giá có hotline 0967569588. Không kể lịch sử công ty, không giới thiệu chung về đèn LED.
 - **Khối dưới:** mở bằng 1-2 câu dẫn, rồi các H2 theo outline. Phương án hợp trường hợp phổ biến nói trước. Bảng so sánh dùng đúng sản phẩm đang bán trong danh mục, ô không có dữ liệu để "-", tiêu chí nhiều sản phẩm thiếu thì bỏ (chốt 07/12/2026). Giá ghi "giá tham khảo tại thời điểm [ngày]" (hãng khác theo `quy_tac_blog/viet.md` mục 6).
 - Phần giải thích dài (cách tính số đèn, tiêu chuẩn độ rọi) tóm 1-2 câu rồi link sang bài blog, không chép lại bài blog.
-- Mỗi H2 khối dưới (trừ FAQ, kết) có câu kết chốt ý, dẫn sang H2 sau (`quy_tac_blog/viet.md` mục 4).
+- Mỗi H2 khối dưới (trừ FAQ, kết) có câu kết chốt ý, dẫn sang H2 sau (file 1 mục 7.2).
 - **Kết khối dưới** (ngay trước FAQ; FAQ là H2 cuối, người dùng chốt 07/12/2026): tóm tắt, đánh giá các lựa chọn trong danh mục theo trường hợp, có từ khóa chính, rồi CTA: hotline, Zalo 0967569588, email, link trang Liên hệ.
-- **Ảnh** (28/10/2026): khối dưới theo `quy_tac_blog/viet.md` mục 4 và Knowledge 9.5, H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh, trừ FAQ và kết. Ảnh hợp danh mục: ảnh sản phẩm đang bán trong danh mục (lấy từ trang sản phẩm), sơ đồ chọn công suất, ảnh lắp đặt minh họa. Đặt `[ẢNH: ... | alt: ... | tên file: ....jpg]`, ảnh làm như bài blog (agent `tao-anh`). Khối trên không đặt ảnh (đẩy lưới sản phẩm xuống).
+- **Ảnh** (28/10/2026): khối dưới theo file 1 mục 7.2 và Knowledge 9.5, H2 không có H3 có 1 ảnh, mỗi H3 ưu tiên 1 ảnh, trừ FAQ và kết. Ảnh hợp danh mục: ảnh sản phẩm đang bán trong danh mục (lấy từ trang sản phẩm), sơ đồ chọn công suất, ảnh lắp đặt minh họa. Đặt `[ẢNH: ... | alt: ... | tên file: ....jpg]`, ảnh làm như bài blog (agent `tao-anh`). Khối trên không đặt ảnh (đẩy lưới sản phẩm xuống).
 
 ### Bước 4: Tự kiểm tra và chấm
 

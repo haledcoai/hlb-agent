@@ -2,7 +2,7 @@
 
 Phiên bản: 02/12/2026 (đồng bộ với `quy_tac_blog/viet.md`: quan hệ từ, kết bài, D7), thang chấm v3. Agent đánh giá (Leader Content) dùng file này cùng `quy_tac_cham.md` mỗi lần chấm bài blog `Bai_*.md`.
 
-Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã có trong Instructions hoặc Knowledge (số trong ngoặc là mục của `quy_tac_cham.md`), xếp theo 6 tiêu chí chấm để biết trừ điểm ở đâu. Khi Instructions hoặc Knowledge đổi một quy tắc có trong đây, sửa luôn mục tương ứng.
+Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã có trong file 1, `quy_tac_blog/` hoặc Knowledge (số trong ngoặc là mục của `quy_tac_cham.md`), xếp theo 6 tiêu chí chấm để biết trừ điểm ở đâu. Khi Instructions hoặc Knowledge đổi một quy tắc có trong đây, sửa luôn mục tương ứng.
 
 ## Cách dùng
 
@@ -54,7 +54,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 | E1 | Mỗi khuyến nghị có lý do đi kèm, người đọc hiểu vì sao chọn như vậy | NS |
 | E2 | Có nói khi nào phương án KHÔNG phù hợp | NS |
 | E3 | Có ít nhất một điểm chuyên sâu mà bài top chưa có. Đối chiếu `nghien_cuu/<bài>/serp/`; thư mục trống thì ghi Chưa kiểm tra | NS |
-| E4 | Có kinh nghiệm thực tế: tình huống phổ biến, lỗi hay gặp, cách xử lý tại công trình, ví dụ cụ thể dùng được ngay; không bịa tên dự án, khách hàng (Instructions mục EEAT) | NS (bịa dự án: D9) |
+| E4 | Có kinh nghiệm thực tế: tình huống phổ biến, lỗi hay gặp, cách xử lý tại công trình, ví dụ cụ thể dùng được ngay; không bịa tên dự án, khách hàng (viet.md mục 1.1, EEAT) | NS (bịa dự án: D9) |
 
 ## 4. Thương hiệu và tuân thủ (thuong_hieu, 15 điểm)
 

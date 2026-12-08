@@ -34,11 +34,11 @@ import nghien_cuu  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUY_TAC = os.path.join(ROOT, "quy_tac_cham.md")
-# Tu 30/11/2026 Instructions tach thanh file goc ngan + quy_tac_blog/ (nghien_cuu, viet, sua)
-NGUON_QUY_TAC = ("1_Project_Instructions_Auto_Blog_HLB.md", "quy_tac_blog/nghien_cuu.md", "quy_tac_blog/viet.md",
+# Tu 08/12/2026 file 1 la quy tac chung (blog va danh muc), quy_tac_blog/ chi phan rieng cua blog
+NGUON_QUY_TAC = ("1_Project_Instructions_HLB.md", "quy_tac_blog/nghien_cuu.md", "quy_tac_blog/viet.md",
                  "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
 QUY_TAC_DM = os.path.join(ROOT, "quy_tac_cham_danh_muc.md")
-NGUON_QUY_TAC_DM = ("6_Agent_Danh_muc_HLB.md", "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
+NGUON_QUY_TAC_DM = ("1_Project_Instructions_HLB.md", "6_Agent_Danh_muc_HLB.md", "2_Knowledge_Du_lieu_tham_chieu_HLB.md")
 DA_KIEM = os.path.join(ROOT, ".danh_gia", "_da_kiem.json")
 SITE_HOST = "denlednhaxuongcaocap.com"
 HOTLINES = {"0967569588", "02437918122"}
@@ -51,12 +51,12 @@ PLACEHOLDER = re.compile(r"\[(CẦN BỔ SUNG|CẦN KIỂM TRA|CHỜ XÁC NHẬN
 IMAGE = re.compile(r"\[ẢNH:([^\]]*)\]")
 EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿️‍]")
 
-# Khong link toi cac domain nay (Instructions muc 2, muc 7; Knowledge 9.3)
+# Khong link toi cac domain nay (file 1 muc 3, muc 5; Knowledge 9.3)
 BANNED_DOMAINS = ("haledco.com", "philips.", "signify.com", "rangdong", "dienquang",
                   "shopee.", "lazada.", "tiki.vn", "sendo.vn")
 GENERIC_ANCHOR = ("tại đây", "xem thêm", "click", "bấm vào", "link này")
 
-# Tu tuyet doi (Instructions muc 5, Knowledge 8.4)
+# Tu tuyet doi (file 1 muc 6.3, Knowledge 8.4)
 ABSOLUTE = ["100%", "duy nhất", r"số 1(?![\d.,])", "hoàn hảo", "tốt nhất", "rẻ nhất", "hot nhất",
             "hàng đầu", "vượt trội", "siêu sáng", "đứng đầu"]
 
@@ -70,7 +70,7 @@ AI_PHRASES = [
     "bí quyết", "khám phá", "tất tần tật",
 ]
 
-# Bo giong van 01/12/2026 (quy_tac_blog/viet.md muc 5): LOI chan dang, CANH BAO de agent cham xem ngu canh
+# Bo giong van 01/12/2026 (1_Project_Instructions_HLB.md muc 6): LOI chan dang, CANH BAO de agent cham xem ngu canh
 GIONG_LOI = {
     r"quý khách": "Không gọi \"quý khách\", dùng \"bạn\" hoặc \"khách hàng\"",
     r"hlb chúng tôi": "Không viết \"HLB chúng tôi\", chọn \"HLB\" hoặc \"chúng tôi\"",
@@ -122,7 +122,7 @@ TERMS = {
     "chỉ số chống nước": "cấp bảo vệ IP",
 }
 
-# Cau noi toi da 2 lan moi kieu (Instructions muc 5)
+# Cau noi toi da 2 lan moi kieu (file 1 muc 6.3)
 CONNECTORS = {
     "Điều này": r"\bđiều này\b", "Ngoài ra": r"\bngoài ra\b", "Bên cạnh đó": r"\bbên cạnh đó\b",
     "Không chỉ... mà còn": r"\bkhông chỉ\b.*\bmà còn\b", "Việc... (đầu câu)": r"(^|[.!?]\s+)việc\s",
@@ -831,7 +831,7 @@ def check_quick_answer(rep, body):
 
 
 def check_price_note(rep, body):
-    """Gia phai ghi "giá tham khảo" kem thoi diem (Instructions muc 6)."""
+    """Gia phai ghi "giá tham khảo" kem thoi diem (file 1 muc 4.2)."""
     price_lines = [no for no, line in body if re.search(r"\d{1,3}(?:\.\d{3})+\s*(đồng|đ\b|vnđ)", line, re.I)]
     text = norm(" ".join(l for _, l in body))
     if price_lines and "tham khảo" not in text:
@@ -871,7 +871,7 @@ def load_csv(path):
 
 
 PRICE = re.compile(r"(\d{1,3}(?:\.\d{3})+)\s*(đồng|đ\b|vnđ)(\s*/\s*(m²|m2|m³|m\b|kwh|tháng|năm|giờ))?", re.I)
-# Chung nhan hay bi bia: chi duoc neu khi co trong cot cert/ip cua CSV (Instructions muc 2, quy tac 1)
+# Chung nhan hay bi bia: chi duoc neu khi co trong cot cert/ip cua CSV (file 1 muc 3, quy tac 1)
 CERTS = ["UL", "cUL", "DLC", "ENEC", "TÜV", "TUV", "SASO", "ETL", "CB", "GS", "SAA", "PSE", "KC", "BIS",
          "ISO", "CE", "RoHS", "FCC", "ERP", "LM-80", "TM-21"]
 # Ma tieu chuan da kiem tra nguon (Knowledge muc 6). Ma khac phai ghi nguon o phan C hoac dat trong [CAN KIEM TRA]
@@ -1008,7 +1008,7 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
 
 
 def check_outline(rep, article, body):
-    """Heading bai phai dung outline da chot (Instructions buoc 3), luu o nghien_cuu/<bai>/outline.md."""
+    """Heading bai phai dung outline da chot (viet.md buoc 3), luu o nghien_cuu/<bai>/outline.md."""
     outline = nghien_cuu.doc_outline(article)
     if outline is None:
         rep.info(None, "Chưa lưu outline đã chốt (tools/nghien_cuu.py luu-outline), chưa so heading với outline")
@@ -1042,7 +1042,7 @@ def ma_nguon(dm=False):
 
 
 def check_quy_tac(rep):
-    """quy_tac_cham.md phai duoc lam tu dung ban Instructions, Knowledge hien tai (dong 'Ma nguon:')."""
+    """quy_tac_cham.md phai duoc lam tu dung ban file 1, quy_tac_blog, Knowledge hien tai (dong 'Ma nguon:')."""
     path = QUY_TAC_DM if DM else QUY_TAC
     if not os.path.isfile(path):
         return

@@ -1,14 +1,14 @@
 # Dự án AI Agent viết bài cho denlednhaxuongcaocap.com
 
-Quy trình viết bài, giọng văn và quy tắc dữ liệu nằm ở `1_Project_Instructions_Auto_Blog_HLB.md` (file gốc ngắn, trỏ tới 3 file theo bước trong `quy_tac_blog/`: `nghien_cuu.md`, `viet.md`, `sua.md`, người dùng chốt 30/11/2026) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Dữ liệu sản phẩm lọc bằng `python tools/loc_san_pham.py "<từ khóa>"`, không đọc cả file CSV. Trạng thái từng từ khóa nằm trên Bảng điều phối và `dieu_phoi/TRANG_THAI.md`; danh sách file, chi tiết việc dở và lịch sử nằm ở `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md`. Đọc file 1, file 2 trước khi làm việc với bài viết. Thông tin công ty và chính sách (bảo hành, đổi trả, giao hàng) chỉ ghi ở file 2 mục 1, 1.1; file khác trỏ về đó, không chép lại.
+Quy tắc nội dung chung (cốt lõi, dữ liệu, thương hiệu, giọng văn, trình bày) cho mọi loại nội dung nằm ở `1_Project_Instructions_HLB.md` (file 1, người dùng chốt 08/12/2026); phần riêng: bài blog ở `quy_tac_blog/` (`nghien_cuu.md`, `viet.md`, `sua.md`), danh mục ở `6_Agent_Danh_muc_HLB.md`, ảnh ở `quy_trinh/anh.md`. Dữ liệu tham chiếu ở `2_Knowledge_Du_lieu_tham_chieu_HLB.md`. Dữ liệu sản phẩm lọc bằng `python tools/loc_san_pham.py "<từ khóa>"`, không đọc cả file CSV. Trạng thái từng từ khóa nằm trên Bảng điều phối và `dieu_phoi/TRANG_THAI.md`; danh sách file, chi tiết việc dở và lịch sử nằm ở `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md`. Đọc file 1, file 2 trước khi làm việc với nội dung. Thông tin công ty và chính sách (bảo hành, đổi trả, giao hàng) chỉ ghi ở file 2 mục 1, 1.1; file khác trỏ về đó, không chép lại.
 
-**Một nguồn quy tắc (người dùng chốt 26/10/2026):** file `1_Project_Instructions_Auto_Blog_HLB.md` trên repo là bản gốc. Project settings chỉ giữ bản ngắn trỏ về file này. Đổi quy tắc thì sửa file repo (và `quy_tac_cham.md` nếu quy tắc chấm đổi), không sửa Project settings.
+**Một nguồn quy tắc (người dùng chốt 26/10/2026, chỉ dùng Claude Code từ 08/12/2026):** file 1 là bản gốc; phần "Quy tắc luôn nhớ" trong file agent chỉ là bản chép. Đổi quy tắc thì sửa file 1 trước rồi bản chép trong file agent (và `quy_tac_cham.md`, `quy_tac_cham_danh_muc.md` nếu quy tắc chấm đổi).
 
 **Thư mục file bài (người dùng chốt 30/11/2026):** bài blog ở `bai_viet/Bai_<slug>.md`, nội dung danh mục ở `danh_muc/DM_<slug>.md`. Viết file mới vào đúng thư mục, không để ở gốc repo. Các script nhận cả tên trần (`Bai_<slug>.md`) và tự tìm trong thư mục; Bảng điều phối ghi `file_bai` là tên trần.
 
 ## Đọc thêm khi cần
 
-- Nhận một nhóm từ khóa (một bài; dòng đầu là từ khóa chính, các dòng sau là phụ): `quy_tac_blog/nghien_cuu.md` mục 3, Nhóm từ khóa.
+- Nhận một nhóm từ khóa (một bài; dòng đầu là từ khóa chính, các dòng sau là phụ): `quy_tac_blog/nghien_cuu.md`, Nhóm từ khóa.
 - Nội dung danh mục sản phẩm (`DM_*.md`, Trang nháp, ghi lên danh mục): `6_Agent_Danh_muc_HLB.md`.
 - Cài đặt máy Windows, giờ Việt Nam, biến môi trường: `quy_trinh/chay_tren_may.md`.
 - Kết thúc vòng duyệt (ghi nhật ký, cập nhật Lịch sử chấm, chạy `doi_chieu_bang.py`), đổi thang chấm, gặp hook nhắc, lệnh cho agent đánh giá: `quy_trinh/nhat_ky_cham_va_bang.md`.

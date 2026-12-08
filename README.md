@@ -11,7 +11,7 @@ HLB là đơn vị trung gian phân phối đèn LED nhà xưởng của nhiều
 | Việc | File |
 |---|---|
 | Quy tắc chung cho mọi phiên | `CLAUDE.md` |
-| Quy trình viết bài, giọng văn, quy tắc dữ liệu (bản gốc, Project settings chỉ trỏ về đây) | `1_Project_Instructions_Auto_Blog_HLB.md` |
+| Quy tắc nội dung chung cho blog, danh mục, ảnh (bản gốc) | `1_Project_Instructions_HLB.md` |
 | Dữ liệu tham chiếu: công ty, chính sách, URL danh mục, chuẩn SEO | `2_Knowledge_Du_lieu_tham_chieu_HLB.md` |
 | Danh sách file, việc dở, lịch sử thay đổi quy tắc | `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md` |
 | Quy trình Agent điều phối | `DIEU_PHOI.md`, rồi `dieu_phoi/TRANG_THAI.md` |
@@ -104,4 +104,4 @@ Trên Windows đặt bằng `setx TEN "giá trị"`, rồi mở lại Claude Cod
 
 ## Quy tắc chính
 
-Không chép lại ở đây để tránh lệch. Bốn quy tắc cốt lõi khi viết: `1_Project_Instructions_Auto_Blog_HLB.md` mục 2. Điều cấm của agent (đăng nháp, phiếu duyệt, danh mục, ảnh Media): `CLAUDE.md` mục Điều cấm. Đổi quy tắc thì sửa file trong repo, không sửa Project settings; lịch sử thay đổi ở `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md` mục 8.
+Không chép lại ở đây để tránh lệch. Quy tắc nội dung chung: `1_Project_Instructions_HLB.md`. Điều cấm của agent (đăng nháp, phiếu duyệt, danh mục, ảnh Media): `CLAUDE.md` mục Điều cấm. Đổi quy tắc thì sửa file trong repo; lịch sử thay đổi ở `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md` mục 8.

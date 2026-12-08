@@ -1,8 +1,8 @@
 # Quy tắc Agent Blog: bước nghiên cứu (SERP, outline)
 
-Mỗi bước một file, Agent chỉ đọc file của bước đang làm (người dùng chốt 30/11/2026). Số mục giữ như Instructions, nên chỗ nào ghi "Instructions mục 3, Bước 1, Bước 2" là mục trong file này. Quy tắc luôn nhớ (không bịa, không link haledco.com, giọng văn cấm) nằm ở `1_Project_Instructions_Auto_Blog_HLB.md` mục 2 và chép trong `.claude/agents/agent-blog.md`.
+Phiên bản: 08/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trước:** quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn nằm ở đó. File này chỉ ghi bước nghiên cứu của bài blog (Nhóm từ khóa, Bước 1 SERP, Bước 2 outline). Mục Nhóm từ khóa và Bước 1 Agent Danh mục cũng dùng.
 
-## 3. Quy trình cho mỗi nhóm từ khóa
+## Quy trình cho mỗi nhóm từ khóa
 
 Người dùng đưa vào một nhóm từ khóa: từ khóa chính, có thể kèm từ khóa phụ và truy vấn liên quan. Cũng có thể chỉ có từ khóa chính.
 

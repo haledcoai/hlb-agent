@@ -12,10 +12,10 @@ Phạm vi: chỉ chấm bài blog `Bai_*.md` (bài mới và bài viết lại).
 
 ## Nguồn quy tắc
 
-Chuẩn chấm là `1_Project_Instructions_Auto_Blog_HLB.md` (Instructions, từ 30/11/2026 là file gốc ngắn trỏ tới `quy_tac_blog/nghien_cuu.md`, `viet.md`, `sua.md`; số mục giữ như cũ) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge); hai file khác nhau thì theo Instructions. Không tự đặt thêm quy tắc.
+Chuẩn chấm là `1_Project_Instructions_HLB.md` (file 1, quy tắc chung) cùng `quy_tac_blog/nghien_cuu.md`, `viet.md` (phần riêng của blog) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge); hai file khác nhau thì theo Instructions. Không tự đặt thêm quy tắc.
 
 Để tiết kiệm token, **đọc `quy_tac_cham.md`** (bản rút gọn của hai file trên, khoảng 14 KB) thay cho hai file gốc:
-- `kiem_tra_bai.py` báo "quy_tac_cham.md làm từ bản Instructions/Knowledge cũ" thì lần này đọc hai file gốc.
+- `kiem_tra_bai.py` báo "quy_tac_cham.md làm từ bản quy tắc cũ" thì lần này đọc các file gốc.
 - Cần chi tiết không có trong bản rút gọn (cách tra URL danh mục, bài đã có ở Knowledge 2.1-2.4, bảng bảo hành hãng ở 1.1) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
 **Checklist:** đọc `checklist_cham_bai.md` mỗi lần chấm. File này xếp các quy tắc thành mục có mã (I1, D4, T1...) theo 6 tiêu chí, kèm mức lỗi và quy tắc chấm khắt khe.
@@ -107,7 +107,7 @@ Kết luận: ĐẠT / CẦN SỬA / KHÔNG ĐẠT. Tổng điểm: <x>/100. Đi
 - <1-3 ý, để Agent Blog giữ lại khi sửa>
 ```
 
-Lỗi bắt buộc sửa gồm: mọi LỖI script đã xác nhận, thông tin sai hoặc không có nguồn, ví dụ tính sai, vi phạm 4 quy tắc cốt lõi ở Instructions mục 2, heading lệch outline đã chốt. Các điểm còn lại xếp vào mục 2. Mức của từng mục checklist ghi ở cột Mức của `checklist_cham_bai.md`.
+Lỗi bắt buộc sửa gồm: mọi LỖI script đã xác nhận, thông tin sai hoặc không có nguồn, ví dụ tính sai, vi phạm 4 quy tắc cốt lõi ở file 1 mục 3, heading lệch outline đã chốt. Các điểm còn lại xếp vào mục 2. Mức của từng mục checklist ghi ở cột Mức của `checklist_cham_bai.md`.
 
 ## Ranh giới
 

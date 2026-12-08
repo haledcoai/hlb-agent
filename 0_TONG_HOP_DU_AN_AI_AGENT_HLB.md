@@ -11,8 +11,8 @@ Agent nhận bộ từ khóa, nghiên cứu SERP, lập outline gửi duyệt, v
 | File | Vai trò |
 |---|---|
 | CLAUDE.md | Quy tắc lúc nào cũng cần: đồng bộ code, vòng duyệt tự động (chấm, sửa, tối đa 2 vòng), mô hình phòng ban, điều cấm, và dòng chỉ đường tới `quy_trinh/` |
-| 1_Project_Instructions_Auto_Blog_HLB.md | File gốc ngắn của Agent Blog (từ 30/11/2026): vai trò, quy tắc cốt lõi (mục 2), đăng bản nháp (mục 10), ranh giới (mục 11), bảng chỉ mục nào nằm ở file nào |
-| quy_tac_blog/nghien_cuu.md, viet.md, sua.md | Quy tắc Agent Blog theo bước (tách từ file 1 ngày 30/11/2026, giữ số mục cũ): `nghien_cuu.md` mục 3 (SERP, outline, nhóm từ khóa); `viet.md` mục 3-9 (viết, giọng văn, dữ liệu, thương hiệu, SEO, đầu ra); `sua.md` (sửa bài) |
+| 1_Project_Instructions_HLB.md | File 1, quy tắc nội dung chung cho mọi loại nội dung (từ 08/12/2026): dự án, loại nội dung và agent, quy tắc cốt lõi, dữ liệu, thương hiệu, giọng văn và Cấm, trình bày chung, ranh giới |
+| quy_tac_blog/nghien_cuu.md, viet.md, sua.md | Phần riêng của bài blog: `nghien_cuu.md` (nhóm từ khóa, SERP, outline), `viet.md` (quy trình viết, sapo, kết bài, SEO, đầu ra), `sua.md` (sửa bài) |
 | 2_Knowledge_Du_lieu_tham_chieu_HLB.md | Thông tin HLB đã xác nhận (mục 1, 1.1), URL danh mục và bài Tư vấn, cách đọc trang sản phẩm, chuẩn SEO, checklist. Tải lên Project Knowledge |
 | 3_Bang_hoi_thong_tin_co_dinh_HLB.md | Bảng hỏi thông tin cố định (8 nhóm). Câu còn chờ: mục 9 dưới đây |
 | 4_Agent_danh_gia_noi_dung_HLB.md | Lịch sử, bài học và việc còn mở (mục 11) của agent đánh giá bài blog. Cách chấm nằm ở `.claude/agents/danh-gia-noi-dung.md` |
@@ -50,8 +50,8 @@ Agent nhận bộ từ khóa, nghiên cứu SERP, lập outline gửi duyệt, v
 
 Không chép lại ở đây để tránh lệch. Nguồn duy nhất:
 - Thương hiệu, vai trò HLB và HALEDCO, mốc năm, liên hệ, bảo hành, đổi trả, giao hàng, chiết khấu: `2_Knowledge_Du_lieu_tham_chieu_HLB.md` mục 1, 1.1.
-- Quy tắc nội dung (không link haledco.com, so sánh công bằng, không bịa, duyệt SERP và outline): `1_Project_Instructions_Auto_Blog_HLB.md` mục 2, `quy_tac_blog/nghien_cuu.md` mục 3, `quy_tac_blog/viet.md`.
-- Tiêu đề, slug bản nháp, cách đăng: file 1 mục 10 và `quy_trinh/dang_ban_nhap.md`. Đăng nhập WordPress: `tools/HUONG_DAN_DANG_NHAP.md`.
+- Quy tắc nội dung (không link haledco.com, so sánh công bằng, không bịa, duyệt SERP và outline): `1_Project_Instructions_HLB.md`, `quy_tac_blog/nghien_cuu.md`.
+- Tiêu đề, slug bản nháp, cách đăng: `quy_trinh/dang_ban_nhap.md`. Đăng nhập WordPress: `tools/HUONG_DAN_DANG_NHAP.md`.
 
 ## 4. Trạng thái công việc
 
@@ -81,6 +81,7 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026, mới nhất ở trên)
 
+- **File 1 thành quy tắc chung của cả dự án (08/12/2026, người dùng chốt):** đổi tên `1_Project_Instructions_Auto_Blog_HLB.md` thành `1_Project_Instructions_HLB.md`, viết lại cho mọi loại nội dung (blog, danh mục, ảnh, chấm): 1 Dự án, 2 Loại nội dung và agent, 3 Quy tắc cốt lõi (5 quy tắc, thêm "mỗi ý một chỗ"), 4 Dữ liệu, 5 Thương hiệu, 6 Giọng văn và Cấm, 7 Trình bày chung, 8 Ranh giới. Phần chung chuyển từ `quy_tac_blog/viet.md` mục 4-7 sang; `viet.md` đánh số lại, chỉ còn phần riêng blog (1 Quy trình viết, 2 Sapo, trả lời nhanh, kết bài, 3 SEO, 4 Đầu ra); `nghien_cuu.md` bỏ số mục 3; file 6 không còn đọc `quy_tac_blog/viet.md`. Mục 10 cũ (lệnh đăng) chuyển sang `quy_trinh/dang_ban_nhap.md`, sửa câu "không có sub agent thì chỉ chạy kiem_tra_bai" (phải chấm bằng `general-purpose`) và điều kiện đăng (đồng ý đăng và có phiếu ĐẠT). Bỏ nhắc Project settings, claude.ai: chỉ dùng Claude Code. Sửa tham chiếu "Instructions mục X" ở agent, checklist, `quy_tac_cham*`, Knowledge, script; `kiem_tra_bai.py` thêm file 1 vào nguồn của `quy_tac_cham_danh_muc.md`.
 - **Dọn file trùng, file cũ (08/12/2026, người dùng chốt sau /doctor):** file 1 mục 2 cập nhật theo quy tắc 07/12 (tự tra trước, không tra được thì bỏ, placeholder chỉ cho thông tin nội bộ; mỗi ý một chỗ); trước đó bản chép ở `agent-blog.md` mới hơn file gốc. Xóa `5_Agent_danh_gia_ban_claude_ai.md` (ngừng dùng từ 04/11, còn quy tắc cũ "vòng 2, 3 chấm đủ cả bài"). File 4 bỏ mục 4 (kiểm tra cơ học làm tay, đã có `kiem_tra_bai.py`), mục 9 (bảng file, trùng mục 2 file này) và việc đã xử lý ở mục 11. README chỉ giữ tổng quan thư mục, trỏ về mục 2 file này; mục Quy tắc chính trỏ về file 1 và CLAUDE.md; sửa model `tao-anh` thành sonnet. `quy_trinh/dang_ban_nhap.md` bỏ 3 điều cấm chép từ CLAUDE.md.
 - **Cho dùng lại cụm kết bài, câu dẫn H2 (08/12/2026, người dùng chốt):** "Tóm lại", "Nhìn chung", "Như vậy có thể thấy", "Hy vọng bài viết đã giúp bạn", "Đừng ngần ngại liên hệ", "Hãy cùng tìm hiểu (ở phần tiếp theo)", "Vậy ... là gì? Cùng xem ngay" bỏ khỏi danh sách cấm (Knowledge 8.4, viet.md, quy_tac_cham, checklist S9, agent-blog, kiem_tra_bai.py).
 - **Thu gọn file Knowledge (08/12/2026, người dùng chốt):** 490 còn 376 dòng. Bỏ danh sách cũ 21/10 (danh mục, model, bài Tư vấn) thay bằng lệnh tra (`danh_muc.py tim`, `loc_san_pham.py`, API bài viết); bỏ ý lặp (bảo hành Philips, dịch vụ); 8.5, 8.6 trỏ về `viet.md`; 9.5 chỉ giữ cách đặt `[ẢNH]` (kích thước, chú thích ở `quy_trinh/anh.md`); bỏ ghi chú ngày chốt trong file (lịch sử ở mục này). Giữ nguyên số mục. Cùng ngày: "tiết kiệm 70% điện" được ghi khi kèm mốc so sánh.
