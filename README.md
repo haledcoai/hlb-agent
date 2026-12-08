@@ -1,6 +1,6 @@
 # HLB Agent: hệ thống viết bài tự động cho denlednhaxuongcaocap.com
 
-Cập nhật: 11/11/2026.
+Cập nhật: 08/12/2026.
 
 Repo này chứa toàn bộ quy trình, agent và công cụ để Claude tự viết bài blog và nội dung danh mục sản phẩm cho website **Đèn LED Nhà Xưởng HLB** (denlednhaxuongcaocap.com). Người dùng nạp nhóm từ khóa trên Bảng điều phối, các agent nghiên cứu SERP, lập outline, viết, tự chấm, tạo ảnh rồi đưa lên WordPress ở dạng **bản nháp**. Không có bài nào được đăng công khai tự động.
 
@@ -21,23 +21,14 @@ HLB là đơn vị trung gian phân phối đèn LED nhà xưởng của nhiều
 
 | Đường dẫn | Nội dung |
 |---|---|
-| `0_` đến `6_*.md` | Tổng hợp dự án, Project Instructions, Knowledge, bảng hỏi thông tin cố định, hồ sơ agent đánh giá, quy tắc Agent Danh mục |
-| `CLAUDE.md`, `DIEU_PHOI.md` | Quy tắc chung, quy trình điều phối |
-| `quy_tac_cham.md`, `checklist_cham_bai.md` | Thang chấm và checklist bài blog |
-| `quy_tac_cham_danh_muc.md`, `checklist_cham_danh_muc.md` | Thang chấm và checklist nội dung danh mục |
-| `bai_viet/Bai_<slug>.md` | Bài blog (phần A, B, C) |
-| `danh_muc/DM_<slug>.md` | Nội dung danh mục sản phẩm; cùng thư mục có `DM_<slug>.json` (trạng thái Trang nháp) |
-| `du_lieu_san_pham_HLB_<ngày>.csv` | Thông số, giá 113 sản phẩm đọc từ website. Làm mới bằng `tools/lam_moi_csv.py` |
-| `tieu_chuan_da_kiem.csv` | Tiêu chuẩn kỹ thuật đã kiểm nguồn |
-| `.claude/agents/` | 5 agent con (xem mục dưới) |
-| `.claude/settings.json` | Quyền lệnh và hook (chặn đăng khi chưa có phiếu ĐẠT, nhắc chấm lại) |
-| `.danh_gia/` | Phiếu duyệt từng bài, nhật ký chấm `nhat_ky.jsonl` (chỉ thêm, không ghi đè) |
-| `nghien_cuu/<bài>/` | Kết quả SERP, outline đã chốt, văn bản bài top để kiểm trùng |
-| `anh/<bài>/` | Ảnh của bài, `anh.json` (trạng thái duyệt), `ve_so_do.py` |
-| `danh_muc/` | Dữ liệu danh mục đã đọc từ website |
-| `dieu_phoi/` | Trạng thái điều phối, mã nguồn Bảng điều phối, script đưa bài, ảnh, điểm lên bảng, đối chiếu bảng |
-| `quy_trinh/` | Quy trình đọc khi cần: chạy trên máy, nhật ký chấm, ảnh, đăng bản nháp |
-| `tools/` | Script Python (xem mục Công cụ) |
+| `0_` đến `6_*.md`, `CLAUDE.md`, `DIEU_PHOI.md` | Quy tắc, dữ liệu tham chiếu, quy trình điều phối |
+| `quy_tac_blog/`, `quy_trinh/` | Quy tắc Agent Blog theo bước; quy trình đọc khi cần |
+| `quy_tac_cham*.md`, `checklist_cham_*.md` | Thang chấm và checklist bài blog, nội dung danh mục |
+| `bai_viet/`, `danh_muc/` | Bài blog `Bai_<slug>.md`, nội dung danh mục `DM_<slug>.md` |
+| `nghien_cuu/`, `anh/`, `.danh_gia/` | Kết quả SERP và outline, ảnh từng bài, phiếu duyệt và nhật ký chấm |
+| `dieu_phoi/`, `tools/`, `.claude/` | Bảng điều phối và script đưa lên bảng, script Python, agent con và hook |
+
+Danh sách từng file và vai trò: `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md` mục 2 (chỉ ghi ở đó).
 
 ## Các agent
 
@@ -49,7 +40,7 @@ Mô hình phòng ban: người dùng giao việc qua Bảng điều phối, **Ag
 | `agent-danh-muc` | Nội dung danh mục: `nghien-cuu` (outline 7 mục), `viet`, `sua` | sonnet |
 | `danh-gia-noi-dung` | Chấm bài blog 100 điểm, ngưỡng ĐẠT 95, ghi phiếu, không sửa bài | sonnet |
 | `danh-gia-danh-muc` | Chấm nội dung danh mục, ngưỡng ĐẠT 95 (dùng opus vì nội dung lên công khai ngay) | opus |
-| `tao-anh` | Ảnh: ảnh sản phẩm thật, khung cắt từ video, sơ đồ vẽ Python, Canva; tự viết alt, chú thích | haiku |
+| `tao-anh` | Ảnh: ảnh sản phẩm thật, khung cắt từ video, sơ đồ vẽ Python, Canva; tự viết alt, chú thích | sonnet |
 
 Mỗi agent có `memory: project`, ghi nhớ ở `.claude/agent-memory/<tên>/`. Phiên không gọi được agent theo tên thì gọi `general-purpose`, yêu cầu đọc và làm đúng `.claude/agents/<tên>.md`, truyền `model` đúng như file.
 
@@ -113,12 +104,4 @@ Trên Windows đặt bằng `setx TEN "giá trị"`, rồi mở lại Claude Cod
 
 ## Quy tắc chính
 
-- Không bịa thông số, giá, chứng nhận, bảo hành, dự án. Thiếu dữ liệu thì ghi `[CẦN BỔ SUNG: ...]`. Quá 5 chỗ ở phần B thì không đăng nháp.
-- So sánh công bằng, không nói xấu thương hiệu nào, không kết luận hãng nào "tốt nhất".
-- Không link về haledco.com.
-- Bám đúng outline đã chốt. Heading lệch outline hoặc đoạn trùng bài top SERP là lỗi.
-- Không dùng em dash, không emoji trong bài.
-- Mọi bài chỉ là bản nháp. `wp_draft.py --post` chỉ chạy khi bài có phiếu ĐẠT; agent không bao giờ dùng `--bo-qua-phieu`.
-- Nội dung danh mục chỉ để ở Trang nháp, Agent không ghi lên danh mục (người dùng chốt 26/11/2026).
-- Ảnh tải lên Media là công khai ngay. Chỉ ảnh `trang_thai: "duyet"` trong `anh.json` được chèn vào bài. Tên file ảnh không trùng slug bài hay slug đã có trên website.
-- Đổi quy tắc thì sửa file trong repo, không sửa Project settings. Lịch sử thay đổi ghi ở `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md` mục 8.
+Không chép lại ở đây để tránh lệch. Bốn quy tắc cốt lõi khi viết: `1_Project_Instructions_Auto_Blog_HLB.md` mục 2. Điều cấm của agent (đăng nháp, phiếu duyệt, danh mục, ảnh Media): `CLAUDE.md` mục Điều cấm. Đổi quy tắc thì sửa file trong repo, không sửa Project settings; lịch sử thay đổi ở `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md` mục 8.

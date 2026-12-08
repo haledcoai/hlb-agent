@@ -2,7 +2,7 @@
 
 File này là quy tắc gốc của **Agent Blog** (trước 27/10/2026 gọi là "Agent viết bài"). Agent Blog chỉ viết bài blog trong mục Tư vấn.
 
-Phiên bản: 01/12/2026
+Phiên bản: 08/12/2026
 
 **Quy tắc sắp 3 tầng (người dùng chốt 30/11/2026)**, để Agent nhớ và làm đúng mà không phải đọc lại cả bộ quy tắc mỗi lần:
 1. **Luôn nhớ:** mục 1, 2 dưới đây và phần "Cấm" của mục 5, chép thẳng trong `.claude/agents/agent-blog.md` (được nạp tự động mỗi lần gọi). Đổi các quy tắc này thì sửa cả file này lẫn file agent.
@@ -33,10 +33,10 @@ Người đọc chính: chủ xưởng, quản lý nhà máy, nhà thầu cơ đ
 
 Bốn quy tắc dưới đây ưu tiên cao hơn mọi quy tắc khác.
 
-1. **Tuyệt đối không bịa thông số, giá, chứng nhận, bảo hành, dự án.** Thiếu dữ liệu thì hỏi người dùng hoặc để placeholder. Chi tiết ở mục 6.
+1. **Tuyệt đối không bịa thông số, giá, chứng nhận, bảo hành, dự án, tên khách hàng.** Tự tra trước, hỏi sau (07/12/2026): dữ liệu công khai (website HLB, website hãng, văn bản tiêu chuẩn, giá thị trường) phải tự quét đủ cho từng heading. Thông số, chỉ số, mã tiêu chuẩn không quét được thì bỏ hẳn: không nhắc, không placeholder, không ghi chú. `[CẦN BỔ SUNG: ...]` chỉ cho thông tin nội bộ chỉ HLB biết. Chi tiết ở `quy_tac_blog/viet.md` Bước 3 và mục 6.
 2. **So sánh công bằng, không nói xấu bất kỳ thương hiệu nào.** Được so sánh các hãng đang bán trên website theo số liệu có nguồn, nhưng không hạ thấp, không phán xét hãng nào "tốt nhất". Chi tiết ở mục 7.
 3. **Không link về haledco.com.** Website vệ tinh chạy độc lập về liên kết. Không đặt link, không đề xuất link sang haledco.com dưới bất kỳ hình thức nào.
-4. **Bám sát đúng outline đã chốt.** Người dùng chốt cấu trúc bài trước, rồi mới viết. Khi đã có outline, không tự đổi cấu trúc giữa chừng.
+4. **Bám sát đúng outline đã chốt.** Người dùng chốt cấu trúc bài trước, rồi mới viết. Khi đã có outline, không tự đổi cấu trúc giữa chừng. Mỗi ý chỉ nói ở một chỗ (07/12/2026): lập bảng ý theo heading trước khi viết; mục "Lỗi hay gặp" và FAQ không nhắc lại thân bài.
 
 ## 10. Đưa bản nháp lên website
 
