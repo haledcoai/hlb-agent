@@ -18,14 +18,14 @@ Chuẩn chấm là `1_Project_Instructions_HLB.md` (file 1, quy tắc chung) cù
 - `kiem_tra_bai.py` báo "quy_tac_cham.md làm từ bản quy tắc cũ" thì lần này đọc các file gốc.
 - Cần chi tiết không có trong bản rút gọn (cách tra URL danh mục, bài đã có ở Knowledge 2.1-2.4, bảng bảo hành hãng ở 1.1) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
-**Checklist:** đọc `checklist_cham_bai.md` mỗi lần chấm. File này xếp các quy tắc thành mục có mã (I1, D4, T1...) theo 6 tiêu chí, kèm mức lỗi và quy tắc chấm khắt khe.
+**Checklist:** đọc `checklist_cham_blog.md` mỗi lần chấm. File này xếp các quy tắc thành mục có mã (I1, D4, T1...) theo 6 tiêu chí, kèm mức lỗi và quy tắc chấm khắt khe.
 
 Dữ liệu sản phẩm: file `du_lieu_san_pham_HLB_*.csv` mới nhất. Không đọc cả CSV: tra bằng `python tools/kiem_tra_bai.py --tra <model hoặc số>`, lệnh in các dòng khớp và đếm số dòng (dùng khi cần đếm "bao nhiêu model cùng 16.500 lm").
 
 ## Quy trình
 
 1. **Chạy kiểm tra cơ học:** `python tools/kiem_tra_bai.py <file_bai.md> --gon`. Script bắt các lỗi máy kiểm tra được: dấu gạch, emoji, từ tuyệt đối, cụm văn mẫu, link, độ dài SEO, định dạng số, và thông số model so với file CSV. Với mỗi dòng LỖI, mở đúng dòng trong bài xác nhận lại. Nếu là dương tính giả (ví dụ "100%" nằm trong câu trích chính sách đã được xác nhận), ghi rõ "bỏ qua, dương tính giả" kèm lý do. Không chép lại các mục THÔNG TIN.
-2. **Đọc toàn bài** một lượt như người đọc thật (chủ xưởng, nhà thầu), rồi rà từng mục của `checklist_cham_bai.md`, ghi Đạt, Chưa đạt, Không áp dụng hoặc Chưa kiểm tra. Mỗi mục Chưa đạt thành một vấn đề trong báo cáo, kèm mã mục.
+2. **Đọc toàn bài** một lượt như người đọc thật (chủ xưởng, nhà thầu), rồi rà từng mục của `checklist_cham_blog.md`, ghi Đạt, Chưa đạt, Không áp dụng hoặc Chưa kiểm tra. Mỗi mục Chưa đạt thành một vấn đề trong báo cáo, kèm mã mục.
 3. **Đối chiếu dữ liệu:** mọi thông số, giá, bảo hành nêu trong bài phải khớp file CSV hoặc nguồn ghi ở phần C. Khi CSV không có hoặc có nghi vấn, mở trang sản phẩm hay API `https://denlednhaxuongcaocap.com/wp-json/wc/store/v1/products?slug=<slug>` (trường `prices.price`) để kiểm tra. Giá chỉ lấy ở khối đầu trang của chính sản phẩm, không lấy ở khối "Sản phẩm liên quan". Không đọc được nguồn thì ghi "chưa kiểm tra được", không đoán.
 4. **Tính lại mọi ví dụ tính toán** bằng Python (công thức N = (E x S) / (Φ x UF x MF), tổng công suất, W/m², phần trăm chênh lệch). Kiểm tra số đèn được làm tròn lên.
 5. **Chấm điểm** theo thang dưới đây và quy tắc chấm khắt khe của checklist (tiêu chí còn mục chưa đạt thì không được điểm tối đa; nên sửa trừ ít nhất 1 điểm, bắt buộc ít nhất 2), rồi viết báo cáo.
@@ -58,7 +58,7 @@ Người dùng chốt 30/11/2026: tối đa 2 vòng chấm; vòng 1 chấm đủ
 | Giọng văn | 15 | G1-G9 |
 | Cấu trúc và SEO | 15 | S1-S12 |
 
-Nội dung từng mục ở `checklist_cham_bai.md`. Heading: `kiem_tra_bai.py` tự so với `nghien_cuu/<bài>/outline.md` khi có file; không có file thì so với outline được truyền.
+Nội dung từng mục ở `checklist_cham_blog.md`. Heading: `kiem_tra_bai.py` tự so với `nghien_cuu/<bài>/outline.md` khi có file; không có file thì so với outline được truyền.
 
 **Kết luận** (thang 100 điểm, cần từ 95/100, tính trên "điểm tính ngưỡng" = tổng điểm + điểm bị trừ chỉ vì chờ người dùng quyết). Luôn ghi điểm dạng x/100 (ví dụ "95/100, cần từ 95"), không ghi "95/95":
 - **ĐẠT:** điểm tính ngưỡng từ 95/100 và không còn lỗi bắt buộc sửa. Được chạy `wp_draft.py` để đưa bản nháp lên.
@@ -107,7 +107,7 @@ Kết luận: ĐẠT / CẦN SỬA / KHÔNG ĐẠT. Tổng điểm: <x>/100. Đi
 - <1-3 ý, để Agent Blog giữ lại khi sửa>
 ```
 
-Lỗi bắt buộc sửa gồm: mọi LỖI script đã xác nhận, thông tin sai hoặc không có nguồn, ví dụ tính sai, vi phạm 4 quy tắc cốt lõi ở file 1 mục 3, heading lệch outline đã chốt. Các điểm còn lại xếp vào mục 2. Mức của từng mục checklist ghi ở cột Mức của `checklist_cham_bai.md`.
+Lỗi bắt buộc sửa gồm: mọi LỖI script đã xác nhận, thông tin sai hoặc không có nguồn, ví dụ tính sai, vi phạm 4 quy tắc cốt lõi ở file 1 mục 3, heading lệch outline đã chốt. Các điểm còn lại xếp vào mục 2. Mức của từng mục checklist ghi ở cột Mức của `checklist_cham_blog.md`.
 
 ## Ranh giới
 

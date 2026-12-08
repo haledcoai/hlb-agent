@@ -49,7 +49,7 @@ Mỗi khi viết xong một bài mới hoặc sửa một file bài (`Bai_*.md`)
    - Những điểm agent đánh giá nói sai và đã bỏ qua.
    - Câu hỏi cho người dùng (mục 2b), đánh số để trả lời một lần.
 
-**Vòng 2 chỉ chấm phần đã sửa** (người dùng chốt 30/11/2026, thay quy tắc "luôn chấm đủ cả bài" 26/10/2026): vòng 1 và lần chấm đầu sau góp ý người dùng chấm toàn bài theo đủ tiêu chí. Từ vòng 2, agent đánh giá dùng `phieu_duyet.py lan-truoc` và `phieu_duyet.py khac` để chỉ chấm lại các mục đã đổi và kiểm từng vấn đề cũ (đã sửa, sửa chưa đủ, chưa sửa); tiêu chí không bị ảnh hưởng giữ điểm vòng trước. Heading đổi (`khac` báo "phải chấm đủ") thì chấm đủ cả bài. Agent viết tự rà `checklist_cham_bai.md` trước khi nộp để bài qua trong 1-2 vòng.
+**Vòng 2 chỉ chấm phần đã sửa** (người dùng chốt 30/11/2026, thay quy tắc "luôn chấm đủ cả bài" 26/10/2026): vòng 1 và lần chấm đầu sau góp ý người dùng chấm toàn bài theo đủ tiêu chí. Từ vòng 2, agent đánh giá dùng `phieu_duyet.py lan-truoc` và `phieu_duyet.py khac` để chỉ chấm lại các mục đã đổi và kiểm từng vấn đề cũ (đã sửa, sửa chưa đủ, chưa sửa); tiêu chí không bị ảnh hưởng giữ điểm vòng trước. Heading đổi (`khac` báo "phải chấm đủ") thì chấm đủ cả bài. Agent viết tự rà `checklist_cham_blog.md` trước khi nộp để bài qua trong 1-2 vòng.
 
 Chỉ chấm, không tự sửa, khi người dùng chỉ yêu cầu "đánh giá" hoặc "chấm" một bài.
 

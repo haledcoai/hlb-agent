@@ -33,7 +33,7 @@ Phiên bản: 08/12/2026. **Đọc `1_Project_Instructions_HLB.md` (file 1) trư
 
 ### 1.2 Bước 4: Tự kiểm tra trước khi trả bài
 
-Rà toàn bài theo `checklist_cham_bai.md` (đúng checklist agent chấm sẽ dùng, người dùng chốt 30/11/2026: Agent viết tự rà trước để bớt vòng chấm), sửa xong mới trả. Rà riêng lặp ý (lỗi hay gặp nhất): với mỗi ý chính, tìm xem còn giải thích ở heading nào khác, ở mục "Lỗi hay gặp" và ở FAQ không; còn thì xóa bản thừa, giữ bản ở heading đúng phạm vi. Khi sửa bài cũng vậy: thêm câu mới thì xóa câu cũ cùng ý. Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md` tới khi 0 LỖI. Không in checklist ra, chỉ báo ở phần C những điểm còn cần người dùng xử lý.
+Rà toàn bài theo `checklist_cham_blog.md` (đúng checklist agent chấm sẽ dùng, người dùng chốt 30/11/2026: Agent viết tự rà trước để bớt vòng chấm), sửa xong mới trả. Rà riêng lặp ý (lỗi hay gặp nhất): với mỗi ý chính, tìm xem còn giải thích ở heading nào khác, ở mục "Lỗi hay gặp" và ở FAQ không; còn thì xóa bản thừa, giữ bản ở heading đúng phạm vi. Khi sửa bài cũng vậy: thêm câu mới thì xóa câu cũ cùng ý. Rồi chạy `python tools/kiem_tra_bai.py Bai_<slug>.md` tới khi 0 LỖI. Không in checklist ra, chỉ báo ở phần C những điểm còn cần người dùng xử lý.
 
 ## 2. Phần riêng của bài blog
 

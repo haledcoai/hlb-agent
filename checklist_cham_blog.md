@@ -1,6 +1,13 @@
 # CHECKLIST CHẤM BÀI BLOG HLB
 
-Phiên bản: 02/12/2026 (đồng bộ với `quy_tac_blog/viet.md`: quan hệ từ, kết bài, D7), thang chấm v3. Agent đánh giá (Leader Content) dùng file này cùng `quy_tac_cham.md` mỗi lần chấm bài blog `Bai_*.md`.
+**Chỉ dùng cho bài blog** (`bai_viet/Bai_*.md`, mục Tư vấn). Nội dung danh mục sản phẩm (`DM_*.md`) chấm theo `checklist_cham_danh_muc.md`, không dùng file này.
+
+| | |
+|---|---|
+| Phiên bản | 08/12/2026, thang chấm v3 (đổi tên từ `checklist_cham_bai.md`) |
+| Ai dùng | Agent chấm `danh-gia-noi-dung` mỗi lần chấm; Agent Blog `agent-blog` tự rà trước khi nộp bài |
+| Dùng cùng | `quy_tac_cham.md` (quy tắc rút gọn), `tools/kiem_tra_bai.py` (lỗi máy bắt được) |
+| Tổng điểm | 100, ĐẠT từ 95: intent 15, dữ liệu 25, EEAT 15, thương hiệu 15, giọng văn 15, cấu trúc và SEO 15 |
 
 Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã có trong file 1, `quy_tac_blog/` hoặc Knowledge (số trong ngoặc là mục của `quy_tac_cham.md`), xếp theo 6 tiêu chí chấm để biết trừ điểm ở đâu. Khi Instructions hoặc Knowledge đổi một quy tắc có trong đây, sửa luôn mục tương ứng.
 
@@ -12,7 +19,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
   - **Chưa đạt**: phải thành một vấn đề ở mục 1, 2 hoặc 2b của báo cáo, ghi kèm mã mục (ví dụ "D4").
   - **Không áp dụng**: bài không có phần đó, ví dụ bài không so sánh hãng thì bỏ T4.
   - **Chưa kiểm tra**: không mở được nguồn. Ghi ở mục 4 của báo cáo, không tính là Đạt.
-- Cột Mức: **BB** là lỗi bắt buộc sửa, **NS** là nên sửa, **2b** là việc người dùng quyết. Lỗi chỉ dựa trên trí nhớ mà chưa mở được nguồn thì không xếp BB, xếp NS kèm `[CẦN KIỂM TRA]`.
+- Cột Mức: **BB** là lỗi bắt buộc sửa, **NS** là nên sửa, **2b** là việc người dùng quyết. Lỗi chỉ dựa trên trí nhớ mà chưa mở được nguồn thì không xếp BB, xếp NS; nếu là thông số hay mã tiêu chuẩn thì gợi ý bỏ câu đó, không gợi ý `[CẦN KIỂM TRA]` (file 1 mục 4, 08/12/2026).
 
 ## Quy tắc chấm khắt khe
 
