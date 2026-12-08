@@ -60,6 +60,8 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 **Bài cách chọn đèn LED nhà xưởng (nháp 8514, bài gốc 2323):** ĐẠT 98 ngày 08/12/2026, đã tự tra thay 5 placeholder, nháp đã cập nhật. Còn: sơ đồ lưới cần vẽ lại 5 x 7 = 35 đèn (MF đổi 0,7 ngày 08/12); ảnh toàn cảnh công trình thật chờ người dùng cung cấp. Bài chưa có file outline lưu nên `kiem_tra_bai.py` chưa so heading và đoạn trùng bài top.
 
+**Bài đèn LED chống cháy nổ 50W (nháp 8582, bài gốc 4082):** chưa ĐẠT (vòng 2: 94, tính ngưỡng 95, còn 1 lỗi bắt buộc D1 dòng 150 bỏ sót Hodiled ở nhóm IIC). 08/12/2026 người dùng bảo "Đăng tạm nháp 8582": đã ghi đè nháp bằng định dạng mới (khối Gutenberg, 14 ảnh căn giữa, không còn khối ghi chú biên tập), ghi `.danh_gia/dang_tam.jsonl`. Còn: sửa D1, lặp ý, thuật ngữ, câu dẫn dòng 36; chờ người dùng trả lời tiêu đề "trên Google" và HLB có bán HLEP4-50W không; ảnh chưa xác nhận đúng mã (Duhal DCN2050, Hasoco BAT95R1-50).
+
 **Agent đánh giá:** câu hỏi tách tiêu chí ở mục 9.
 
 ## 6. Phát hiện trên website cần người dùng xử lý
