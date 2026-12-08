@@ -13,7 +13,7 @@ Mục lục: 1. Thông tin HLB · 2. Danh mục, URL, bài đã có · 3. Cách 
 **Được dùng ngay:**
 - Tên: Đèn LED Nhà Xưởng HLB (gọi tắt HLB), website denlednhaxuongcaocap.com.
 - Pháp nhân: trực thuộc Công ty TNHH Công nghệ và Xúc tiến Thương mại HALEDCO.
-- **Vai trò:** **HLB phân phối đèn LED của nhiều thương hiệu, gồm HALEDCO, Philips, Rạng Đông, Điện Quang.** **HALEDCO là đơn vị sản xuất và phân phối đèn LED**, và là một trong các thương hiệu HLB phân phối. Viết "đèn HALEDCO", "đèn do HALEDCO sản xuất" cho sản phẩm thương hiệu HALEDCO là đúng. Không viết "HLB sản xuất", "HLB lắp ráp", "nhà máy của chúng tôi". Không dùng "dòng cao cấp", "dòng đèn cao cấp HLB". Website ghi "Hãng sản xuất: Đèn led nhà xưởng cao cấp" cho các model BUFO1-4, B1-B11, B8 DX: đây không phải tên thương hiệu, không chép vào bài. Các model này của nhiều hãng: gọi theo tên dòng (BUFO, B-series, B8 DX) và không gán hãng sản xuất.
+- **Vai trò:** **HLB phân phối đèn LED của nhiều thương hiệu, gồm HALEDCO, Philips, Rạng Đông, Điện Quang.** **HALEDCO là đơn vị sản xuất và phân phối đèn LED**, và là một trong các thương hiệu HLB phân phối. Viết "đèn HALEDCO", "đèn do HALEDCO sản xuất" cho sản phẩm thương hiệu HALEDCO là đúng. Không viết "HLB sản xuất", "HLB lắp ráp", "nhà máy của chúng tôi". Không dùng "dòng cao cấp", "dòng đèn cao cấp HLB". Website ghi "Hãng sản xuất: Đèn led nhà xưởng cao cấp" cho các model BUFO1-4, B1-B11, B8 DX: đây không phải tên thương hiệu, không chép vào bài. Gọi các model này theo tên dòng (BUFO, B-series, B8 DX). Cách nhận biết theo tên sản phẩm trên website (người dùng chốt 08/12/2026): tên có ghi hãng (ví dụ "Đèn led nhà xưởng Rạng Đông BD HB02L 430/100W") là sản phẩm của hãng đó; tên chỉ có model (BUFO1-4, B1-B11, B8 DX) là đèn HLB phân phối, lắp ráp tại nhà máy HALEDCO, ứng dụng công nghệ tản nhiệt Graphene, TCPlus 5s của HALEDCO. Viết "lắp ráp tại nhà máy HALEDCO", "HLB phân phối" là đúng; vẫn sai: "HLB sản xuất", "HLB lắp ráp", "nhà máy của chúng tôi".
 - Văn phòng: Tầng 21 Chung cư C2 Xuân Đỉnh, P. Xuân Đỉnh, Hà Nội. Trụ sở chính: Số 42 Phùng Hưng, Phường Sơn Tây, Thành phố Hà Nội. Bán hàng và giao hàng toàn quốc, hàng vận chuyển trực tiếp từ kho Hà Nội (không viết có kho hoặc văn phòng phía Nam).
 - **Liên hệ:**
   - Hotline bán hàng, ưu tiên dùng trong bài và CTA: 0967569588 (có Zalo cùng số).
@@ -78,9 +78,9 @@ Không ghi danh sách cố định ở đây vì website đổi thường xuyên
 - Tra: `python tools/danh_muc.py tim "<từ khóa>"`. Các mức đang có: 30W (không có trên menu), 50W, 80W, 100W, 120W, 150W, 180W, 200W, 240W, 250W, 300W, dạng `https://denlednhaxuongcaocap.com/den-led-nha-xuong-[công suất]w/`.
 
 ### 2.2 Danh mục con theo thương hiệu
-- Thương hiệu HLB đang bán: HALEDCO, Philips, Rạng Đông, Điện Quang, và các dòng BUFO, B-series, B8 DX (nhiều hãng).
+- Thương hiệu HLB đang bán: HALEDCO, Philips, Rạng Đông, Điện Quang, và các dòng BUFO, B-series, B8 DX (HLB phân phối, lắp ráp tại nhà máy HALEDCO, mục 1).
 - **Model HLB và model HALEDCO là hai nguồn riêng (người dùng chốt 08/12/2026):**
-  - Sản phẩm trên website HLB mang mã model riêng, không trang nào ghi hãng HALEDCO (`loc_san_pham.py` lọc "haledco" ra 0 dòng). Chỉ dùng chúng khi viết về sản phẩm HLB, lấy đúng tên và thông số website HLB ghi, không gán hãng, không hỏi lại.
+  - Sản phẩm trên website HLB mang mã model riêng, không trang nào ghi hãng HALEDCO (`loc_san_pham.py` lọc "haledco" ra 0 dòng). Chỉ dùng chúng khi viết về sản phẩm HLB, lấy đúng tên và thông số website HLB ghi, không hỏi lại. Model chỉ có tên dòng (BUFO, B-series, B8 DX) lắp ráp tại nhà máy HALEDCO (mục 1), nhưng không lấy thông số model HALEDCO trên haledco.com gán cho model HLB.
   - Cần đưa sản phẩm HALEDCO vào bài thì lấy tên model, thông số, thông tin trên haledco.com.
   - Bài liệt kê, so sánh nhiều model (ví dụ "Top 9 mẫu đèn nhà xưởng 100W") có cả model HLB và model HALEDCO: mỗi model lấy thông số trên website của chính nó (HLB: denlednhaxuongcaocap.com, HALEDCO: haledco.com), không trộn số giữa hai nguồn.
   - haledco.com chỉ là nguồn tra cứu: quy tắc cốt lõi 3 vẫn giữ, trong bài không link, không nhắc tên website haledco.com, phần C ghi nguồn đã tra.
@@ -145,7 +145,7 @@ Website có một số câu quảng cáo và điểm chưa thống nhất. Khôn
 | "Chất lượng hoàn hảo", "hàng đầu", "tốt nhất", "rẻ nhất", "HOT nhất" | Từ tuyệt đối | Không dùng |
 | "Không nên chiếu sáng liên tục quá 10 tiếng" (trang BUFO4-50) | Mâu thuẫn với nhà xưởng chạy 2-3 ca | Không dùng. Hỏi người dùng nếu bài cần nói về thời gian hoạt động |
 | "Chứng nhận phù hợp tiêu chuẩn ISO 9001:2015: TCVN 7722-1:2009/IEC 60598-1:2008" | Ghép hệ thống quản lý chất lượng với tiêu chuẩn sản phẩm | Chỉ nêu khi người dùng xác nhận chứng nhận cụ thể |
-| "Công nghệ tản nhiệt độc quyền Graphene và TCPlus 5s" | Chưa có tài liệu kỹ thuật | Chỉ nêu dạng "theo công bố trên trang sản phẩm", không diễn giải |
+| "Công nghệ tản nhiệt độc quyền Graphene và TCPlus 5s" | HALEDCO công bố trên website riêng (trang Công nghệ), không có báo cáo thử nghiệm độc lập | Được nêu cho dòng BUFO, B-series, B8 DX (lắp ráp tại nhà máy HALEDCO, 08/12/2026), luôn kèm "theo công bố của HALEDCO". Graphene: tản nhiệt chuyển pha lỏng sang hơi, nhận chuyển giao từ Viện Khoa học Vật liệu năm 2019; đèn nhà xưởng 500-600W giảm 5-6 °C. TCPlus 5s: thân nhôm tiện CNC có khe rãnh và keo tản nhiệt sau chip; tuổi thọ tăng 30%, hiệu suất tản nhiệt tăng 20%. Không link haledco.com; không dùng hệ số dẫn nhiệt của nhôm (trang ghi 180 và 205 W/m.K, lệch nhau) |
 | "Đổi trả hàng trong vòng tuần" (trang bảo hành) | Không rõ số ngày | Viết theo mục 1.1 (15 ngày) |
 | "Bảo hành 24 tháng" trên trang sản phẩm Philips | Philips bảo hành theo từng model | Theo mục 1.1 |
 | Lời nhận xét khách hàng ở trang chủ | Không kiểm chứng được | Không dùng |

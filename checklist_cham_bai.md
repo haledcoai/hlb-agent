@@ -60,7 +60,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 
 | Mã | Kiểm tra | Mức |
 |---|---|---|
-| T1 | HLB phân phối đèn LED của nhiều thương hiệu (HALEDCO, Philips, Rạng Đông, Điện Quang). Không "HLB sản xuất", "HLB lắp ráp", "nhà máy của chúng tôi". "Đèn do HALEDCO sản xuất" là đúng. Không dùng "dòng cao cấp"; BUFO, B-series, B8 DX gọi theo tên dòng, không gán hãng (2) | BB |
+| T1 | HLB phân phối đèn LED của nhiều thương hiệu (HALEDCO, Philips, Rạng Đông, Điện Quang). Không "HLB sản xuất", "HLB lắp ráp", "nhà máy của chúng tôi". "Đèn do HALEDCO sản xuất" là đúng. Không dùng "dòng cao cấp"; BUFO, B-series, B8 DX gọi theo tên dòng; được ghi "HLB phân phối, lắp ráp tại nhà máy HALEDCO", Graphene, TCPlus 5s kèm "theo công bố của HALEDCO" (08/12/2026) (2) | BB |
 | T2 | Mốc 2011 gắn HALEDCO, 2018 gắn HLB; không cộng gộp, không tự tính "X năm kinh nghiệm" (2) | BB |
 | T3 | Chỉ dùng hotline 0967569588, 02437 918 122 và email denlednhaxuongcaocap@gmail.com, đúng chỗ dùng (2) | BB |
 | T4 | So sánh hãng: cùng công suất, cùng loại đèn, cùng tiêu chí, có nguồn; ô thiếu để "-", tiêu chí nhiều model thiếu thì bỏ (chốt 07/12/2026); nêu cả giới hạn của HLB; kết "Chọn A khi..., chọn B khi..."; không hãng thắng chung cuộc, không nói xấu (5) | BB |

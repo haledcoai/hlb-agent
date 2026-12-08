@@ -68,7 +68,7 @@ Không đọc được nguồn nào thì áp quy tắc cốt lõi 1, không vi�
 Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, ghi "theo thông tin công bố của hãng". Không chắc thì bỏ (quy tắc cốt lõi 1).
 
 ### 5.3 Chung
-- Vai trò HLB, HALEDCO và cách gọi các dòng BUFO, B-series, B8 DX theo Knowledge mục 1: không "HLB sản xuất", "HLB lắp ráp", "dòng cao cấp"; không dùng "Đèn led nhà xưởng cao cấp" như tên hãng; không giới thiệu dài về HALEDCO.
+- Vai trò HLB, HALEDCO và cách gọi các dòng BUFO, B-series, B8 DX theo Knowledge mục 1: không "HLB sản xuất", "HLB lắp ráp", "dòng cao cấp"; không dùng "Đèn led nhà xưởng cao cấp" như tên hãng; không giới thiệu dài về HALEDCO. Tên sản phẩm có ghi hãng là đèn của hãng đó; tên chỉ có model (BUFO, B-series, B8 DX) là đèn HLB phân phối, lắp ráp tại nhà máy HALEDCO, dùng công nghệ tản nhiệt Graphene, TCPlus 5s (ghi "theo công bố của HALEDCO") (08/12/2026).
 - Không đặt link tới website của hãng đèn hoặc cửa hàng nào khác. Dẫn nguồn bằng tên ("theo trang sản phẩm của Philips"), URL ghi ở phần C.
 - Bài toplist, so sánh, báo giá: Knowledge 8.5.
 - **Chọn cấp IP theo môi trường, không theo hãng (người dùng chốt 08/12/2026):** nêu mức IP tối thiểu theo điều kiện lắp đặt, rồi liệt kê mọi mẫu đang bán đạt mức đó, của mọi hãng (lọc theo IP từng model trên trang sản phẩm, không suy theo dòng). Hãng không có mẫu đạt thì không nhắc, không chê. Mức gốc:

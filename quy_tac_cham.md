@@ -1,7 +1,7 @@
 # QUY TẮC CHẤM BÀI HLB (BẢN RÚT GỌN CHO AGENT ĐÁNH GIÁ)
 
 Phiên bản: 02/12/2026. Rút từ `1_Project_Instructions_HLB.md` (file 1, quy tắc chung), `quy_tac_blog/nghien_cuu.md`, `viet.md` (phần riêng của blog) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
-Mã nguồn: 1_Project_Instructions_HLB.md a5c55878521e; quy_tac_blog/nghien_cuu.md a742808ead08; quy_tac_blog/viet.md 359ded524045; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 4b9ab848a9da
+Mã nguồn: 1_Project_Instructions_HLB.md 4397613dd2bb; quy_tac_blog/nghien_cuu.md a742808ead08; quy_tac_blog/viet.md 359ded524045; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 852fe553ce35
 
 Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "quy_tac_cham.md làm từ bản quy tắc cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
@@ -16,7 +16,7 @@ Ai sửa file 1, `quy_tac_blog/` hoặc Knowledge thì sửa luôn file này n�
 
 ## 2. Thông tin HLB được phép dùng (Knowledge mục 1, 1.1)
 
-- Vai trò (chốt 23/10/2026): **HLB phân phối đèn LED của nhiều thương hiệu, gồm HALEDCO, Philips, Rạng Đông, Điện Quang.** HALEDCO là đơn vị sản xuất và phân phối đèn LED (nhắc lại 26/10/2026): "đèn do HALEDCO sản xuất" cho sản phẩm HALEDCO là đúng, không bắt lỗi. Không dùng khái niệm "dòng cao cấp", "dòng đèn cao cấp HLB" (người dùng chốt 11/11/2026). Website ghi "Hãng sản xuất: Đèn led nhà xưởng cao cấp" cho 85 model BUFO1-4, B1-B11, B8 DX: đây không phải tên thương hiệu, không chép vào bài. Các model này của nhiều hãng: gọi theo tên dòng (BUFO, B-series, B8 DX) và không gán hãng sản xuất. Viết "dòng cao cấp" là lỗi bắt buộc. Sai: "HLB sản xuất", "HLB lắp ráp", "nhà máy/xưởng của chúng tôi", giới thiệu dài về HALEDCO.
+- Vai trò (chốt 23/10/2026): **HLB phân phối đèn LED của nhiều thương hiệu, gồm HALEDCO, Philips, Rạng Đông, Điện Quang.** HALEDCO là đơn vị sản xuất và phân phối đèn LED (nhắc lại 26/10/2026): "đèn do HALEDCO sản xuất" cho sản phẩm HALEDCO là đúng, không bắt lỗi. Không dùng khái niệm "dòng cao cấp", "dòng đèn cao cấp HLB" (người dùng chốt 11/11/2026). Website ghi "Hãng sản xuất: Đèn led nhà xưởng cao cấp" cho 85 model BUFO1-4, B1-B11, B8 DX: đây không phải tên thương hiệu, không chép vào bài. Gọi theo tên dòng (BUFO, B-series, B8 DX). Cách nhận biết theo tên sản phẩm trên website (người dùng chốt 08/12/2026): tên có ghi hãng (ví dụ "Đèn led nhà xưởng Rạng Đông BD HB02L 430/100W") là sản phẩm của hãng đó; tên chỉ có model (BUFO1-4, B1-B11, B8 DX) là đèn HLB phân phối, lắp ráp tại nhà máy HALEDCO, ứng dụng công nghệ tản nhiệt Graphene, TCPlus 5s của HALEDCO. Viết "lắp ráp tại nhà máy HALEDCO", "HLB phân phối" là đúng; vẫn sai: "HLB sản xuất", "HLB lắp ráp", "nhà máy của chúng tôi". Graphene, TCPlus 5s phải kèm "theo công bố của HALEDCO". Viết "dòng cao cấp" là lỗi bắt buộc. Sai: "HLB sản xuất", "HLB lắp ráp", "nhà máy/xưởng của chúng tôi", giới thiệu dài về HALEDCO.
 - Mốc: HALEDCO sản xuất đèn LED từ 2011; HLB phân phối đèn LED nhà xưởng từ 2018. Không cộng gộp, không tự tính "X năm kinh nghiệm".
 - Pháp nhân: trực thuộc Công ty TNHH Công nghệ và Xúc tiến Thương mại HALEDCO.
 - Liên hệ: hotline bán hàng, Zalo 0967569588 (dùng trong bài, CTA); kỹ thuật, bảo hành 02437 918 122 (phần bảo hành, sự cố); email denlednhaxuongcaocap@gmail.com. Số khác là lỗi.

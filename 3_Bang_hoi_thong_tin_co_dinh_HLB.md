@@ -17,7 +17,7 @@ Các thông tin dưới đây được chọn vì ít thay đổi và lặp lạ
 | 1.3 | Có Zalo hoặc email khác ngoài denlednhaxuongcaocap@gmail.com không? | | Đã trả lời 21/10/2026: Zalo cùng số 0967569588; email chỉ dùng denlednhaxuongcaocap@gmail.com |
 | 1.4 | HLB thành lập năm nào? Được nêu số năm kinh nghiệm không? | Chưa thấy | Đã trả lời 21/10/2026: HALEDCO sản xuất từ 2011, HLB phân phối đèn nhà xưởng từ 2018. Ghi năm bắt đầu, không tự tính số năm kinh nghiệm |
 | 1.5 | Khu vực phục vụ chính (miền Bắc, toàn quốc)? Có kho hoặc văn phòng phía Nam không? | Trang sản phẩm ghi "Giao hàng toàn quốc" | Một phần: giao hàng toàn quốc; văn phòng Tầng 21 C2 Xuân Đỉnh, trụ sở 42 Phùng Hưng, Sơn Tây, Hà Nội. 11/11/2026: không có kho phía Nam, hàng vận chuyển trực tiếp từ kho Hà Nội |
-| 1.6 | Trong bài, dòng "cao cấp" được viết là HLB **sản xuất**, HALEDCO sản xuất, hay HLB **phân phối**? | Trang sản phẩm ghi "Hãng sản xuất: Đèn led nhà xưởng cao cấp", "Xuất xứ: Việt Nam" | Chốt 23/10/2026: HLB phân phối đèn LED của nhiều thương hiệu, gồm HALEDCO, Philips, Rạng Đông, Điện Quang. Không gán hãng sản xuất cho dòng cao cấp. 26/10/2026: HALEDCO là đơn vị sản xuất và phân phối. **11/11/2026: bỏ khái niệm "dòng cao cấp"**; BUFO, B-series, B8 DX là đèn nhiều hãng, gọi theo tên dòng, không gán hãng. |
+| 1.6 | Trong bài, dòng "cao cấp" được viết là HLB **sản xuất**, HALEDCO sản xuất, hay HLB **phân phối**? | Trang sản phẩm ghi "Hãng sản xuất: Đèn led nhà xưởng cao cấp", "Xuất xứ: Việt Nam" | Chốt 23/10/2026: HLB phân phối đèn LED của nhiều thương hiệu, gồm HALEDCO, Philips, Rạng Đông, Điện Quang. Không gán hãng sản xuất cho dòng cao cấp. 26/10/2026: HALEDCO là đơn vị sản xuất và phân phối. **11/11/2026: bỏ khái niệm "dòng cao cấp"**; BUFO, B-series, B8 DX gọi theo tên dòng. **08/12/2026:** tên sản phẩm có ghi hãng là đèn của hãng đó; tên chỉ có model là đèn HLB phân phối, lắp ráp tại nhà máy HALEDCO. |
 
 ## 2. Chính sách
 
@@ -95,7 +95,7 @@ Ghi chú: bảng 6 cột vì đây là bảng hỏi nội bộ, không đưa và
 | 5.2 | ISO 9001:2015 là chứng nhận của HLB, HALEDCO hay nhà máy? | Trang BUFO4-50 ghi chung với TCVN 7722-1:2009 | |
 | 5.3 | Đèn đã thử nghiệm theo TCVN 7722-1:2009 (IEC 60598-1) chưa? Ở đâu? | Trang BUFO4-50 có nhắc | |
 | 5.4 | Có báo cáo đo quang thông thực tế, file IES cho DIALux không? | Chưa thấy | |
-| 5.5 | Được nêu "công nghệ tản nhiệt Graphene, TCPlus 5s" không? Nếu có, mô tả ngắn công nghệ này là gì | Trang BUFO có ghi "độc quyền của HALEDCO" | |
+| 5.5 | Được nêu "công nghệ tản nhiệt Graphene, TCPlus 5s" không? Nếu có, mô tả ngắn công nghệ này là gì | Trang BUFO có ghi "độc quyền của HALEDCO" | 08/12/2026: được nêu cho dòng BUFO, B-series, B8 DX, kèm "theo công bố của HALEDCO". Mô tả lấy từ trang Công nghệ của haledco.com, ghi ở Knowledge mục 5 |
 | 5.6 | Câu "tiết kiệm 70% điện năng" so với loại đèn nào? Có số liệu đo không? Nếu không, Agent sẽ không dùng câu này | Nhiều trang có câu này | 08/12/2026: được ghi, kèm "so với đèn cao áp, huỳnh quang cùng độ sáng" |
 
 ## 6. Thương hiệu khác đang bán

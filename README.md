@@ -4,7 +4,7 @@ Cập nhật: 08/12/2026.
 
 Repo này chứa toàn bộ quy trình, agent và công cụ để Claude tự viết bài blog và nội dung danh mục sản phẩm cho website **Đèn LED Nhà Xưởng HLB** (denlednhaxuongcaocap.com). Người dùng nạp nhóm từ khóa trên Bảng điều phối, các agent nghiên cứu SERP, lập outline, viết, tự chấm, tạo ảnh rồi đưa lên WordPress ở dạng **bản nháp**. Không có bài nào được đăng công khai tự động.
 
-HLB là đơn vị trung gian phân phối đèn LED nhà xưởng của nhiều thương hiệu: HALEDCO, Rạng Đông, Philips, Điện Quang và các hãng khác. Không viết "HLB sản xuất". Từ 11/11/2026 không còn khái niệm "dòng cao cấp": các dòng BUFO1-4, B1-B11, B8 DX gọi theo tên dòng, không gán hãng (PR #50). Thông tin công ty, liên hệ, bảo hành, đổi trả, giao hàng chỉ ghi ở `2_Knowledge_Du_lieu_tham_chieu_HLB.md` mục 1, 1.1.
+HLB là đơn vị trung gian phân phối đèn LED nhà xưởng của nhiều thương hiệu: HALEDCO, Rạng Đông, Philips, Điện Quang và các hãng khác. Không viết "HLB sản xuất". Từ 11/11/2026 không còn khái niệm "dòng cao cấp": các dòng BUFO1-4, B1-B11, B8 DX gọi theo tên dòng; từ 08/12/2026 các model chỉ có tên dòng là đèn HLB phân phối, lắp ráp tại nhà máy HALEDCO (Knowledge mục 1). Thông tin công ty, liên hệ, bảo hành, đổi trả, giao hàng chỉ ghi ở `2_Knowledge_Du_lieu_tham_chieu_HLB.md` mục 1, 1.1.
 
 ## Đọc gì trước
 

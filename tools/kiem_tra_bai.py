@@ -106,10 +106,10 @@ BRAND_ROLE = {
 }
 
 # HALEDCO la don vi san xuat va phan phoi (nhac lai 26/10/2026): "den do HALEDCO san xuat" la dung.
-# 11/11/2026: bo khai niem "dong cao cap"; BUFO, B-series, B8 DX goi theo ten dong, khong gan hang.
+# 11/11/2026: bo khai niem "dong cao cap". 08/12/2026: model chi co ten dong la den HLB phan phoi, lap rap tai nha may HALEDCO.
 BRAND_ROLE_WARN = {
     r"\bdòng\s+(đèn\s+)?(led\s+)?(nhà xưởng\s+)?cao cấp":
-        "không dùng \"dòng cao cấp\" (người dùng chốt 11/11/2026): gọi theo tên dòng BUFO, B-series, B8 DX, không gán hãng sản xuất",
+        "không dùng \"dòng cao cấp\" (người dùng chốt 11/11/2026): gọi theo tên dòng BUFO, B-series, B8 DX (HLB phân phối, lắp ráp tại nhà máy HALEDCO)",
 }
 
 # Thuat ngu thong nhat (Knowledge muc 7)
