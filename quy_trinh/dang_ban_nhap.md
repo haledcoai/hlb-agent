@@ -7,3 +7,4 @@
 - **Không tự chạy `tools/phieu_duyet.py ghi`.** Phiếu chỉ do agent đánh giá (`danh-gia-noi-dung` hoặc `danh-gia-danh-muc`) ghi sau khi chấm. Khi bị hook chặn, chạy lại vòng duyệt, không tìm cách vượt hook.
 - Lệnh đăng cũng bị chặn khi phần B còn quá 5 chỗ `[CẦN BỔ SUNG]` (người dùng chốt 26/10/2026): gửi người dùng danh sách dữ liệu cần bổ sung thay vì đăng.
 - `wp_draft.py --post` tự kiểm tra phiếu như hook (phiên cloud không nạp hook). Người dùng muốn đăng khi bài chưa đạt 95 thì người dùng tự chạy lệnh trong terminal của họ, thêm `--bo-qua-phieu`. Agent không bao giờ dùng cờ này.
+- **Bản nháp chỉ có nội dung bài (người dùng chốt 08/12/2026):** `wp_draft.py` không còn chèn khối "GHI CHÚ BIÊN TẬP" (loại bài, bảng SEO, phần C) ở đầu bản nháp, không chèn chỗ `[ẢNH]` còn thiếu. SEO title, meta, focus keyword vẫn điền vào Rank Math; phần C xem ở file bài và Bảng điều phối. Tiêu đề nháp vẫn có tiền tố `[MỚI]` hoặc `[CẬP NHẬT #id]` để biết cách đăng.

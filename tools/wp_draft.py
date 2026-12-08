@@ -239,7 +239,9 @@ def mark_images(body_lines, images):
     out = []
     for line in body_lines:
         m = IMAGE_LINE.match(line.strip())
-        out.append("@@ANH:%s@@" % m.group(1) if m and m.group(1) in images else line)
+        if m and m.group(1) not in images:
+            continue  # 08/12/2026: cho anh con thieu khong dua vao ban nhap (chi giu noi dung bai), script in danh sach thieu
+        out.append("@@ANH:%s@@" % m.group(1) if m else line)
     return out
 
 
@@ -321,6 +323,13 @@ def note_missing(content, missing):
 # ---------- Ghep noi dung ban nhap ----------
 
 def build(seo, title, body_lines, notes_lines, mode, original):
+    """Noi dung ban nhap chi gom phan B (nguoi dung chot 08/12/2026: bo khoi ghi chu bien tap phia tren,
+    chi giu noi dung bai dang). SEO title, meta, focus keyword da dien vao Rank Math; phan C o file bai va Bang dieu phoi."""
+    return md_to_html(body_lines)
+
+
+def build_co_ghi_chu(seo, title, body_lines, notes_lines, mode, original):
+    """Ban cu (truoc 08/12/2026): them khoi GHI CHU BIEN TAP o dau ban nhap. Khong con dung."""
     rows = [
         ("Focus keyword", seo.get("Focus keyword", "")),
         ("SEO title", seo.get("SEO title", "")),
@@ -420,7 +429,8 @@ def main():
         draft_title = "[MỚI] " + title
         draft_slug = slug
 
-    content = note_missing(build(seo, title, body, notes, mode, original), missing)
+    # 08/12/2026: khong chen ghi chu anh thieu vao ban nhap; cho [ANH] thieu da bi bo khi in (xem in ra man hinh)
+    content = build(seo, title, body, notes, mode, original)
     preview = os.path.splitext(args.article)[0] + ".preview.html"
     preview_dir = os.path.dirname(os.path.abspath(preview))
 
@@ -439,7 +449,7 @@ def main():
     if all_images:
         print("Anh: chen %d anh tu %s" % (len(images), os.path.relpath(manifest_path(args.article), ROOT)))
     if missing:
-        print("Anh con thieu hoac sai chuan (giu cho [ANH], ghi vao ghi chu bien tap):", ", ".join(missing))
+        print("Anh con thieu hoac sai chuan (khong dua vao ban nhap, can bo sung roi chay lai):", ", ".join(missing))
 
     if not args.post:
         print("Chua gui len website. Them --post de tao ban nhap.")
