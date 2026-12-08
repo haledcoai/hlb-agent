@@ -72,7 +72,11 @@ Không ghi danh sách cố định ở đây vì website đổi thường xuyên
 
 ### 2.2 Danh mục con theo thương hiệu
 - Thương hiệu HLB đang bán: HALEDCO, Philips, Rạng Đông, Điện Quang, và các dòng BUFO, B-series, B8 DX (nhiều hãng).
-- Sản phẩm HALEDCO trên website đã đổi tên, không trang nào ghi hãng HALEDCO (CSV và `loc_san_pham.py` lọc "haledco" ra 0 dòng). Viết về một sản phẩm thì lấy đúng tên và nội dung website HLB ghi cho sản phẩm đó, không tự gán hay hỏi lại hãng (người dùng chốt 08/12/2026).
+- **Model HLB và model HALEDCO là hai nguồn riêng (người dùng chốt 08/12/2026):**
+  - Sản phẩm trên website HLB mang mã model riêng, không trang nào ghi hãng HALEDCO (`loc_san_pham.py` lọc "haledco" ra 0 dòng). Chỉ dùng chúng khi viết về sản phẩm HLB, lấy đúng tên và thông số website HLB ghi, không gán hãng, không hỏi lại.
+  - Cần đưa sản phẩm HALEDCO vào bài thì lấy tên model, thông số, thông tin trên haledco.com.
+  - Bài liệt kê, so sánh nhiều model (ví dụ "Top 9 mẫu đèn nhà xưởng 100W") có cả model HLB và model HALEDCO: mỗi model lấy thông số trên website của chính nó (HLB: denlednhaxuongcaocap.com, HALEDCO: haledco.com), không trộn số giữa hai nguồn.
+  - haledco.com chỉ là nguồn tra cứu: quy tắc cốt lõi 3 vẫn giữ, trong bài không link, không nhắc tên website haledco.com, phần C ghi nguồn đã tra.
 - Một số mức công suất có danh mục con `/den-led-nha-xuong-[công suất]w/[hãng]-[công suất]w/`, `[hãng]` là `cao-cap`, `philips`, `rang-dong`, `dien-quang`. Chỉ dùng sau khi đã mở được trang.
 
 ### 2.3 Model đang bán

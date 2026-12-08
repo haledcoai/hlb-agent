@@ -79,8 +79,8 @@ def main():
         print("CẢNH BÁO: HLB không bán đèn chống cháy nổ, các dòng dưới là đèn nhà xưởng thường. "
               "Thông tin đèn chống cháy nổ tự nghiên cứu nguồn bên ngoài (Knowledge mục 4).")
     if "haledco" in q:
-        print("LƯU Ý: sản phẩm HALEDCO trên website đã đổi tên, không dòng nào ghi hãng HALEDCO. "
-              "Lấy đúng tên, nội dung website ghi (Knowledge mục 2.2).")
+        print("LƯU Ý: CSV chỉ có model HLB (mã riêng, không ghi hãng HALEDCO). Model HALEDCO tra trên "
+              "haledco.com, không link, không nhắc website đó trong bài (Knowledge mục 2.2).")
     if not dk:
         print("CẢNH BÁO: từ khóa không có công suất, hãng hay tên dòng để lọc, in tất cả dòng.")
     if not kq:
