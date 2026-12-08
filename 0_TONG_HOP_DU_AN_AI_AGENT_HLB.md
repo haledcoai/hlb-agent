@@ -58,8 +58,6 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 
 ## 5. Việc còn dở của Agent (chi tiết tra cứu)
 
-**Agent Danh mục:** đã chạy với danh mục thật (đèn LED nhà xưởng 150W ĐẠT 99, Trang nháp 8548). Khối trên lưới sản phẩm nằm ở trường riêng của theme, REST chưa mở: cần tên trường (hoặc nhờ người làm web mở `show_in_rest`) để ghi `khoi_tren_meta` vào `danh_muc/cau_hinh.json`. Chưa có thì người dùng dán tay.
-
 **Bài cách chọn đèn LED nhà xưởng (nháp 8514, bài gốc 2323):** ĐẠT 98 ngày 08/12/2026, đã tự tra thay 5 placeholder, nháp đã cập nhật. Còn: sơ đồ lưới cần vẽ lại 5 x 7 = 35 đèn (MF đổi 0,7 ngày 08/12); ảnh toàn cảnh công trình thật chờ người dùng cung cấp. Bài chưa có file outline lưu nên `kiem_tra_bai.py` chưa so heading và đoạn trùng bài top.
 
 **Agent đánh giá:** câu hỏi tách tiêu chí ở mục 9.
@@ -141,5 +139,4 @@ Trạng thái từng từ khóa và bài: Bảng điều phối HLB (https://cla
 - **Tách tiêu chí chấm có điểm riêng (đã đủ 8 bài chấm theo v3):** checklist đã có mục nhưng chưa có điểm riêng cho: so với bài top SERP (E3, D10), chất lượng ảnh (S7), đoạn trả lời nhanh và FAQ đứng riêng vẫn hiểu (I3, S8), độ mới của giá và thông số. Tách thì tăng phiên bản thang chấm (v4).
 - **Bài 8514:** duyệt bản nháp 8514 trong wp-admin, chép sang bài gốc 2323 (đang công khai với tiêu đề cũ), đặt ảnh đại diện Media 8520 cho 2323, xóa các mục cũ đã bỏ khỏi bài và đặt chuyển hướng nếu có anchor trỏ vào, rồi chuyển nháp 8514 vào thùng rác. Cung cấp ảnh công trình thật cho ảnh toàn cảnh nếu có.
 - **Bảng hỏi thông tin cố định (file 3):** nhóm 1-3 đã trả lời đủ (08/12/2026); nhóm 4-8 chưa trả lời.
-- **Agent Danh mục:** tên trường khối trên lưới sản phẩm (mục 5); có viết nội dung cho danh mục con theo hãng (Philips 150W...) không.
 - **Website:** các phát hiện ở mục 6.
