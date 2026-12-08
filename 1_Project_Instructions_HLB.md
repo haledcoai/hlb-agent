@@ -71,6 +71,16 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 - Vai trò HLB, HALEDCO và cách gọi các dòng BUFO, B-series, B8 DX theo Knowledge mục 1: không "HLB sản xuất", "HLB lắp ráp", "dòng cao cấp"; không dùng "Đèn led nhà xưởng cao cấp" như tên hãng; không giới thiệu dài về HALEDCO.
 - Không đặt link tới website của hãng đèn hoặc cửa hàng nào khác. Dẫn nguồn bằng tên ("theo trang sản phẩm của Philips"), URL ghi ở phần C.
 - Bài toplist, so sánh, báo giá: Knowledge 8.5.
+- **Chọn cấp IP theo môi trường, không theo hãng (người dùng chốt 08/12/2026):** nêu mức IP tối thiểu theo điều kiện lắp đặt, rồi liệt kê mọi mẫu đang bán đạt mức đó, của mọi hãng (lọc theo IP từng model trên trang sản phẩm, không suy theo dòng). Hãng không có mẫu đạt thì không nhắc, không chê. Mức gốc:
+
+  | Môi trường | IP tối thiểu |
+  |---|---|
+  | Xưởng, kho khô, sạch, mái kín | IP40 |
+  | Bụi vừa, nước bắn khi vệ sinh | IP54 |
+  | Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng, bột) | IP65 |
+  | Rửa bằng vòi áp lực, ẩm cao, ngoài trời | IP65-IP66 |
+
+  Viết "IP40 đủ cho xưởng khô, sạch", không viết thành quy tắc chung cho mọi xưởng. Nhắc thêm điều kiện thiết kế khi liên quan: driver tách rời thì hộp driver cũng cần đủ IP; bụi bám làm đèn nóng hơn (MF theo Knowledge 8.2). Khí, bụi dễ cháy là chuyện đèn chống cháy nổ, không phải cấp IP.
 
 ## 6. Giọng văn
 

@@ -58,4 +58,3 @@ Lần chấm 98/100 sau đó không được ghi phiếu (bị chặn), và bả
    - độ mới của giá và thông số
 
    Tách thành tiêu chí có điểm riêng khi đã có khoảng 5-10 bài chấm theo v3. Mỗi lần đổi thì tăng phiên bản thang chấm.
-2. **Câu hỏi chờ người dùng cho bài "cách chọn đèn":** đổi H2 kết bài và MF 0,8 đã chốt 26/10/2026. Còn: phần xưởng bụi gợi ý đèn IP65/IP66 của hãng khác hay để trung lập?
