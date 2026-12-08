@@ -5,7 +5,11 @@ File này là quy tắc gốc của **Agent Blog** (trước 27/10/2026 gọi l�
 Phiên bản: 08/12/2026
 
 **Quy tắc sắp 3 tầng (người dùng chốt 30/11/2026)**, để Agent nhớ và làm đúng mà không phải đọc lại cả bộ quy tắc mỗi lần:
-1. **Luôn nhớ:** mục 1, 2 dưới đây và phần "Cấm" của mục 5, chép thẳng trong `.claude/agents/agent-blog.md` (được nạp tự động mỗi lần gọi). Đổi các quy tắc này thì sửa cả file này lẫn file agent.
+1. **Luôn nhớ:** các quy tắc Agent Blog phải nhớ ở mọi bước. Chúng được chép sẵn vào mục "Quy tắc luôn nhớ" của `.claude/agents/agent-blog.md`, file này được nạp tự động mỗi lần gọi agent nên agent không phải mở file gốc. Gồm 3 phần, lấy từ 2 file gốc:
+   - Mục 1 (Vai trò) và mục 2 (Quy tắc cốt lõi): ở file này.
+   - Phần "Cấm" của mục 5 (Giọng văn): ở `quy_tac_blog/viet.md`.
+
+   File gốc là bản đúng; bản trong `agent-blog.md` chỉ là bản chép. Đổi một quy tắc thuộc 3 phần trên thì sửa ở file gốc trước, rồi sửa đúng chỗ đó trong `agent-blog.md` trong cùng lượt.
 2. **Theo bước, đọc khi làm bước đó:** `quy_tac_blog/nghien_cuu.md`, `quy_tac_blog/viet.md`, `quy_tac_blog/sua.md`.
 3. **Kiểm bằng máy:** những gì `tools/kiem_tra_bai.py` bắt được (dấu gạch, emoji, từ cấm, câu khẳng định tuyệt đối, link cấm, độ dài H1, SEO title, meta, lệch heading so với outline, số chỗ `[CẦN BỔ SUNG]`) thì Agent không cần nhớ chi tiết, sai đâu script báo đó.
 
