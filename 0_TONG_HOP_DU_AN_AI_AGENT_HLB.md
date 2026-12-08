@@ -117,6 +117,7 @@ python tools/wp_draft.py Bai_cach-chon-den-led-nha-xuong.md --update 2323 --post
 
 ## 8. Lịch sử thay đổi quy tắc (chuyển từ CLAUDE.md 04/11/2026)
 
+- **Cho dùng lại cụm kết bài, câu dẫn H2 (08/12/2026, người dùng chốt):** "Tóm lại", "Nhìn chung", "Như vậy có thể thấy", "Hy vọng bài viết đã giúp bạn", "Đừng ngần ngại liên hệ", "Hãy cùng tìm hiểu (ở phần tiếp theo)", "Vậy ... là gì? Cùng xem ngay" bỏ khỏi danh sách cấm (Knowledge 8.4, viet.md, quy_tac_cham, checklist S9, agent-blog, kiem_tra_bai.py).
 - **Thu gọn file Knowledge (08/12/2026, người dùng chốt):** 490 còn 376 dòng. Bỏ danh sách cũ 21/10 (danh mục, model, bài Tư vấn) thay bằng lệnh tra (`danh_muc.py tim`, `loc_san_pham.py`, API bài viết); bỏ ý lặp (bảo hành Philips, dịch vụ); 8.5, 8.6 trỏ về `viet.md`; 9.5 chỉ giữ cách đặt `[ẢNH]` (kích thước, chú thích ở `quy_trinh/anh.md`); bỏ ghi chú ngày chốt trong file (lịch sử ở mục này). Giữ nguyên số mục. Cùng ngày: "tiết kiệm 70% điện" được ghi khi kèm mốc so sánh.
 - **Bản nháp chỉ giữ nội dung bài (08/12/2026, người dùng chốt):** bỏ khối ghi chú biên tập và chỗ ảnh thiếu ở đầu bản nháp WordPress (wp_draft.py, ghi ở quy_trinh/dang_ban_nhap.md). Rà soát, sửa 8 bài cũ theo quy tắc 07/12.
 

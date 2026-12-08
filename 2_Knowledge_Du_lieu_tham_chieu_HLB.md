@@ -260,11 +260,11 @@ Tiền điện = công suất (kW) x số giờ dùng mỗi ngày x số ngày x
 ### 8.4 Cụm văn mẫu kiểu AI cần tránh
 
 **Không dùng:**
-- Mở bài: "Trong thời đại công nghệ phát triển", "Ngày nay", "Hiện nay, ... ngày càng phổ biến", "... không còn xa lạ", "Bạn đang băn khoăn", "Hãy cùng tìm hiểu", "Bài viết dưới đây sẽ giúp bạn", "Trong bài viết này".
+- Mở bài: "Trong thời đại công nghệ phát triển", "Ngày nay", "Hiện nay, ... ngày càng phổ biến", "... không còn xa lạ", "Bạn đang băn khoăn", "Bài viết dưới đây sẽ giúp bạn", "Trong bài viết này".
 - Thân bài: "đóng vai trò quan trọng", "không thể phủ nhận", "có thể nói", "đáng chú ý là", "một cách hiệu quả", "đáp ứng mọi nhu cầu", "giải pháp tối ưu", "lựa chọn hàng đầu", "mang lại hiệu quả vượt trội", "nâng tầm", "trải nghiệm tuyệt vời", "xu hướng tất yếu", "chìa khóa", "bí quyết", "khám phá", "tất tần tật".
-- Kết bài: "Tóm lại", "Nhìn chung", "Như vậy có thể thấy", "Hy vọng bài viết đã giúp bạn", "Đừng ngần ngại liên hệ". Kết bài vẫn tóm tắt, đánh giá cả bài, nhưng vào thẳng các điểm chính.
-- Câu kết mỗi H2 dẫn sang H2 sau phải có thông tin, không dùng "Hãy cùng tìm hiểu ở phần tiếp theo", "Vậy ... là gì? Cùng xem ngay".
 - Từ tuyệt đối, câu nối giới hạn số lần: `quy_tac_blog/viet.md` mục 5, "Cấm".
+
+**Được dùng (người dùng chốt 08/12/2026):** cụm mở kết bài ("Tóm lại", "Nhìn chung", "Như vậy có thể thấy"), câu cuối kết bài ("Hy vọng bài viết đã giúp bạn", "Đừng ngần ngại liên hệ") và câu dẫn sang H2 sau ("Hãy cùng tìm hiểu ở phần tiếp theo", "Vậy ... là gì? Cùng xem ngay"). Kết bài vẫn phải tóm tắt, đánh giá cả bài; câu kết H2 vẫn chốt ý của phần đó.
 
 **Thay bằng:** vào thẳng ý, nêu số liệu hoặc tình huống cụ thể. Ví dụ:
 - Thay "Đèn LED nhà xưởng đóng vai trò quan trọng trong sản xuất" bằng "Xưởng thiếu sáng làm công nhân dễ thao tác sai và mỏi mắt khi làm ca đêm."

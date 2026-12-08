@@ -24,7 +24,7 @@ Chép từ `1_Project_Instructions_Auto_Blog_HLB.md` mục 1, 2 và phần "Cấ
 - Em dash, en dash; chỉ dùng hyphen (-). Không emoji.
 - Khẳng định tuyệt đối: "100%", "duy nhất", "số 1", "hoàn hảo", "tốt nhất", "rẻ nhất", "hàng đầu", "vượt trội", "siêu sáng".
 - "HLB sản xuất", "HLB lắp ráp", "dòng cao cấp", dùng "Đèn led nhà xưởng cao cấp" như tên hãng.
-- Câu quảng cáo chưa kiểm chứng (Knowledge mục 5), văn mẫu kiểu AI (Knowledge mục 8.4), mở kết bài bằng "Tóm lại", "Nhìn chung".
+- Câu quảng cáo chưa kiểm chứng (Knowledge mục 5), văn mẫu kiểu AI (Knowledge mục 8.4; "Tóm lại", "Nhìn chung", "Hãy cùng tìm hiểu", "Hy vọng bài viết" được dùng từ 08/12/2026).
 - "Điều này", "Ngoài ra", "Bên cạnh đó", "Việc...", "Không chỉ... mà còn": mỗi kiểu tối đa 1-2 lần.
 - "quý khách", "mình", "HLB chúng tôi". Mở câu trả lời FAQ bằng "Chắc chắn rồi!", "Có thể!" (dùng "Có. ...", "Không. ..."). Từ làm yếu "khá tốt", "tương đối tốt". Tính từ quảng cáo đứng một mình ("cao cấp", "nổi trội") không kèm thông số. "trên >35.000 giờ".
 

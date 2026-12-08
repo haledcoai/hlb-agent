@@ -63,12 +63,11 @@ ABSOLUTE = ["100%", "duy nhất", r"số 1(?![\d.,])", "hoàn hảo", "tốt nh�
 # Cum van mau kieu AI (Knowledge 8.4)
 AI_PHRASES = [
     "trong thời đại công nghệ", r"(^|[.!?]\s+)ngày nay", r"hiện nay,.*ngày càng phổ biến",
-    "không còn xa lạ", "bạn đang băn khoăn", "hãy cùng tìm hiểu", "bài viết dưới đây sẽ giúp",
+    "không còn xa lạ", "bạn đang băn khoăn", "bài viết dưới đây sẽ giúp",
     "trong bài viết này", "đóng vai trò quan trọng", "không thể phủ nhận", "có thể nói",
     "đáng chú ý là", "một cách hiệu quả", "đáp ứng mọi nhu cầu", "giải pháp tối ưu",
     "lựa chọn hàng đầu", "nâng tầm", "trải nghiệm tuyệt vời", "xu hướng tất yếu", "chìa khóa",
-    "bí quyết", "khám phá", "tất tần tật", r"(^|[.!?]\s+)tóm lại", r"(^|[.!?]\s+)nhìn chung",
-    "như vậy có thể thấy", "hy vọng bài viết", "đừng ngần ngại",
+    "bí quyết", "khám phá", "tất tần tật",
 ]
 
 # Bo giong van 01/12/2026 (quy_tac_blog/viet.md muc 5): LOI chan dang, CANH BAO de agent cham xem ngu canh

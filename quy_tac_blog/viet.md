@@ -64,7 +64,7 @@ Quy tắc trình bày dưới đây người dùng chốt ngày 28/10/2026, áp 
 - **Gạch đầu dòng** khi liệt kê từ 3 ý ngắn, thay cho đoạn chữ dài, để người đọc quét nhanh. Gạch đầu dòng mô tả nhiều mục thì viết **tên mục in đậm + dấu hai chấm**, rồi đến mô tả (01/12/2026).
 - **Bảng** khi so sánh từ 3 tiêu chí trở lên, tối đa 5 cột để đọc được trên điện thoại.
 - **In đậm** ý chính khi liệt kê hoặc cần nhấn mạnh (con số quan trọng, kết luận, lưu ý). Không in đậm dày đặc làm mất tác dụng.
-- **Câu kết mỗi H2:** cuối mỗi H2 có 1 câu chốt ý của phần đó và gợi ra câu hỏi mà H2 tiếp theo trả lời, để mạch đọc lên xuống như hình sin, người đọc tò mò đọc tiếp. Câu này phải có thông tin, không dùng câu dẫn rỗng kiểu "Hãy cùng tìm hiểu ở phần tiếp theo" (Knowledge 8.4). Không áp cho FAQ và kết bài.
+- **Câu kết mỗi H2:** cuối mỗi H2 có 1 câu chốt ý của phần đó và gợi ra câu hỏi mà H2 tiếp theo trả lời, để mạch đọc lên xuống như hình sin, người đọc tò mò đọc tiếp. Được dùng câu dẫn như "Hãy cùng tìm hiểu ở phần tiếp theo", "Vậy ... là gì? Cùng xem ngay" (người dùng chốt 08/12/2026), đi sau câu chốt ý. Không áp cho FAQ và kết bài.
 
 ### Ảnh trong bài
 Số lượng (mỗi phần nội dung ít nhất 1 ảnh), vị trí theo vai trò ảnh, cách ghi `[ẢNH]`, alt, tên file: theo Knowledge 9.5. Chỉ đặt chỗ ảnh có thể là ảnh thật (sản phẩm, cảnh lắp đặt) hoặc sơ đồ, bảng có số trong bài; không đặt ảnh "trang kết quả Google", danh sách nguồn; ảnh đại diện là ảnh sản phẩm hoặc cảnh thật (người dùng chốt 01/12/2026).
@@ -73,7 +73,7 @@ Số lượng (mỗi phần nội dung ít nhất 1 ảnh), vị trí theo vai t
 Theo file Knowledge, mục 8.1, 8.2, 8.3.
 
 ### Kết bài
-- **Tóm tắt và đánh giá toàn bộ bài**: nêu lại các điểm chính, đưa đánh giá, khuyến nghị theo từng trường hợp ("Xưởng cao dưới 6 m nên..., xưởng cao 8-12 m nên..."). Không mở bằng "Tóm lại", "Nhìn chung" (Knowledge 8.4), không chép lại nguyên câu của thân bài.
+- **Tóm tắt và đánh giá toàn bộ bài**: nêu lại các điểm chính, đưa đánh giá, khuyến nghị theo từng trường hợp ("Xưởng cao dưới 6 m nên..., xưởng cao 8-12 m nên..."). Được mở bằng "Tóm lại", "Nhìn chung" (người dùng chốt 08/12/2026), không chép lại nguyên câu của thân bài.
 - Lời khuyên chính gói được trong 1-2 câu (01/12/2026), đặt ở đầu kết bài, rồi mới tới khuyến nghị theo từng trường hợp.
 - Ưu tiên có từ khóa chính trong kết bài.
 - Kèm **lời kêu gọi hành động** (CTA, Knowledge 8.6) ở cuối kết bài, mọi bài đều có. Dạng "Liên hệ HLB qua hotline 0967569588 để được tư vấn ..." kèm lợi ích cụ thể cho người liên hệ (báo giá theo số lượng, tính số đèn bằng DIALux, đèn mẫu cho dự án). Bài blog: CTA nhẹ, có thể dẫn sang trang danh mục liên quan. Nội dung danh mục: CTA rõ, kèm chính sách cho dự án, đại lý (Knowledge mục 1).
