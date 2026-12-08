@@ -12,3 +12,4 @@ metadata:
 - outline_len_bang.py --kiem: mục 7 cần 3-5 link nội bộ trong bài mới (7 link là LỖI).
 - Đèn chống nổ "0.6m": đa số trang là đại lý không ghi nhà sản xuất; Paragon BZD133 đại lý ghi 0m6 nhưng trang hãng 760 mm.
 - kiem_tra_bai.py báo LỖI khi bài nêu chữ "GS", "CE" (chứng nhận không có trong CSV): viết "một số nhãn chứng nhận không kèm số". Meta thiếu ký tự thì thêm từ gợi hành động.
+- python -I bỏ qua PYTHONIOENCODING: dùng `python -I -X utf8` khi in tiếng Việt. Trang sản phẩm B-series ghi cao lắp/khoảng cách ở mục "Cách lắp và khoảng cách lắp đèn" (curl + bỏ thẻ HTML là đọc được).
