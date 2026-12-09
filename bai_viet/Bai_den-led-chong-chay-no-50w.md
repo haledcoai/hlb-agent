@@ -55,15 +55,17 @@ Hasoco BAT95R1-50 và HALEDCO HLEP4-50W có số riêng của bản 50W cho cả
 
 Thông số theo công bố của hãng hoặc nhà phân phối, cập nhật tháng 12/2026; mốc bảo hành là của hãng, không phải của HLB.
 
+Với đèn 50W, bạn nên đọc nhãn Ex, cấp T và giấy chứng nhận trước, quang thông để sau. Chênh giữa 5.000 và 6.500 lm chỉ làm số đèn của kho nhỏ lệch khoảng một đèn (xem ví dụ tính bên dưới). Nhãn Ex sai nhóm khí thì không sửa được bằng cách thêm đèn.
+
 ### 1. Hodiled HO-CNEXP-50: máng chụp nhựa PC
 
 **Thông số chính:** công suất 50W, điện áp 220V, IP65, quang thông 5.000 lm.
 
 Nhiệt độ màu có ba mức 3000K, 4000K, 6000K. Tuổi thọ 30.000 giờ, bảo hành 24 tháng, xuất xứ Việt Nam.
 
-- **Ưu:** cấp IP65 chịu tia nước, đèn dùng được ngoài trời. Hãng khai báo Zone 1, Zone 2, nhóm khí IIA, IIB, IIC và cấp T1 đến T5.
-- **Lưu ý:** thân máng và chụp làm bằng nhựa PC, nên bạn xem giấy chứng nhận để biết kiểu bảo vệ. Dải T1-T5 không gồm T6, nên khu có chất tự cháy ở nhiệt độ thấp cần hỏi thêm.
-- **Hợp khu nào:** trạm xăng, tầng hầm, phòng sạch.
+Hodiled khai báo phạm vi rộng: Zone 1, Zone 2, nhóm khí IIA, IIB, IIC và cấp T1 đến T5. Dải T1-T5 không gồm T6, nên nơi có chất tự cháy ở nhiệt độ thấp, bạn hỏi hãng cấp T phù hợp trước khi đặt hàng.
+
+Thân máng và chụp làm bằng nhựa PC, nhẹ và gọn, lắp sát trần thấp được. Vì kiểu bảo vệ quyết định đèn có hợp khu của bạn không, bạn xem giấy chứng nhận để biết đèn dùng kiểu nào. Nhờ IP65 chịu tia nước, đèn dùng được ngoài trời; model này hợp trạm xăng, tầng hầm và phòng sạch.
 
 [ẢNH: Đèn chống cháy nổ Hodiled HO-CNEXP-50 dạng thân máng | alt: Đèn chống cháy nổ Hodiled HO-CNEXP-50 dạng thân máng | tên file: den-chong-chay-no-hodiled-ho-cnexp-50-than-mang.jpg]
 
@@ -73,9 +75,9 @@ Nhiệt độ màu có ba mức 3000K, 4000K, 6000K. Tuổi thọ 30.000 giờ, 
 
 Kích thước 250 x 195 x 130 mm, thân hợp kim nhôm sơn tĩnh điện, mặt kính cường lực. Nhiệt độ màu 3000K hoặc 6500K, Ra 83 (chỉ số hoàn màu), tuổi thọ chip LED trên 50.000 giờ.
 
-- **Ưu:** hợp chiếu một mặt như bồn chứa hay khu nạp. Nhờ IP65, đèn dùng được ngoài trời.
-- **Lưu ý:** điện áp 150-250V, dải hẹp hơn 85-265V của Hasoco, Lizuvi và HALEDCO, nên bạn đối chiếu với điện áp lưới của xưởng.
-- **Hợp khu nào:** cây xăng dầu, bồn chứa dầu, trạm biến áp, phòng hóa chất.
+Đây là đèn pha, chiếu một mặt, nên hợp những chỗ cần ánh sáng dồn về một hướng như bồn chứa dầu, khu nạp xăng dầu, trạm biến áp và phòng hóa chất. IP65 cho phép lắp ngoài trời.
+
+Điện áp 150-250V hẹp hơn dải 85-265V của Hasoco, Lizuvi và HALEDCO. Ở nơi điện lưới không ổn định, bạn đối chiếu với điện áp thực của xưởng trước khi chọn.
 
 [ẢNH: Đèn pha chống nổ Duhal DCN2050 | alt: Đèn pha chống nổ Duhal DCN2050 | tên file: den-pha-chong-no-duhal-dcn2050.jpg]
 
@@ -89,9 +91,9 @@ Về ánh sáng: hiệu suất phát quang từ 130 lm/W (lm/W là số lumen si
 
 Về chống nổ: nhãn "EX demb IIC T6 Gb" cho khí và "Ex tD A21 IP66 T80°C" cho bụi, áp dụng Zone 1, Zone 2, Zone 21, Zone 22. Zone là cách chia khu theo mức thường xuyên xuất hiện khí hoặc bụi cháy. Đèn còn có cấp chống ăn mòn WF2, nhiệt độ làm việc -20°C đến +135°C.
 
-- **Ưu:** nhãn ghi riêng cho khí và bụi, kèm cấp T6 và nhóm IIC.
-- **Lưu ý:** đèn nặng 3,6 kg, nên giá treo hoặc cột phải tính đủ tải. Nhãn Ex ghi riêng cho khí và bụi, bạn đối chiếu từng nhãn với loại chất trong khu.
-- **Hợp khu nào:** trạm xăng dầu, phòng hóa chất, bồn chứa dầu, trạm biến áp.
+Điểm đáng giá của model này là nhãn ghi riêng cho khí và bụi, kèm cấp T6 và nhóm IIC. Một model xét được cả khu có hơi dung môi lẫn khu có bụi cháy, nên bạn đỡ phải trộn nhiều loại đèn trong cùng kho.
+
+Đèn nặng 3,6 kg, nên giá treo hoặc cột phải tính đủ tải. Model hợp trạm xăng dầu, phòng hóa chất, bồn chứa dầu và trạm biến áp.
 
 [ẢNH: Đèn chống cháy nổ Hasoco BAT95R1-50 thân tròn kính bảo vệ | alt: Đèn chống cháy nổ Hasoco BAT95R1-50 thân tròn kính bảo vệ | tên file: den-chong-chay-no-hasoco-bat95r1-50-than-tron-kinh-bao-ve.jpg]
 
@@ -101,9 +103,9 @@ Về chống nổ: nhãn "EX demb IIC T6 Gb" cho khí và "Ex tD A21 IP66 T80°C
 
 Số chung của dòng gồm AC 85-265V, hiệu suất phát quang trên 100 lm/W và màu 3000K, 4000K hoặc 6000K. Cấp IP54-IP65, IK08 (mức chống va đập), tuổi thọ 50.000 giờ, bảo hành 24 tháng.
 
-- **Ưu:** kính cường lực có lưới thép bảo vệ, nguồn sáng dạng bulb thay được khi hỏng.
-- **Lưu ý:** chữ "Exd IIC T6 Gb hoặc tương đương" là mô tả chung cả dòng. Hãng cho biết thông số đổi theo lô và đề nghị liên hệ để lấy datasheet. Bóng 50W tỏa nhiệt nhiều hơn bóng 20W, nên cấp T của cả bộ phải được hãng xác nhận cho đúng công suất này.
-- **Hợp khu nào:** vị trí đã có chụp chống nổ đúng loại, sau khi hãng xác nhận bóng dùng được trong chụp đó.
+Đây là bóng đặt trong chụp, không phải đèn nguyên bộ. Cách chọn vì vậy đảo ngược so với sáu model còn lại: chọn chụp chống nổ trước, rồi hỏi hãng bóng nào dùng được trong chụp đó. Kính cường lực có lưới thép bảo vệ, và nguồn sáng dạng bulb thay được khi hỏng mà không phải tháo cả bộ.
+
+Chữ "Exd IIC T6 Gb hoặc tương đương" là mô tả chung cả dòng. Hãng cho biết thông số đổi theo lô và đề nghị liên hệ để lấy datasheet. Bóng 50W tỏa nhiệt nhiều hơn bóng 20W, nên cấp T của cả bộ phải được hãng xác nhận cho đúng công suất này. Vì vậy model hợp vị trí đã có chụp chống nổ đúng loại, sau khi hãng xác nhận.
 
 [ẢNH: Bóng bulb LED E27 Zalaa trong chụp chống nổ | alt: Bóng bulb LED E27 Zalaa đặt trong chụp chống nổ | tên file: bong-bulb-led-e27-zalaa-trong-chup-chong-no.jpg]
 
@@ -113,9 +115,9 @@ Số chung của dòng gồm AC 85-265V, hiệu suất phát quang trên 100 lm/
 
 Cả dải còn có IP66, AC 85-265V, Ra từ 85, tuổi thọ từ 50.000 giờ, bảo hành 24 tháng. Ký hiệu Ex là "Ex demb IIC T6 Gb" cho khí và "Ex tD A21 IP66 T80°C" cho bụi, vùng áp dụng Zone 1, 2, 21, 22.
 
-- **Ưu:** có nhiều bậc công suất cùng dòng nên dễ đổi lên hoặc xuống khi tính lại số đèn. Vỏ hợp kim nhôm sơn tĩnh điện, cấp chống ăn mòn WF2.
-- **Lưu ý:** khi tính số đèn, bạn lấy quang thông đúng bản 50W, không lấy cả dải 6.500-32.500 lm. Quang thông 6.500 lm của bản 50W tính từ hiệu suất 130 lm/W; bạn xin datasheet riêng của bản 50W.
-- **Hợp khu nào:** bồn chứa, khu nạp xăng dầu, trạm biến áp, khi cần chiếu một hướng.
+Lợi thế của dòng này là nhiều bậc công suất cùng kiểu đèn. Khi tính lại số đèn thấy 50W chưa vừa, bạn đổi lên 60W, 70W hoặc 100W mà không phải đổi kiểu đấu nối, giá treo hay nhãn Ex. Vỏ hợp kim nhôm sơn tĩnh điện, cấp chống ăn mòn WF2.
+
+Khi tính số đèn, bạn lấy quang thông đúng bản 50W, không lấy cả dải 6.500-32.500 lm. Quang thông 6.500 lm của bản 50W tính từ hiệu suất 130 lm/W; bạn xin datasheet riêng của bản 50W. Là đèn pha, model hợp bồn chứa, khu nạp xăng dầu và trạm biến áp, nơi cần chiếu một hướng.
 
 [ẢNH: Đèn pha chống cháy nổ BAT95T | alt: Đèn pha chống cháy nổ BAT95T | tên file: den-pha-chong-chay-no-bat95t.jpg]
 
@@ -125,9 +127,9 @@ Cả dải còn có IP66, AC 85-265V, Ra từ 85, tuổi thọ từ 50.000 giờ
 
 Kích thước Ø205 x H240 mm, thân hợp kim nhôm. Màu 3000K và 6500K, Ra trên 85, tuổi thọ tới 50.000 giờ, bảo hành ba năm.
 
-- **Ưu:** bảo hành ba năm, hãng nêu nơi dùng gồm xưởng gỗ, xưởng sơn, kho và phòng máy.
-- **Lưu ý:** hãng ghi "chỉ sử dụng trong nhà", nên dù IP65 bạn không đặt ngoài trời.
-- **Hợp khu nào:** kho và xưởng trong nhà có hơi hoặc bụi cháy.
+Hãng nêu nơi dùng gồm xưởng gỗ, xưởng sơn, kho và phòng máy, tức những khu có bụi hoặc hơi cháy trong nhà. Mốc bảo hành ba năm dài hơn mốc 24 tháng của Hodiled, Zalaa và Lizuvi, đáng cân nhắc khi bạn lắp số lượng lớn.
+
+Hãng ghi "chỉ sử dụng trong nhà", nên dù IP65 bạn không đặt ngoài trời.
 
 [ẢNH: Đèn công nghiệp chống nổ Duhal DCN0502 | alt: Đèn công nghiệp chống nổ Duhal DCN0502 | tên file: den-cong-nghiep-chong-no-duhal-dcn0502.jpg]
 
@@ -139,13 +141,13 @@ Ra trên 70, tuổi thọ 50.000-65.000 giờ, bảo hành 2 năm, nhiệt độ
 
 Ký hiệu Ex là "Ex d IIB T6 Gb", dùng cho Zone 1 và Zone 2. Nhóm IIB hợp khí nhóm IIA và IIB, không hợp khí nhóm IIC.
 
-- **Ưu:** quang thông và IP công bố ngang Hasoco BAT95R1-50, kèm Zone và cấp T6. Dạng highbay tròn chiếu xuống sàn nên phủ đều quanh đèn.
-- **Lưu ý:** Ra trên 70, thấp hơn Ra 83 của Duhal DCN2050 và Ra từ 85 của Hasoco BAT95R1-50. Khu cần phân biệt màu sắc kỹ thì xem model có Ra cao hơn.
-- **Hợp khu nào:** kho nhiên liệu, trạm xăng, nhà máy sơn và hóa chất, khi khí trong khu thuộc nhóm IIA hoặc IIB.
+Đèn highbay tròn chiếu xuống sàn nên ánh sáng phủ đều quanh đèn. Model hợp kho nhiên liệu, trạm xăng, nhà máy sơn và hóa chất, miễn là khí trong khu thuộc nhóm IIA hoặc IIB. Cấp T6 cho nhiệt độ bề mặt thấp nhất trong thang T, nên đèn hợp cả chất dễ tự cháy.
+
+Ra trên 70 thấp hơn Ra 83 của Duhal DCN2050 và Ra từ 85 của Hasoco BAT95R1-50. Khu cần phân biệt màu sắc kỹ, ví dụ phòng pha màu sơn, thì xem model có Ra cao hơn.
 
 [ẢNH: Đèn highbay tròn chống cháy nổ HALEDCO HLEP4-50W | alt: Đèn highbay tròn chống cháy nổ HALEDCO HLEP4-50W | tên file: den-highbay-tron-chong-chay-no-haledco-hlep4-50w.jpg]
 
-Trong bảy model, chỉ HALEDCO HLEP4-50W dừng ở nhóm IIB, nên bạn xác định nhóm khí của khu trước rồi mới chọn model.
+Sau bảy mục, bảy model chia hai nhóm theo nhãn: Hodiled, Hasoco, Lizuvi và Zalaa ghi tới nhóm IIC, HLEP4 dừng ở IIB. Bạn xác định nhóm khí của khu trước rồi mới chọn model.
 
 ## Chọn đèn LED chống cháy nổ 50W theo khu vực và nhu cầu
 
@@ -153,13 +155,11 @@ Khu lắp đèn chống nổ do phân loại vùng nguy hiểm quyết định, 
 
 ### Chọn theo dạng đèn
 
-Mỗi dạng đèn hợp một kiểu việc:
+Mỗi dạng đèn hợp một kiểu việc, và lý do nằm ở cách ánh sáng được dẫn ra.
 
-- **Highbay tròn treo trần (HALEDCO HLEP4-50W):** chiếu xuống sàn, phủ đều quanh đèn, hợp kho và buồng pha chế.
-- **Đèn pha (Duhal DCN2050, Lizuvi BAT95T):** bắt tường, cột hoặc giá, chỉnh hướng được, hợp bồn chứa và khu nạp xăng dầu. Khi lắp ngoài trời, bạn chọn model có IP65 hoặc IP66 và hạ góc chiếu để không chói vào tầm nhìn người vận hành.
-- **Thân máng nhựa PC (Hodiled HO-CNEXP-50):** hợp phòng nhỏ và tầng hầm, vì đèn dạng máng gọn, lắp sát trần thấp.
-- **Đèn công nghiệp dùng trong nhà (Duhal DCN0502):** chỉ lắp trong nhà.
-- **Bulb E27 trong chụp (Zalaa):** hợp khi cần thay nguồn sáng dễ, với bóng hãng cho phép.
+Highbay tròn treo trần như HALEDCO HLEP4-50W chiếu xuống sàn và phủ đều quanh đèn, nên hợp kho và buồng pha chế. Đèn pha như Duhal DCN2050 và Lizuvi BAT95T bắt tường, cột hoặc giá, chỉnh hướng được, nên hợp bồn chứa và khu nạp xăng dầu. Khi lắp ngoài trời, bạn chọn model có IP65 hoặc IP66 và hạ góc chiếu để ánh sáng không chói vào tầm nhìn người vận hành.
+
+Các dạng còn lại hẹp hơn. Thân máng nhựa PC của Hodiled gọn, lắp sát trần thấp, hợp phòng nhỏ và tầng hầm. Duhal DCN0502 chỉ lắp trong nhà. Bulb E27 của Zalaa chỉ hợp khi đã có chụp và hãng cho phép dùng bóng đó, đổi lại thay nguồn sáng dễ.
 
 Khu không có khí, hơi hay bụi cháy thì không cần đèn chống nổ, và bạn xem [đèn LED nhà xưởng 50W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-50w/) cho khu thường.
 
@@ -308,6 +308,8 @@ Một đèn 50W chạy 10 giờ mỗi ngày, 30 ngày dùng 0,05 kW x 10 x 30 = 
 **10. Sửa ngày 09/12/2026 theo góp ý người dùng:** chỉ trau chuốt câu chữ phần B. Bỏ tên website tham khảo, 7 dòng "Nguồn kiểm tra" và cụm "trên Google", "16 trang" (nguồn chi tiết giữ ở mục 2); rút mục lập danh sách còn tiêu chí chọn; sửa lời giải thích PF; thêm một câu chung về thông số theo công bố của hãng, cập nhật tháng 12/2026. Đổi chữ H1, SEO title, meta, excerpt và H2 "Top 7 ... đang lên Google" thành "Top 7 ... theo từng model". Không đổi thông số, phép tính, bảng, link, `[ẢNH]`.
 
 **10b. Sửa ngày 09/12/2026 theo báo cáo chấm vòng 1 (88/100):** sửa câu mâu thuẫn ở mục 40W/100W (bài so theo bản 50W, dùng 130 lm/W để ước tính); viết lại sapo, câu lập danh sách, câu giá, câu đầu H2 Top 7; thêm dòng "Thông số chính" đầu cả bảy mục Top 7, tách đoạn thông số Hasoco theo điện, ánh sáng, chống nổ; gộp "Điều cần nhớ" của Zalaa vào Lưu ý; ngắt câu dài (Zalaa, Lizuvi, HALEDCO, FAQ tiền điện); giải thích cd; bỏ câu lặp (nhóm IIB/IIC, "chốt vùng nguy hiểm", "xét 100W", "cần phần mềm", "hợp kho nhỏ" ở FAQ); chữa câu chốt sau mục 7 vì Hodiled cũng khai báo IIA, IIB, IIC; phần chọn theo trường hợp đổi thành gạch, thêm lý do. Không đổi heading, thông số, phép tính.
+
+**10c. Sửa ngày 09/12/2026 theo góp ý người dùng (bài nặng liệt kê):** viết lại phần mở H2 Top 7 và phần nhận định của cả bảy mục (thay các dòng Ưu / Lưu ý / Hợp khu nào bằng đoạn văn có lý giải: vì sao nhãn Ex, cấp T, điện áp, bảo hành, kiểu đèn quan trọng và hợp khu nào); viết lại H3 "Chọn theo dạng đèn" từ gạch đầu dòng thành văn; sửa câu kết H2 Top 7 (nêu đủ Hodiled, Hasoco, Lizuvi, Zalaa ghi tới IIC, HLEP4 dừng ở IIB); bỏ câu "đủ ba chỉ số" lặp ở mục 7 (giữ ở sau bảng so sánh). Giữ nguyên dòng "Thông số chính", số liệu, phép tính, bảng, link, `[ẢNH]`, heading. Câu "Mốc bảo hành ba năm dài hơn 24 tháng của Hodiled, Zalaa, Lizuvi" đối chiếu mục 1, 4, 5, 6 của chính bài; Hasoco cũng ba năm.
 
 **11. Bảng ý**
 
