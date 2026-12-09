@@ -231,7 +231,7 @@
       "ghi_chu_duoi_anh": "Ước tính để hình dung, vị trí chính xác cần tính bằng DIALux.",
       "mo_ta": "Sơ đồ bố trí 3 đèn 20W trong phòng 4 x 6 m",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8662,
       "dai_dien": false,
       "ghi_chu": "Sơ đồ vẽ bằng Python từ ví dụ trong bài (3 đèn 2.000 lm, MF 0,7, phòng 24 m2).",
       "prompt": "",
@@ -239,7 +239,11 @@
       "url_nguon": "",
       "kieu": "so-do",
       "ly_do_doi_ten": "",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-bo-tri-3-den-chong-no-20w-phong-4x6m.jpg",
+      "sha_da_tai": "a9b975ec7314917672b7d61f2f7f3d3daa4c0b6b34b79d7ea2f260afc821d664",
+      "chu_thich_da_ghi": "Mặt bằng ước lượng ba đèn 20W đặt đều theo chiều dài 6 m trong phòng 4 x 6 m, cách nhau 2 m"
     }
   ]
 }
