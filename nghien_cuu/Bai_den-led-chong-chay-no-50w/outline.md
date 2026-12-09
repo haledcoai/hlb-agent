@@ -1,9 +1,9 @@
-<!-- Lưu 2026-12-08T08:49; lý do: Người dùng chốt 07/12/2026: FAQ là H2 cuối bài; đổi câu FAQ trùng thân bài (08/12). Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-09T08:42; lý do: Người dùng góp ý 09/12/2026: bỏ 'trên Google', 'đang lên Google' khỏi H1, H2 khi trau chuốt bài. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
-# Top 7 đèn LED chống cháy nổ 50W trên Google và cách chọn
+# Top 7 đèn LED chống cháy nổ 50W: so sánh thông số và cách chọn
 ## Cách chúng tôi lập danh sách đèn LED chống cháy nổ 50W
 ## Bảng so sánh nhanh 7 đèn LED chống cháy nổ 50W
-## Top 7 đèn LED chống cháy nổ 50W đang lên Google
+## Top 7 đèn LED chống cháy nổ 50W theo từng model
 ### 1. Hodiled HO-CNEXP-50: máng chụp nhựa PC
 ### 2. Duhal DCN2050: đèn pha hợp kim nhôm
 ### 3. Hasoco BAT95R1-50: nhãn Ex cho cả khí và bụi

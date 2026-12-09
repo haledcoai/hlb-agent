@@ -3388,5 +3388,215 @@
   "bai": "den-chong-chay-no-40w",
   "vong": 1,
   "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D9 Hydro thuoc nhom IIC (dong 181) chua co trong tieu_chuan_da_kiem.csv, chua ghi nguon o phan C",
+  "ma": "L066",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 2,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "ten-file-anh-sai-dinh-dang",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S7 Ten file anh dong 159 con ghi lap-dung-lap-sai, lech voi alt da sua",
+  "ma": "L066",
+  "bai": "den-chong-chay-no-40w",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "sapo-mo-bang-dinh-nghia",
+  "muc": "nen_sua",
+  "tieu_chi": "intent",
+  "mo_ta": "I2 Sapo dong 18 mo bang dinh nghia (la loai den treo tran cao, vo chiu no)",
+  "ma": "L067",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D4 Chieu cao 200W: dong 22 va 352 tren 10 m, dong 288 la 8-12 m, vi du tran 8 m",
+  "ma": "L067",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 Gioi han chieu cao Athaco lap o dong 188,243,293,354; bang y thieu dong",
+  "ma": "L067",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "faq-mo-bang-co-khong",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G9 FAQ dong 406 mo bang Khong, dong 410 mo bang Co",
+  "ma": "L067",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G1 Dong 164 Benwei: Trang co muc bao hanh rieng. Ve thoi han, trang ghi 5 nam, roi",
+  "ma": "L067",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1: dòng 159 nói không có bản 100W cùng dòng, trái dòng 105 và 109 (BAT95T 50W-250W)",
+  "ma": "L068",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G5: câu 33-36 từ ở dòng 94, 105, 110, 132, 161, 189, 231, 251 cần ngắt",
+  "ma": "L068",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2: nhóm khí IIB/IIC, chốt vùng nguy hiểm, xét 100W, DIALux lặp nhiều H2",
+  "ma": "L068",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "ghi-chu-noi-bo-trong-than-bai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G1: câu thuyết minh cách làm bài ở dòng 17, 28, 30, 56, 145, 212 như hậu trường",
+  "ma": "L068",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G1: câu cụt, câu ghép gượng ở dòng 82, 119, 169, 187, 189, 206",
+  "ma": "L068",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "thuat-ngu-chua-giai-thich",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G3: FAQ trần cao 8 m dùng cd, cường độ giữa chùm chưa giải thích",
+  "ma": "L068",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-ket-h2-rong",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S12: câu chốt dòng 137 thiếu Hodiled, dòng 219 chỉ lặp ý dòng 141, 225",
+  "ma": "L068",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "eeat",
+  "mo_ta": "E1: dòng 163 chọn 40W hay 100W thiếu lý do, câu đưa ánh sáng xuống sàn mơ hồ",
+  "ma": "L068",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Chuyên môn và EEAT"
+ },
+ {
+  "nhan": "muc-toplist-khong-dong-deu",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T9: mục 4 có bullet Điều cần nhớ, mục 6 nói về trang nguồn, mục 3 dồn thông số",
+  "ma": "L068",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "sapo-cau-guong",
+  "muc": "nen_sua",
+  "tieu_chi": "intent",
+  "mo_ta": "I2: sapo dòng 17 có cụm trong bài này công bố gượng, câu Số thứ tự không phải xếp hạng cụt",
+  "ma": "L068",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 1,
+  "ten_tieu_chi": "Đáp ứng search intent"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D5 dòng 160: Hodiled máng gọn, lắp sát trần thấp, không có trong nguồn",
+  "ma": "L069",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 2,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 dòng 148 và 237 cùng dặn xác định nhóm khí trước khi chọn",
+  "ma": "L069",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "eeat",
+  "mo_ta": "E1 dòng 231 nối lỗi đấu nối với hộp đấu nối, không liền ý lỗi mở đèn khi còn điện",
+  "ma": "L069",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 2,
+  "ten_tieu_chi": "Chuyên môn và EEAT"
+ },
+ {
+  "nhan": "dong-tom-tat-lap-khuon",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G1 dòng Thông số chính lặp 7 lần, mục Zalaa và Lizuvi liệt kê số của cả dải",
+  "ma": "L069",
+  "bai": "den-led-chong-chay-no-50w",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
  }
 ]
