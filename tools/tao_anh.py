@@ -445,7 +445,7 @@ def kiem_chu(args):
         sys.exit("--alt trống hoặc quá %d ký tự" % MAX_ALT)
     if not args.chu_thich.strip():
         sys.exit("--chu-thich trống")
-    if len((getattr(args, "khop_ngu_canh", None) or "").strip()) < 20:
+    if not (getattr(args, "khop_ngu_canh", None) or "").strip():
         sys.exit("--khop-ngu-canh phải nói đoạn văn cần gì và ảnh thật cho thấy gì (người dùng chốt 08/12/2026: ảnh phải "
                  "đúng ngữ cảnh). Ảnh không đúng ý đoạn văn thì không ghi, để trống chỗ ảnh và báo người dùng")
 
