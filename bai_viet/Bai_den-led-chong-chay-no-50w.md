@@ -29,9 +29,9 @@ Danh sách gồm các model 50W có công bố ít nhất hai trong ba chỉ s�
 
 HLB chưa niêm yết đèn chống cháy nổ trên website, nên đây là tổng hợp thị trường, không phải danh sách hàng đang bán. Giá đèn chống nổ đổi theo model, số lượng và thời điểm, nên bài không niêm yết giá.
 
-Bảng dưới đây gom thông số của bảy model để bạn so nhanh trước khi đọc từng mục.
-
 [ẢNH: Ảnh ghép các mẫu đèn chống cháy nổ 50W thật gồm đèn pha, đèn tròn treo trần và bulb E27 trong chụp của các hãng trong bài | alt: Các mẫu đèn LED chống cháy nổ 50W gồm đèn pha, đèn tròn và bulb E27 trong chụp | tên file: anh-ghep-cac-mau-den-led-chong-chay-no-50w-pha-tron-bulb.jpg]
+
+Bảng dưới đây gom thông số của bảy model để bạn so nhanh trước khi đọc từng mục.
 
 ## Bảng so sánh nhanh 7 đèn LED chống cháy nổ 50W
 
@@ -55,7 +55,7 @@ Hasoco BAT95R1-50 và HALEDCO HLEP4-50W có số riêng của bản 50W cho cả
 
 Thông số theo công bố của hãng hoặc nhà phân phối, cập nhật tháng 12/2026; mốc bảo hành là của hãng, không phải của HLB.
 
-Với đèn 50W, bạn nên đọc nhãn Ex, cấp T và giấy chứng nhận trước, quang thông để sau. Chênh giữa 5.000 và 6.500 lm chỉ làm số đèn của kho nhỏ lệch khoảng một đèn (xem ví dụ tính bên dưới). Nhãn Ex sai nhóm khí thì không sửa được bằng cách thêm đèn.
+Chênh giữa 5.000 và 6.500 lm chỉ làm số đèn của kho nhỏ lệch khoảng một đèn (xem ví dụ tính bên dưới).
 
 ### 1. Hodiled HO-CNEXP-50: máng chụp nhựa PC
 
@@ -65,7 +65,7 @@ Nhiệt độ màu có ba mức 3000K, 4000K, 6000K. Tuổi thọ 30.000 giờ, 
 
 Hodiled khai báo phạm vi rộng: Zone 1, Zone 2, nhóm khí IIA, IIB, IIC và cấp T1 đến T5. Dải T1-T5 không gồm T6, nên nơi có chất tự cháy ở nhiệt độ thấp, bạn hỏi hãng cấp T phù hợp trước khi đặt hàng.
 
-Thân máng và chụp làm bằng nhựa PC, nhẹ và gọn, lắp sát trần thấp được. Vì kiểu bảo vệ quyết định đèn có hợp khu của bạn không, bạn xem giấy chứng nhận để biết đèn dùng kiểu nào. Nhờ IP65 chịu tia nước, đèn dùng được ngoài trời; model này hợp trạm xăng, tầng hầm và phòng sạch.
+Thân máng và chụp làm bằng nhựa PC, nhẹ và gọn, lắp sát trần thấp được. Vì kiểu bảo vệ quyết định đèn có hợp khu của bạn không, bạn xem giấy chứng nhận để biết đèn dùng kiểu nào. Nhờ IP65 chịu tia nước, đèn dùng được ngoài trời. Model hợp phòng nhỏ và tầng hầm cần đèn sát trần, sau khi hãng gửi giấy chứng nhận đúng model.
 
 [ẢNH: Đèn chống cháy nổ Hodiled HO-CNEXP-50 dạng thân máng | alt: Đèn chống cháy nổ Hodiled HO-CNEXP-50 dạng thân máng | tên file: den-chong-chay-no-hodiled-ho-cnexp-50-than-mang.jpg]
 
@@ -75,7 +75,7 @@ Thân máng và chụp làm bằng nhựa PC, nhẹ và gọn, lắp sát trần
 
 Kích thước 250 x 195 x 130 mm, thân hợp kim nhôm sơn tĩnh điện, mặt kính cường lực. Nhiệt độ màu 3000K hoặc 6500K, Ra 83 (chỉ số hoàn màu), tuổi thọ chip LED trên 50.000 giờ.
 
-Đây là đèn pha, chiếu một mặt, nên hợp những chỗ cần ánh sáng dồn về một hướng như bồn chứa dầu, khu nạp xăng dầu, trạm biến áp và phòng hóa chất. IP65 cho phép lắp ngoài trời.
+Đây là đèn pha chiếu một hướng, nên hợp chỗ cần ánh sáng dồn về một phía. IP65 cho phép lắp ngoài trời.
 
 Điện áp 150-250V hẹp hơn dải 85-265V của Hasoco, Lizuvi và HALEDCO. Ở nơi điện lưới không ổn định, bạn đối chiếu với điện áp thực của xưởng trước khi chọn.
 
@@ -117,8 +117,7 @@ Cả dải còn có IP66, AC 85-265V, Ra từ 85, tuổi thọ từ 50.000 giờ
 
 Lợi thế của dòng này là nhiều bậc công suất cùng kiểu đèn. Khi tính lại số đèn thấy 50W chưa vừa, bạn đổi lên 60W, 70W hoặc 100W mà không phải đổi kiểu đấu nối, giá treo hay nhãn Ex. Vỏ hợp kim nhôm sơn tĩnh điện, cấp chống ăn mòn WF2.
 
-Khi tính số đèn, bạn lấy quang thông đúng bản 50W, không lấy cả dải 6.500-32.500 lm. Quang thông 6.500 lm của bản 50W tính từ hiệu suất 130 lm/W; bạn xin datasheet riêng của bản 50W. Là đèn pha, model hợp bồn chứa, khu nạp xăng dầu và trạm biến áp, nơi cần chiếu một hướng.
-
+Khi tính số đèn, bạn lấy quang thông đúng bản 50W, không lấy cả dải 6.500-32.500 lm. Quang thông 6.500 lm của bản 50W tính từ hiệu suất 130 lm/W; bạn xin datasheet riêng của bản 50W.
 [ẢNH: Đèn pha chống cháy nổ BAT95T | alt: Đèn pha chống cháy nổ BAT95T | tên file: den-pha-chong-chay-no-bat95t.jpg]
 
 ### 6. Duhal DCN0502: đèn công nghiệp dùng trong nhà
@@ -147,7 +146,7 @@ Ra trên 70 thấp hơn Ra 83 của Duhal DCN2050 và Ra từ 85 của Hasoco BA
 
 [ẢNH: Đèn highbay tròn chống cháy nổ HALEDCO HLEP4-50W | alt: Đèn highbay tròn chống cháy nổ HALEDCO HLEP4-50W | tên file: den-highbay-tron-chong-chay-no-haledco-hlep4-50w.jpg]
 
-Sau bảy mục, bảy model chia hai nhóm theo nhãn: Hodiled, Hasoco, Lizuvi và Zalaa ghi tới nhóm IIC, HLEP4 dừng ở IIB. Bạn xác định nhóm khí của khu trước rồi mới chọn model.
+Sau bảy mục, bảy model chia hai nhóm theo nhãn: Hodiled, Hasoco, Lizuvi và Zalaa ghi tới nhóm IIC, HLEP4 dừng ở IIB.
 
 ## Chọn đèn LED chống cháy nổ 50W theo khu vực và nhu cầu
 
@@ -171,7 +170,7 @@ Bài so theo bản 50W nên không có số công bố riêng của bản 40W ha
 
 Giả định kho 8 x 12 m, 200 lux, UF 0,8 và MF 0,7 như ví dụ tính ở dưới. 40W cần 7 đèn (280W), 50W cần 6 đèn (300W) và 100W cần 3 đèn (300W). Lên công suất không làm tổng watt giảm, nhưng số đèn và số mối nối trong khu nguy hiểm giảm theo.
 
-Chọn 40W khi phòng nhỏ và chỉ cần khoảng 5.200 lm mỗi đèn (ước tính). Chọn 100W khi trần cao hoặc cần độ rọi cao, vì mỗi đèn khoảng 13.000 lm (ước tính) nên cần ít điểm đấu nối hơn trong khu nguy hiểm. Các trường hợp trần cao hơn được bàn kỹ ở bài [đèn LED highbay chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-chong-chay-no/).
+Chọn 40W khi phòng nhỏ: mỗi đèn 5.200 lm (ước tính) phủ khoảng 14,6 m² ở 200 lux, nên phòng khoảng 30 m² cần 2 đèn. Chọn 100W khi trần cao hoặc cần độ rọi cao, vì mỗi đèn khoảng 13.000 lm (ước tính). Các trường hợp trần cao hơn được bàn kỹ ở bài [đèn LED highbay chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-chong-chay-no/).
 
 [ẢNH: Bảng so sánh số đèn 40W, 50W và 100W cho kho 8 x 12 m ở 200 lux | alt: Bảng so sánh số đèn chống cháy nổ 40W, 50W và 100W cho kho 8 x 12 m | tên file: bang-so-sanh-so-den-chong-no-40w-50w-100w-kho-8x12m.jpg]
 
@@ -184,7 +183,7 @@ Nhãn đèn chống nổ theo bộ tiêu chuẩn IEC 60079, thường có dạng
 - **IIA, IIB, IIC:** nhóm khí, mức nguy hiểm tăng dần. Đèn IIC dùng được cho cả IIA và IIB, ngược lại thì không.
 - **T1 đến T6:** cấp nhiệt độ bề mặt tối đa. T4 là 135°C, T6 là 85°C.
 
-Cấp IP nói về bụi và nước, ví dụ IP65 của Duhal và IP66 của Hasoco. IP cao không cho biết vỏ chịu được vụ nổ bên trong. Phần tiêu chuẩn chi tiết nằm ở bài [tiêu chuẩn đèn chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/tieu-chuan-den-chong-chay-no/).
+Cấp IP nói về bụi và nước, ví dụ IP65 của Duhal và IP66 của Hasoco. IP cao không cho biết vỏ chịu được vụ nổ bên trong. Bạn chọn IP54 cho khu trong nhà bụi vừa, IP65 khi bụi nhiều hoặc có tia nước, IP66 cho ngoài trời hoặc nơi rửa áp lực. Phần tiêu chuẩn chi tiết nằm ở bài [tiêu chuẩn đèn chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/tieu-chuan-den-chong-chay-no/).
 
 Về giấy tờ, bạn cần chứng nhận chống nổ ghi đúng model và khớp nhãn Ex, cùng CO và CQ (chứng nhận xuất xứ và chứng nhận chất lượng của lô hàng). Chứng nhận hệ thống quản lý chất lượng hay môi trường của nhà máy không thay cho chứng nhận chống nổ.
 
@@ -215,20 +214,21 @@ Sáu đèn xếp được 2 hàng x 3 đèn, mỗi đèn cách nhau khoảng 4 m
 | 200 lux | 7 | 7 | 6 |
 | 300 lux | 11 | 10 | 8 |
 
-Nếu kho nhiều bụi và MF giảm còn 0,6, đèn 6.500 lm ở 200 lux cần 6,15 tức 7 đèn. Ở 300 lux bạn cần 8-11 đèn 50W (400-550W) với nhiều điểm đấu nối trong khu nguy hiểm, lúc đó nên tính lại bằng model 100W cụ thể. Số lượng và vị trí chính xác cần mô phỏng bằng phần mềm như DIALux theo mặt bằng thực tế.
+Nếu kho nhiều bụi và MF giảm còn 0,6, đèn 6.500 lm ở 200 lux cần 6,15 tức 7 đèn. Ở 300 lux bạn cần 8-11 đèn 50W (400-550W) với nhiều điểm đấu nối trong khu nguy hiểm. Số lượng và vị trí chính xác cần mô phỏng bằng phần mềm như DIALux theo mặt bằng thực tế.
 
 [ẢNH: Sơ đồ bố trí 6 đèn 50W xếp 2 hàng x 3 đèn trong kho 8 x 12 m | alt: Sơ đồ bố trí 6 đèn chống cháy nổ 50W trong kho 8 x 12 m | tên file: so-do-bo-tri-6-den-chong-no-50w-kho-8x12m.jpg]
 
 ### Lỗi hay gặp khi mua và lắp
 
-Khi thi công, hai lỗi sau hay gặp nhất:
+Ba lỗi sau hay gặp nhất:
 
 - **Đấu nối hở.** Mối nối dây phải nằm trong hộp đấu nối đúng loại, đầu vào dây là loại chống nổ, lắp kín.
 - **Mở đèn khi còn điện.** Phải ngắt nguồn và theo hướng dẫn của hãng trước khi mở nắp.
+- **Đổi dung môi mà giữ nguyên đèn.** Kho lắp đèn T4 (bề mặt tối đa 135°C) rồi chuyển sang dung môi tự cháy ở nhiệt độ thấp hơn. Mỗi lần đổi chất, bạn đối chiếu lại cấp T và nhóm khí với cán bộ an toàn trước khi nhập đèn.
 
 Lưu ý an toàn: việc đấu nối và bảo trì nên do thợ điện có kinh nghiệm khu nguy hiểm làm. Khi lắp trên cao, bạn cần giàn giáo hoặc xe nâng người và dây an toàn, không đứng trên thang dựa tạm.
 
-Hai lỗi này tránh được khi chọn hộp đấu nối và đầu cáp chống nổ cùng lúc với đèn.
+Hai lỗi đầu tránh được khi chọn hộp đấu nối và đầu cáp chống nổ cùng lúc với đèn.
 
 [ẢNH: Đầu cáp chống nổ gắn trên thân đèn 50W | alt: Đầu cáp chống nổ gắn trên thân đèn chống cháy nổ 50W | tên file: dau-cap-chong-no-gan-tren-than-den-50w.jpg]
 
@@ -251,13 +251,13 @@ Bạn gửi cho HLB loại khu vực (khí, hơi dung môi hay bụi), kích th�
 
 ### Đèn LED chống cháy nổ 50W sáng cỡ nào, chiếu được bao nhiêu mét vuông?
 
-Các model có số công bố ở trên cho 5.000-6.500 lm. Với giả định 100 lux như ví dụ tính, mỗi đèn phủ khoảng 28-36,4 m² (ước tính), và con số giảm một nửa khi cần 200 lux. Xưởng rộng cần nhiều đèn hơn mức này nhiều.
+Các model có số công bố ở trên cho 5.000-6.500 lm. Với giả định 100 lux như ví dụ tính, mỗi đèn phủ khoảng 28-36,4 m² (ước tính), và con số giảm một nửa khi cần 200 lux. Ví dụ kho 96 m² ở 100 lux cần 3-4 đèn 50W, theo bảng ở ví dụ tính.
 
 ### Đèn chống cháy nổ 50W có đủ sáng cho trần cao 8 m không?
 
 Không. Với độ rọi 200 lux như ở ví dụ tính, một đèn 50W không đủ ở độ cao này.
 
-Ước tính cho đèn 6.500 lm, góc chiếu 120 độ. Giữa chùm sáng, đèn đạt khoảng 6.500 / (2π x (1 - cos 60°)) = 2.069 cd (cd, candela là đơn vị đo ánh sáng phát ra theo một hướng). Chia cho 8² được khoảng 32 lux ngay dưới đèn, còn khoảng 23 lux sau MF 0,7. Ở độ cao này bạn xét đèn 100W hoặc hạ độ cao lắp, rồi tính lại bằng phần mềm.
+Ước tính cho đèn 6.500 lm, góc chiếu 120 độ. Giữa chùm sáng, đèn đạt khoảng 6.500 / (2π x (1 - cos 60°)) = 2.069 cd (cd, candela là đơn vị đo ánh sáng phát ra theo một hướng). Chia cho 8² được khoảng 32 lux ngay dưới đèn, còn khoảng 23 lux sau MF 0,7. Ở độ cao này bạn xét đèn 100W hoặc hạ độ cao lắp.
 
 ### Đèn chống cháy nổ 50W tốn bao nhiêu điện mỗi tháng?
 
@@ -305,13 +305,13 @@ Một đèn 50W chạy 10 giờ mỗi ngày, 30 ngày dùng 0,05 kW x 10 x 30 = 
 3. Model HALEDCO HLEP2-50W và giá của bài 3821 cũ: trang `hlep2-50w.html` trả 404 ngày 02/12/2026, bài không nêu model này và không nêu giá.
 4. Chưa gom 40W, 50W thành một bài, giữ toplist riêng.
 
-**10. Sửa ngày 09/12/2026 theo góp ý người dùng:** chỉ trau chuốt câu chữ phần B. Bỏ tên website tham khảo, 7 dòng "Nguồn kiểm tra" và cụm "trên Google", "16 trang" (nguồn chi tiết giữ ở mục 2); rút mục lập danh sách còn tiêu chí chọn; sửa lời giải thích PF; thêm một câu chung về thông số theo công bố của hãng, cập nhật tháng 12/2026. Đổi chữ H1, SEO title, meta, excerpt và H2 "Top 7 ... đang lên Google" thành "Top 7 ... theo từng model". Không đổi thông số, phép tính, bảng, link, `[ẢNH]`.
+**9. Lịch sử sửa (09/12/2026)**
+- Theo góp ý người dùng: trau chuốt câu chữ phần B, bỏ tên website tham khảo và các dòng "Nguồn kiểm tra" (nguồn giữ ở mục 2), thêm câu thông số theo công bố của hãng cập nhật tháng 12/2026, đổi chữ H1, SEO title, meta, excerpt và H2 "Top 7 ... theo từng model".
+- Theo báo cáo chấm vòng 1: sửa câu mâu thuẫn mục 40W/100W, viết lại sapo và các câu mở, thêm dòng "Thông số chính" cho bảy mục, ngắt câu dài, giải thích PF và cd, bỏ câu lặp, đổi phần chọn theo trường hợp thành gạch có lý do.
+- Theo góp ý bài nặng liệt kê: viết lại nhận định của bảy mục thành đoạn văn có lý giải, viết lại H3 "Chọn theo dạng đèn", sửa câu kết H2 Top 7.
+- Theo báo cáo chấm vòng 1 (lần 2): bỏ cụm hợp trạm xăng, tầng hầm, phòng sạch của Hodiled vì chưa có nguồn; bỏ ý lặp (nhãn Ex trước quang thông, đèn pha chiếu một hướng, đấu nối, DIALux); thay câu 40W bằng lý do chọn có số tính lại; thêm cách chọn IP theo môi trường, tình huống đổi dung môi ở "Lỗi hay gặp"; chuyển ảnh ghép lên trước câu dẫn bảng; đánh số lại phần C.
 
-**10b. Sửa ngày 09/12/2026 theo báo cáo chấm vòng 1 (88/100):** sửa câu mâu thuẫn ở mục 40W/100W (bài so theo bản 50W, dùng 130 lm/W để ước tính); viết lại sapo, câu lập danh sách, câu giá, câu đầu H2 Top 7; thêm dòng "Thông số chính" đầu cả bảy mục Top 7, tách đoạn thông số Hasoco theo điện, ánh sáng, chống nổ; gộp "Điều cần nhớ" của Zalaa vào Lưu ý; ngắt câu dài (Zalaa, Lizuvi, HALEDCO, FAQ tiền điện); giải thích cd; bỏ câu lặp (nhóm IIB/IIC, "chốt vùng nguy hiểm", "xét 100W", "cần phần mềm", "hợp kho nhỏ" ở FAQ); chữa câu chốt sau mục 7 vì Hodiled cũng khai báo IIA, IIB, IIC; phần chọn theo trường hợp đổi thành gạch, thêm lý do. Không đổi heading, thông số, phép tính.
-
-**10c. Sửa ngày 09/12/2026 theo góp ý người dùng (bài nặng liệt kê):** viết lại phần mở H2 Top 7 và phần nhận định của cả bảy mục (thay các dòng Ưu / Lưu ý / Hợp khu nào bằng đoạn văn có lý giải: vì sao nhãn Ex, cấp T, điện áp, bảo hành, kiểu đèn quan trọng và hợp khu nào); viết lại H3 "Chọn theo dạng đèn" từ gạch đầu dòng thành văn; sửa câu kết H2 Top 7 (nêu đủ Hodiled, Hasoco, Lizuvi, Zalaa ghi tới IIC, HLEP4 dừng ở IIB); bỏ câu "đủ ba chỉ số" lặp ở mục 7 (giữ ở sau bảng so sánh). Giữ nguyên dòng "Thông số chính", số liệu, phép tính, bảng, link, `[ẢNH]`, heading. Câu "Mốc bảo hành ba năm dài hơn 24 tháng của Hodiled, Zalaa, Lizuvi" đối chiếu mục 1, 4, 5, 6 của chính bài; Hasoco cũng ba năm.
-
-**11. Bảng ý**
+**10. Bảng ý**
 
 | Ý chính | Cụm nhận diện | Heading giữ ý |
 |---|---|---|
@@ -326,7 +326,7 @@ Một đèn 50W chạy 10 giờ mỗi ngày, 30 ngày dùng 0,05 kW x 10 x 30 = 
 | Zalaa cần hãng xác nhận cấp T | hãng xác nhận | Top 7 đèn LED chống cháy nổ 50W theo từng model (mục 4) |
 | Lizuvi lấy quang thông đúng bản 50W | datasheet riêng của bản 50W | Top 7 đèn LED chống cháy nổ 50W theo từng model (mục 5) |
 
-**9. Ý bài cũ ID 4082 đã bỏ và lý do**
+**11. Ý bài cũ ID 4082 đã bỏ và lý do**
 - Mục "theo các trang bán hàng" không nêu trang nào: đổi bằng model, trang nguồn và ngày mở cụ thể.
 - Ví dụ tính với quang thông ước tính 4.500 lm: đổi sang quang thông công bố của model thật.
 - `[CẦN BỔ SUNG]`, `[CẦN KIỂM TRA]`, `[LINK]` của bản cũ: đã bỏ hết.
