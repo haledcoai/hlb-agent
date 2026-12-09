@@ -9,14 +9,13 @@ Cach dung:
   python tools/tao_anh.py tai <url> <file_ra>                    # tai mot anh ve may
   python tools/tao_anh.py chuan-hoa <file_vao> <file_ra.jpg> [--cat] [--vung x,y,rong,cao]
                                                                  # --vung: cat vung (px tren anh goc) truoc khi doi ve 820 px
-  python tools/tao_anh.py ghi <file_bai.md> --ten <ten file trong [ANH]> --file <anh.jpg> --nguon python|canva|website|nguoi-dung|video|nha-san-xuat
+  python tools/tao_anh.py ghi <file_bai.md> --ten <ten file trong [ANH]> --file <anh.jpg> --nguon python|website|nguoi-dung|video|nha-san-xuat
                          [--kieu so-do|ghep-anh-that]                 # bat buoc voi anh python
                          --alt "..." --chu-thich "..." --khop-ngu-canh "<doan van can gi, anh cho thay gi>" [--mo-ta-media "..."]
-                         [--url-website URL] [--media-id ID] [--dai-dien] [--ghi-chu "..."] [--prompt "..."] [--tac-gia "..."]
+                         [--url-website URL] [--media-id ID] [--dai-dien] [--ghi-chu "..."] [--tac-gia "..."]
                                                                  # alt, chu thich, mo ta Media do agent viet theo noi dung anh that
                                                                  # va ngu canh doan van (nguoi dung chot 01/12/2026)
                          [--url-nguon <link video co moc thoi gian> --kenh "<ten kenh>" --nen youtube|tiktok|facebook|instagram]
-                                                                 # anh canva bat buoc --prompt (prompt da dung)
                                                                  # anh video bat buoc --url-nguon, --kenh, --nen (tools/anh_video.py)
   python tools/tao_anh.py thu-vien "<tu khoa tieng Viet>"           # anh da duyet, da tai len o bai khac, dung lai duoc
   python tools/tao_anh.py dung-lai <file_bai.md> --ten <ten> --tu <bai>--<ten file> --alt "..." --chu-thich "..." --khop-ngu-canh "..." [--dai-dien]
@@ -52,7 +51,8 @@ import duong_dan  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://denlednhaxuongcaocap.com"
 IMAGE = re.compile(r"\[ẢNH:([^\]]*)\]")
-NGUON = ("python", "canva", "website", "nguoi-dung", "video", "nha-san-xuat")
+# Bo Canva (nguoi dung chot 09/12/2026): khong ghi anh nguon "canva" moi; anh canva cu trong anh.json van doc, dung lai duoc.
+NGUON = ("python", "website", "nguoi-dung", "video", "nha-san-xuat")
 # Anh san pham tu trang chinh hang (nguoi dung chot 01/12/2026): duoc lay, cat ghep bo het logo, watermark, so dien thoai,
 # website cua ben trung gian (nha phan phoi, dai ly, cua hang). Logo chinh hang tren than den giu duoc. Bat buoc --url-nguon, --tac-gia (ten hang).
 # Python chi cho so do, bang, bieu do, nhan thong so (KIEU "so-do") hoac ghep tu anh that (KIEU "ghep-anh-that":
@@ -75,7 +75,7 @@ MAX_ALT = 125
 GOI_Y = (("nguoi-dung", re.compile(r"công trình|dự án|thực tế|khách hàng|lắp đặt tại|đội thi công", re.I)),
          ("python", re.compile(r"sơ đồ|bảng|biểu đồ|cách đọc|minh họa (ý nghĩa|cách)|so sánh|các bước|quy trình|mặt cắt|"
                                r"góc chiếu|thông số|công thức|lux|infographic|nhãn|ký hiệu", re.I)),
-         # Anh khong gian chung: thu vien da duyet, roi khung video (anh_video.py, chot 30/11/2026), Canva sau cung
+         # Anh khong gian chung: thu vien da duyet, roi khung video (anh_video.py, chot 30/11/2026)
          ("thu-vien, video", re.compile(r"toàn cảnh|không gian|nhà xưởng|nhà kho|kho hàng|xưởng|nhà máy", re.I)))
 
 
@@ -267,7 +267,7 @@ def phan_loai(args):
             slug = url.rstrip("/").split("/")[-1]
             print("   sản phẩm: %s, lấy ảnh: python tools/tao_anh.py san-pham %s" % (ten, slug))
         if nguon == "nguoi-dung":
-            print("   chưa có ảnh của người dùng thì làm ảnh theo thứ tự nguồn, Canva sau cùng")
+            print("   chưa có ảnh của người dùng thì làm ảnh theo thứ tự nguồn, hết nguồn ảnh thật thì để trống")
     print("\nĐây chỉ là gợi ý theo từ khóa. Đọc ngữ cảnh đoạn văn (lệnh liet-ke) trước khi chốt nguồn.")
 
 
@@ -374,12 +374,8 @@ def ghi(args):
     path = os.path.abspath(args.file)
     if not os.path.isfile(path):
         sys.exit("Không thấy file ảnh %s" % args.file)
-    if args.nguon == "canva" and not args.prompt:
-        sys.exit("Ảnh Canva phải ghi --prompt (prompt đã dùng), để làm lại đúng ý khi bị trả về")
     kiem_chu(args)
     ghi_chu = args.ghi_chu or ""
-    if args.nguon == "canva" and "canva" not in ghi_chu.lower():  # ghi chu noi bo cho nguoi duyet, khong len website
-        ghi_chu = ("Ảnh tạo bằng AI (Canva). " + ghi_chu).strip()
     if args.nguon == "video":
         if not (args.url_nguon and args.url_nguon.startswith("https://") and args.kenh and args.nen):
             sys.exit("Ảnh video phải có --url-nguon (link https tới video, kèm mốc thời gian), --kenh, --nen")

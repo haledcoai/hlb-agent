@@ -437,7 +437,7 @@ def _dat_anh(fig, im, x, y, rong, cao, vua=False):
 
 def san_pham_va_khong_gian(anh_sp, anh_nen, ten_sp, tieu_de_anh, phu_de=None, nhan_nen=None,
                            bo_cuc="doi", ghi_chu=None):
-    """Ghep bo cuc anh san pham that (anh website, nen trang) voi anh khong gian (thu vien, khung video, Canva).
+    """Ghep bo cuc anh san pham that (anh website, nen trang) voi anh khong gian (thu vien, khung video).
     Hai anh luon tach o ro rang, co nhan; khong dat den vao canh cho giong anh lap that.
     bo_cuc="doi": san pham trai, khong gian phai.  bo_cuc="goc": khong gian ca khung, o san pham goc phai duoi.
     ten_sp: ten model dung nhu trang san pham. nhan_nen: mo ta ngan khong gian (vd "Kho hóa chất trần cao").

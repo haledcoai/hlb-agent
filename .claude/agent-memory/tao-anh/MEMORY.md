@@ -1,2 +1,2 @@
-- [Môi trường video và Canva](moi-truong-video-canva.md) — yt-dlp cần cài, YouTube bị proxy chặn, Canva có thể thiếu trong phiên, chuyển sang Python
+- [Môi trường video](moi-truong-video.md) — yt-dlp cần cài, YouTube bị proxy chặn, thiếu matplotlib/Pillow lỗi
 - [Không chữ trong ảnh](khong-chu-trong-anh.md) — người dùng chốt 02/12/2026: ghi chú, nguồn, ngày, nhãn, logo không vào trong ảnh
