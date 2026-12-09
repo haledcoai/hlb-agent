@@ -25,7 +25,7 @@ Quy tắc nội dung chung (cốt lõi, dữ liệu, thương hiệu, giọng v�
 
 ### Chạy trên máy (người dùng chốt 03/11/2026)
 
-Agent điều phối và các Agent con chạy được cả trên máy lẫn cloud. Phiên trên máy làm đúng ba việc:
+Agent điều phối và các Agent con chạy được cả trên máy lẫn cloud. Từ 09/12/2026 (người dùng chốt) mặc định chạy trên máy: công tắc "Nơi chạy Agent" trên bảng để Máy, lịch cục bộ `dieu-phoi-hlb-tren-may` nhận việc mỗi 15 phút; gạt sang Cloud khi tắt máy (`quy_trinh/chay_tren_may.md`). Phiên trên máy làm đúng ba việc:
 1. **Đầu lượt:** `git pull` trên `main`. Folder còn thay đổi chưa commit thì xem đó là việc dở của lượt trước: commit và push trước, không xóa.
 2. **Cuối lượt:** commit và push lên `main` ngay khi xong việc, kể cả khi dừng giữa chừng. Push bị từ chối vì cloud đã đẩy trước thì `git pull --rebase` rồi push lại; gặp xung đột thì dừng và báo người dùng, không ghi đè.
 3. **Không chạy song song với cloud trên cùng một bài:** trước khi làm một từ khóa, kiểm tra và ghi `khoa_luc` trên Bảng điều phối như phiên cloud (`DIEU_PHOI.md`). Từ khóa đang có khóa còn hạn thì bỏ qua.

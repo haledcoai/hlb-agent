@@ -269,7 +269,7 @@ select { width: auto; min-width: 220px; max-width: 100%; }
       </div>
     </div>
     <div class="run">
-      <div class="row"><button class="btn stop" type="button" id="pauseAll">Tạm dừng toàn bộ</button></div>
+      <div class="row"><label for="noiChay" style="font-size:13px">Nơi chạy Agent</label> <select id="noiChay" title="Máy: lịch trên máy của bạn nhận việc (cần máy bật, ứng dụng Claude mở). Cloud: bảng gọi lượt chạy trên cloud ngay."><option value="may">Máy của bạn</option><option value="cloud">Cloud</option></select> <button class="btn stop" type="button" id="pauseAll">Tạm dừng toàn bộ</button></div>
       <small id="runInfo">Agent chạy khi bạn giao việc trên bảng.</small>
     </div>
   </div>
@@ -495,7 +495,9 @@ const DUNG_BTN = dis => `<button class="btn stop" type="button" data-act="dung" 
 // Nhận việc: bảng ghi goi_agent_luc (và goi_agent_kq) mỗi lần giao việc cho Agent; Agent ghi agent_nhan_luc khi đọc thấy việc
 // Gọi chạy ngay thì Agent phải xác nhận trong 10 phút; gọi không được thì nút Gọi lại sáng ngay
 // (người dùng chốt 30/11/2026: đưa từ khóa vào là Agent làm luôn, gọi hỏng thì báo ngay, không chờ 65 phút)
-const hanNhan = r => (r.goi_agent_kq === "dinh_ky" ? 0 : 10 * 60e3);
+// Nơi chạy (người dùng chốt 09/12/2026): mặc định "may", bảng không gọi cloud, lịch trên máy quét bảng mỗi 15 phút
+const noiChay = () => (cfg.noi_chay === "cloud" ? "cloud" : "may");
+const hanNhan = r => (r.goi_agent_kq === "dinh_ky" ? 0 : r.goi_agent_kq === "may" ? 45 * 60e3 : 10 * 60e3);
 const ms = iso => { const t = Date.parse(iso || ""); return isNaN(t) ? 0 : t; };
 const hm = iso => new Date(iso).toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit", timeZone: "Asia/Ho_Chi_Minh" });
 const ngayGio = iso => new Date(ms(iso)).toDateString() === new Date().toDateString() ? hm(iso) : fmt(iso);
@@ -511,7 +513,9 @@ function nhanHtml(r) {
   const goi = `Đã gửi lệnh cho Agent lúc ${ngayGio(goiLuc(r))}.`;
   if (cfg.tam_dung_tat_ca) return `<div class="stt"><span class="l1">${goi}</span><span class="l2">Agent đang tạm dừng toàn bộ nên chưa nhận việc. Bỏ tạm dừng ở đầu trang để Agent làm.</span></div>`;
   if (r.goi_agent_kq === "dinh_ky") return `<div class="stt"><span class="l1 warn">${goi} Không gọi được Agent.</span><span class="l2">${r.goi_agent_loi ? esc(r.goi_agent_loi) + " " : ""}Việc đã lưu trên bảng. Bấm Gọi lại Agent để thử lại.</span></div>`;
+  if (treNhan(r) && r.goi_agent_kq === "may") return `<div class="stt"><span class="l1 warn">${goi} Máy chưa nhận việc sau hơn 45 phút.</span><span class="l2">Kiểm tra máy đang bật và ứng dụng Claude đang mở, hoặc mở Claude Code trong folder dự án gõ "chạy lượt điều phối". Không ngồi máy thì đổi Nơi chạy sang Cloud ở đầu trang.</span></div>`;
   if (treNhan(r)) return `<div class="stt"><span class="l1 warn">${goi} Agent chưa xác nhận nhận việc sau hơn 10 phút.</span><span class="l2">Bấm Gọi lại Agent.</span></div>`;
+  if (r.goi_agent_kq === "may") return `<div class="stt"><span class="l1">${goi} Chờ máy nhận việc.</span><span class="l2">Lịch trên máy xem bảng mỗi 15 phút (cần máy bật, ứng dụng Claude mở). Muốn làm ngay: mở Claude Code trong folder dự án, gõ "chạy lượt điều phối".</span></div>`;
   const cho = r.goi_agent_kq === "ngay" || r.goi_agent_kq === "chua_ro" ? "Agent đã được gọi, sẽ xác nhận nhận việc trong vài phút. Đừng bấm gọi lại trước 10 phút để không mở trùng lượt." : "Đang gọi Agent.";
   return `<div class="stt"><span class="l1">${goi} Chờ Agent xác nhận.</span><span class="l2">${cho}</span></div>`;
 }
@@ -844,14 +848,16 @@ function render() {
   const last = (cfg.lan_chay_cuoi ? `Agent chạy lần cuối ${fmt(cfg.lan_chay_cuoi)}.` : "Agent chạy khi bạn giao việc trên bảng.") + (cfg.moi_truong ? " " + cfg.moi_truong : "");
   $("#runInfo").textContent = last;
   const tat = !!cfg.tam_dung_tat_ca;
+  { const nc = $("#noiChay"); if (nc && document.activeElement !== nc) nc.value = noiChay(); if (nc) nc.disabled = readOnly; }
   $("#pauseBar").hidden = !tat; $("#pauseAll").hidden = tat; $("#pauseAll").disabled = readOnly; $("#resumeAll").disabled = readOnly;
 }
 
-let fireOk = false, fireLoi = "", fireChuaRo = false, fireChiTiet = null;
+let fireOk = false, fireLoi = "", fireChuaRo = false, fireChiTiet = null, fireMay = false;
 const ngu = ms => new Promise(res => setTimeout(res, ms));
 async function fireAgent(reason) {
-  fireOk = false; fireLoi = ""; fireChuaRo = false; fireChiTiet = null;
+  fireOk = false; fireLoi = ""; fireChuaRo = false; fireChiTiet = null; fireMay = false;
   if (cfg.tam_dung_tat_ca) return "Agent đang tạm dừng toàn bộ. Việc này sẽ được nhận khi bạn cho Agent chạy lại.";
+  if (noiChay() === "may") { fireMay = true; return `Đã lưu. Máy của bạn sẽ nhận việc trong khoảng 15-30 phút (cần máy bật, ứng dụng Claude mở). Muốn làm ngay: mở Claude Code trong folder dự án, gõ "chạy lượt điều phối".`; }
   if (!mcp) { try { mcp = await claude.use("mcp"); } catch (e) { mcp = null; } }
   if (!cfg.trigger_id || !mcp) { fireLoi = !cfg.trigger_id ? "Bảng chưa có lịch điều phối (trigger_id)." : "Bảng chưa có quyền gọi Agent."; return fireLoi + " Việc đã lưu trên bảng."; }
   // Gọi hỏng thì tự thử lại một lần sau 3 giây (người dùng chốt 30/11/2026: đưa từ khóa vào là Agent làm luôn).
@@ -970,7 +976,7 @@ async function quetAnhXong() {
 }
 
 function flash(m) { $("#runInfo").textContent = m; }
-async function ghiKetQuaGoi(ids) { for (const id of ids) { try { await db.doc("tu_khoa/" + id).update({ goi_agent_kq: fireOk ? "ngay" : fireChuaRo ? "chua_ro" : "dinh_ky", goi_agent_loi: fireOk || fireChuaRo ? null : fireLoi, goi_agent_chi_tiet: fireChiTiet }); } catch (e) {} } }
+async function ghiKetQuaGoi(ids) { for (const id of ids) { try { await db.doc("tu_khoa/" + id).update({ goi_agent_kq: fireMay ? "may" : fireOk ? "ngay" : fireChuaRo ? "chua_ro" : "dinh_ky", goi_agent_loi: fireMay || fireOk || fireChuaRo ? null : fireLoi, goi_agent_chi_tiet: fireChiTiet }); } catch (e) {} } }
 async function goiLai(r, b) {
   const t = now();
   b.disabled = true;
@@ -1025,6 +1031,24 @@ async function datDungTatCa(bat, btn) {
   } catch (e) { flash(e && e.code === "permission_denied" ? "Bạn chỉ có quyền xem trang này." : "Chưa lưu được, thử lại sau ít giây."); }
   btn.disabled = false;
 }
+
+async function datNoiChay(v, el) {
+  if (!db || readOnly) return;
+  el.disabled = true;
+  try {
+    await db.doc("cau_hinh/chung").update({ noi_chay: v, noi_chay_luc: now() });
+    cfg = { ...cfg, noi_chay: v };
+    if (v === "cloud") {
+      // Đổi sang Cloud: gọi cloud ngay cho các việc đang chờ máy nhận
+      const t = now(), cho = rows.filter(r => cls(r) === "agent" && !st(r).run && !daNhan(r)).map(r => r.id);
+      flash(cho.length ? await fireAgent("Bảng điều phối: bạn chuyển Nơi chạy sang Cloud.") : "Đã chuyển sang Cloud. Từ giờ bảng gọi lượt chạy trên cloud.");
+      for (const id of cho) { try { await db.doc("tu_khoa/" + id).update({ goi_agent_luc: t }); } catch (e) {} }
+      if (cho.length) ghiKetQuaGoi(cho);
+    } else flash("Đã chuyển sang Máy. Lịch trên máy sẽ nhận việc (cần máy bật, ứng dụng Claude mở).");
+  } catch (e) { flash(e && e.code === "permission_denied" ? "Bạn chỉ có quyền xem trang này." : "Chưa lưu được, thử lại sau ít giây."); }
+  el.disabled = false;
+}
+document.addEventListener("change", e => { if (e.target && e.target.id === "noiChay") datNoiChay(e.target.value === "cloud" ? "cloud" : "may", e.target); });
 
 document.addEventListener("input", e => { const d = e.target.dataset || {}; if (d.note) drafts[d.note] = e.target.value;
   // Giữ chữ đang soạn khi bảng vẽ lại (Agent vừa ghi tien_do, ảnh mới...): outline sửa trực tiếp, form yêu cầu thêm ảnh
