@@ -269,7 +269,7 @@ select { width: auto; min-width: 220px; max-width: 100%; }
       </div>
     </div>
     <div class="run">
-      <div class="row"><label for="noiChay" style="font-size:13px">Nơi chạy Agent</label> <select id="noiChay" title="Máy: lịch trên máy của bạn nhận việc (cần máy bật, ứng dụng Claude mở). Cloud: bảng gọi lượt chạy trên cloud ngay."><option value="may">Máy của bạn</option><option value="cloud">Cloud</option></select> <button class="btn stop" type="button" id="pauseAll">Tạm dừng toàn bộ</button></div>
+      <div class="row"><label for="noiChay" style="font-size:13px">Nơi chạy Agent</label> <select id="noiChay" title="Máy: bạn giao việc trong Claude Code trên máy (gõ chạy lượt điều phối). Cloud: bảng gọi lượt chạy trên cloud ngay."><option value="may">Máy của bạn</option><option value="cloud">Cloud</option></select> <button class="btn stop" type="button" id="pauseAll">Tạm dừng toàn bộ</button></div>
       <small id="runInfo">Agent chạy khi bạn giao việc trên bảng.</small>
     </div>
   </div>
@@ -495,7 +495,7 @@ const DUNG_BTN = dis => `<button class="btn stop" type="button" data-act="dung" 
 // Nhận việc: bảng ghi goi_agent_luc (và goi_agent_kq) mỗi lần giao việc cho Agent; Agent ghi agent_nhan_luc khi đọc thấy việc
 // Gọi chạy ngay thì Agent phải xác nhận trong 10 phút; gọi không được thì nút Gọi lại sáng ngay
 // (người dùng chốt 30/11/2026: đưa từ khóa vào là Agent làm luôn, gọi hỏng thì báo ngay, không chờ 65 phút)
-// Nơi chạy (người dùng chốt 09/12/2026): mặc định "may", bảng không gọi cloud, lịch trên máy quét bảng mỗi 15 phút
+// Nơi chạy (người dùng chốt 09/12/2026): mặc định "may", bảng không gọi cloud, người dùng giao việc trong Claude Code trên máy
 const noiChay = () => (cfg.noi_chay === "cloud" ? "cloud" : "may");
 const hanNhan = r => (r.goi_agent_kq === "dinh_ky" ? 0 : r.goi_agent_kq === "may" ? 45 * 60e3 : 10 * 60e3);
 const ms = iso => { const t = Date.parse(iso || ""); return isNaN(t) ? 0 : t; };
@@ -513,9 +513,9 @@ function nhanHtml(r) {
   const goi = `Đã gửi lệnh cho Agent lúc ${ngayGio(goiLuc(r))}.`;
   if (cfg.tam_dung_tat_ca) return `<div class="stt"><span class="l1">${goi}</span><span class="l2">Agent đang tạm dừng toàn bộ nên chưa nhận việc. Bỏ tạm dừng ở đầu trang để Agent làm.</span></div>`;
   if (r.goi_agent_kq === "dinh_ky") return `<div class="stt"><span class="l1 warn">${goi} Không gọi được Agent.</span><span class="l2">${r.goi_agent_loi ? esc(r.goi_agent_loi) + " " : ""}Việc đã lưu trên bảng. Bấm Gọi lại Agent để thử lại.</span></div>`;
-  if (treNhan(r) && r.goi_agent_kq === "may") return `<div class="stt"><span class="l1 warn">${goi} Máy chưa nhận việc sau hơn 45 phút.</span><span class="l2">Kiểm tra máy đang bật và ứng dụng Claude đang mở, hoặc mở Claude Code trong folder dự án gõ "chạy lượt điều phối". Không ngồi máy thì đổi Nơi chạy sang Cloud ở đầu trang.</span></div>`;
+  if (treNhan(r) && r.goi_agent_kq === "may") return `<div class="stt"><span class="l1 warn">${goi} Máy chưa nhận việc sau hơn 45 phút.</span><span class="l2">Mở Claude Code trong folder dự án, gõ "chạy lượt điều phối". Không ngồi máy thì đổi Nơi chạy sang Cloud ở đầu trang.</span></div>`;
   if (treNhan(r)) return `<div class="stt"><span class="l1 warn">${goi} Agent chưa xác nhận nhận việc sau hơn 10 phút.</span><span class="l2">Bấm Gọi lại Agent.</span></div>`;
-  if (r.goi_agent_kq === "may") return `<div class="stt"><span class="l1">${goi} Chờ máy nhận việc.</span><span class="l2">Lịch trên máy xem bảng mỗi 15 phút (cần máy bật, ứng dụng Claude mở). Muốn làm ngay: mở Claude Code trong folder dự án, gõ "chạy lượt điều phối".</span></div>`;
+  if (r.goi_agent_kq === "may") return `<div class="stt"><span class="l1">${goi} Chờ máy nhận việc.</span><span class="l2">Mở Claude Code trong folder dự án, gõ "chạy lượt điều phối".</span></div>`;
   const cho = r.goi_agent_kq === "ngay" || r.goi_agent_kq === "chua_ro" ? "Agent đã được gọi, sẽ xác nhận nhận việc trong vài phút. Đừng bấm gọi lại trước 10 phút để không mở trùng lượt." : "Đang gọi Agent.";
   return `<div class="stt"><span class="l1">${goi} Chờ Agent xác nhận.</span><span class="l2">${cho}</span></div>`;
 }
@@ -857,7 +857,7 @@ const ngu = ms => new Promise(res => setTimeout(res, ms));
 async function fireAgent(reason) {
   fireOk = false; fireLoi = ""; fireChuaRo = false; fireChiTiet = null; fireMay = false;
   if (cfg.tam_dung_tat_ca) return "Agent đang tạm dừng toàn bộ. Việc này sẽ được nhận khi bạn cho Agent chạy lại.";
-  if (noiChay() === "may") { fireMay = true; return `Đã lưu. Máy của bạn sẽ nhận việc trong khoảng 15-30 phút (cần máy bật, ứng dụng Claude mở). Muốn làm ngay: mở Claude Code trong folder dự án, gõ "chạy lượt điều phối".`; }
+  if (noiChay() === "may") { fireMay = true; return `Đã lưu. Mở Claude Code trong folder dự án, gõ "chạy lượt điều phối" để Agent làm.`; }
   if (!mcp) { try { mcp = await claude.use("mcp"); } catch (e) { mcp = null; } }
   if (!cfg.trigger_id || !mcp) { fireLoi = !cfg.trigger_id ? "Bảng chưa có lịch điều phối (trigger_id)." : "Bảng chưa có quyền gọi Agent."; return fireLoi + " Việc đã lưu trên bảng."; }
   // Gọi hỏng thì tự thử lại một lần sau 3 giây (người dùng chốt 30/11/2026: đưa từ khóa vào là Agent làm luôn).
