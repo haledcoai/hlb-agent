@@ -51,7 +51,6 @@ import duong_dan  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://denlednhaxuongcaocap.com"
 IMAGE = re.compile(r"\[ẢNH:([^\]]*)\]")
-# Bo Canva (nguoi dung chot 09/12/2026): khong ghi anh nguon "canva" moi; anh canva cu trong anh.json van doc, dung lai duoc.
 NGUON = ("python", "website", "nguoi-dung", "video", "nha-san-xuat")
 # Anh san pham tu trang chinh hang (nguoi dung chot 01/12/2026): duoc lay, cat ghep bo het logo, watermark, so dien thoai,
 # website cua ben trung gian (nha phan phoi, dai ly, cua hang). Logo chinh hang tren than den giu duoc. Bat buoc --url-nguon, --tac-gia (ten hang).
@@ -467,7 +466,7 @@ def duyet(args):
 
 
 def thu_vien(args):
-    """Tim anh da duyet va da tai len website o cac bai khac (canva, nguoi-dung, video) de dung lai,
+    """Tim anh da duyet va da tai len website o cac bai khac (nguoi-dung, video) de dung lai,
     khong tao moi, khong tai len lai. So do python gan voi so lieu tung bai nen khong dua vao thu vien."""
     tu = [t for t in re.split(r"\s+", args.tu_khoa.lower()) if t]
     ds = []
@@ -476,7 +475,7 @@ def thu_vien(args):
             m = json.load(f)
         bai = os.path.basename(os.path.dirname(mf))
         for a in m.get("anh", []):
-            if a.get("trang_thai") != "duyet" or a["nguon"] not in ("canva", "nguoi-dung", "video") \
+            if a.get("trang_thai") != "duyet" or a["nguon"] not in ("nguoi-dung", "video") \
                     or not (a.get("media_id") and a.get("url_da_tai")) or a.get("dung_lai_tu"):
                 continue
             chu = " ".join((a["ten"], a.get("mo_ta", ""), a.get("alt", ""), a.get("prompt", ""))).lower()

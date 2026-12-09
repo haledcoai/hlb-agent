@@ -229,7 +229,7 @@ def hoa_dau(text):
 
 def media_description(a):
     """Mo ta anh trong thu vien Media: tao_anh ghi theo noi dung anh that va ngu canh doan van (chot 01/12/2026);
-    anh.json cu chua co thi lay chu thich, roi mo ta trong [ANH]. Khong tu them "anh minh hoa" cho anh Canva."""
+    anh.json cu chua co thi lay chu thich, roi mo ta trong [ANH]."""
     desc = hoa_dau(a.get("mo_ta_media") or a.get("chu_thich") or a["mo_ta"]).rstrip(".") + "."
     if a["nguon"] == "video" and a.get("url_nguon"):
         desc += " Ảnh cắt từ video của %s: %s." % (a.get("tac_gia") or "?", a["url_nguon"])
@@ -276,7 +276,7 @@ def mark_images(body_lines, images):
 
 def image_caption(a):
     """Chu thich hien duoi anh: tao_anh ghi theo noi dung anh that va ngu canh doan van (chot 01/12/2026, bo hau to
-    "(anh minh hoa)" cua anh Canva); anh.json cu chua co chu_thich thi lay mo ta trong [ANH]."""
+    "(anh minh hoa)"); anh.json cu chua co chu_thich thi lay mo ta trong [ANH]."""
     return hoa_dau(a.get("chu_thich") or a["mo_ta"]).rstrip(".")
 
 
