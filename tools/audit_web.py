@@ -43,9 +43,11 @@ CACHE = os.path.join(OUT, "cache")
 EMBED = os.path.join(OUT, "embed.npz")
 UA = {"User-Agent": "HLB-audit/1.0"}
 MODEL = "google/embeddinggemma-2"
-# Nguong so nghia (cosine, prompt STS). Chinh lai sau khi xem ket qua that, ghi ngay chot vao day.
-TRUNG_NGHIA = 0.90   # tu nguong nay: hai trang tra loi cung mot y dinh tim kiem, de an tu khoa cua nhau
-GOI_Y_LINK = 0.80    # tu nguong nay, hai trang chua link nhau: goi y lien ket noi bo
+# Nguong so nghia (cosine, prompt STS, 1.024 token). Chinh 10/12/2026 theo 264 bai blog: bai cung nganh deu tu 0,85
+# tro len; tu 0,95 (30 cap) la cap tranh tu khoa that (bang gia / bao gia cung san pham), 0,90-0,95 chu yeu la bai
+# cung mau khac tinh, khac cong suat.
+TRUNG_NGHIA = 0.95   # tu nguong nay: hai trang tra loi cung mot y dinh tim kiem, de an tu khoa cua nhau
+GOI_Y_LINK = 0.90    # tu nguong nay, hai trang chua link nhau: goi y lien ket noi bo (toi da 3 goi y moi bai)
 BLOG_IT_CHU = 300    # bai blog duoi so chu nay: noi dung mong
 DEM_GIO = 12         # bo dem HTML
 # Token moi trang dua vao mo hinh. 8.192 token tren CPU mat ~50 giay/trang (chu y tinh theo binh phuong do dai);
@@ -415,6 +417,7 @@ def kiem_trung_nghia(L, trang, model_id, link_ra):
                        "Gần nghĩa %.2f với %s \"%s\": hai trang có thể đang tranh cùng từ khóa."
                        % (s, "bài" if hai[1]["loai"] == "blog" else "danh mục", hai[1]["ten"]),
                        "Chọn một trang giữ từ khóa, trang còn lại đổi góc (giá, cách chọn, so sánh) hoặc gộp và 301. "
+                       "Hai bài cố ý khác tỉnh, khác công suất thì bấm Bỏ qua. "
                        "Bài blog không cạnh tranh từ khóa của danh mục (cham_danh_muc.md S5).",
                        giao_duoc=True, them={"khoa": hai[1]["url"], "url_2": hai[1]["url"], "do_giong": round(s, 3)})
             elif s >= GOI_Y_LINK:

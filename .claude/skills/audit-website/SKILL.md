@@ -17,13 +17,8 @@ Người dùng chốt 10/12/2026: gõ lệnh khi cần, chạy trên máy; kiể
 2. Chạy nền (toàn site mất 10-15 phút lần đầu, lần sau dùng bộ đệm 12 giờ):
    `python tools/audit_web.py <đối số>` (`nhanh` → thêm `--khong-embed`).
    Script chỉ đọc website. Lần đầu tải mô hình `google/embeddinggemma-2` (vài GB) vào bộ đệm Hugging Face. Script in dòng `Ghi chú: Chưa so nghĩa: ...` khi không tải được mô hình: vẫn đưa phần còn lại lên bảng và báo người dùng lý do.
-3. `python dieu_phoi/audit_len_bang.py > <scratchpad>/audit.json`. File có `tong_hop` (kèm `so_phan`) và mảng `phan`.
-4. Ghi lên Bảng điều phối (https://claude.ai/artifact/57apPM1U3HKFqe2PVvFsXM) bằng `db_get` rồi `db_write`:
-   - `db_get audit/tong_hop` lấy `version` và `so_phan` cũ.
-   - `db_write` từng phần `audit/p1` .. `audit/pN` (op `set`, dữ liệu là `phan[i]`, có `ifVersion` nếu tài liệu đã có), mỗi lần một call, nghỉ 2 giây giữa các call.
-   - Phần cũ thừa (`so_phan` cũ lớn hơn N): `delete audit/p<k>`.
-   - Cuối cùng `set audit/tong_hop` (bảng đọc `so_phan` từ đây, ghi sau cùng để bảng không đọc phần chưa ghi).
-   - Không đụng collection `audit_xu_ly`: đó là thao tác của người dùng (Đã sửa, Bỏ qua, Đã giao).
+3. `python dieu_phoi/audit_len_bang.py`: ghi `.audit/bang/audit.json` (bản gọn cho bảng).
+4. Đăng file đó kèm Bảng điều phối (https://claude.ai/artifact/57apPM1U3HKFqe2PVvFsXM): `get_artifact` lấy `version` và `read`, rồi `publish_files` với `slug`, `base_version`, `shared_live` (giá trị `read`), `files: [{as: "audit.json", path: "<đường dẫn tuyệt đối .audit/bang/audit.json>"}]`, không `mode` (patch, giữ `index.html`). Bảng đọc `audit.json` khi mở trang. Không ghi kết quả vào cơ sở dữ liệu của bảng; không đụng collection `audit_xu_ly` (thao tác Đã sửa, Bỏ qua, Đã giao của người dùng).
 5. Commit `.audit/<ngày>.json` (lịch sử audit, để lần sau so mới / đã hết) và push lên `main`.
 6. Trả lời ngắn trong chat: số trang đã quét, số lỗi cao / vừa / thấp, số lỗi mới và đã hết, 3-5 lỗi cao đáng làm trước (bằng lời dễ hiểu), ghi chú của script, link bảng (tab Audit).
 

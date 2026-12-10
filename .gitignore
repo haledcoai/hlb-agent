@@ -8,3 +8,4 @@ anh/*/_goc/
 *.preview.html
 .audit/cache/
 .audit/embed.npz
+.audit/bang/

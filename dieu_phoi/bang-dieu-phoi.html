@@ -397,8 +397,8 @@ let db = null, mcp = null, rows = [], cfg = {}, filter = "you", stageSel = 0, se
 const drafts = {}; let editOutline = false;
 const bai = {}; let baiUnsub = null, baiFor = null;
 let pane = "dieu_phoi", anh = [], yeuCau = [], cham = null, locAnh = "cho_duyet", locBai = "", locCham = "";
-// Audit website (Skill /audit-website, tools/audit_web.py): audit/tong_hop + audit/p1..pN do Agent ghi; audit_xu_ly/<id lỗi> do bạn bấm
-let auditDocs = {}, auditXl = {}, auditMoRong = 40;
+// Audit website (Skill /audit-website, tools/audit_web.py): file audit.json đăng kèm bảng; audit_xu_ly/<id lỗi> do bạn bấm
+let auditData = null, auditXl = {}, auditMoRong = 40;
 const locAudit = { mang: "", muc: "", loai: "", tt: "chua_xu_ly" };
 
 const $ = s => document.querySelector(s);
@@ -851,13 +851,8 @@ const A_MANG = { noi_dung: "Nội dung, từ khóa", seo: "SEO on-page", ky_thua
 const A_MUC = { cao: ["Cao", "stop"], vua: ["Vừa", "you"], thap: ["Thấp", "off"] };
 const A_LOAI = { blog: "Bài blog", danh_muc: "Danh mục", san_pham: "Sản phẩm", site: "Toàn site" };
 const A_TT = { chua_xu_ly: "Chưa xử lý", da_giao: "Đã giao Agent", da_sua: "Đã sửa", bo_qua: "Bỏ qua", da_het: "Đã hết (lần quét sau không thấy)", tat_ca: "Tất cả" };
-const auditTong = () => auditDocs.tong_hop || null;
-function auditLoi() {
-  const t = auditTong(); if (!t) return [];
-  const out = [];
-  for (let i = 1; i <= (t.so_phan || 0); i++) for (const x of ((auditDocs["p" + i] || {}).loi || [])) out.push(x);
-  return out;
-}
+const auditTong = () => (auditData && auditData.tong_hop) || null;
+const auditLoi = () => (auditData && auditData.loi) || [];
 const auditTt = x => x.trang_thai_lan === "da_het" ? "da_het" : ((auditXl[x.id] || {}).trang_thai || "chua_xu_ly");
 function auditDem() { return auditLoi().filter(x => x.muc === "cao" && auditTt(x) === "chua_xu_ly").length; }
 function renderAudit() {
@@ -1254,6 +1249,7 @@ $("#addForm").addEventListener("submit", async e => {
   if (trung.length && !ok) $("#detail").scrollIntoView({ behavior: "smooth", block: "start" });
 });
 
+fetch("audit.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(d => { if (d && d.tong_hop) { auditData = d; render(); } }).catch(() => {});
 { const h = (location.hash || "").slice(1); if (["agent", "anh", "cham", "audit"].includes(h)) showPane(h); else render(); }
 (async () => {
   try { db = await claude.use("db"); } catch (e) { db = null; }
@@ -1267,7 +1263,6 @@ $("#addForm").addEventListener("submit", async e => {
   db.collection("anh").onSnapshot(q => { anh = q.docs.map(d => ({ id: d.id, ...d.data() })); render(); henQuetAnhXong(); }, () => {});
   db.collection("yeu_cau").onSnapshot(q => { yeuCau = q.docs.map(d => ({ id: d.id, ...d.data() })); render(); }, () => {});
   db.doc("cham_bai/tong_hop").onSnapshot(d => { cham = d.exists ? d.data() : null; render(); }, () => {});
-  db.collection("audit").onSnapshot(q => { auditDocs = {}; q.docs.forEach(d => { auditDocs[d.id] = d.data(); }); render(); }, () => {});
   db.collection("audit_xu_ly").onSnapshot(q => { auditXl = {}; q.docs.forEach(d => { auditXl[d.id] = d.data(); }); render(); }, () => {});
 })();
 </script>
