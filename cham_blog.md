@@ -90,6 +90,7 @@ Checklist không đặt quy tắc mới. Mỗi mục là một quy tắc đã c�
 | G7 | Không em dash, en dash, emoji, từ tuyệt đối, cụm văn mẫu AI (6) | BB |
 | G8 | Liệt kê từ 3 ý dùng gạch đầu dòng, mục mô tả viết "**Tên mục:** mô tả"; ý chính, con số quan trọng in đậm, không in đậm dày đặc (4) | NS |
 | G9 | Giọng kỹ sư tư vấn (6, bộ giọng văn 01/12/2026): số liệu hoặc căn cứ thay tính từ chung, tính từ quảng cáo ("cao cấp", "nổi trội") không đứng một mình; lợi ích kèm lý do ("nhờ ..."); cam kết kèm điều kiện; dám khuyên phương án an toàn hoặc rẻ hơn khi đúng; thân bài tư vấn, phần bán dồn về cuối; không từ làm yếu "khá tốt", "tương đối tốt"; FAQ có/không mở bằng "Có." hoặc "Không."; cụm từ khóa không lặp nguyên quá 2 lần trong một đoạn | NS |
+| G10 | Không đưa quy trình nghiên cứu vào phần B: ngày quét, số truy vấn SERP, cách lọc mẫu, nhãn mức xác minh, câu giải thích ký hiệu bảng, lý do xếp thứ tự, "bài không chấm điểm", heading "Cách chúng tôi lập danh sách"; những thứ này thuộc phần C. Dẫn nguồn ngắn cạnh số liệu thì đạt (7, chốt 10/12/2026) | NS |
 
 ## 6. Cấu trúc và SEO (cau_truc, 15 điểm)
 

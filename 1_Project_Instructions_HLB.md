@@ -128,6 +128,7 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 - Câu trả lời chính đặt sớm, phần sau là giải thích và chi tiết.
 - Tư vấn lựa chọn thì đưa phương án hợp trường hợp phổ biến nhất trước, rồi mới tới lựa chọn khác.
 - Ưu tiên ví dụ cụ thể, dùng được ngay. Ý trước dẫn tới ý sau.
+- **Không đưa quy trình nghiên cứu vào bài (người dùng chốt 10/12/2026):** bài chỉ viết điều người đọc dùng được. Không viết cách lập danh sách hay cách nghiên cứu: ngày quét và số truy vấn SERP, cách lọc mẫu, nhãn mức xác minh, giải thích ký hiệu trong bảng, lý do xếp thứ tự, câu kiểu "số thứ tự không phải xếp hạng", "bài không chấm điểm, không nêu giá"; không có heading kiểu "Cách chúng tôi lập danh sách". Nguồn dẫn ngắn ngay cạnh số liệu ("theo trang sản phẩm của Ban Mai"); URL, ngày kiểm tra, cách chọn mẫu ghi ở phần C.
 
 ### 7.2 Câu, đoạn và định dạng
 - **Câu:** câu khẳng định, tốt nhất 15-30 từ. Từ 35 từ trở lên thì ngắt.

@@ -55,7 +55,7 @@ Người dùng chốt 30/11/2026: tối đa 2 vòng chấm; vòng 1 chấm đủ
 | Chính xác dữ liệu và nguồn | 25 | D1-D11 |
 | Chuyên môn và EEAT | 15 | E1-E4 |
 | Thương hiệu và tuân thủ | 15 | T1-T7 |
-| Giọng văn | 15 | G1-G9 |
+| Giọng văn | 15 | G1-G10 |
 | Cấu trúc và SEO | 15 | S1-S12 |
 
 Nội dung từng mục ở `cham_blog.md`. Heading: `kiem_tra_bai.py` tự so với `nghien_cuu/<bài>/outline.md` khi có file; không có file thì so với outline được truyền.
