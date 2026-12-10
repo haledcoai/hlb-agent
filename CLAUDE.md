@@ -16,6 +16,7 @@ Quy tắc nội dung chung (cốt lõi, dữ liệu, thương hiệu, giọng v�
 - Kết thúc vòng duyệt (ghi nhật ký, cập nhật Lịch sử chấm, chạy `doi_chieu_bang.py`), đổi thang chấm, gặp hook nhắc, lệnh cho agent đánh giá: `quy_trinh/nhat_ky_cham_va_bang.md`.
 - Đặt `[ẢNH]` trong bài: Knowledge mục 9.5. Gọi `tao-anh`, đưa ảnh lên bảng, xử lý ảnh đã duyệt: `quy_trinh/anh.md`.
 - Sắp chạy `wp_draft.py --post`: `quy_trinh/dang_ban_nhap.md`.
+- Audit website (gõ `/audit-website`, kết quả lên tab Audit của bảng): `.claude/skills/audit-website/SKILL.md`.
 - Lượt Agent điều phối: `DIEU_PHOI.md`. Lịch sử thay đổi quy tắc: `0_TONG_HOP_DU_AN_AI_AGENT_HLB.md` mục 8.
 
 ## Đồng bộ code (người dùng chốt 23/10/2026)

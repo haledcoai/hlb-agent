@@ -74,6 +74,8 @@ Tài liệu `cau_hinh/chung`: `noi_chay` (`may` mặc định, cả khi trống:
 
 Collection `da_xoa` (bảng ghi khi người dùng bấm "Xóa hẳn"): trường và cách xử lý ở `dieu_phoi/xoa.md`.
 
+Tab Audit website (người dùng chốt 10/12/2026): collection `audit` (`tong_hop` và `p1`..`pN`) do Skill `/audit-website` ghi (`.claude/skills/audit-website/SKILL.md`), lượt điều phối không đọc. Collection `audit_xu_ly/<id lỗi>` do bảng ghi khi người dùng bấm Đã sửa, Bỏ qua, Giao việc. Bấm "Giao Agent sửa trang này" tạo một `tu_khoa` thường (`trang_thai: moi`, `nguon: "audit"`, `id_bai_cu` với bài blog hoặc `link_danh_muc` với danh mục, `ghi_chu` liệt kê lỗi audit): làm như mọi từ khóa có bài cũ, truyền nguyên `ghi_chu` cho Agent con để bài mới sửa hết các lỗi đó.
+
 ## 3. Trạng thái và việc của Agent
 
 Người dùng đẩy trạng thái bằng nút trên bảng. Agent chỉ nhận các trạng thái "chờ Agent" dưới đây.
