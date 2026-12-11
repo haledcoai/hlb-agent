@@ -31,7 +31,7 @@ Các nguồn gồm HALEDCO (model HLEP1 và HLEP2, theo trang hãng), Potech, Be
 
 Giá lấy từ trang của hãng hoặc nhà bán, mỗi mức công suất ghi ngày đọc ngay trong mục giá. Giá thay đổi theo số lượng và thời điểm mua. Dải giá của HALEDCO là giá bản lẻ đề xuất ghi trên trang hãng, giá của Athaco ghi chưa gồm VAT.
 
-[ẢNH: Đèn highbay tròn chống nổ treo dưới trần kho cao, nhìn từ dưới lên (ảnh minh họa) | alt: Đèn LED highbay chống cháy nổ treo trần kho cao | tên file: den-highbay-tron-chong-no-treo-tran-kho-cao.jpg]
+[ẢNH: Các kiểu đèn highbay chống nổ thân tròn: mặt một chip, ba chip, bốn chip và mặt sau có hộp nguồn (ảnh sản phẩm) | alt: Các kiểu đèn LED highbay chống cháy nổ thân tròn | tên file: cac-kieu-den-highbay-chong-chay-no-than-tron.jpg]
 
 Có danh sách rồi, bước tiếp theo là hiểu các ký hiệu trên nhãn để không chọn nhầm.
 
@@ -188,7 +188,7 @@ Mức 100W hợp kho dung môi vừa, khu pha chế và phòng sơn, chiều cao
 - **Athaco HBCN100W-SMD:** giá thấp nhất trong 6 model ở mức 100W. Trang ghi chiều cao lắp dưới 5 m và IP54, không hợp khu bụi mịn hoặc rửa bằng vòi.
 - **PolyLed NP-HBCN100:** Ra trên 85 cao nhất nhóm, hợp khu cần phân biệt màu hóa chất, nhưng IP65 kém IP66.
 
-[ẢNH: Đèn highbay chống nổ treo trong khu pha chế dung môi, thấy giá kệ phía dưới (ảnh minh họa) | alt: Đèn highbay chống cháy nổ 100W treo trong khu pha chế | tên file: den-highbay-chong-no-100w-treo-khu-pha-che.jpg]
+[ẢNH: Đèn highbay chống nổ 100W thân tròn màu vàng, một chip LED, chụp nghiêng thấy quai gá và dây điện (ảnh sản phẩm) | alt: Đèn highbay chống cháy nổ 100W thân tròn một chip LED | tên file: den-highbay-chong-chay-no-100w-mot-chip.jpg]
 
 Mức 100W phủ khu vừa, còn khu rộng và cao hơn thường chuyển sang mức 150W.
 
@@ -243,7 +243,7 @@ Mức 150W hợp kho hóa chất, kho nhiên liệu và xưởng sơn cao 6-10 m
 - **Athaco HBCN150W-SMD:** chiều cao lắp ghi trên trang là dưới 6 m, nên hợp trần thấp của mức này.
 - **PolyLed NP-HBCN150:** góc chiếu mở 90-140 độ giúp phủ rộng khi trần thấp, nhưng 16.500 lm là thấp nhất nhóm.
 
-[ẢNH: Đèn highbay chống nổ treo dưới kèo thép kho hóa chất cao 8 m (ảnh minh họa) | alt: Đèn highbay chống cháy nổ 150W treo dưới kèo kho hóa chất | tên file: den-highbay-chong-no-150w-treo-keo-thep-kho-hoa-chat.jpg]
+[ẢNH: Đèn highbay chống nổ 150W thân tròn màu vàng, mặt có ba chip LED (ảnh sản phẩm) | alt: Đèn highbay chống cháy nổ 150W ba chip LED | tên file: den-highbay-chong-chay-no-150w-ba-chip.jpg]
 
 Mức 150W phù hợp phần lớn kho cao vừa, còn trần cao trên 10 m thì xem mức 200W.
 
@@ -293,7 +293,7 @@ Mức 200W hợp kho cao 10 m trở lên, nhà máy sơn và khu bồn bể tron
 - **Athaco HBCN200W-SMD:** giá thấp nhất mức này, nhưng trang giới hạn chiều cao lắp dưới 8 m và cấp IP54 chỉ hợp khu khô.
 - **PolyLed NP-HBCN200:** góc chiếu mở 90-140 độ, hợp kho rộng, nhưng IP65 và 22.000 lm là thấp nhất nhóm.
 
-[ẢNH: Đèn highbay chống nổ treo ở nhà xưởng sơn trần cao, thấy kèo mái phía trên (ảnh minh họa) | alt: Đèn highbay chống cháy nổ 200W treo trong nhà máy sơn | tên file: den-highbay-chong-no-200w-treo-nha-may-son-tran-cao.jpg]
+[ẢNH: Đèn highbay chống nổ 200W thân tròn màu vàng, mặt có bốn chip LED (ảnh sản phẩm) | alt: Đèn highbay chống cháy nổ 200W bốn chip LED | tên file: den-highbay-chong-chay-no-200w-bon-chip.jpg]
 
 Mức 200W đã tới trần cao, còn mức 250W dành cho khu rất rộng hoặc rất cao.
 
@@ -335,7 +335,7 @@ Mức 250W hợp kho và xưởng cao trên 10 m cần ít điểm đấu nối 
 
 Số model có thông số riêng ở mức này ít hơn các mức khác, nên khi cần đúng 250W bạn hỏi nhà cung cấp bảng thông số theo từng model.
 
-[ẢNH: Đèn highbay chống nổ công suất lớn treo ở trần kho rất cao (ảnh minh họa) | alt: Đèn highbay chống cháy nổ 250W treo ở trần kho cao | tên file: den-highbay-chong-no-250w-treo-tran-kho-rat-cao.jpg]
+[ẢNH: Đèn highbay chống nổ 250W thân tròn màu xám, mặt có năm chip LED trong chóa bạc (ảnh sản phẩm) | alt: Đèn highbay chống cháy nổ 250W năm chip LED | tên file: den-highbay-chong-chay-no-250w-nam-chip.jpg]
 
 Đã qua cả 5 mức, câu hỏi còn lại là mức nào hợp chiều cao lắp và diện tích của bạn.
 

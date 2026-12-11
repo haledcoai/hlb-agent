@@ -20,7 +20,8 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục thông số 50W giới thiệu HALEDCO HLEP1-50W và HLEP2-50; ảnh là đúng HLEP1-50W trên trang hãng, thấy kiểu thân tròn vàng cam.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "potech-ohbf8231-50-den-highbay-chong-no.jpg",
@@ -41,7 +42,8 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục các model 50W nêu Potech OHBF8231-50; ảnh là ảnh sản phẩm đúng mã này trên trang nhà sản xuất Potech.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "haledco-hlep1-100w-den-highbay-chong-no-mat-truoc.jpg",
@@ -62,7 +64,8 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục thông số 100W nêu HLEP1-100W và HLEP2-100; ảnh là HLEP1-100W trên trang hãng.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "benwei-ex-100w-den-highbay-chong-no.jpg",
@@ -83,7 +86,8 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục các model 100W nêu Benwei EX-100W; ảnh là ảnh chính của trang dòng highbay chống nổ Benwei (trang liệt kê EX-100W).",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "haledco-hlep1-150w-den-highbay-chong-no-mat-truoc.jpg",
@@ -104,7 +108,8 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục thông số 150W nêu HLEP1-150W và HLEP2-150; ảnh là HLEP1-150W trên trang hãng, thấy ba chip LED ở mặt trước.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "athaco-atcn150w-den-highbay-chong-no-mat-truoc.jpg",
@@ -125,7 +130,8 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục các model 150W nêu Athaco ATCN150W; ảnh là ảnh sản phẩm đúng mã trên trang Athaco, thấy mặt trước và mặt sau đèn.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "haledco-hlep2-200-den-highbay-chong-no-mat-truoc.jpg",
@@ -146,7 +152,8 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục thông số 200W nêu HLEP1-200W và HLEP2-200; ảnh là HLEP2-200 trên trang hãng.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "potech-ohbf8119-240-den-highbay-chong-no-mat-truoc.jpg",
@@ -167,7 +174,8 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục thông số 250W nêu Potech OHBF8119-240 (mức gần nhất, không có 250W); ảnh là OHBF8119 góc chiếu 110 độ trên trang Potech.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "crown-extra-gyd620-den-highbay-chong-no-mat-truoc.jpg",
@@ -188,7 +196,8 @@
       "kieu": "",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục các model 250W nêu Crown Extra GYD620; ảnh là ảnh GYD620 trên trang nhà cung cấp Crown Extra.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "so-do-doc-ky-hieu-ex-ip-tren-nhan-den-highbay.jpg",
@@ -209,7 +218,8 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước giải thích IP, mục đọc nhãn giải thích Ex d IIC T6 Gb từng phần; sơ đồ chú thích đúng các phần đó.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "bieu-do-quang-thong-model-highbay-chong-no-theo-cong-suat.jpg",
@@ -230,7 +240,8 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước nói hai đèn cùng số W có thể cho lm khác nhau; biểu đồ cho thấy khoảng lm của từng mức W lấy từ bảng.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "bieu-do-khoang-gia-den-highbay-chong-no-50w.jpg",
@@ -251,7 +262,8 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước nêu khoảng giá 1,28-2,65 triệu đồng; biểu đồ vẽ từng model từ số trong đoạn giá.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "bieu-do-khoang-gia-den-highbay-chong-no-100w.jpg",
@@ -272,7 +284,8 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước nêu khoảng giá 1,15-4,78 triệu đồng; biểu đồ vẽ từng model từ số trong đoạn giá.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "bieu-do-khoang-gia-den-highbay-chong-no-150w.jpg",
@@ -293,7 +306,8 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước nêu khoảng giá 1,55-8,01 triệu đồng; biểu đồ vẽ từng model từ số trong đoạn giá.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "bieu-do-khoang-gia-den-highbay-chong-no-200w.jpg",
@@ -314,7 +328,8 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước nêu khoảng giá 2,05-8,78 triệu đồng; biểu đồ vẽ từng model từ số trong đoạn giá.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "so-do-chieu-cao-lap-va-cong-suat-den-highbay-chong-no.jpg",
@@ -335,7 +350,8 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Bảng ngay trước ảnh cho ba dải chiều cao và công suất gợi ý; sơ đồ vẽ lại đúng ba dải đó.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
     },
     {
       "ten": "so-do-bo-tri-6-den-highbay-chong-no-kho-12x20m.jpg",
@@ -356,7 +372,118 @@
       "kieu": "so-do",
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước tính phương án 150W xếp lưới 2 hàng x 3 thì 6 bộ cho kho 12 x 20 m; sơ đồ vẽ đúng lưới đó.",
-      "trang_thai": "cho_duyet"
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": ""
+    },
+    {
+      "ten": "cac-kieu-den-highbay-chong-chay-no-than-tron.jpg",
+      "file": "anh/Bai_den-led-highbay-chong-chay-no/cac-kieu-den-highbay-chong-chay-no-than-tron.jpg",
+      "nguon": "website",
+      "alt": "Các kiểu đèn LED highbay chống cháy nổ thân tròn màu vàng",
+      "chu_thich": "Đèn highbay chống nổ thân tròn màu vàng: mặt một chip, ba chip, bốn chip LED và mặt sau có hộp nguồn, quai gá.",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "",
+      "mo_ta": "Các kiểu đèn highbay chống nổ thân tròn: mặt một chip, ba chip, bốn chip và mặt sau có hộp nguồn (ảnh sản phẩm)",
+      "url_website": "https://denlednhaxuongcaocap.com/wp-content/uploads/2020/04/den-highbay-chong-chay-no.jpg",
+      "media_id": 3840,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh bài cũ 3821, người dùng chốt dùng lại trong chat 11/12/2026. Có chữ DENLEDNHAXUONGCAOCAP của website giữa ảnh. Chưa xác nhận đúng model. (ảnh đại diện bài cũ)",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "kieu": "",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Đoạn giới thiệu các nguồn và model đèn highbay chống nổ trong bài; ảnh cho thấy các kiểu mặt đèn thân tròn số chip khác nhau tương ứng các mức công suất.",
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026"
+    },
+    {
+      "ten": "den-highbay-chong-chay-no-100w-mot-chip.jpg",
+      "file": "anh/Bai_den-led-highbay-chong-chay-no/den-highbay-chong-chay-no-100w-mot-chip.jpg",
+      "nguon": "website",
+      "alt": "Đèn highbay chống cháy nổ 100W thân tròn một chip LED",
+      "chu_thich": "Đèn highbay chống nổ 100W thân tròn màu vàng, một chip LED ở giữa, quai gá và dây điện phía sau.",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "",
+      "mo_ta": "Đèn highbay chống nổ 100W thân tròn màu vàng, một chip LED, chụp nghiêng thấy quai gá và dây điện (ảnh sản phẩm)",
+      "url_website": "https://denlednhaxuongcaocap.com/wp-content/uploads/2020/04/den-highbay-chong-chay-no-100w.jpg",
+      "media_id": 3841,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh bài cũ 3821, người dùng chốt dùng lại trong chat 11/12/2026. Có chữ DENLEDNHAXUONGCAOCAP của website giữa ảnh. Chưa xác nhận đúng model.",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "kieu": "",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Mục so sánh các model 100W; ảnh chụp thật một đèn highbay chống nổ 100W thân tròn một chip.",
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026"
+    },
+    {
+      "ten": "den-highbay-chong-chay-no-150w-ba-chip.jpg",
+      "file": "anh/Bai_den-led-highbay-chong-chay-no/den-highbay-chong-chay-no-150w-ba-chip.jpg",
+      "nguon": "website",
+      "alt": "Đèn highbay chống cháy nổ 150W ba chip LED",
+      "chu_thich": "Đèn highbay chống nổ 150W thân tròn màu vàng có cánh tản nhiệt, mặt trước ba chip LED.",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "",
+      "mo_ta": "Đèn highbay chống nổ 150W thân tròn màu vàng, mặt có ba chip LED (ảnh sản phẩm)",
+      "url_website": "https://denlednhaxuongcaocap.com/wp-content/uploads/2020/04/den-highbay-chong-chay-no-150w.jpg",
+      "media_id": 3842,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh bài cũ 3821, người dùng chốt dùng lại trong chat 11/12/2026. Có chữ DENLEDNHAXUONGCAOCAP của website giữa ảnh. Chưa xác nhận đúng model.",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "kieu": "",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Mục so sánh các model 150W; ảnh là đèn highbay chống nổ 150W ba chip.",
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026"
+    },
+    {
+      "ten": "den-highbay-chong-chay-no-200w-bon-chip.jpg",
+      "file": "anh/Bai_den-led-highbay-chong-chay-no/den-highbay-chong-chay-no-200w-bon-chip.jpg",
+      "nguon": "website",
+      "alt": "Đèn highbay chống cháy nổ 200W bốn chip LED",
+      "chu_thich": "Đèn highbay chống nổ 200W thân tròn màu vàng, mặt trước bốn chip LED có thấu kính.",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "",
+      "mo_ta": "Đèn highbay chống nổ 200W thân tròn màu vàng, mặt có bốn chip LED (ảnh sản phẩm)",
+      "url_website": "https://denlednhaxuongcaocap.com/wp-content/uploads/2020/04/den-chong-chay-no-200w.jpg",
+      "media_id": 3843,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh bài cũ 3821, người dùng chốt dùng lại trong chat 11/12/2026. Có chữ DENLEDNHAXUONGCAOCAP của website giữa ảnh. Chưa xác nhận đúng model.",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "kieu": "",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Mục so sánh các model 200W; ảnh là đèn highbay chống nổ 200W bốn chip.",
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026"
+    },
+    {
+      "ten": "den-highbay-chong-chay-no-250w-nam-chip.jpg",
+      "file": "anh/Bai_den-led-highbay-chong-chay-no/den-highbay-chong-chay-no-250w-nam-chip.jpg",
+      "nguon": "website",
+      "alt": "Đèn highbay chống cháy nổ 250W năm chip LED",
+      "chu_thich": "Đèn highbay chống nổ 250W thân tròn màu xám, năm chip LED đặt trong chóa bạc.",
+      "mo_ta_media": "",
+      "ghi_chu_duoi_anh": "",
+      "mo_ta": "Đèn highbay chống nổ 250W thân tròn màu xám, mặt có năm chip LED trong chóa bạc (ảnh sản phẩm)",
+      "url_website": "https://denlednhaxuongcaocap.com/wp-content/uploads/2020/04/den-chong-chay-no-250w.jpg",
+      "media_id": 3844,
+      "dai_dien": false,
+      "ghi_chu": "Ảnh bài cũ 3821, người dùng chốt dùng lại trong chat 11/12/2026. Có chữ DENLEDNHAXUONGCAOCAP của website giữa ảnh. Chưa xác nhận đúng model.",
+      "prompt": "",
+      "tac_gia": "",
+      "url_nguon": "",
+      "kieu": "",
+      "ly_do_doi_ten": "",
+      "khop_ngu_canh": "Mục 250W nói ít model có thông số riêng; ảnh là một đèn highbay chống nổ 250W năm chip.",
+      "trang_thai": "duyet",
+      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026"
     }
   ]
 }
