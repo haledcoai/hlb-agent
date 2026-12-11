@@ -3768,5 +3768,255 @@
   "bai": "den-led-highbay-chong-chay-no",
   "vong": 2,
   "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "thong-so-trang-hang-mau-thuan",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1 Dong 30 ghi Ex d IIC T6 Gb tren trang Potech 50W, trang khong co Gb",
+  "ma": "L073",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D4 Sapo dong 18 ghi tu 1,28 trieu, thap nhat that la 1,15 trieu (Athaco 100W)",
+  "ma": "L073",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "gia-ngay-tham-khao-cu",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D3 Gia Athaco, PolyLed (dong 112,164,219,270) khong ghi ngay",
+  "ma": "L073",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G1 Ve thoi han (dong 154,177) khong noi bao hanh; cau trang ban hang ghi High Bay",
+  "ma": "L073",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G2 FAQ1 lap y dong 346 (khu khong co khi dung den thuong)",
+  "ma": "L073",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "bang-sai-thu-tu",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S6 Bang dong 76-77 dat 250W truoc 240W",
+  "ma": "L073",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "phan-c-sai-so-lieu",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S10 Phan C dong 435 noi khong dat anh o muc Gia, bai co 4 bieu do gia",
+  "ma": "L073",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "anh-khong-khop-doan",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S7 dòng 44: ảnh sơ đồ ghi Ex d IIC T6 Gb, đoạn dòng 30 dẫn nhãn Ex d IIC T6",
+  "ma": "L074",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 284: PolyLed IP65 va 22.000 lm thap nhat nhom sai, Athaco IP54 thap hon",
+  "ma": "L075",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "o-thieu-chua-ghi-khong-cong-bo",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 233: cau hang chua cong bo quang thong la cau bao thieu thong so",
+  "ma": "L075",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "dien-dat-ky-thuat-chua-chat",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Dong 154,156,211,260,262,264,309: liet ke thong so, thieu y tu van",
+  "ma": "L075",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Dong 258 va 307: cau 38 tu, can ngat",
+  "ma": "L075",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Cum kinh nghiem cong trinh lap 7 lan; giay chung nhan lap dong 150, 205",
+  "ma": "L075",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Dong 211,260,262 cau 38-39 tu; dong 154 doan 87 tu",
+  "ma": "L076",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-rong-lap-cho",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Vế 'nen hop' lap khuon dong 213,262,264; dong 211 'tra cuu khi can thay the' lap cho",
+  "ma": "L076",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Dong 211 'gom anh sang xuong san', dong 260 'nhiet do doi theo mua' khong nguon",
+  "ma": "L076",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Cau IP54/IP65 khong hop rua nuoc lap dong 178,233,283 va 179,284",
+  "ma": "L076",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "tra-loi-nhanh-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "Dong 20-24 con 36 tu sau khi bo ve trong ngoac, can 40-60",
+  "ma": "L076",
+  "bai": "den-led-highbay-chong-chay-no",
+  "vong": 2,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "so-model-nhom-hang-sai",
+  "muc": "bat_buoc",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "D1 dong 176 nhieu model Dien Quang IP40, CSV chi co 1 model Dien Quang",
+  "ma": "L077",
+  "bai": "den_highbay_la_gi",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "mau-thuan-giua-cac-muc",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Highbay tu 100W va 6 m nhung bang chon theo do cao mo bang hang 4-5 m 50W",
+  "ma": "L077",
+  "bai": "den_highbay_la_gi",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "FAQ day dan chinh giu lai duoc chua co nguon, thieu dieu kien kiem tiet dien aptomat",
+  "ma": "L077",
+  "bai": "den_highbay_la_gi",
+  "vong": 1,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
+ },
+ {
+  "nhan": "kinh-nghiem-hlb-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "eeat",
+  "mo_ta": "E4 dong 51 theo kinh nghiem cong trinh driver hong truoc chip chua co nguon",
+  "ma": "L077",
+  "bai": "den_highbay_la_gi",
+  "vong": 1,
+  "ten_tieu_chi": "Chuyên môn và EEAT"
+ },
+ {
+  "nhan": "faq-mo-bang-co-khong",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G9 FAQ 1 mo bang Khong, neu thay vi Khong. roi dieu kien",
+  "ma": "L077",
+  "bai": "den_highbay_la_gi",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "mo-ta-anh-ghi-dieu-khong-thay",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S7 alt anh dong 157, 184 ghi hop tran 8-10 m, IP65 cho xuong bui, khong nhin thay duoc",
+  "ma": "L077",
+  "bai": "den_highbay_la_gi",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "du_lieu",
+  "mo_ta": "Dong 51 driver chua tu dien nen hong truoc chip: khang dinh chung chua co nguon",
+  "ma": "L078",
+  "bai": "den_highbay_la_gi",
+  "vong": 2,
+  "ten_tieu_chi": "Chính xác dữ liệu và nguồn"
  }
 ]

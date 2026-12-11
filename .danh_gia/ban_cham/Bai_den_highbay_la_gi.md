@@ -48,7 +48,7 @@ Chip COB gộp nhiều điểm sáng thành một khối phát sáng. Khối nà
 
 ### Bộ nguồn (driver)
 
-Driver (bộ nguồn) chuyển điện xoay chiều từ lưới 220V, tần số 50 Hz thành dòng điện một chiều ổn định để nuôi chip LED. Theo kinh nghiệm công trình, driver là bộ phận hay hỏng trước chip, nên tuổi thọ của cả bộ đèn gắn rất chặt với chất lượng nguồn.
+Driver (bộ nguồn) chuyển điện xoay chiều từ lưới 220V, tần số 50 Hz thành dòng điện một chiều ổn định để nuôi chip LED. Driver chứa tụ điện và linh kiện chịu nhiệt nên thường là bộ phận hỏng trước chip, vì vậy tuổi thọ của cả bộ đèn gắn rất chặt với chất lượng nguồn.
 
 Hệ số công suất (PF) cho biết đèn lấy điện hiệu quả đến đâu: càng gần 1 thì tổn hao trên lưới càng ít. PF thấp làm tăng dòng điện và có thể bị phạt công suất phản kháng tùy hợp đồng mua điện. BUFO4 có PF 0,98.
 
@@ -109,7 +109,7 @@ Dòng BUFO4 cho thấy ranh giới này: bản 50W treo ở độ cao khoảng 4
 
 Dùng highbay công suất lớn cho trần chỉ 4 m là lỗi hay gặp: ánh sáng tập trung thành điểm gắt, dễ chói mắt và tốn điện hơn mức cần. Ngược lại, lowbay treo ở trần 9-10 m cho độ rọi sàn quá thấp.
 
-[ẢNH: Đèn LED BUFO4-50 treo dưới trần thấp của xưởng đóng gói | alt: Đèn lowbay treo ở trần thấp, khác với đèn highbay | tên file: den-bufo4-50-treo-tran-thap-xuong-dong-goi.jpg]
+[ẢNH: Đèn LED BUFO4-50 thân tròn, ảnh sản phẩm chụp thẳng mặt trước | alt: Đèn LED nhà xưởng BUFO4-50 | tên file: den-bufo4-50-chup-thang-mat-truoc.jpg]
 
 Biết đèn dùng cho độ cao nào, bạn cần nhận ra từng kiểu thân đèn để chọn đúng loại.
 
@@ -132,7 +132,7 @@ Chọn được kiểu thân, câu hỏi thực tế là mỗi độ cao lắp c
 
 ## Chọn đèn highbay theo độ cao lắp
 
-Bảng dưới dùng dòng BUFO4 của HLB (IP54, Ra 90) làm ví dụ. Cột góc chiếu là kinh nghiệm phổ biến, không phải tiêu chuẩn.
+Bảng dưới dùng dòng BUFO4 của HLB (IP54, Ra 90) làm ví dụ. Cột góc chiếu là kinh nghiệm phổ biến, không phải tiêu chuẩn. Hàng 4-5 m, 50W thuộc vùng lowbay, đưa vào để bạn thấy điểm chuyển giữa hai nhóm.
 
 | Chiều cao lắp | Công suất | Quang thông | Góc chiếu thường chọn | Khoảng cách giữa đèn |
 |---|---|---|---|---|
@@ -154,7 +154,7 @@ Bạn có thể xem thêm các model theo từng mức công suất tại trang 
 
 Kết quả này chỉ để ước lượng ban đầu. Số lượng và vị trí chính xác cần tính bằng phần mềm mô phỏng như DIALux theo mặt bằng thực tế.
 
-[ẢNH: Đèn LED BUFO4-150 thân tròn, ảnh sản phẩm chụp thẳng mặt trước | alt: Đèn LED nhà xưởng BUFO4-150 hợp trần cao 8-10 m | tên file: den-bufo4-150-chup-thang-mat-truoc.jpg]
+[ẢNH: Đèn LED BUFO4-150 thân tròn, ảnh sản phẩm chụp thẳng mặt trước | alt: Đèn LED nhà xưởng BUFO4-150 | tên file: den-bufo4-150-chup-thang-mat-truoc.jpg]
 
 Công suất đúng với độ cao mới là một nửa, nửa còn lại là chọn theo môi trường trong xưởng.
 
@@ -173,7 +173,7 @@ MF 0,8 chỉ hợp xưởng sạch, lau dọn đều. Xưởng cơ khí, lắp r
 
 Với mức IP, các mẫu đang bán tại HLB phân bố như sau:
 
-- **IP40:** B-series và nhiều model Philips, Rạng Đông, Điện Quang, hợp xưởng khô, sạch.
+- **IP40:** B-series, các model Philips và Rạng Đông, cùng mẫu Điện Quang đang có, hợp xưởng khô, sạch.
 - **IP54:** dòng BUFO (BUFO1, BUFO2, BUFO3, BUFO4), hợp xưởng có bụi vừa, chạy được trong độ ẩm cao nhưng không dùng ngoài trời.
 - **IP65-IP66:** Philips BPLCE-200w và BPLCE-250 (IP65), Philips BY239P LED180 PSU GM G2 (IP66), Rạng Đông BD HB03L 390/250W (IP65).
 
@@ -181,7 +181,7 @@ Xưởng nóng, như gần lò, khu đúc hoặc mái tôn hấp nhiệt, nên c
 
 Khí, hơi hoặc bụi dễ cháy là chuyện của đèn chống cháy nổ, không phải cấp IP. Bạn xem thêm bài [đèn LED highbay chống cháy nổ](https://denlednhaxuongcaocap.com/tu-van/den-led-highbay-chong-chay-no/); HLB không bán loại này. Với các tiêu chí còn lại như độ rọi theo từng khu vực, bài [cách chọn đèn LED nhà xưởng](https://denlednhaxuongcaocap.com/tu-van/cach-chon-den-led-nha-xuong/) trình bày đầy đủ hơn.
 
-[ẢNH: Đèn LED nhà xưởng Philips BPLCE-200 mặt trước, mẫu IP65 cho xưởng nhiều bụi | alt: Đèn highbay IP65 cho xưởng nhiều bụi | tên file: den-philips-bplce-200-mat-truoc-ip65.jpg]
+[ẢNH: Đèn LED nhà xưởng Philips BPLCE-200 mặt trước, mẫu IP65 cho xưởng nhiều bụi | alt: Đèn LED nhà xưởng Philips BPLCE-200 | tên file: den-philips-bplce-200-mat-truoc-ip65.jpg]
 
 Chọn đúng IP và MF xong vẫn còn vài lỗi thường gặp khi chọn và lắp mà thông số trên giấy không cho thấy.
 
@@ -209,11 +209,11 @@ Bạn gửi diện tích, chiều cao trần và loại xưởng, HLB sẽ tính
 
 ### Đèn highbay có dùng ngoài trời được không?
 
-Không, nếu đèn chỉ đạt IP40 hoặc IP54, vì hai mức này không chịu được mưa và tia nước. Ngoài trời chỉ nên cân nhắc mẫu IP65 trở lên (các mẫu đã nêu ở mục môi trường xưởng), đặt dưới mái che và có xác nhận của hãng cho phép lắp ngoài trời. Đèn highbay vốn thiết kế để treo trong gian nhà có mái.
+Không. Đèn IP40 và IP54 không chịu được mưa và tia nước. Ngoài trời chỉ nên cân nhắc mẫu IP65 trở lên (các mẫu đã nêu ở mục môi trường xưởng), đặt dưới mái che và có xác nhận của hãng cho phép lắp ngoài trời. Đèn highbay vốn thiết kế để treo trong gian nhà có mái.
 
 ### Thay đèn cao áp bằng highbay LED có cần đổi dây không?
 
-Không. Dây dẫn chính thường giữ lại được vì công suất đèn mới thấp hơn đèn cao áp cũ. Điều cần làm là tháo bỏ chấn lưu, tụ bù và tăng phô của đèn cũ, rồi đấu nguồn 220V trực tiếp vào driver. Việc này do thợ điện có chuyên môn làm, theo lưu ý an toàn ở mục tản nhiệt và móc treo.
+Không. Phần lớn không cần kéo dây mới nếu dây còn tốt. Thợ điện kiểm lại tiết diện dây và aptomat của tuyến đèn trước khi đấu. Điều cần làm là tháo bỏ chấn lưu, tụ bù và tăng phô của đèn cũ, rồi đấu nguồn 220V trực tiếp vào driver. Việc này do thợ điện có chuyên môn làm, theo lưu ý an toàn ở mục tản nhiệt và móc treo.
 
 ### Một đèn highbay phủ được bao nhiêu m²?
 
