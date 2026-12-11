@@ -11,7 +11,7 @@
       "ghi_chu_duoi_anh": "Nguồn: trang HALEDCO HLEP1-50W, đọc 09/12/2026.",
       "mo_ta": "Đèn HALEDCO HLEP1-50W nhìn từ phía trước (ảnh sản phẩm theo trang hãng)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8695,
       "dai_dien": false,
       "ghi_chu": "Ảnh trang sản phẩm HALEDCO HLEP1-50W (ảnh kiểu dáng), đặt lên khung trắng 820x520, không đổi hình. Giữ chữ HALEDCO in trên ảnh (hãng sản xuất, HLB không phải bên trung gian của ảnh này).",
       "prompt": "",
@@ -21,7 +21,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục thông số 50W giới thiệu HALEDCO HLEP1-50W và HLEP2-50; ảnh là đúng HLEP1-50W trên trang hãng, thấy kiểu thân tròn vàng cam.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/haledco-hlep1-50w-den-highbay-chong-no-mat-truoc.jpg",
+      "sha_da_tai": "3053ec5ac72ca8aa2cd9873c55312d0dddf48e5508296e68173faea1f54833ba",
+      "chu_thich_da_ghi": "HALEDCO HLEP1-50W: thân tròn màu vàng cam có cánh tản nhiệt, một chip LED ở giữa, chân gá phía sau"
     },
     {
       "ten": "potech-ohbf8231-50-den-highbay-chong-no.jpg",
@@ -33,7 +36,7 @@
       "ghi_chu_duoi_anh": "Nguồn: trang Potech OHBF8231-50, đọc 09/12/2026.",
       "mo_ta": "Đèn Potech OHBF8231-50 nhìn từ phía trước (ảnh sản phẩm theo trang hãng)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8696,
       "dai_dien": false,
       "ghi_chu": "Ảnh og:image trang Potech OHBF8231 (webp nền trong suốt), đặt nền trắng. Không có logo bên trung gian.",
       "prompt": "",
@@ -43,7 +46,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục các model 50W nêu Potech OHBF8231-50; ảnh là ảnh sản phẩm đúng mã này trên trang nhà sản xuất Potech.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/potech-ohbf8231-50-den-highbay-chong-no.jpg",
+      "sha_da_tai": "cea6ebd7e0430117394f1e85d2f79691020856b9fabde18398a4e6ade9a94da2",
+      "chu_thich_da_ghi": "Potech OHBF8231-50: thân xám có cánh tản nhiệt, phía dưới là chóa nón màu bạc"
     },
     {
       "ten": "haledco-hlep1-100w-den-highbay-chong-no-mat-truoc.jpg",
@@ -55,7 +61,7 @@
       "ghi_chu_duoi_anh": "Nguồn: trang HALEDCO HLEP1-100W, đọc 09/12/2026.",
       "mo_ta": "Đèn HALEDCO HLEP1-100W nhìn từ phía trước (ảnh sản phẩm theo trang hãng)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8697,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng HALEDCO, đã cắt bỏ logo, chữ của bên trung gian. Ảnh kiểu dáng trang HALEDCO HLEP1-100W, đặt khung trắng 820x520. Giữ chữ HALEDCO của hãng.",
       "prompt": "",
@@ -65,7 +71,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục thông số 100W nêu HLEP1-100W và HLEP2-100; ảnh là HLEP1-100W trên trang hãng.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/haledco-hlep1-100w-den-highbay-chong-no-mat-truoc.jpg",
+      "sha_da_tai": "1db828e635db823daceede9305fbc0b77ff75aae3c74e222043265c9a9126ea6",
+      "chu_thich_da_ghi": "HALEDCO HLEP1-100W: thân tròn màu vàng cam, một chip LED ở giữa, dây điện và chân gá phía sau"
     },
     {
       "ten": "benwei-ex-100w-den-highbay-chong-no.jpg",
@@ -77,7 +86,7 @@
       "ghi_chu_duoi_anh": "Ảnh chung của dòng highbay chống nổ Benwei, trang không ghi ảnh riêng cho EX-100W.",
       "mo_ta": "Đèn Benwei EX-100W nhìn từ phía trước (ảnh sản phẩm theo trang hãng)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8698,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Benwei, đã cắt bỏ logo, chữ của bên trung gian. Ảnh og:image trang dòng highbay chống nổ Benwei, không có logo hay chữ. Là ảnh cả dòng, chưa xác nhận đúng mã EX-100W.",
       "prompt": "",
@@ -87,7 +96,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục các model 100W nêu Benwei EX-100W; ảnh là ảnh chính của trang dòng highbay chống nổ Benwei (trang liệt kê EX-100W).",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/benwei-ex-100w-den-highbay-chong-no.jpg",
+      "sha_da_tai": "88bae29d1092ac2291b7901d210d5365b93a69528057e181630350a589cd2d00",
+      "chu_thich_da_ghi": "Đèn highbay chống nổ Benwei thuộc dòng có model EX-100W: thân tròn màu vàng, mặt phát sáng nhiều chip LED, chân gá bên hông"
     },
     {
       "ten": "haledco-hlep1-150w-den-highbay-chong-no-mat-truoc.jpg",
@@ -99,7 +111,7 @@
       "ghi_chu_duoi_anh": "Nguồn: trang HALEDCO HLEP1-150W, đọc 09/12/2026.",
       "mo_ta": "Đèn HALEDCO HLEP1-150W nhìn từ phía trước (ảnh sản phẩm theo trang hãng)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8699,
       "dai_dien": true,
       "ghi_chu": "Ảnh từ trang hãng HALEDCO, đã cắt bỏ logo, chữ của bên trung gian. Ảnh kiểu dáng trang HALEDCO HLEP1-150W, đặt khung trắng 820x520. Giữ chữ HALEDCO của hãng.",
       "prompt": "",
@@ -109,7 +121,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục thông số 150W nêu HLEP1-150W và HLEP2-150; ảnh là HLEP1-150W trên trang hãng, thấy ba chip LED ở mặt trước.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/haledco-hlep1-150w-den-highbay-chong-no-mat-truoc.jpg",
+      "sha_da_tai": "005422d0d82bb4257350958f359dcbd1dc2e774ce709e028881624fa6a2ed162",
+      "chu_thich_da_ghi": "HALEDCO HLEP1-150W: thân tròn màu vàng cam có cánh tản nhiệt, mặt trước có ba chip LED"
     },
     {
       "ten": "athaco-atcn150w-den-highbay-chong-no-mat-truoc.jpg",
@@ -121,7 +136,7 @@
       "ghi_chu_duoi_anh": "Nguồn: trang Athaco ATCN150W, đọc 09/12/2026.",
       "mo_ta": "Đèn Athaco ATCN150W nhìn từ phía trước (ảnh sản phẩm theo trang hãng)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8700,
       "dai_dien": false,
       "ghi_chu": "Ảnh sản phẩm trang athaco.vn (den-chong-chay-no-highbay-150w), ảnh không có chữ hay logo. Athaco là hãng, không phải bên trung gian.",
       "prompt": "",
@@ -131,7 +146,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục các model 150W nêu Athaco ATCN150W; ảnh là ảnh sản phẩm đúng mã trên trang Athaco, thấy mặt trước và mặt sau đèn.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/athaco-atcn150w-den-highbay-chong-no-mat-truoc.jpg",
+      "sha_da_tai": "1de6b78c85cb7f2268bba70bf8622598e20db55905844251780c24fb60dea009",
+      "chu_thich_da_ghi": "Athaco ATCN150W nhìn mặt trước có ba chip LED (trái) và mặt sau có cánh tản nhiệt, thanh gá treo (phải)"
     },
     {
       "ten": "haledco-hlep2-200-den-highbay-chong-no-mat-truoc.jpg",
@@ -143,7 +161,7 @@
       "ghi_chu_duoi_anh": "Nguồn: trang HALEDCO HLEP2-200, đọc 09/12/2026.",
       "mo_ta": "Đèn HALEDCO HLEP2-200 nhìn từ phía trước (ảnh sản phẩm theo trang hãng)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8701,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng HALEDCO, đã cắt bỏ logo, chữ của bên trung gian. Ảnh kiểu dáng trang HALEDCO HLEP2-200, đặt khung trắng 820x520. Giữ chữ HALEDCO của hãng.",
       "prompt": "",
@@ -153,7 +171,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục thông số 200W nêu HLEP1-200W và HLEP2-200; ảnh là HLEP2-200 trên trang hãng.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/haledco-hlep2-200-den-highbay-chong-no-mat-truoc.jpg",
+      "sha_da_tai": "00a8fd7b2d244bb6edcba377c784f4c16cadcb9bf6a140c132f1d962c13e7483",
+      "chu_thich_da_ghi": "HALEDCO HLEP2-200: thân tròn màu vàng có vòng đinh vít, mặt trước nhiều chip LED, quai gá phía sau"
     },
     {
       "ten": "potech-ohbf8119-240-den-highbay-chong-no-mat-truoc.jpg",
@@ -165,7 +186,7 @@
       "ghi_chu_duoi_anh": "Nguồn: trang Potech OHBF8119-240, đọc 09/12/2026.",
       "mo_ta": "Đèn Potech OHBF8119-240 nhìn từ phía trước (ảnh sản phẩm theo trang hãng)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8702,
       "dai_dien": false,
       "ghi_chu": "Ảnh og:image trang Potech OHBF8119-240 góc 110 độ, đặt khung trắng. Không có logo bên trung gian.",
       "prompt": "",
@@ -175,7 +196,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục thông số 250W nêu Potech OHBF8119-240 (mức gần nhất, không có 250W); ảnh là OHBF8119 góc chiếu 110 độ trên trang Potech.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/potech-ohbf8119-240-den-highbay-chong-no-mat-truoc.jpg",
+      "sha_da_tai": "38dd99c5f351f70c6e1c99c20c415ca40f6b24ccc11055a359ff47b83636a550",
+      "chu_thich_da_ghi": "Potech OHBF8119-240: thân tròn màu xám có cánh tản nhiệt, mặt trước có lưới bảo vệ, quai gá phía sau"
     },
     {
       "ten": "crown-extra-gyd620-den-highbay-chong-no-mat-truoc.jpg",
@@ -187,7 +211,7 @@
       "ghi_chu_duoi_anh": "Nguồn: trang Crown Extra GYD620, đọc 09/12/2026. Trang đăng cả dòng GYD620.",
       "mo_ta": "Đèn Crown Extra GYD620 nhìn từ phía trước (ảnh sản phẩm theo trang nhà cung cấp)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8703,
       "dai_dien": false,
       "ghi_chu": "Ảnh từ trang hãng Crown Extra, đã cắt bỏ logo, chữ của bên trung gian. Ảnh trang crownextra.com (pl207723394), nền sáng, không logo. Crown Extra là nhà cung cấp/nhà sản xuất; ảnh nằm nguyên khung.",
       "prompt": "",
@@ -197,7 +221,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục các model 250W nêu Crown Extra GYD620; ảnh là ảnh GYD620 trên trang nhà cung cấp Crown Extra.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/crown-extra-gyd620-den-highbay-chong-no-mat-truoc.jpg",
+      "sha_da_tai": "1ae30f1f62f5a57df876ac9b5c057ca833edbf5d8b249ba9699c905f5cda4873",
+      "chu_thich_da_ghi": "Crown Extra GYD620: thân tròn màu be có khe tản nhiệt, mặt trước nhiều chip LED, chân gá bên trái"
     },
     {
       "ten": "so-do-doc-ky-hieu-ex-ip-tren-nhan-den-highbay.jpg",
@@ -209,7 +236,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ chú thích từng phần của ký hiệu Ex d IIC T6 Gb và cấp IP66 trên nhãn đèn chống nổ",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8704,
       "dai_dien": false,
       "ghi_chu": "Vẽ bằng anh/Bai_den-led-highbay-chong-chay-no/ve_so_do.py, số liệu lấy từ bài (đọc 09/12/2026).",
       "prompt": "",
@@ -219,7 +246,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước giải thích IP, mục đọc nhãn giải thích Ex d IIC T6 Gb từng phần; sơ đồ chú thích đúng các phần đó.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-doc-ky-hieu-ex-ip-tren-nhan-den-highbay.jpg",
+      "sha_da_tai": "d173aa29ab3aca412b4c4c86f7226635aac8335f1c107ef63cddf916bd9c7f73",
+      "chu_thich_da_ghi": "Sơ đồ tách ký hiệu Ex d IIC T6 Gb thành năm phần (Ex, d, IIC, T6, Gb) kèm nghĩa từng phần, và cấp IP66 gồm số 6 kín bụi, số 6 chịu tia nước mạnh"
     },
     {
       "ten": "bieu-do-quang-thong-model-highbay-chong-no-theo-cong-suat.jpg",
@@ -231,7 +261,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Biểu đồ cột quang thông của các model theo từng mức công suất 50W, 100W, 150W, 200W (biểu đồ vẽ từ số trong bảng)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8705,
       "dai_dien": false,
       "ghi_chu": "Vẽ bằng anh/Bai_den-led-highbay-chong-chay-no/ve_so_do.py, số liệu lấy từ bài (đọc 09/12/2026).",
       "prompt": "",
@@ -241,7 +271,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước nói hai đèn cùng số W có thể cho lm khác nhau; biểu đồ cho thấy khoảng lm của từng mức W lấy từ bảng.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bieu-do-quang-thong-model-highbay-chong-no-theo-cong-suat.jpg",
+      "sha_da_tai": "e1a490b8eacbef0c255ed2c125c5d915325b4ecebc07ad81ed3a42ad5a267a1c",
+      "chu_thich_da_ghi": "Biểu đồ khoảng quang thông thấp nhất đến cao nhất của các model có số trong bảng: 50W từ 5.500 đến 6.500 lm, 100W từ 11.000 đến 13.000 lm, 150W từ 16.500 đến 19.500 lm, 200W từ 22.000 đến 26.000 lm"
     },
     {
       "ten": "bieu-do-khoang-gia-den-highbay-chong-no-50w.jpg",
@@ -253,7 +286,7 @@
       "ghi_chu_duoi_anh": "Giá lấy từ bài, đọc 09/12/2026; HALEDCO là dải bản lẻ đề xuất, Athaco chưa gồm VAT. Ảnh gọi Mẫu 1, 2... theo thứ tự nêu trong đoạn giá, tên model ở chú thích.",
       "mo_ta": "Biểu đồ khoảng giá tham khảo của các model đèn highbay chống nổ 50W (biểu đồ vẽ từ số trong mục này)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8706,
       "dai_dien": false,
       "ghi_chu": "Vẽ bằng anh/Bai_den-led-highbay-chong-chay-no/ve_so_do.py, số liệu lấy từ bài (đọc 09/12/2026).",
       "prompt": "",
@@ -263,7 +296,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước nêu khoảng giá 1,28-2,65 triệu đồng; biểu đồ vẽ từng model từ số trong đoạn giá.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bieu-do-khoang-gia-den-highbay-chong-no-50w.jpg",
+      "sha_da_tai": "51772d1058c27ec685351624396e86d73b5d55ad1da78f127f1018b36b74ecfb",
+      "chu_thich_da_ghi": "Khoảng giá mức 50W (triệu đồng mỗi bộ): Mẫu 1 HLEP1-50W từ 1,46 đến 2,65, Mẫu 2 HLEP2-50 từ 1,42 đến 2,58, Mẫu 3 PolyLed NP-HBCN50 giá 1,28"
     },
     {
       "ten": "bieu-do-khoang-gia-den-highbay-chong-no-100w.jpg",
@@ -275,7 +311,7 @@
       "ghi_chu_duoi_anh": "Giá lấy từ bài, đọc 09/12/2026; HALEDCO là dải bản lẻ đề xuất, Athaco chưa gồm VAT. Ảnh gọi Mẫu 1, 2... theo thứ tự nêu trong đoạn giá, tên model ở chú thích.",
       "mo_ta": "Biểu đồ khoảng giá tham khảo của các model đèn highbay chống nổ 100W (biểu đồ vẽ từ số trong mục này)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8707,
       "dai_dien": false,
       "ghi_chu": "Vẽ bằng anh/Bai_den-led-highbay-chong-chay-no/ve_so_do.py, số liệu lấy từ bài (đọc 09/12/2026).",
       "prompt": "",
@@ -285,7 +321,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước nêu khoảng giá 1,15-4,78 triệu đồng; biểu đồ vẽ từng model từ số trong đoạn giá.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bieu-do-khoang-gia-den-highbay-chong-no-100w.jpg",
+      "sha_da_tai": "deaae0009c986b5088768ddc3a271ea2811e438361db8ab2a38c48c5c515ce34",
+      "chu_thich_da_ghi": "Khoảng giá mức 100W (triệu đồng mỗi bộ): Mẫu 1 HLEP1-100W từ 2,63 đến 4,78, Mẫu 2 HLEP2-100 từ 2,32 đến 4,22, Mẫu 3 Athaco HBCN100W-SMD giá 1,15 (chưa VAT), Mẫu 4 PolyLed NP-HBCN100 giá 2,00"
     },
     {
       "ten": "bieu-do-khoang-gia-den-highbay-chong-no-150w.jpg",
@@ -297,7 +336,7 @@
       "ghi_chu_duoi_anh": "Giá lấy từ bài, đọc 09/12/2026; HALEDCO là dải bản lẻ đề xuất, Athaco chưa gồm VAT. Ảnh gọi Mẫu 1, 2... theo thứ tự nêu trong đoạn giá, tên model ở chú thích.",
       "mo_ta": "Biểu đồ khoảng giá tham khảo của các model đèn highbay chống nổ 150W (biểu đồ vẽ từ số trong mục này)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8708,
       "dai_dien": false,
       "ghi_chu": "Vẽ bằng anh/Bai_den-led-highbay-chong-chay-no/ve_so_do.py, số liệu lấy từ bài (đọc 09/12/2026).",
       "prompt": "",
@@ -307,7 +346,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước nêu khoảng giá 1,55-8,01 triệu đồng; biểu đồ vẽ từng model từ số trong đoạn giá.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bieu-do-khoang-gia-den-highbay-chong-no-150w.jpg",
+      "sha_da_tai": "9489823a732d905d123569166f9b79c6a865b9057d58047e079731b0b4750f9f",
+      "chu_thich_da_ghi": "Khoảng giá mức 150W (triệu đồng mỗi bộ): Mẫu 1 HLEP1-150W từ 4,08 đến 7,41, Mẫu 2 HLEP2-150 từ 4,40 đến 8,01, Mẫu 3 Athaco ATCN150W giá 2,65, Mẫu 4 Athaco HBCN150W-SMD giá 1,55 (hai mẫu Athaco chưa VAT), Mẫu 5 PolyLed NP-HBCN150 giá 3,04"
     },
     {
       "ten": "bieu-do-khoang-gia-den-highbay-chong-no-200w.jpg",
@@ -319,7 +361,7 @@
       "ghi_chu_duoi_anh": "Giá lấy từ bài, đọc 09/12/2026; HALEDCO là dải bản lẻ đề xuất, Athaco chưa gồm VAT. Ảnh gọi Mẫu 1, 2... theo thứ tự nêu trong đoạn giá, tên model ở chú thích.",
       "mo_ta": "Biểu đồ khoảng giá tham khảo của các model đèn highbay chống nổ 200W (biểu đồ vẽ từ số trong mục này)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8709,
       "dai_dien": false,
       "ghi_chu": "Vẽ bằng anh/Bai_den-led-highbay-chong-chay-no/ve_so_do.py, số liệu lấy từ bài (đọc 09/12/2026).",
       "prompt": "",
@@ -329,7 +371,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước nêu khoảng giá 2,05-8,78 triệu đồng; biểu đồ vẽ từng model từ số trong đoạn giá.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/bieu-do-khoang-gia-den-highbay-chong-no-200w.jpg",
+      "sha_da_tai": "d796d5796d7d67061c4913eb82ca419cb2c6c742e16bddcf1c8925eec2e28572",
+      "chu_thich_da_ghi": "Khoảng giá mức 200W (triệu đồng mỗi bộ): Mẫu 1 HLEP1-200W từ 4,83 đến 8,78, Mẫu 2 HLEP2-200 từ 4,53 đến 8,24, Mẫu 3 Athaco HBCN200W-SMD giá 2,05 (chưa VAT), Mẫu 4 PolyLed NP-HBCN200 giá 3,60"
     },
     {
       "ten": "so-do-chieu-cao-lap-va-cong-suat-den-highbay-chong-no.jpg",
@@ -341,7 +386,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ mặt cắt kho với ba mức chiều cao lắp 6 m, 10 m, 12 m và mức công suất gợi ý (sơ đồ vẽ từ bảng trên)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8710,
       "dai_dien": false,
       "ghi_chu": "Vẽ bằng anh/Bai_den-led-highbay-chong-chay-no/ve_so_do.py, số liệu lấy từ bài (đọc 09/12/2026).",
       "prompt": "",
@@ -351,7 +396,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Bảng ngay trước ảnh cho ba dải chiều cao và công suất gợi ý; sơ đồ vẽ lại đúng ba dải đó.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-chieu-cao-lap-va-cong-suat-den-highbay-chong-no.jpg",
+      "sha_da_tai": "decea75542f227475ba1fb324674f22b186b4548afba6637e7079aaf1b495cf6",
+      "chu_thich_da_ghi": "Sơ đồ mặt cắt kho chia ba dải chiều cao: dưới 6 m gợi ý 50W-100W, 6-10 m gợi ý 100W-150W, trên 10 m (tới 12 m) gợi ý 200W-250W"
     },
     {
       "ten": "so-do-bo-tri-6-den-highbay-chong-no-kho-12x20m.jpg",
@@ -363,7 +411,7 @@
       "ghi_chu_duoi_anh": "",
       "mo_ta": "Sơ đồ mặt bằng kho 12 x 20 m bố trí 6 bộ đèn thành 2 hàng, mỗi hàng 3 bộ (ảnh minh họa)",
       "url_website": null,
-      "media_id": null,
+      "media_id": 8711,
       "dai_dien": false,
       "ghi_chu": "Vẽ bằng anh/Bai_den-led-highbay-chong-chay-no/ve_so_do.py, số liệu lấy từ bài (đọc 09/12/2026).",
       "prompt": "",
@@ -373,7 +421,10 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn trước tính phương án 150W xếp lưới 2 hàng x 3 thì 6 bộ cho kho 12 x 20 m; sơ đồ vẽ đúng lưới đó.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": ""
+      "ghi_chu_duyet": "",
+      "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/12/so-do-bo-tri-6-den-highbay-chong-no-kho-12x20m.jpg",
+      "sha_da_tai": "e6b57d952e28781dadca1cfe765eb97ef9566a4dc477c9cec1490031614cab91",
+      "chu_thich_da_ghi": "Mặt bằng kho 12 x 20 m với 6 đèn xếp 2 hàng, mỗi hàng 3 đèn; cách nhau khoảng 6,7 m theo chiều dài và 6 m theo chiều rộng. Số lượng và vị trí chính xác cần tính bằng DIALux"
     },
     {
       "ten": "cac-kieu-den-highbay-chong-chay-no-than-tron.jpg",
@@ -395,7 +446,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Đoạn giới thiệu các nguồn và model đèn highbay chống nổ trong bài; ảnh cho thấy các kiểu mặt đèn thân tròn số chip khác nhau tương ứng các mức công suất.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026"
+      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-highbay-chong-chay-no-100w-mot-chip.jpg",
@@ -417,7 +469,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục so sánh các model 100W; ảnh chụp thật một đèn highbay chống nổ 100W thân tròn một chip.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026"
+      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-highbay-chong-chay-no-150w-ba-chip.jpg",
@@ -439,7 +492,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục so sánh các model 150W; ảnh là đèn highbay chống nổ 150W ba chip.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026"
+      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-highbay-chong-chay-no-200w-bon-chip.jpg",
@@ -461,7 +515,8 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục so sánh các model 200W; ảnh là đèn highbay chống nổ 200W bốn chip.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026"
+      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "den-highbay-chong-chay-no-250w-nam-chip.jpg",
@@ -483,7 +538,56 @@
       "ly_do_doi_ten": "",
       "khop_ngu_canh": "Mục 250W nói ít model có thông số riêng; ảnh là một đèn highbay chống nổ 250W năm chip.",
       "trang_thai": "duyet",
-      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026"
+      "ghi_chu_duyet": "Người dùng chốt dùng lại ảnh bài cũ trong chat 11/12/2026",
+      "bo_sung_media_da_ghi": true
+    },
+    {
+      "ten": "den-highbay-chong-no-50w-treo-kho-nho-tran-thap.jpg",
+      "file": "",
+      "nguon": "",
+      "alt": "",
+      "mo_ta": "",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Không có ảnh thật hợp (đã thử video, trang hãng).",
+      "prompt": "",
+      "tac_gia": "",
+      "trang_thai": "loai_bo",
+      "ghi_chu_duyet": "Người dùng chốt bỏ trong chat 11/12/2026",
+      "muc": "Ưu nhược điểm đèn highbay chống cháy nổ 50W"
+    },
+    {
+      "ten": "polyled-np-hbcn200-den-highbay-chong-no-mat-truoc.jpg",
+      "file": "",
+      "nguon": "",
+      "alt": "",
+      "mo_ta": "",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Không có ảnh thật hợp (đã thử video, trang hãng).",
+      "prompt": "",
+      "tac_gia": "",
+      "trang_thai": "loai_bo",
+      "ghi_chu_duyet": "Người dùng chốt bỏ trong chat 11/12/2026",
+      "muc": "Các model đèn highbay chống cháy nổ 200W"
+    },
+    {
+      "ten": "nhan-thong-so-tren-than-den-highbay-chong-no-can-canh.jpg",
+      "file": "",
+      "nguon": "",
+      "alt": "",
+      "mo_ta": "",
+      "url_website": null,
+      "media_id": null,
+      "dai_dien": false,
+      "ghi_chu": "Không có ảnh thật hợp (đã thử video, trang hãng).",
+      "prompt": "",
+      "tac_gia": "",
+      "trang_thai": "loai_bo",
+      "ghi_chu_duyet": "Người dùng chốt bỏ trong chat 11/12/2026",
+      "muc": "Lỗi hay gặp khi mua đèn highbay chống cháy nổ"
     }
   ]
 }
