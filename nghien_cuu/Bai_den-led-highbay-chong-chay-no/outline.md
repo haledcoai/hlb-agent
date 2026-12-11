@@ -1,4 +1,4 @@
-<!-- Lưu 2026-12-09T08:37; lý do: Tách ghi chú khỏi chữ heading, giữ nguyên heading (09/12/2026). Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
+<!-- Lưu 2026-12-11T09:57; lý do: Người dùng chốt 11/12/2026: bỏ H2 Cách chúng tôi lập danh sách theo quy tắc không đưa quy trình nghiên cứu vào bài. Sửa outline đã chốt thì lưu lại bằng tools/nghien_cuu.py luu-outline --ly-do -->
 
 **Bước 2: Outline (đề xuất, viết lại bài 3821 theo chỉ đạo người dùng 09/12/2026)**
 
@@ -17,17 +17,15 @@
   - "đèn highbay chống nổ": cách gọi ngắn, dùng trong sapo và đoạn trả lời nhanh.
   - "đèn highbay chống cháy nổ 100W" và "đèn highbay chống cháy nổ 150W": H2 theo công suất.
   - "giá đèn highbay chống cháy nổ": H3 giá của từng mức.
-  - "đèn highbay phòng nổ": đoạn cách lập danh sách (cách gọi khác của đèn chống nổ).
+  - "đèn highbay phòng nổ": đoạn đọc nhãn Ex (cách gọi khác của đèn chống nổ).
 - Tách bài riêng (đã có bài): "đèn led chống cháy nổ 50w" (4082), "đèn chống cháy nổ 250w" (4098), "đèn chống cháy nổ 20w" (4069); "đèn pha chống cháy nổ", "tiêu chuẩn đèn chống cháy nổ" (intent khác).
 - Bỏ: "mã HS của đèn LED", "đèn LED có thể cháy không" (lệch intent mua đèn chống nổ).
 
 **4. Outline**
 - H1: Đèn LED highbay chống cháy nổ: 5 mức công suất 50W đến 250W (59 ký tự)
   - SEO title đề xuất: Đèn LED highbay chống cháy nổ 50W-250W: model, thông số, giá (60 ký tự)
-  - Sapo: từ khóa chính ở câu đầu. Bài chia 5 mức 50W đến 250W, mỗi mức nêu model có trang hãng, thông số theo từng model, khoảng giá tham khảo; nhắc ngay HLB không đăng bán đèn chống nổ, bài là tổng hợp từ trang hãng.
+  - Sapo: từ khóa chính ở câu đầu. Bài chia 5 mức 50W đến 250W, mỗi mức nêu model có trang hãng, thông số theo từng model, khoảng giá tham khảo; không tả cách lập danh sách (quy tắc 10/12/2026; người dùng chốt bỏ H2 "Cách chúng tôi lập danh sách..." ngày 11/12/2026, ảnh các kiểu đèn đặt sau đoạn trả lời nhanh).
   - Đoạn trả lời nhanh (3-4 gạch): xưởng cao dưới 6 m xem 50W-100W, 6-10 m xem 100W-150W, trên 10 m xem 200W-250W (kèm điều kiện, giải thích ở H2 chọn công suất); nhãn Ex phải khớp khu vực; hỏi giấy tờ ghi đúng model.
-- H2: Cách chúng tôi lập danh sách đèn LED highbay chống cháy nổ theo công suất
-  - Tiêu chí chọn model (có trang hãng hoặc nhà sản xuất mở được ngày 09/12/2026, đúng dạng highbay tròn treo trần); không xếp hạng; HLB không bán các model này; nhãn "chỉ HALEDCO" cho HLEP1, HLEP2 theo trang hãng.
 - H2: Đọc nhãn Ex và IP trên thông số đèn highbay chống cháy nổ
   - Giải thích một lần: Ex d, nhóm khí IIA/IIB/IIC, cấp T, Zone 1/2; IP66 là gì; vì sao một số trang hãng chỉ ghi "Exd II" và người mua phải hỏi giấy chứng nhận theo model. Các H2 sau chỉ dẫn "xem phần đọc nhãn Ex", không giải thích lại. Trỏ link bài 3509.
 - H2: Bảng so sánh nhanh model đèn highbay chống cháy nổ theo công suất

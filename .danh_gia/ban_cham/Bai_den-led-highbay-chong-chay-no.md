@@ -15,7 +15,7 @@
 
 # Đèn LED highbay chống cháy nổ: 5 mức công suất 50W đến 250W
 
-Đèn LED highbay chống cháy nổ là loại đèn treo trần cao, vỏ chịu nổ, dùng ở kho hóa chất, kho nhiên liệu và xưởng sơn có khí, hơi hoặc bụi dễ cháy. Bài chia theo 5 mức công suất từ 50W đến 250W, mỗi mức có bảng model, khoảng giá và cách chọn theo chiều cao lắp. HLB không đăng bán đèn chống nổ, nên đây là bài tổng hợp để đối chiếu, không phải bảng xếp hạng.
+Đèn LED highbay chống cháy nổ dùng cho kho hóa chất, kho nhiên liệu và xưởng sơn có khí, hơi hoặc bụi dễ cháy. Giá tham khảo từ 1,15 triệu đến 8,78 triệu đồng mỗi bộ ở các mức 50W-200W theo trang hãng và nhà bán (giá Athaco chưa gồm VAT). Bài chia 5 mức công suất, mỗi mức có bảng model, giá và ưu nhược, cuối bài có bảng chọn theo chiều cao lắp.
 
 Trước khi chọn công suất, bạn đối chiếu 3 điểm:
 
@@ -23,27 +23,17 @@ Trước khi chọn công suất, bạn đối chiếu 3 điểm:
 - **Ký hiệu Ex:** phải khớp khu vực lắp.
 - **Giấy tờ:** ghi đúng model đèn mua.
 
-## Cách chúng tôi lập danh sách đèn LED highbay chống cháy nổ theo công suất
-
-Danh sách gồm các model highbay tròn treo trần có trang sản phẩm của hãng hoặc nhà bán mở được ngày 09/12/2026. Mỗi con số lấy đúng từ trang của model đó, không gán số của model này cho model khác. Ô nào trang không ghi thì để dấu "-" trong bảng.
-
-Các nguồn gồm HALEDCO (model HLEP1 và HLEP2, theo trang hãng), Potech, Benwei, Athaco và PolyLed. HLB không đăng bán đèn chống nổ, nên chúng tôi không so các model này với sản phẩm của HLB và không xếp hạng. Số thứ tự các mục chỉ để đánh dấu, hãng nào ghi nhiều thông số thì bảng có ít dấu "-" hơn, không có nghĩa đèn đó hơn.
-
-Giá lấy từ trang của hãng hoặc nhà bán, mỗi mức công suất ghi ngày đọc ngay trong mục giá. Giá thay đổi theo số lượng và thời điểm mua. Dải giá của HALEDCO là giá bản lẻ đề xuất ghi trên trang hãng, giá của Athaco ghi chưa gồm VAT.
-
 [ẢNH: Các kiểu đèn highbay chống nổ thân tròn: mặt một chip, ba chip, bốn chip và mặt sau có hộp nguồn (ảnh sản phẩm) | alt: Các kiểu đèn LED highbay chống cháy nổ thân tròn | tên file: cac-kieu-den-highbay-chong-chay-no-than-tron.jpg]
-
-Có danh sách rồi, bước tiếp theo là hiểu các ký hiệu trên nhãn để không chọn nhầm.
 
 ## Đọc nhãn Ex và IP trên thông số đèn highbay chống cháy nổ
 
-Đèn chống nổ mang ký hiệu Ex trên nhãn và được thử theo bộ tiêu chuẩn IEC 60079, tương đương TCVN 10888 ở phần 0 và phần 1. Nếu cần khái niệm cơ bản, bạn đọc bài [đèn chống cháy nổ là gì](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-la-gi/). Một dòng nhãn đầy đủ như "Ex d IIC T6 Gb" (ghi trên trang Potech OHBF8231-50) đọc từng phần như sau:
+Đèn chống nổ, còn gọi là đèn phòng nổ, mang ký hiệu Ex trên nhãn và được thử theo bộ tiêu chuẩn IEC 60079, tương đương TCVN 10888 ở phần 0 và phần 1. Nếu cần khái niệm cơ bản, bạn đọc bài [đèn chống cháy nổ là gì](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-la-gi/). Một dòng nhãn đầy đủ như "Ex d IIC T6" (ghi trên trang Potech OHBF8231-50) đọc từng phần như sau:
 
 - **Ex:** thiết bị có chứng nhận dùng trong môi trường khí nổ.
 - **Kiểu bảo vệ:** "d" là vỏ chịu nổ, nếu có cháy bên trong thì vỏ giữ lửa không lan ra ngoài. "e" là tăng cường an toàn, "m" là đúc kín.
 - **Nhóm khí:** IIA, IIB, IIC, trong đó IIC khắt khe nhất. Đèn IIC dùng được cho khu IIB và IIA, chiều ngược lại thì không.
 - **Cấp nhiệt độ:** T1 đến T6, cho biết nhiệt độ bề mặt cao nhất của đèn. Số T càng lớn thì bề mặt càng mát, và nhiệt độ này phải thấp hơn nhiệt độ tự bốc cháy của chất có trong khu.
-- **Mức bảo vệ thiết bị:** chữ "Gb" ở cuối cho biết đèn dùng được ở Zone 1 và Zone 2.
+- **Mức bảo vệ thiết bị:** nhiều trang ghi thêm chữ "Gb" ở cuối (như Potech OHBF8267-100: Ex demb IIC T6 Gb), cho biết đèn dùng được ở Zone 1 và Zone 2.
 
 Zone là vùng nguy hiểm: Zone 1 là nơi khí nổ có thể xuất hiện khi vận hành bình thường, Zone 2 là nơi ít xảy ra và chỉ trong thời gian ngắn. Việc phân vùng do đơn vị thiết kế hoặc bộ phận an toàn của nhà máy xác định, không phải người bán đèn.
 
@@ -57,7 +47,7 @@ Hiểu nhãn rồi, bảng tiếp theo đặt các model cạnh nhau theo công 
 
 ## Bảng so sánh nhanh model đèn highbay chống cháy nổ theo công suất
 
-Quang thông (lm) là tổng ánh sáng đèn phát ra, hai đèn cùng số W có thể cho lm khác nhau. Dấu "-" là ô trang không ghi. Điện áp, góc chiếu, kích thước và chi tiết từng model nằm ở các mức công suất bên dưới.
+Quang thông (lm) là tổng ánh sáng đèn phát ra, hai đèn cùng số W có thể cho lm khác nhau. Điện áp, góc chiếu, kích thước và chi tiết từng model nằm ở các mức công suất bên dưới.
 
 | Công suất | Model | Quang thông (lm) | IP | Ex theo trang |
 |---|---|---|---|---|
@@ -83,8 +73,8 @@ Quang thông (lm) là tổng ánh sáng đèn phát ra, hai đèn cùng số W c
 | 200W | Potech OHBF8119-200 | 24.000 | IP66 | Ex d e mb IIC T6 Gb |
 | 200W | Athaco HBCN200W-SMD | - | IP54 | Exd II BT4 |
 | 200W | PolyLed NP-HBCN200 | 22.000 | IP65 | Exd II BT6 Gb |
-| 250W | Crown Extra GYD620 (cả dòng 50W-250W) | - | IP66 | Ex d e mb IIC T6 |
 | 240W | Potech OHBF8119-240 | 28.800 | IP66 | Ex d e mb IIC T6 Gb |
+| 250W | Crown Extra GYD620 (cả dòng 50W-250W) | - | IP66 | Ex d e mb IIC T6 |
 
 [ẢNH: Biểu đồ cột quang thông của các model theo từng mức công suất 50W, 100W, 150W, 200W (biểu đồ vẽ từ số trong bảng) | alt: So sánh quang thông các model đèn highbay chống cháy nổ theo công suất | tên file: bieu-do-quang-thong-model-highbay-chong-no-theo-cong-suat.jpg]
 
@@ -113,13 +103,13 @@ Ra là chỉ số hoàn màu, thang tới 100: số càng cao thì màu vật th
 
 **Potech OHBF8231-50:** trang ghi dùng chip Nichia hoặc Cree, vỏ nhôm đúc, nặng 5,7 kg và cấp chống ăn mòn WF2. Tiêu chuẩn áp dụng trên trang là GB3836.1 và GB3836.2. Góc chiếu chọn 90 hoặc 120 độ theo khu vực.
 
-**PolyLed NP-HBCN50:** trang bán hàng ghi tên High Bay, chip SMD, quang thông có sai số 5%.
+**PolyLed NP-HBCN50:** chip SMD, quang thông có sai số 5%.
 
 [ẢNH: Đèn Potech OHBF8231-50 nhìn từ phía trước (ảnh sản phẩm theo trang hãng) | alt: Đèn highbay chống cháy nổ Potech OHBF8231-50 | tên file: potech-ohbf8231-50-den-highbay-chong-no.jpg]
 
 ### Giá đèn highbay chống cháy nổ 50W
 
-Trang HALEDCO (đọc ngày 09/12/2026) ghi dải giá bản lẻ đề xuất 1.459.425-2.653.500 đồng cho HLEP1-50W và 1.416.649-2.575.725 đồng cho HLEP2-50. PolyLed NP-HBCN50 ghi giá đang bán 1.280.000 đồng. Potech không đăng giá thật trên trang, nên bài không nêu.
+Giá dưới đây theo trang hãng và nhà bán tháng 12/2026. HALEDCO ghi dải giá bản lẻ đề xuất 1.459.425-2.653.500 đồng cho HLEP1-50W và 1.416.649-2.575.725 đồng cho HLEP2-50. PolyLed NP-HBCN50 ghi giá đang bán 1.280.000 đồng. Potech không đăng giá thật trên trang.
 
 Gộp các nguồn, mức 50W có khoảng giá tham khảo **từ 1,28 triệu đến 2,65 triệu đồng** mỗi bộ.
 
@@ -161,17 +151,17 @@ Mức 100W có 6 model.
 
 **Potech OHBF8267-100:** 120 chip Nichia hoặc Cree, nặng 5,2 kg.
 
-**Benwei EX-100W:** dòng EX từ 60W đến 150W cùng kích thước 325 x 315 mm, trang ghi thêm IK10 (mức chịu va đập cao nhất trên thang IK). Trang nêu ATEX cho cả dòng, áp dụng Zone 1, 2, 21, 22, dùng driver Meanwell và CR-ExE. Trang có mục bảo hành riêng. Về thời hạn, trang ghi 5 năm.
+**Benwei EX-100W:** dòng EX từ 60W đến 150W cùng kích thước 325 x 315 mm, trang ghi thêm IK10 (mức chịu va đập cao nhất trên thang IK). Trang nêu ATEX cho cả dòng, áp dụng Zone 1, 2, 21, 22, dùng driver Meanwell và CR-ExE. Benwei ghi 5 năm bảo hành cho phần vật cố định.
 
 **Athaco HBCN100W-SMD:** chip SMD 3030, thân tròn, ánh sáng 6500K, hiệu suất phát quang trên 130 lm/W theo trang (tức mỗi watt cho trên 130 lumen), bảo hành 24 tháng.
 
-**PolyLed NP-HBCN100:** trang bán hàng ghi tên High Bay, vỏ hợp kim nhôm đúc sơn tĩnh điện, biên độ nhiệt từ -10 đến 50 độ C.
+**PolyLed NP-HBCN100:** vỏ hợp kim nhôm đúc sơn tĩnh điện, biên độ nhiệt từ -10 đến 50 độ C.
 
 [ẢNH: Đèn Benwei EX-100W nhìn từ phía trước (ảnh sản phẩm theo trang hãng) | alt: Đèn highbay chống cháy nổ Benwei EX-100W | tên file: benwei-ex-100w-den-highbay-chong-no.jpg]
 
 ### Giá đèn highbay chống cháy nổ 100W
 
-Theo trang đọc ngày 09/12/2026, HALEDCO ghi dải giá bản lẻ đề xuất 2.626.965-4.776.300 đồng cho HLEP1-100W và 2.319.983-4.218.150 đồng cho HLEP2-100. Athaco HBCN100W-SMD ghi 1.150.000 đồng chưa gồm VAT 8%, PolyLed NP-HBCN100 ghi giá đang bán 2.000.000 đồng.
+Giá đọc tháng 12/2026 như sau: HALEDCO ghi dải giá bản lẻ đề xuất 2.626.965-4.776.300 đồng cho HLEP1-100W và 2.319.983-4.218.150 đồng cho HLEP2-100. Athaco HBCN100W-SMD ghi 1.150.000 đồng chưa gồm VAT 8%, PolyLed NP-HBCN100 ghi giá đang bán 2.000.000 đồng.
 
 Khoảng giá tham khảo mức 100W là **từ 1,15 triệu đến 4,78 triệu đồng** mỗi bộ. Benwei và Potech không đăng giá thật.
 
@@ -184,8 +174,8 @@ Mức 100W hợp kho dung môi vừa, khu pha chế và phòng sơn, chiều cao
 - **HLEP1-100W:** thấp nhất nhóm HALEDCO (cao 130 mm), dải điện áp 165-265 VAC hẹp hơn HLEP2.
 - **HLEP2-100:** hợp nguồn điện dao động, thân cao 170 mm cần khoảng trống treo lớn hơn.
 - **Potech OHBF8267-100:** dải điện áp 100-305 V rộng nhất nhóm, thân cao 155,2 mm thấp hơn HLEP2-100 (170 mm), nhưng đường kính 327,8 mm lớn hơn các model HALEDCO cùng mức.
-- **Benwei EX-100W:** thời hạn trang ghi là 5 năm, dài nhất nhóm, và có IK10 chịu va đập, nhưng trang không đăng giá nên phải hỏi báo giá.
-- **Athaco HBCN100W-SMD:** giá thấp nhất trong 6 model ở mức 100W. Trang ghi chiều cao lắp dưới 5 m và IP54, không hợp khu bụi mịn hoặc rửa bằng vòi.
+- **Benwei EX-100W:** Benwei ghi 5 năm bảo hành cho phần vật cố định, dài nhất nhóm (HALEDCO ghi 2 năm, Athaco 24 tháng), và có IK10 chịu va đập, nhưng trang không đăng giá nên phải hỏi báo giá.
+- **Athaco HBCN100W-SMD:** giá thấp nhất trong 6 model ở mức 100W, nhưng IP54 không hợp khu bụi mịn hoặc rửa bằng vòi.
 - **PolyLed NP-HBCN100:** Ra trên 85 cao nhất nhóm, hợp khu cần phân biệt màu hóa chất, nhưng IP65 kém IP66.
 
 [ẢNH: Đèn highbay chống nổ 100W thân tròn màu vàng, một chip LED, chụp nghiêng thấy quai gá và dây điện (ảnh sản phẩm) | alt: Đèn highbay chống cháy nổ 100W thân tròn một chip LED | tên file: den-highbay-chong-chay-no-100w-mot-chip.jpg]
@@ -216,17 +206,17 @@ Mức 150W có 7 model.
 
 **Potech OHBF8267-150:** 184 chip, vỏ hợp kim nhôm đúc, nặng 5,7 kg.
 
-**Benwei EX-150W:** cùng họ EX với bản 100W, trang nêu ATEX cho cả dòng và dùng driver Meanwell, cùng thời hạn như bản 100W.
+**Benwei EX-150W:** cùng họ EX với bản 100W, trang nêu ATEX cho cả dòng và dùng driver Meanwell, cùng thời hạn bảo hành như bản 100W.
 
 **Athaco ATCN150W và HBCN150W-SMD:** ATCN150W dùng chip OSRAM, nguồn DONE, cụm phát sáng gồm ba bộ phận thấu kính. HBCN150W-SMD cùng họ SMD 3030 với bản 100W. Hiệu suất và thời hạn bảo hành của hai model giống bản 100W.
 
-**PolyLed NP-HBCN150:** trang bán hàng ghi tên High Bay, ánh sáng 3000K hoặc 6000K.
+**PolyLed NP-HBCN150:** quang thông 16.500 lm có sai số 5%, ánh sáng 3000K hoặc 6000K.
 
 [ẢNH: Đèn Athaco ATCN150W nhìn từ phía trước (ảnh sản phẩm theo trang hãng) | alt: Đèn highbay chống cháy nổ Athaco ATCN150W | tên file: athaco-atcn150w-den-highbay-chong-no-mat-truoc.jpg]
 
 ### Giá đèn highbay chống cháy nổ 150W
 
-Số liệu đọc ngày 09/12/2026: dải giá bản lẻ đề xuất của HALEDCO là 4.076.325-7.411.500 đồng cho HLEP1-150W và 4.403.438-8.006.250 đồng cho HLEP2-150. Athaco ghi 2.650.000 đồng cho ATCN150W và 1.550.000 đồng cho HBCN150W-SMD, đều chưa gồm VAT. PolyLed NP-HBCN150 ghi giá đang bán 3.040.000 đồng.
+Tại tháng 12/2026, HALEDCO ghi dải giá bản lẻ đề xuất 4.076.325-7.411.500 đồng cho HLEP1-150W và 4.403.438-8.006.250 đồng cho HLEP2-150. Athaco ghi 2.650.000 đồng cho ATCN150W và 1.550.000 đồng cho HBCN150W-SMD, đều chưa gồm VAT. PolyLed NP-HBCN150 ghi giá đang bán 3.040.000 đồng.
 
 Khoảng giá tham khảo mức 150W là **từ 1,55 triệu đến 8,01 triệu đồng** mỗi bộ. Dòng giá thấp trong khoảng này là các model ghi IP54 hoặc IP65, dòng giá cao là các model ghi IP66.
 
@@ -240,7 +230,7 @@ Mức 150W hợp kho hóa chất, kho nhiên liệu và xưởng sơn cao 6-10 m
 - **Potech OHBF8267-150:** đường kính 327,8 mm nhỏ hơn hai model HALEDCO cùng mức, nhưng quang thông 18.000 lm thấp hơn một chút.
 - **Benwei EX-150W:** 19.500 lm, IP66 và IK10, nhưng trang không đăng giá nên phải hỏi báo giá theo số lượng.
 - **Athaco ATCN150W:** chip OSRAM và nguồn DONE, giá thấp hơn nhóm IP66 nhiều, đổi lại cấp IP54.
-- **Athaco HBCN150W-SMD:** chiều cao lắp ghi trên trang là dưới 6 m, nên hợp trần thấp của mức này.
+- **Athaco HBCN150W-SMD:** giá thấp nhất mức 150W (1,55 triệu đồng chưa gồm VAT), nhưng IP54 và trang không ghi quang thông nên khó so với model khác.
 - **PolyLed NP-HBCN150:** góc chiếu mở 90-140 độ giúp phủ rộng khi trần thấp, nhưng 16.500 lm là thấp nhất nhóm.
 
 [ẢNH: Đèn highbay chống nổ 150W thân tròn màu vàng, mặt có ba chip LED (ảnh sản phẩm) | alt: Đèn highbay chống cháy nổ 150W ba chip LED | tên file: den-highbay-chong-chay-no-150w-ba-chip.jpg]
@@ -277,7 +267,7 @@ Mức 200W có 5 model.
 
 ### Giá đèn highbay chống cháy nổ 200W
 
-Ngày đọc 09/12/2026, HALEDCO ghi dải giá bản lẻ đề xuất 4.831.200-8.784.000 đồng cho HLEP1-200W và 4.529.250-8.235.000 đồng cho HLEP2-200. Athaco HBCN200W-SMD ghi 2.050.000 đồng chưa gồm VAT. PolyLed NP-HBCN200 ghi giá đang bán 3.600.000 đồng.
+Các giá tháng 12/2026 gồm dải bản lẻ đề xuất của HALEDCO 4.831.200-8.784.000 đồng cho HLEP1-200W và 4.529.250-8.235.000 đồng cho HLEP2-200. Athaco HBCN200W-SMD ghi 2.050.000 đồng chưa gồm VAT. PolyLed NP-HBCN200 ghi giá đang bán 3.600.000 đồng.
 
 Khoảng giá tham khảo mức 200W là **từ 2,05 triệu đến 8,78 triệu đồng** mỗi bộ. Potech không đăng giá thật trên trang.
 
@@ -285,12 +275,12 @@ Khoảng giá tham khảo mức 200W là **từ 2,05 triệu đến 8,78 triệu
 
 ### Ưu nhược điểm đèn highbay chống cháy nổ 200W
 
-Mức 200W hợp kho cao 10 m trở lên, nhà máy sơn và khu bồn bể trong nhà, chiều cao lắp tham khảo 8-12 m (kinh nghiệm công trình).
+Mức 200W hợp kho cao trên 10 m, nhà máy sơn và khu bồn bể trong nhà, chiều cao lắp tham khảo trên 10 m (kinh nghiệm công trình).
 
 - **HLEP1-200W:** 26.000 lm trong thân gọn 350 mm, nhưng chỉ nhận điện áp 165-265 VAC.
 - **HLEP2-200:** cùng 26.000 lm, dải điện áp rộng 85-265 VAC, nhưng đường kính 400 mm nặng tay hơn HLEP1.
 - **Potech OHBF8119-200:** có thêm bản góc chiếu 110 độ cho kho rộng, nhưng nặng 9,8 kg cần gá treo và dây an toàn chắc.
-- **Athaco HBCN200W-SMD:** giá thấp nhất mức này, nhưng trang giới hạn chiều cao lắp dưới 8 m và cấp IP54 chỉ hợp khu khô.
+- **Athaco HBCN200W-SMD:** giá thấp nhất mức này, nhưng cấp IP54 chỉ hợp khu khô và trang không ghi quang thông.
 - **PolyLed NP-HBCN200:** góc chiếu mở 90-140 độ, hợp kho rộng, nhưng IP65 và 22.000 lm là thấp nhất nhóm.
 
 [ẢNH: Đèn highbay chống nổ 200W thân tròn màu vàng, mặt có bốn chip LED (ảnh sản phẩm) | alt: Đèn highbay chống cháy nổ 200W bốn chip LED | tên file: den-highbay-chong-chay-no-200w-bon-chip.jpg]
@@ -299,11 +289,11 @@ Mức 200W đã tới trần cao, còn mức 250W dành cho khu rất rộng ho�
 
 ## Đèn LED highbay chống cháy nổ 250W
 
-Trang hãng HALEDCO hiện liệt kê HLEP1 và HLEP2 đến 200W, nên mức 250W dưới đây dựa trên hai nguồn khác. Cách chọn riêng mức này có trong bài [đèn chống cháy nổ 250W](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-250w/).
+Theo trang hãng, HALEDCO HLEP1 và HLEP2 dừng ở 200W, nên mức 250W dưới đây gồm Crown Extra và Potech. Cách chọn riêng mức này có trong bài [đèn chống cháy nổ 250W](https://denlednhaxuongcaocap.com/tu-van/den-chong-chay-no-250w/).
 
 ### Thông số kỹ thuật đèn highbay chống cháy nổ 250W
 
-Chỉ có hai trang cho thông số ở mức này, nên bảng ngắn hơn các mức trước. Potech không có model 250W, bảng lấy mức gần nhất là 240W.
+Potech không có model 250W, bảng lấy mức gần nhất là 240W.
 
 | Model | Công suất | Quang thông (lm) | IP | Ex theo trang |
 |---|---|---|---|---|
@@ -322,7 +312,7 @@ Chỉ có hai trang cho thông số ở mức này, nên bảng ngắn hơn các
 
 ### Giá đèn highbay chống cháy nổ 250W
 
-Trang Crown Extra đăng khoảng 80-130 USD cho cả dòng (đọc ngày 09/12/2026), chưa tách theo công suất và không phải giá bán tại Việt Nam. Potech không đăng giá thật. Để có giá mức 250W, bạn liên hệ nhà cung cấp để nhận báo giá theo model và số lượng.
+Trang Crown Extra tháng 12/2026 đăng khoảng 80-130 USD cho cả dòng, chưa tách theo công suất và không phải giá bán tại Việt Nam. Potech không đăng giá thật. Để có giá mức 250W, bạn liên hệ nhà cung cấp để nhận báo giá theo model và số lượng.
 
 ### Ưu nhược điểm đèn highbay chống cháy nổ 250W
 
@@ -353,8 +343,6 @@ Bảng dưới là kinh nghiệm công trình để chọn mức công suất s�
 
 Nếu trang của hãng ghi chiều cao lắp tối đa cho model, bạn theo số của hãng. Athaco ghi dòng SMD 100W dưới 5 m, 150W dưới 6 m, 200W dưới 8 m, thấp hơn mức gợi ý trong bảng. Quang thông, góc chiếu và độ rọi yêu cầu cũng làm khoảng này dịch lên hoặc xuống.
 
-Khu vực không có khí, hơi hay bụi dễ cháy không cần đèn chống nổ. Khi đó bạn có thể xem [đèn LED nhà xưởng 150W](https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/) làm phương án đơn giản hơn.
-
 [ẢNH: Sơ đồ mặt cắt kho với ba mức chiều cao lắp 6 m, 10 m, 12 m và mức công suất gợi ý (sơ đồ vẽ từ bảng trên) | alt: Sơ đồ chiều cao lắp và công suất đèn highbay chống cháy nổ | tên file: so-do-chieu-cao-lap-va-cong-suat-den-highbay-chong-no.jpg]
 
 ### Ví dụ tính số đèn cho kho hóa chất 12 x 20 m
@@ -371,7 +359,7 @@ Tính theo công thức N = (E x S) / (Φ x UF x MF):
 1. Tổng quang thông cần có: (200 x 240) / (0,8 x 0,7) = 85.714 lm.
 2. Dùng 100W: 85.714 / 13.000 = 6,59, làm tròn lên **7 bộ** (700W). Xếp lưới 2 hàng x 4 cho đều thì 8 bộ, 800W.
 3. Dùng 150W: 85.714 / 19.500 = 4,40, làm tròn lên **5 bộ** (750W). Xếp lưới 2 hàng x 3 thì 6 bộ, 900W.
-4. Dùng 200W: 85.714 / 26.000 = 3,30, làm tròn lên **4 bộ** (800W), xếp 2 hàng x 2, mỗi bộ cách nhau 6 m theo bề rộng và 10 m theo chiều dài.
+4. Dùng 200W: 85.714 / 26.000 = 3,30, làm tròn lên **4 bộ** (800W; mức 200W thường dành cho trần trên 10 m, đưa vào để so số bộ), xếp 2 hàng x 2, mỗi bộ cách nhau 6 m theo bề rộng và 10 m theo chiều dài.
 
 Với trần 8 m, phương án 150W thường là điểm cân bằng: ít điểm đấu nối hơn 100W mà vẫn phủ đều hơn 200W. Kết quả chỉ để ước lượng ban đầu. Số lượng và vị trí chính xác cần tính bằng phần mềm mô phỏng (ví dụ DIALux) theo mặt bằng, màu tường và vị trí kệ thật.
 
@@ -380,7 +368,7 @@ Với trần 8 m, phương án 150W thường là điểm cân bằng: ít đi�
 ### Lỗi hay gặp khi mua đèn highbay chống cháy nổ
 
 - **Chọn theo số W, không theo lm:** cùng nhãn 150W, quang thông trong bài này đi từ 16.500 lm (PolyLed) tới 19.500 lm (HLEP1, Benwei). Chênh 3.000 lm là khoảng 15% quang thông của model 19.500 lm, nên bạn so bằng lm trước, rồi mới so W và giá.
-- **So giá khác cấu hình:** giá Athaco ghi chưa gồm VAT, giá HALEDCO là dải bản lẻ đề xuất, và các model IP54 đặt cạnh IP66 không cùng điều kiện. Bạn quy giá về cùng đơn vị rồi mới so.
+- **So giá khác cấu hình:** giá Athaco ghi chưa gồm VAT, giá HALEDCO là dải bản lẻ đề xuất, và các model IP54 đặt cạnh IP66 không cùng điều kiện. Giá còn thay đổi theo số lượng và thời điểm mua. Bạn quy giá về cùng đơn vị rồi mới so.
 - **Không kiểm kích thước và trọng lượng đúng model:** đèn 150W có đường kính từ 260 mm (Athaco HBCN150W-SMD) đến 410 mm (HLEP1-150W). Trang của đại lý đôi khi dùng ảnh hoặc số của model khác, nên bạn xin thông số theo mã model trước khi làm gá treo.
 - **Chọn công suất lớn "cho chắc" ở trần thấp:** đèn quá mạnh ở trần dưới 6 m dễ gây chói. Chọn mức thấp hơn và tăng số bộ sẽ cho độ rọi đều hơn.
 
@@ -407,7 +395,7 @@ Không. Đèn highbay nhà xưởng thường không có ký hiệu Ex, kể c�
 
 ### Có thay bộ đèn cao áp chống nổ cũ bằng đèn highbay LED chống nổ được không?
 
-Có, nhưng thay nguyên bộ chứ không lắp bóng LED vào vỏ cũ, vì vỏ chống nổ được chứng nhận cùng linh kiện bên trong. Công suất LED thường thấp hơn bóng cao áp, nên bạn tính lại số bộ theo độ rọi như ví dụ ở trên. Việc đấu nối trong khu nguy hiểm giao cho thợ điện có chuyên môn về thiết bị chống nổ.
+Có. Bạn thay nguyên bộ chứ không lắp bóng LED vào vỏ cũ, vì vỏ chống nổ được chứng nhận cùng linh kiện bên trong. Công suất LED thường thấp hơn bóng cao áp, nên bạn tính lại số bộ theo độ rọi như ví dụ ở trên. Việc đấu nối trong khu nguy hiểm giao cho thợ điện có chuyên môn về thiết bị chống nổ.
 
 ### Một bộ đèn highbay chống cháy nổ 150W tốn bao nhiêu điện mỗi tháng?
 
@@ -418,6 +406,7 @@ Khoảng 46,8 kWh nếu bật 12 giờ mỗi ngày, 26 ngày mỗi tháng (giả
 **1. Placeholder `[CẦN BỔ SUNG]`, `[CẦN KIỂM TRA]`:** không có.
 
 **2. Nguồn đã dùng** (mở trong phiên ngày 09/12/2026, không đặt link trong bài; số liệu lấy đúng từng trang)
+- Cách chọn mẫu (chuyển từ phần B theo chốt 11/12/2026): chỉ lấy model highbay tròn treo trần có trang sản phẩm của hãng hoặc nhà bán mở được ngày 09/12/2026; mỗi số lấy đúng trang của model đó, không gán số model này cho model khác; ô trang không ghi thì để "-" trong bảng. Giá đọc ngày 09/12/2026 (bài ghi "tháng 12/2026"). HLB không đăng bán đèn chống nổ nên không so với sản phẩm HLB; thứ tự các mục không phải xếp hạng.
 - HALEDCO HLEP1-50W, -100W, -150W, -200W: `.../den-led/den-led-chong-chay-no/hlep1-<công suất>w.html`; HLEP2-50, -100, -150, -200: `.../hlep2-<công suất>.html` (domain hãng HALEDCO, không ghi trong bài). Lấy: quang thông, IP66, góc 120, Ra >70, điện áp, kích thước, bảo hành 2 năm, giá bản lẻ đề xuất.
 - Potech: potech.com.vn/san-pham/den-led-highbay-chong-chay-no-50w (OHBF8231-50), -100w (OHBF8267-100), -150w-ohbf8267, -200w (OHBF8119-200), -240w (OHBF8119-240); giá ghi "100 đồng" là placeholder của trang nên không nêu giá.
 - Benwei (vn.benweilighting.com, trang "led-explosion-proof-high-bay-light"): EX-100W 13.000 lm, EX-150W 19.500 lm, IP66, IK10, Ra >70, 325 x 315 mm, bảo hành 5 năm, ATEX, Zone 1, 2, 21, 22; không có giá.
@@ -429,7 +418,7 @@ Khoảng 46,8 kWh nếu bật 12 giờ mỗi ngày, 26 ngày mỗi tháng (giả
 
 Phép tính kiểm bằng Python: 200 x 240 / (0,8 x 0,7) = 85.714 lm; /13.000 = 6,59 (7 bộ, 700W); /19.500 = 4,40 (5 bộ, 750W); /26.000 = 3,30 (4 bộ, 800W); 0,15 x 12 x 26 = 46,8 kWh; 0,15 x 24 x 30 = 108 kWh.
 
-**3. Link chưa xác minh:** không có. 5 link nội bộ đã kiểm HTTP 200 ngày 09/12/2026: /tu-van/den-chong-chay-no-la-gi/, /tu-van/den-led-chong-chay-no-50w/, /tu-van/den-chong-chay-no-250w/, /den-led-nha-xuong-150w/, /den-led-nha-xuong-100w/, thêm /lien-he/ ở kết bài. Không có link ngoài.
+**3. Link chưa xác minh:** không có. 4 link nội bộ đã kiểm HTTP 200 ngày 09/12/2026: /tu-van/den-chong-chay-no-la-gi/, /tu-van/den-led-chong-chay-no-50w/, /tu-van/den-chong-chay-no-250w/, /den-led-nha-xuong-100w/ (link /den-led-nha-xuong-150w/ đã bỏ khỏi bài 11/12/2026), thêm /lien-he/ ở kết bài. Không có link ngoài.
 
 **4. Đề xuất link từ bài cũ về bài này**
 
@@ -441,13 +430,13 @@ Phép tính kiểm bằng Python: 200 x 240 / (0,8 x 0,7) = 85.714 lm; /13.000 =
 | /tu-van/den-chong-chay-no-la-gi/ (3509) | Đoạn phân loại theo dạng đèn | đèn highbay chống nổ |
 | /tu-van/mua-den-phong-chong-chay-no/ (3997) | Đoạn kinh nghiệm chọn | chọn công suất đèn highbay chống nổ |
 
-**5. Ảnh cần chuẩn bị:** 25 vị trí `[ẢNH]`. Ảnh sản phẩm (HLEP1-50W, Potech 50W, HLEP1-100W, Benwei EX-100W, HLEP1-150W, Athaco ATCN150W, HLEP2-200, PolyLed NP-HBCN200, Potech OHBF8119-240) lấy từ trang hãng hoặc nhà bán, cần kiểm quyền dùng; mỗi mức công suất có ít nhất 1 ảnh sản phẩm thật của model trong mục. Ảnh cảnh kho, xưởng và nhãn là ảnh minh họa. Sơ đồ, biểu đồ vẽ từ số trong bài. Không đặt ảnh ở mục "Giá" của từng mức (bảng giá là chữ).
+**5. Ảnh cần chuẩn bị:** 25 vị trí `[ẢNH]`. Ảnh sản phẩm (HLEP1-50W, Potech 50W, HLEP1-100W, Benwei EX-100W, HLEP1-150W, Athaco ATCN150W, HLEP2-200, PolyLed NP-HBCN200, Potech OHBF8119-240) lấy từ trang hãng hoặc nhà bán, cần kiểm quyền dùng; mỗi mức công suất có ít nhất 1 ảnh sản phẩm thật của model trong mục. Ảnh cảnh kho, xưởng và nhãn là ảnh minh họa. Sơ đồ, biểu đồ vẽ từ số trong bài. Mục "Giá" của từng mức 50W-200W có biểu đồ khoảng giá vẽ từ số trong mục; mức 250W không có biểu đồ giá vì không có giá Việt Nam.
 
 **6. Schema:** Article và FAQPage (3 câu).
 
 **7. Chênh lệch phát hiện giữa các trang**
 - Cả 8 trang HLEP1, HLEP2 của HALEDCO đều có câu mô tả nêu Ex de II CT6 Gb, Zone 1 và 2, trong khi ô chứng nhận ghi "ISO, IEC" (HLEP1-150 ghi "Exd II, IEC"), tiêu đề HLEP2-100 ghi "Exd II". Cách ghi không thống nhất nên bài chỉ nêu "Exd II" ở HLEP2-100, HLEP1-150, HLEP2-150 (mô tả ngắn) và không nêu nhóm khí, cấp T, chứng nhận ISO, IEC cho HLEP.
-- Trang PolyLed có nhãn "Đèn pha" lẫn "High Bay" ở cùng model (URL den-pha-chong-chay-no-200w nhưng tiêu đề High Bay 200W, mã NP-HBCN200); bài ghi "trang ghi tên High Bay". Nên kiểm lại với đơn vị bán trước khi đăng nếu cần chắc dạng đèn.
+- Trang PolyLed có nhãn "Đèn pha" lẫn "High Bay" ở cùng model (URL den-pha-chong-chay-no-200w nhưng tiêu đề High Bay 200W, mã NP-HBCN200); bài không nêu dạng đèn theo tên trang. Nên kiểm lại với đơn vị bán trước khi đăng nếu cần chắc dạng đèn.
 - Bài 4082 vẫn mô tả HLEP4-50W theo trang đọc 02/12/2026, trong khi trang hlep4-* trả 404 ngày 09/12/2026 (bài này không dùng HLEP4).
 - Trang Soho SH-HB5-250SMD (ledmart.vn) không mở được ngày 09/12/2026 (hết thời gian kết nối), nên bài này không nêu model Soho; số của model nằm trong bài 4098.
 - `nghien_cuu/Bai_den-led-highbay-chong-chay-no/outline.md`: tôi chuyển phần ghi chú sau dấu hai chấm và cụm "(kèm công trình phù hợp)" ở các H3 thành dòng "Ghi chú nội dung", để heading outline khớp heading bài (trước đó script coi cả ghi chú là chữ heading). Trưởng phòng chạy lại `luu-outline --ly-do` nếu cần lưu bản này.
@@ -477,8 +466,7 @@ Phép tính kiểm bằng Python: 200 x 240 / (0,8 x 0,7) = 85.714 lm; /13.000 =
 | Zone và việc phân vùng do thiết kế hoặc bộ phận an toàn | phân vùng | Đọc nhãn Ex và IP trên thông số đèn highbay chống cháy nổ |
 | Xin bản sao giấy chứng nhận đúng model | giấy chứng nhận | Đọc nhãn Ex và IP trên thông số đèn highbay chống cháy nổ |
 | Ý nghĩa cấp IP | kín bụi; tia nước | Đọc nhãn Ex và IP trên thông số đèn highbay chống cháy nổ |
-| HLB không đăng bán đèn chống nổ, không xếp hạng | không đăng bán; không xếp hạng | Cách chúng tôi lập danh sách đèn LED highbay chống cháy nổ theo công suất |
-| Giá thay đổi theo số lượng và thời điểm | thay đổi theo số lượng | Cách chúng tôi lập danh sách đèn LED highbay chống cháy nổ theo công suất |
+| Giá thay đổi theo số lượng và thời điểm | thay đổi theo số lượng | Chọn công suất đèn highbay chống cháy nổ theo chiều cao lắp và khu vực |
 | Hãng ghi chiều cao lắp tối đa thì theo hãng | chiều cao lắp tối đa | Chọn công suất đèn highbay chống cháy nổ theo chiều cao lắp và khu vực |
 | Hệ số duy trì MF và lý do chọn 0,7 | hệ số duy trì | Chọn công suất đèn highbay chống cháy nổ theo chiều cao lắp và khu vực |
 | Kết quả chỉ để ước lượng, cần mô phỏng | DIALux | Chọn công suất đèn highbay chống cháy nổ theo chiều cao lắp và khu vực |
