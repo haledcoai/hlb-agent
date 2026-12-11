@@ -69,7 +69,7 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 
 ### 5.3 Chung
 - Vai trò HLB, HALEDCO và cách gọi các dòng BUFO, B-series, B8 DX theo Knowledge mục 1: không "HLB sản xuất", "HLB lắp ráp", "dòng cao cấp"; không dùng "Đèn led nhà xưởng cao cấp" như tên hãng; không giới thiệu dài về HALEDCO. Tên sản phẩm có ghi hãng là đèn của hãng đó; tên chỉ có model (BUFO, B-series, B8 DX) là đèn HLB phân phối, lắp ráp tại nhà máy HALEDCO, dùng công nghệ tản nhiệt Graphene, TCPlus 5s (ghi "theo công bố của HALEDCO") (08/12/2026).
-- Không đặt link tới website của hãng đèn hoặc cửa hàng nào khác. Dẫn nguồn bằng tên ("theo trang sản phẩm của Philips"), URL ghi ở phần C.
+- Không đặt link tới website của hãng đèn hoặc cửa hàng nào khác. Nguồn và URL ghi ở phần C; trong bài viết thẳng thông số, chỉ nêu tên hãng khi nói giá, bảo hành, chứng nhận (mục 7.1).
 - Bài toplist, so sánh, báo giá: Knowledge 8.5.
 - **Chọn cấp IP theo môi trường, không theo hãng (người dùng chốt 08/12/2026):** nêu mức IP tối thiểu theo điều kiện lắp đặt, rồi liệt kê mọi mẫu đang bán đạt mức đó, của mọi hãng (lọc theo IP từng model trên trang sản phẩm, không suy theo dòng). Hãng không có mẫu đạt thì không nhắc, không chê. Mức gốc:
 
@@ -128,7 +128,9 @@ Chỉ viết điểm tốt khi cần nhắc tới, không so sánh với HLB, gh
 - Câu trả lời chính đặt sớm, phần sau là giải thích và chi tiết.
 - Tư vấn lựa chọn thì đưa phương án hợp trường hợp phổ biến nhất trước, rồi mới tới lựa chọn khác.
 - Ưu tiên ví dụ cụ thể, dùng được ngay. Ý trước dẫn tới ý sau.
-- **Không đưa quy trình nghiên cứu vào bài (người dùng chốt 10/12/2026):** bài chỉ viết điều người đọc dùng được. Không viết cách lập danh sách hay cách nghiên cứu: ngày quét và số truy vấn SERP, cách lọc mẫu, nhãn mức xác minh, giải thích ký hiệu trong bảng, lý do xếp thứ tự, câu kiểu "số thứ tự không phải xếp hạng", "bài không chấm điểm, không nêu giá"; không có heading kiểu "Cách chúng tôi lập danh sách". Nguồn dẫn ngắn ngay cạnh số liệu ("theo trang sản phẩm của Ban Mai"); URL, ngày kiểm tra, cách chọn mẫu ghi ở phần C.
+- **Không đưa quy trình nghiên cứu vào bài (người dùng chốt 10/12/2026):** bài chỉ viết điều người đọc dùng được. Không viết cách lập danh sách hay cách nghiên cứu: ngày quét và số truy vấn SERP, cách lọc mẫu, nhãn mức xác minh, giải thích ký hiệu trong bảng, lý do xếp thứ tự, câu kiểu "số thứ tự không phải xếp hạng", "bài không chấm điểm, không nêu giá"; không có heading kiểu "Cách chúng tôi lập danh sách". URL, ngày kiểm tra, cách chọn mẫu ghi ở phần C.
+- **Viết như bài tư vấn, không như bản tổng hợp nguồn (người dùng chốt 11/12/2026, thay câu "nguồn dẫn ngắn cạnh số liệu" của 10/12):** thông số là sự thật về sản phẩm, viết thẳng ("Potech OHBF8231-50 dùng chip Nichia hoặc Cree, vỏ nhôm đúc nặng 5,7 kg"). Không viết "trang ghi", "theo trang", "trên trang", "trang không ghi", "hãng chưa công bố...", không lặp động từ báo nguồn ("ghi", "nêu", "công bố") ở từng câu; nguồn nằm ở phần C. Chỉ nêu tên hãng như chủ thể ở chỗ người đọc cần biết ai cam kết: giá ("giá bán lẻ đề xuất của HALEDCO"), bảo hành, chứng nhận, và mỗi chỗ một lần. Thông số hãng không công bố thì không nhắc trong câu (bảng để "-"). Suy luận về lợi ích, nơi dùng phải suy được từ số đã có, không thêm điều nguồn không nói.
+- **Trình bày chuyên nghiệp phần giới thiệu sản phẩm, model (người dùng chốt 11/12/2026):** thông số dồn vào bảng; đoạn văn của mỗi model chỉ nói điều bảng không nói được: điểm khác biệt chính, hợp công trình nào và vì sao, lưu ý khi chọn, 2-3 câu liền mạch, không mở bằng chuỗi thông số sau dấu hai chấm, không gắn vế "nên hợp..." rập khuôn cho đủ. Giá trong câu viết gọn theo triệu đồng một chữ số thập phân ("khoảng 2,6-4,8 triệu đồng"), giá đầy đủ đến đồng để trong bảng giá (model, giá, ghi chú VAT).
 
 ### 7.2 Câu, đoạn và định dạng
 - **Câu:** câu khẳng định, tốt nhất 15-30 từ. Từ 35 từ trở lên thì ngắt.

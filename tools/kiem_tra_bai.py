@@ -50,6 +50,9 @@ DM = False  # file DM_*.md: che do danh muc (dat trong main)
 LOAI_BO = {}  # anh nguoi dung bam "Loai bo anh" tren bang (anh/<bai>/anh.json, trang_thai loai_bo): ten file -> muc
 PLACEHOLDER = re.compile(r"\[(CẦN BỔ SUNG|CẦN KIỂM TRA|CHỜ XÁC NHẬN|LINK|ẢNH)[^\]]*\]")
 IMAGE = re.compile(r"\[ẢNH:([^\]]*)\]")
+BAO_NGUON = re.compile(r"\btrang (?:sản phẩm |hãng |bán hàng )?(?:ghi|không ghi|cho biết|đăng|không đăng)\b|\b(?:theo|trên) trang (?:sản phẩm|hãng|bán hàng|nhà cung cấp|của|là)|\bhãng (?:chưa|không) công bố\b")
+# Hang khac HLB hay gap trong bai so sanh, toplist (bao hanh cua ho khong theo chinh sach 2 nam cua HLB)
+HANG_KHAC = re.compile(r"\b(philips|rạng đông|điện quang|duhal|mpe|paragon|potech|benwei|athaco|polyled|crown extra|kingled|nanoco|hasoco|osram|panasonic|opple)\b")
 EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿️‍]")
 
 # Khong link toi cac domain nay (file 1 muc 3, muc 5; Knowledge 9.3)
@@ -227,6 +230,10 @@ def check_text(rep, lines):
             m = re.search(pat, text)
             if m:
                 rep.error(no, "Cụm văn mẫu kiểu AI \"%s\": %s" % (m.group(0).strip(" .!?"), short(line)))
+        # Viet nhu bai tu van, khong nhu ban tong hop nguon (nguoi dung chot 11/12/2026, file 1 muc 7.1)
+        m = BAO_NGUON.search(norm(strip_markup(IMAGE.sub("", line))))
+        if m:
+            rep.error(no, "Văn báo nguồn \"%s\": viết thẳng thông số, nguồn để phần C (file 1 mục 7.1): %s" % (m.group(0), short(line)))
         for pat, why in GIONG_LOI.items():
             m = re.search(pat, text)
             if m:
@@ -252,7 +259,9 @@ def check_text(rep, lines):
             months = int(m.group(2)) * (12 if m.group(3) == "năm" else 1)
             if months != 24:
                 msg = "Thời hạn bảo hành \"%s\" khác 2 năm đã xác nhận (Knowledge mục 1)" % m.group(0)
-                if "philips" in text:
+                if HANG_KHAC.search(text):  # bao hanh cua hang khac HLB (chot 11/12/2026): chi canh bao, kiem theo trang hang
+                    rep.warn(no, msg + ", câu nói về hãng khác thì kiểm theo trang hãng")
+                elif "philips" in text:
                     rep.warn(no, msg + ", Philips thì kiểm tra theo model trên signify.com")
                 else:
                     rep.error(no, msg)
