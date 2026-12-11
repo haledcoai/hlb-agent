@@ -1,7 +1,7 @@
 # QUY TẮC CHẤM HLB (BẢN RÚT GỌN, DÙNG CHUNG CHO BLOG VÀ DANH MỤC)
 
 Phiên bản: 08/12/2026. Agent chấm blog `danh-gia-noi-dung` đọc cả file, cùng `cham_blog.md`. Agent chấm danh mục `danh-gia-danh-muc` đọc mục 1-6, cùng `cham_danh_muc.md`; phần riêng của blog (đoạn trả lời nhanh, H1, slug, excerpt, tag, mục 7) không áp cho danh mục. Rút từ `1_Project_Instructions_HLB.md` (file 1, quy tắc chung), `viet_blog/nghien_cuu.md`, `viet.md` (phần riêng của blog) và `2_Knowledge_Du_lieu_tham_chieu_HLB.md` (Knowledge), chỉ giữ phần dùng để chấm. Khi file này khác file gốc, file gốc đúng. File này chỉ chép lại quy tắc của file gốc, không thêm điều kiện, ví dụ hay mức nghiêm mới.
-Mã nguồn: 1_Project_Instructions_HLB.md 0c096176caa7; viet_blog/nghien_cuu.md 354690910e4b; viet_blog/viet.md 78169f79b66b; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 97b9867df011
+Mã nguồn: 1_Project_Instructions_HLB.md 76c92551b28f; viet_blog/nghien_cuu.md 354690910e4b; viet_blog/viet.md 78169f79b66b; 2_Knowledge_Du_lieu_tham_chieu_HLB.md 97b9867df011
 
 Cách dùng: agent đánh giá đọc file này thay cho hai file gốc. `kiem_tra_bai.py` báo "cham_chung.md làm từ bản quy tắc cũ" thì lần chấm đó đọc hai file gốc. Cần tra chi tiết (danh sách URL danh mục, bài đã có, bảng bảo hành hãng) thì Grep đúng mục trong Knowledge, không đọc cả file.
 
