@@ -16,7 +16,8 @@
       "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/10/cap-bao-ve-ip-den-nha-xuong.jpg",
       "sha_da_tai": "67caede0c3b52faa1209985603348d729c077ad9d19af4f24c20493287121386",
       "chu_thich_da_ghi": "Bảng minh họa ý nghĩa hai chữ số trong cấp bảo vệ IP",
-      "nguon_goc": "python"
+      "nguon_goc": "python",
+      "bo_sung_media_da_ghi": true
     },
     {
       "ten": "so-do-bo-tri-den-nha-xuong-1200m2.jpg",
@@ -49,7 +50,8 @@
       "url_da_tai": "https://denlednhaxuongcaocap.com/wp-content/uploads/2026/10/cach-chon-den-led-nha-xuong.jpg",
       "sha_da_tai": "1937153160043f2f181a5ab6a8ecdc7a808374c0af38e9d5caf7d1e717113925",
       "chu_thich_da_ghi": "Toàn cảnh nhà xưởng lắp đèn LED UFO chiếu sáng đều",
-      "nguon_goc": "canva"
+      "nguon_goc": "canva",
+      "bo_sung_media_da_ghi": true
     }
   ]
 }
