@@ -25,7 +25,7 @@ Vì vậy công suất đèn highbay thường lớn hơn đèn gắn trần th�
 Vài chỉ số xuất hiện xuyên suốt bài, nên giải thích ngay ở đây:
 
 - **Hiệu suất phát quang (lm/W):** số lumen đèn tạo ra trên mỗi watt điện. BUFO4-100 có 13.000 lm trên 100W, tức 130 lm/W (tính từ thông số công bố).
-- **Chỉ số hoàn màu (Ra):** khả năng hiển thị đúng màu vật thể, thang tới 100. BUFO4 có Ra 90.
+- **Chỉ số hoàn màu (Ra):** khả năng hiển thị đúng màu vật thể, thang tới 100. Ra của từng model xem ở bảng thông số, nên chọn từ mức trên 70.
 - **Cấp bảo vệ IP:** chữ số đầu chỉ mức chống bụi, chữ số sau chỉ mức chống nước. IP54 là chống bụi một phần và chịu được nước bắn tóe.
 
 Đèn highbay thường gặp ở xưởng cơ khí, xưởng lắp ráp, kho hàng và nhà máy có mái cao. Nhà thi đấu cũng dùng cùng nguyên lý, nhưng bài này chỉ bàn về nhà xưởng và nhà kho.
@@ -50,7 +50,7 @@ Chip COB gộp nhiều điểm sáng thành một khối phát sáng. Khối nà
 
 Driver (bộ nguồn) chuyển điện xoay chiều từ lưới 220V, tần số 50 Hz thành dòng điện một chiều ổn định để nuôi chip LED. Driver chứa tụ điện và linh kiện chịu nhiệt nên thường là bộ phận hỏng trước chip, vì vậy tuổi thọ của cả bộ đèn gắn rất chặt với chất lượng nguồn.
 
-Hệ số công suất (PF) cho biết đèn lấy điện hiệu quả đến đâu: càng gần 1 thì tổn hao trên lưới càng ít. PF thấp làm tăng dòng điện và có thể bị phạt công suất phản kháng tùy hợp đồng mua điện. BUFO4 có PF 0,98.
+Hệ số công suất (PF) cho biết đèn lấy điện hiệu quả đến đâu: càng gần 1 thì tổn hao trên lưới càng ít. PF thấp làm tăng dòng điện và có thể bị phạt công suất phản kháng tùy hợp đồng mua điện. BUFO4 có PF trên 0,95.
 
 [ẢNH: Bộ nguồn driver của đèn LED nhà xưởng khi tháo khỏi thân đèn | alt: Bộ nguồn driver của đèn highbay | tên file: bo-nguon-driver-thao-roi-khoi-than-den-highbay.jpg]
 
@@ -81,10 +81,10 @@ Bốn khối trên cũng là điểm phân biệt đèn LED với đèn cao áp,
 | Tiêu chí | Đèn cao áp | Đèn highbay LED |
 |---|---|---|
 | Khởi động | Cần vài phút để đạt đủ sáng, tắt rồi phải chờ nguội mới bật lại | Sáng ngay khi bật, bật tắt liên tục không ảnh hưởng tuổi thọ (BUFO4) |
-| Điện năng | Công suất bóng cộng thêm điện hao ở chấn lưu | Chỉ tính công suất đèn, PF 0,98 ở BUFO4 |
+| Điện năng | Công suất bóng cộng thêm điện hao ở chấn lưu | Chỉ tính công suất đèn, PF trên 0,95 ở BUFO4 |
 | Thay thế tương đương | Cao áp 250W, 400W | LED 100W, 150W khi tính lại theo độ rọi |
 | Bảo trì | Thay bóng, kiểm tra chấn lưu | Thay driver khi hỏng; chip và thân đèn dùng lâu |
-| Ánh sáng, vật liệu | Natri cho ánh sáng vàng, màu thiếu trung thực; bóng chứa thủy ngân | Ra 90 ở BUFO4, không phát tia UV, không chứa thủy ngân |
+| Ánh sáng, vật liệu | Natri cho ánh sáng vàng, màu thiếu trung thực; bóng chứa thủy ngân | Không phát tia UV, không chứa thủy ngân |
 
 Về điện năng, thay cao áp 250W bằng LED 100W giảm khoảng 60% công suất đèn, thay 400W bằng 150W giảm 62,5%, chưa tính điện hao ở chấn lưu của đèn cũ. Cặp thay thế chỉ là điểm xuất phát, số đèn cuối cùng phải tính theo độ rọi cần đạt, như ví dụ ở mục chọn theo độ cao.
 
@@ -132,7 +132,7 @@ Chọn được kiểu thân, câu hỏi thực tế là mỗi độ cao lắp c
 
 ## Chọn đèn highbay theo độ cao lắp
 
-Bảng dưới dùng dòng BUFO4 của HLB (IP54, Ra 90) làm ví dụ. Cột góc chiếu là kinh nghiệm phổ biến, không phải tiêu chuẩn. Hàng 4-5 m, 50W thuộc vùng lowbay, đưa vào để bạn thấy điểm chuyển giữa hai nhóm.
+Bảng dưới dùng dòng BUFO4 của HLB (IP54) làm ví dụ. Cột góc chiếu là kinh nghiệm phổ biến, không phải tiêu chuẩn. Hàng 4-5 m, 50W thuộc vùng lowbay, đưa vào để bạn thấy điểm chuyển giữa hai nhóm.
 
 | Chiều cao lắp | Công suất | Quang thông | Góc chiếu thường chọn | Khoảng cách giữa đèn |
 |---|---|---|---|---|
@@ -173,8 +173,8 @@ MF 0,8 chỉ hợp xưởng sạch, lau dọn đều. Xưởng cơ khí, lắp r
 
 Với mức IP, các mẫu đang bán tại HLB phân bố như sau:
 
-- **IP40:** B-series, các model Philips và Rạng Đông, cùng mẫu Điện Quang đang có, hợp xưởng khô, sạch.
-- **IP54:** dòng BUFO (BUFO1, BUFO2, BUFO3, BUFO4), hợp xưởng có bụi vừa, chạy được trong độ ẩm cao nhưng không dùng ngoài trời.
+- **IP40:** B-series, một số model Philips, Rạng Đông (như BPLCE-150, BD HB01L 500/100W) và mẫu Điện Quang đang có, hợp xưởng khô, sạch.
+- **IP54:** dòng BUFO (BUFO1, BUFO2, BUFO3, BUFO4), hợp xưởng có bụi vừa, nước bắn tóe, không dùng ngoài trời.
 - **IP65-IP66:** Philips BPLCE-200w và BPLCE-250 (IP65), Philips BY239P LED180 PSU GM G2 (IP66), Rạng Đông BD HB03L 390/250W (IP65).
 
 Xưởng nóng, như gần lò, khu đúc hoặc mái tôn hấp nhiệt, nên chọn đèn có thân tản nhiệt lớn và treo cao hơn nguồn nhiệt. Kho lạnh có hơi nước ngưng khi cửa mở thì nên chọn mẫu từ IP65 trở lên. Với cả hai trường hợp, bạn hỏi hãng dải nhiệt độ làm việc cho phép của đúng model.
@@ -189,7 +189,7 @@ Chọn đúng IP và MF xong vẫn còn vài lỗi thường gặp khi chọn v�
 
 Ba lỗi dưới đây không nằm trong các mục trên, nhưng lại gặp thường xuyên ở xưởng mới thay đèn.
 
-- **Chọn theo công suất, bỏ qua quang thông và Ra:** hai đèn cùng 100W vẫn khác nhau. B6-100 cho 9.000 lm và Ra 70, BUFO4-100 cho 13.000 lm và Ra 90. Xưởng cần phân biệt màu hoặc độ rọi cao nên so quang thông và Ra trước, rồi mới nhìn tới số W.
+- **Chọn theo công suất, bỏ qua quang thông:** hai đèn cùng 100W vẫn khác nhau. BUFO4-100 cho 13.000 lm, còn Rạng Đông BD HB01L 500/100W cho 8.500 lm. Xưởng cần độ rọi cao nên so quang thông trước, rồi mới nhìn tới số W; cần phân biệt màu thì kiểm thêm Ra ở bảng thông số từng model.
 - **Lắp thưa hơn khoảng cách khuyến nghị:** muốn bớt đèn cho đỡ vốn nên nhiều xưởng đặt cách nhau 9-10 m thay vì 6-7 m. Giữa hai đèn xuất hiện vùng tối, công nhân phải bật thêm đèn cục bộ. Nếu cần ít đèn hơn, hãy tăng công suất mỗi đèn và để DIALux kiểm lại độ đều.
 - **Bỏ qua dải điện áp vào của driver:** B6-100 nhận điện áp vào 165-240 V, BUFO4 nhận 85-265 V. Xưởng ở cuối đường dây, hay sụt áp giờ cao điểm, nên chọn đèn có dải điện áp rộng hơn để driver không chạy sát giới hạn.
 
@@ -226,7 +226,7 @@ Không có một con số chung, vì diện tích mỗi đèn bằng (Φ x UF x 
 **1. Placeholder còn lại:** không có `[CẦN BỔ SUNG]`, không có `[CẦN KIỂM TRA]`.
 
 **2. Nguồn đã dùng (truy cập 11/12/2026):**
-- Trang sản phẩm HLB đã mở: BUFO4-50, BUFO4-100, BUFO4-150, BUFO4-200 (quang thông, PF, Ra, IP54, điện áp vào 85-265 V, khối lượng, cao lắp 4-5 m / 6-8 m / 8-10 m / trên 10 m, khoảng cách 3-4 m / 6-7 m); B3-100 (chóa nông 120 độ, chóa sâu 90 độ, 3,3 kg); B6-100 (100W, 9.000 lm, Ra 70, IP40, 165-240 V); BUFO1-100, BUFO2-100, BUFO3-100 (IP54); Philips BPLCE-200 (IP65), Philips BPLCE-250 (IP65), Philips BY239P LED180 PSU GM G2 (IP66), Rạng Đông BD HB03L 390/250W (IP65). Tất cả dạng https://denlednhaxuongcaocap.com/den-led-nha-xuong-[công suất]w/[hãng]-[công suất]w/[model]/.
+- Trang sản phẩm HLB đã mở: BUFO4-50, BUFO4-100, BUFO4-150, BUFO4-200 (quang thông, IP54, điện áp vào 85-265 V, khối lượng, cao lắp 4-5 m / 6-8 m / 8-10 m / trên 10 m, khoảng cách 3-4 m / 6-7 m); B3-100 (chóa nông 120 độ, chóa sâu 90 độ, 3,3 kg); B6-100 (100W, 13.000 lm, Ra trên 70, IP40, 165-240 V); Rạng Đông BD HB01L 500/100W (100W, 8.500 lm, Ra 80); BUFO1-100, BUFO2-100, BUFO3-100 (IP54); Philips BPLCE-200 (IP65), Philips BPLCE-250 (IP65), Philips BY239P LED180 PSU GM G2 (IP66), Rạng Đông BD HB03L 390/250W (IP65). Tất cả dạng https://denlednhaxuongcaocap.com/den-led-nha-xuong-[công suất]w/[hãng]-[công suất]w/[model]/.
 - Không nêu giá trong bài (bài khái niệm, theo outline).
 - IP theo IEC 60529, MF theo Knowledge 8.2, các phép tính kiểm lại bằng Python: 150.000 / 10.920 = 13,74 (MF 0,7); MF 0,8 cho 12,02 làm tròn 13; MF 0,6 cho 16,03 làm tròn 17; 7.280 / 200 = 36,4; 26.000 x 0,8 x 0,7 / 200 = 72,8; 1 - 100/250 = 60%; 1 - 150/400 = 62,5%.
 - Kiến thức chung (viết từ chuyên môn, không số liệu thị trường): đèn cao áp cần chấn lưu, khởi động vài phút, chứa thủy ngân; natri ánh sáng vàng; driver là bộ phận hay hỏng trước; COB và SMD; lowbay trần dưới 6 m.
@@ -246,6 +246,7 @@ Không có một con số chung, vì diện tích mỗi đèn bằng (Φ x UF x 
 **6. Schema đề xuất:** Article, FAQPage.
 
 **7. Chênh lệch trên website:**
+- Bài dùng bảng thông số chuẩn 12/12/2026 (file 3 mục 4.1; CSV 12/12) cho BUFO4: Ra trên 70, PF trên 0,95. Không dùng Ra 90, PF 0,98 trong mô tả cũ trên trang.
 - Bảng thông số BUFO4-100 ghi góc mở 90 độ, phần mô tả cùng trang ghi góc 60/90/120 độ tùy thấu kính. Bài chỉ dùng 90 độ cho hàng 100W ở bảng chọn.
 - Trang B3-100 ghi hãng tản nhiệt là "Haledco" (không viết hoa toàn bộ) và bài nêu theo chuẩn "HALEDCO".
 - Trang BUFO4 ghi "Kiểm định chất lượng tại nhà máy", "Không nên chiếu sáng liên tục quá 10 tiếng": không dùng vào bài (Knowledge mục 1, 5).
@@ -255,7 +256,7 @@ Không có một con số chung, vì diện tích mỗi đèn bằng (Φ x UF x 
 **9. Ý của bài gốc 2229 đã bỏ và lý do:**
 - "Tiết kiệm 70%", "gấp 3 lần", "chuyển điện thành quang năng 90%": không nêu mốc so sánh hoặc sai kiến thức. Bài mới tự tính 60% và 62,5% theo cặp công suất có nêu.
 - "Tuổi thọ 65.000 giờ gấp 5 lần cao áp" và "tuổi thọ gấp đôi" cùng bài: mâu thuẫn; "IP40 chống bụi tốt": IP40 không chống bụi mịn.
-- "Hiệu suất tới 130 lm/W", "PF 0,95" nêu chung: chỉ dùng số từng model đã mở.
+- "Hiệu suất tới 130 lm/W", "PF 0,95" nêu chung: chỉ dùng số từng model đã mở, riêng PF và Ra của BUFO4 theo bảng thông số chuẩn 12/12.
 - "Điện áp 120V 60Hz": sai với lưới Việt Nam (220V, 50Hz).
 - Danh sách hãng chip, nguồn; "ISO, CE, RoHS"; "bảo hành 2 năm"; "tư vấn hơn 10 năm": chưa xác nhận hoặc vượt phạm vi, chính sách theo Knowledge mục 1.1.
 - "HLB sản xuất", "đèn highbay LED cao cấp HLB", "HALEDCO hàng đầu": vi phạm quy tắc thương hiệu.
@@ -281,7 +282,7 @@ Không có một con số chung, vì diện tích mỗi đèn bằng (Φ x UF x 
 | Bảng công suất theo độ cao, ví dụ tính số đèn | 5 hàng x 3 cột; 150.000 / 10.920; DIALux theo mặt bằng thực tế | Chọn đèn highbay theo độ cao lắp |
 | IP và MF theo môi trường, mẫu đạt IP | IP tối thiểu; MF 0,6; Philips BPLCE-200 | Chọn đèn highbay theo môi trường xưởng |
 | Đèn chống cháy nổ khác cấp IP | chống cháy nổ | Chọn đèn highbay theo môi trường xưởng |
-| Chọn theo W bỏ quang thông và Ra; lắp thưa; dải điện áp | B6-100 ghi 9.000 lm; cách nhau 9-10 m; dải 165-240 V | Lỗi hay gặp khi chọn và lắp đèn highbay |
+| Chọn theo W bỏ quang thông; lắp thưa; dải điện áp | BUFO4-100 13.000 lm so với Rạng Đông BD HB01L 500/100W 8.500 lm; cách nhau 9-10 m; dải 165-240 V | Lỗi hay gặp khi chọn và lắp đèn highbay |
 | Thay cao áp: bỏ chấn lưu, đấu thẳng driver | tháo bỏ chấn lưu; tăng phô | Câu hỏi thường gặp |
 | Một đèn phủ bao nhiêu m² | 7.280 / 200; 36 m² | Câu hỏi thường gặp |
 | Không dùng ngoài trời khi IP40, IP54 | không dùng ngoài trời; mái che | Câu hỏi thường gặp |
