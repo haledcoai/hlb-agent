@@ -93,7 +93,12 @@ Các thông tin dưới đây được chọn vì ít thay đổi và lặp lạ
 | 6.2 | Website còn bán Điện Quang ở các mức ngoài 50W không? (danh mục Điện Quang 150W đang trống) | |
 | 6.3 | Trong bài toplist hoặc so sánh, các dòng BUFO, B-series đặt ở vị trí nào? | |
 
-Thông số các hãng có điểm bất thường, ví dụ 4 model 150W cùng ghi 16.500 lm, PF 0,9, Ra 80, hay Điện Quang LEDBU10-50 ghi PF 0,5. Agent sẽ tự đối chiếu với website chính thức của từng hãng rồi báo bạn danh sách cần sửa, bạn không cần điền phần này.
+### 6.4 Thông số theo hãng (người dùng chốt 12/12/2026, website đã sửa cùng ngày)
+
+- **Rạng Đông:** model có trên rangdong.com.vn thì bảng thông số website ghi giống hệt hãng (PF, quang thông, tuổi thọ, nhiệt độ màu, góc chiếu, IP, kích thước, cân nặng). Đã sửa 11 model HB02, HB03. Hãng không ghi góc chiếu hoặc IP thì giữ số cũ của website. Ngoại lệ: HB02 430/120W hãng gõ "2000/12000/11400 lm", website ghi 12000/12000/11400 (khớp hiệu suất 100/100/95 lm/W). Bốn model không có trên trang hãng (HB01L 500/100W, HB01L 500/150W, HB03L 310/150W, HB03L 360/200W) giữ nguyên.
+- **Philips:** nhiều model là hàng OEM (BNX, BPLCE, OEM HB không có trong danh mục Signify), giữ nguyên. Bốn mã chính hãng chỉ sửa phần sai so với datasheet: BY239P (19.500 lm, PF 0,95, 6500K/4000K, Ra >80, IP65 IK06), BY218P (18.000 lm, 6500K/4000K), BY688P-120 (tuổi thọ 50.000 giờ, 6500K/4000K, IP65), BY698P-120 G3 (16.000 lm, 6500K/4000K, góc 60/100°, 417x418x105 mm, 4,2 kg, hãng Philips).
+- **Điện Quang LEDBU10-50:** bóng LED bulb thiết kế cho chiếu sáng nhà xưởng, giữ trong danh mục đèn nhà xưởng. Sửa theo dienquang.com: PF ≥ 0,5, tuổi thọ 20.000 giờ, Ra ≥ 80, 0,496 kg.
+- Bản bảng thông số trước khi sửa: `.audit/thong_so_hang_khac_truoc_sua_2026-12-12.json`. Mô tả sản phẩm (phần thân trang) chưa rà theo thông số mới.
 
 ## 7. Kinh nghiệm thực tế (để thể hiện E trong EEAT)
 
