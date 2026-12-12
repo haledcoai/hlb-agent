@@ -32,8 +32,10 @@ NHAN = [
     ("nhiệt độ màu", "cct"), ("chỉ số hoàn màu", "ra"), ("chứng nhận", "cert"), ("góc", "goc"),
     ("bảo hành", "bh"), ("hãng sản xuất", "brand"),
 ]
-# Cot chi giu so (bo don vi viet lien: "26000lm", "50000 giờ", "85Ra", "250W")
-CHI_SO = {"w", "lm", "life", "ra"}
+# Cot chi giu so (bo don vi viet lien: "26000lm", "50000 giờ", "85Ra", "250W"), bo dau cham hang nghin
+# ("26.000" -> "26000"). Tu 12/12/2026 bang HLB ghi muc chuan (nguoi dung chot): PF ">0,95" (B6, B7 "0,8"),
+# tuoi tho "50.000-65.000", Ra ">70"; CSV giu dang "tren X" (">0.95", ">70") va khoang ("50000-65000")
+CHI_SO = {"w", "lm", "life", "ra", "pf"}
 
 
 def cot(label):
@@ -44,11 +46,21 @@ def cot(label):
     return None
 
 
+def so(s, key):
+    """Mot so: PF doi dau phay thanh cham ("0,98" -> "0.98"); cot khac bo dau cham, phay hang nghin."""
+    if key == "pf":
+        return s.replace(",", ".")
+    return re.sub(r"[.,](?=\d{3}\b)", "", s)
+
+
 def gia_tri(key, val):
     if key in CHI_SO:
-        m = re.fullmatch(r"([\d.,]+)\s*(w|lm|giờ|h|ra)?", val.strip(), re.I)
+        m = re.fullmatch(r"(>|≥|trên)?\s*([\d.,]+)\s*(?:-\s*([\d.,]+))?\s*(w|lm|giờ|h|ra)?", val.strip(), re.I)
         if m:
-            return m.group(1)
+            out = so(m.group(2), key)
+            if m.group(3):
+                out += "-" + so(m.group(3), key)
+            return (">" if m.group(1) else "") + out
     return val
 
 

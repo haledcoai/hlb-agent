@@ -1,6 +1,6 @@
 # BẢNG HỎI THÔNG TIN CỐ ĐỊNH CỦA HLB
 
-Phiên bản: 21/10/2026, cập nhật câu 2.4, 2.5 ngày 04/11/2026; ghi lại các câu đã trả lời ở nhóm 1, 2, 3 ngày 11/11/2026; cập nhật nhóm 2, 3 ngày 08/12/2026 (nội dung gốc ở Knowledge mục 1, 1.1). Điền một lần, Agent đưa vào file Knowledge và dùng cho mọi bài sau
+Phiên bản: 21/10/2026, cập nhật câu 2.4, 2.5 ngày 04/11/2026; ghi lại các câu đã trả lời ở nhóm 1, 2, 3 ngày 11/11/2026; cập nhật nhóm 2, 3 ngày 08/12/2026; chốt thông số chuẩn mục 4.1 ngày 12/12/2026 (nội dung gốc ở Knowledge mục 1, 1.1). Điền một lần, Agent đưa vào file Knowledge và dùng cho mọi bài sau
 
 **Cách điền:** ghi vào cột "Trả lời". Ô nào Agent đã điền sẵn từ website thì chỉ cần ghi "Đúng" hoặc sửa lại. Không biết hoặc không muốn công khai thì ghi "Không nêu", Agent sẽ tránh nội dung đó thay vì để placeholder. Phần nào chưa có thông tin có thể bỏ trống, điền sau cũng được.
 
@@ -44,25 +44,27 @@ Các thông tin dưới đây được chọn vì ít thay đổi và lặp lạ
 
 ## 4. Dòng BUFO, B-series, B8 DX (website ghi hãng "Đèn led nhà xưởng cao cấp")
 
-### 4.1 Tổng hợp Agent đọc được từ 113 trang sản phẩm (21/10/2026)
+### 4.1 Thông số chuẩn (người dùng chốt 12/12/2026)
 
-| Dòng | Thông số đang có trên website | Ghi chú |
+Áp cho cả 85 model đang đăng (BUFO1-BUFO4, B1-B11, B8 DX). Bảng thông số trên website đã sửa theo đây ngày 12/12/2026.
+
+| Thông số | Mức chuẩn | Ngoại lệ |
 |---|---|---|
-| BUFO1, BUFO2, BUFO3, BUFO4 (UFO) | 130 lm/W, PF 0,98, Ra 90, IP54, góc 60/90/120 độ, 65.000 giờ | BUFO1-200 và BUFO3-200 ghi IP40, khác các model BUFO còn lại |
-| B8, B9 | B8 130 lm/W, B9 120 lm/W, PF 0,98, Ra 90, IP40, góc 90/120 độ, 65.000 giờ | |
-| B6, B7 | 90 lm/W, PF 0,8, Ra 70, IP40, góc 90/120 độ, 45.000 giờ | Thấp hơn hẳn các dòng khác, cần xác nhận đúng |
-| B11-300 | 110 lm/W, PF 0,96, Ra 85, IP40, 60.000 giờ | Chỉ model 300W có số liệu |
-| B4-120 | 130 lm/W, PF 0,98, Ra 85, IP40, góc 90 độ, 65.000 giờ | Các model B4 khác trống |
-| B8 DX-30, B8 DX-50 (lowbay) | 70 lm/W, PF 0,7, Ra 70, IP40, góc 120 độ, 35.000 giờ | |
-| B1, B2, B3, B5, B11 (trừ 300W), B4 (trừ 120W) | **Bảng thông số trống** công suất, quang thông, Ra, góc, tuổi thọ | 47 model, xem 4.3 |
+| Hệ số công suất (PF) | >0,95 | B6, B7: 0,8 |
+| Hiệu suất phát quang | 130 lm/W | |
+| Quang thông | 130 x công suất (ví dụ 200W: 26.000 lm) | |
+| Tuổi thọ | 50.000-65.000 giờ | |
+| Chỉ số hoàn màu (Ra) | >70 | |
+| Cấp bảo vệ | BUFO1-BUFO4: IP54; các dòng còn lại: IP40 | BUFO1-240: bảng ghi IP54, ô Tiêu chuẩn và mô tả ghi IP40, chờ người dùng chốt |
+| Góc chiếu | BUFO: 60/90/120 độ; B-series: 90/120 độ; B8 DX: 120 độ | BUFO4-100, B4-120 ghi 90 độ |
 
-Danh sách đầy đủ từng model: file `du_lieu_san_pham_HLB_*.csv` mới nhất (26/10/2026: các model này thật ra có thông số, cách đọc cũ bỏ sót)
+Điện áp, kích thước, cân nặng từng model: file `du_lieu_san_pham_HLB_*.csv` mới nhất và trang sản phẩm.
 
 ### 4.2 Câu hỏi về dòng BUFO, B-series
 
 | # | Câu hỏi | Trả lời |
 |---|---|---|
-| 4.2.1 | Bảng 4.1 có đúng không? Sửa dòng nào sai | |
+| 4.2.1 | Bảng 4.1 có đúng không? Sửa dòng nào sai | 12/12/2026: chốt mức chuẩn chung ở 4.1, B6, B7 giữ PF 0,8 |
 | 4.2.2 | Website không có model HLB nào từ IP65 trở lên. Đúng là HLB chưa có dòng IP65/IP66 cho xưởng bụi, ẩm? Có nhận làm IP65 theo đơn không? | |
 | 4.2.3 | Nhiệt độ môi trường làm việc cho phép (ví dụ -20 đến 50 độ C) của từng dòng | |
 | 4.2.4 | Chip LED: dòng nào cho khách chọn hãng chip? Danh sách hãng (trang BUFO4-50 ghi Philips, Samsung, Cree, Bridgelux, Osram, Nichia, Epistar) | |
@@ -71,21 +73,6 @@ Danh sách đầy đủ từng model: file `du_lieu_san_pham_HLB_*.csv` mới nh
 | 4.2.7 | Có đèn nhà xưởng dạng dài (linear) không? | |
 | 4.2.8 | Có tời nâng hạ, chóa phản quang, phụ kiện treo không? | |
 | 4.2.9 | Dòng nào hỗ trợ dimming, cảm biến, điều khiển thông minh? | |
-
-### 4.3 Thông số còn trống (điền theo dòng, không cần từng model)
-
-Nếu các mức công suất trong cùng dòng có cùng hiệu suất, Ra, góc, tuổi thọ thì chỉ cần điền một dòng cho cả series.
-
-| Dòng | Hiệu suất (lm/W) hoặc quang thông từng mức | Ra | Góc chiếu | Tuổi thọ (giờ) | IP |
-|---|---|---|---|---|---|
-| B1 (50, 80, 100, 120, 150, 180, 200, 250W) | | | | | |
-| B2 (50, 80, 100, 120, 150, 180, 200, 250W) | | | | | |
-| B3 (50, 80, 100, 120, 150, 180, 200, 250W) | | | | | |
-| B4 (50, 80, 100, 150, 180, 200, 250W) | | | | | |
-| B5 (50, 80, 100, 120, 150, 180, 200, 250W) | | | | | |
-| B11 (50, 80, 100, 120, 150, 180, 200, 250W) | | | | | |
-
-Ghi chú: bảng 6 cột vì đây là bảng hỏi nội bộ, không đưa vào bài viết.
 
 ## 5. Chứng nhận và tài liệu
 

@@ -1043,9 +1043,22 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
         # (nguoi dung chot 26/10/2026), nen lech CSV chi canh bao, nguon ghi o phan C
         hang_khac = all(not re.search(r"cao cấp|haledco", r.get("brand", ""), re.I) for r in known.values())
         # Mot dong co the co nhieu gia tri va nhieu model: bao loi khi khong gia tri nao khop model nao trong dong
+        # CSV co the ghi muc "tren X" (">0.95", ">70") hoac khoang ("50000-65000"), bang HLB tu 12/12/2026
+        def khop(x, v):
+            if isinstance(v, str) and (v.startswith(">") or "-" in v):
+                try:
+                    x = float(str(x).replace(",", "."))
+                    if v.startswith(">"):
+                        return x >= float(v[1:])
+                    lo, hi = (float(p) for p in v.split("-", 1))
+                    return lo <= x <= hi
+                except ValueError:
+                    return False
+            return x == v
+
         def cmp(label, found, values, error=True, fmt=str):
             values = {v for v in values if v not in (None, "")}
-            if found and values and not set(found) & values:
+            if found and values and not any(khop(x, v) for x in found for v in values):
                 msg = "%s: %s trong bài %s, CSV ghi %s" % (names, label, ", ".join(fmt(x) for x in found),
                                                            ", ".join(sorted(fmt(v) for v in values)))
                 if hang_khac and error:
@@ -1073,7 +1086,8 @@ def check_against_csv(rep, body, models, csv_name, notes_text=""):
         cmp("công suất (W)", [int(x) for x in re.findall(r"(?<![\d.,/])(\d{2,3})\s?W\b(?!/)", no_codes)],
             {to_int(r["w"]) for r in known.values() if r["w"].strip()}, error=False)
         cmp("tuổi thọ (giờ)", [x for x in nums(r"(\d{1,3}(?:\.\d{3})+|\d{5,})\s*giờ", text) if x >= 10000],
-            {to_int(r["life"]) for r in known.values() if r["life"].strip()}, error=False)
+            {r["life"].strip() if "-" in r["life"] else to_int(r["life"]) for r in known.values() if r["life"].strip()},
+            error=False)
         eff = [float(x.replace(",", ".")) for x in re.findall(r"(\d{2,3}(?:,\d+)?)\s*lm/W", text)]
         calc = [to_int(x) / to_int(r["w"]) for r in known.values() if r["w"].strip()
                 for x in r["lm"].split("/") if x.strip()]
