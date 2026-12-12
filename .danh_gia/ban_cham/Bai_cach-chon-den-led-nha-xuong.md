@@ -134,9 +134,9 @@ Môi trường ít bụi và không có nước, đèn IP40 hoặc IP54 là đ�
 
 Bụi bám vào mặt đèn và cánh tản nhiệt làm đèn tối đi và nóng lên nhanh. Nên chọn đèn kín bụi, cấp bảo vệ từ IP65 trở lên, mặt kính phẳng để lau nhanh. Đèn IP54 như dòng BUFO4 chỉ chống bụi một phần nên chỉ hợp với xưởng ít bụi, không hợp với môi trường này.
 
-Các dòng BUFO, B-series HLB phân phối hiện ở mức IP40 hoặc IP54. Với xưởng bụi, trên website HLB có Philips BPLCE-200w (200W) và BPLCE-250 (250W) ghi IP65.
+Các dòng BUFO, B-series HLB phân phối hiện ở mức IP40 hoặc IP54. Với xưởng bụi, trên website HLB có mẫu IP65 theo từng mức công suất: Rạng Đông BD HB03L 290/100W (100W), Philips BY688P-120 (120W), Philips BY239P (150W), Philips BPLCE-200w (200W) và Philips BPLCE-250 (250W).
 
-Chọn nhóm này khi trần từ 8 m trở lên cần công suất lớn. Trần thấp hơn thì nên nhờ HLB tư vấn model IP65 công suất nhỏ hơn.
+Mẫu 200W, 250W hợp trần từ 8 m trở lên cần công suất lớn. Trần thấp hơn thì chọn mẫu 100-150W, và nên nhờ HLB tư vấn model theo chiều cao, mật độ bụi của xưởng.
 
 ### Xưởng nóng (nhựa, luyện kim, sấy)
 
@@ -232,14 +232,14 @@ Phần B còn 0 placeholder. Không còn câu hỏi nội bộ HLB cho bài này
 | `[CẦN KIỂM TRA]` bảng độ rọi với TCVN 7114-1:2008 | Đã mở văn bản và đối chiếu (mục 2). Sửa 3 dòng sai: "Lắp ráp tinh 500 - linh kiện điện tử nhỏ" (điện tử nhỏ là 750, cơ khí nhỏ là 500), "Kiểm tra sản phẩm 750 trở lên" (tách thành vạch dấu kiểm tra 750 và kiểm tra màu 1.000), ví dụ "may mặc" ở dòng 300 lux (may là 500-750). Thêm mã tiêu chuẩn vào câu dẫn. |
 | `[LINK: trang tra cứu TCVN 7114-1:2008]` | Bỏ. Chỉ mở được bản chép trên atld.vn, không phải nguồn chính thức; không đặt link. |
 | `[CẦN KIỂM TRA]` website có đèn dạng dài không | Đã tra 113 dòng CSV và các danh mục: không có sản phẩm dạng dài (tuýp, batten). Giữ nội dung trung lập, không đặt link sản phẩm. |
-| `[CẦN BỔ SUNG]` gợi ý đèn IP65/IP66 hãng khác | Đã kiểm trang sản phẩm. Gợi ý Philips BPLCE-200 (IP65, trang nhất quán) và BPLCE-250 (IP65, CSV). Không nêu Philips BY239P (bảng ghi IP66 nhưng mục cấu tạo ghi IP40, không chống nước) và Rạng Đông BD HB03L 390/250W (ghi IP65 nhưng mô tả "không chống nước", quang thông lệch). |
+| `[CẦN BỔ SUNG]` gợi ý đèn IP65/IP66 hãng khác | Kiểm CSV 12/12/2026 sau khi website sửa thông số hãng khác (file 3 mục 6.4). Nêu các mẫu ghi IP65: Rạng Đông BD HB03L 290/100W, Philips BY688P-120, Philips BY239P (150W, 19.500 lm), Philips BPLCE-200w, Philips BPLCE-250. Tên BPLCE giữ ghi hãng Philips như website (hàng OEM, người dùng chốt). Không nêu BY698P-120 G3, BY218P-200w, BD HB03L 350/150W, 390/250W vì đã có mẫu cùng công suất tiêu biểu. |
 | `[CẦN BỔ SUNG]` dải nhiệt độ môi trường BUFO | Đã mở trang BUFO4-150: không công bố. Bỏ ý, giữ lời khuyên chung chọn đèn có công bố dải nhiệt độ. |
 
 ## 2. Nguồn đã dùng (truy cập 21/10/2026, bổ sung 07/12/2026)
 
 - Bảng độ rọi (bước 1): bản TCVN 7114-1:2008 (Ecgônômi - Chiếu sáng nơi làm việc - Phần 1: Trong nhà, tương đương ISO 8995-1:2002/Cor 1:2005) chép tại https://atld.vn/law/2880/content, và QCVN 22:2016/BYT tại https://www.atld.vn/law/473/content, mở 07/12/2026. Hai văn bản khớp nhau ở các giá trị đã dùng: kho 100 (200 nếu làm việc thường xuyên), lắp ráp cơ khí thô 200, trung bình 300, nhỏ 500, đóng gói hàng gửi đi 300, gia công dung sai từ 0,1 mm 300, dưới 0,1 mm 500, vạch dấu kiểm tra 750, may và đan sợi nhỏ 750, may mũ 500, kiểm tra màu vải 1.000. Bản chép không phải nguồn chính thức nên không đặt link; bản PDF ở thuvien.rangdong.com.vn không mở được (từ chối kết nối).
 - BUFO4-150: https://denlednhaxuongcaocap.com/den-led-nha-xuong-150w/cao-cap-150w/bufo4-150/ (150W, 19.500 lm, PF 0,98, Ra 90, IP54, góc 60/90/120 độ, bảo hành 24 tháng; mục 1.1 và 1.2 cho chọn hãng chip LED và hãng driver Meanwell, Done theo dự án; không công bố dải nhiệt độ làm việc, kiểm 07/12/2026)
-- Philips BPLCE-200: https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/philips-200w/bplce-200/ (IP65, 200W, 26.000 lm, kiểm 07/12/2026). BPLCE-250: theo CSV 25/11/2026 (IP65, 250W).
+- Philips BPLCE-200: https://denlednhaxuongcaocap.com/den-led-nha-xuong-200w/philips-200w/bplce-200/ (IP65, 200W, 26.000 lm, kiểm 07/12/2026). BPLCE-250: CSV 12/12/2026 (IP65, 250W, 32.500 lm). BD HB03L 290/100W (IP65, 100W), BY688P-120 (IP65, 120W), BY239P (IP65, 150W, 19.500 lm): CSV 12/12/2026.
 - Chính sách bảo hành: https://denlednhaxuongcaocap.com/chinh-sach-bao-hanh/ (2 năm cho sản phẩm dòng cao cấp, lỗi chip LED và bộ nguồn). Bảo hành Philips, Rạng Đông, Điện Quang theo Knowledge mục 1.1; HALEDCO 2 năm và "các hãng khác thường 2 năm" theo người dùng xác nhận 26/10/2026.
 - Đèn so sánh 100 lm/W, 15.000 lm ở bước 3 và phần ví dụ là đèn giả định để minh họa chênh lệch hiệu suất. Con số 15.000 lm trùng quang thông công bố của Rạng Đông BD HB02L 430/150W; bài không nêu tên hãng hay model nào cho đèn này.
 - Bảng chọn nhanh ở bước 2 và phần môi trường ở bước 5 viết từ kinh nghiệm chung của ngành, đã ghi rõ là tham khảo, không trình bày như tiêu chuẩn.
@@ -276,7 +276,7 @@ Article cho toàn bài, FAQPage cho 3 câu hỏi thường gặp.
 
 ## 6. Chênh lệch phát hiện trên website
 
-- Bốn model 150W của hãng khác (Philips BNX-150, Philips BY239P, Philips BPLCE-150, Rạng Đông BD HB03L 310/150W) cùng ghi quang thông 16.500 lm, PF 0,9, Ra 80, có thể do dùng chung mẫu bảng thông số. Rạng Đông BD HB03L 350/150W cũng ghi 16.500 lm ở hai trong ba mức quang thông. Bài không dùng số liệu của các model này.
+- Model 150W của hãng khác sau khi website sửa 12/12/2026: Philips BNX-150 và BPLCE-150 ghi 16.500 lm, Philips BY239P 19.500 lm, Rạng Đông BD HB03L 310/150W 16.500 lm, BD HB03L 350/150W 18.000/19.500/19.500 lm. Bài không dùng số liệu quang thông các model này.
 - Danh mục Điện Quang 150W đang trống.
 
 ## 7. Điểm cần bạn quyết định

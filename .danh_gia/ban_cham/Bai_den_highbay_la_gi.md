@@ -167,15 +167,15 @@ Bụi, hơi nước và nhiệt quyết định hai điều: cấp IP của đè
 | Xưởng, kho khô, sạch, mái kín | IP40 | 0,8 | 13 |
 | Bụi vừa, nước bắn khi vệ sinh | IP54 | 0,7 | 14 |
 | Bụi nhiều hoặc bụi mịn (gỗ, dệt, xi măng, bột) | IP65 | 0,6 | 17 |
-| Rửa bằng vòi áp lực, ẩm cao | IP65-IP66 | 0,6 | 17 |
+| Rửa bằng vòi áp lực, ẩm cao | IP65 trở lên | 0,6 | 17 |
 
 MF 0,8 chỉ hợp xưởng sạch, lau dọn đều. Xưởng cơ khí, lắp ráp thường chọn 0,7, xưởng gỗ, đúc, xi măng chọn 0,6 vì bụi bám làm giảm cả quang thông lẫn khả năng tản nhiệt.
 
 Với mức IP, các mẫu đang bán tại HLB phân bố như sau:
 
-- **IP40:** B-series, một số model Philips, Rạng Đông (như BPLCE-150, BD HB01L 500/100W) và mẫu Điện Quang đang có, hợp xưởng khô, sạch.
+- **IP40:** B-series, một số model Philips (như BPLCE-150), Rạng Đông (như BD HB01L 500/100W) và mẫu Điện Quang đang có, hợp xưởng khô, sạch.
 - **IP54:** dòng BUFO (BUFO1, BUFO2, BUFO3, BUFO4), hợp xưởng có bụi vừa, nước bắn tóe, không dùng ngoài trời.
-- **IP65-IP66:** Philips BPLCE-200w và BPLCE-250 (IP65), Philips BY239P LED180 PSU GM G2 (IP66), Rạng Đông BD HB03L 390/250W (IP65).
+- **IP65:** Philips BPLCE-200w, BPLCE-250, BY239P LED180 PSU GM G2, BY688P-120, BY698P-120 G3, BY218P-200w, và Rạng Đông BD HB03L 290/100W, 350/150W, 390/250W. Hiện chưa có mẫu IP66 trong nhóm này.
 
 Xưởng nóng, như gần lò, khu đúc hoặc mái tôn hấp nhiệt, nên chọn đèn có thân tản nhiệt lớn và treo cao hơn nguồn nhiệt. Kho lạnh có hơi nước ngưng khi cửa mở thì nên chọn mẫu từ IP65 trở lên. Với cả hai trường hợp, bạn hỏi hãng dải nhiệt độ làm việc cho phép của đúng model.
 
@@ -225,8 +225,8 @@ Không có một con số chung, vì diện tích mỗi đèn bằng (Φ x UF x 
 
 **1. Placeholder còn lại:** không có `[CẦN BỔ SUNG]`, không có `[CẦN KIỂM TRA]`.
 
-**2. Nguồn đã dùng (truy cập 11/12/2026):**
-- Trang sản phẩm HLB đã mở: BUFO4-50, BUFO4-100, BUFO4-150, BUFO4-200 (quang thông, IP54, điện áp vào 85-265 V, khối lượng, cao lắp 4-5 m / 6-8 m / 8-10 m / trên 10 m, khoảng cách 3-4 m / 6-7 m); B3-100 (chóa nông 120 độ, chóa sâu 90 độ, 3,3 kg); B6-100 (100W, 13.000 lm, Ra trên 70, IP40, 165-240 V); Rạng Đông BD HB01L 500/100W (100W, 8.500 lm, Ra 80); BUFO1-100, BUFO2-100, BUFO3-100 (IP54); Philips BPLCE-200 (IP65), Philips BPLCE-250 (IP65), Philips BY239P LED180 PSU GM G2 (IP66), Rạng Đông BD HB03L 390/250W (IP65). Tất cả dạng https://denlednhaxuongcaocap.com/den-led-nha-xuong-[công suất]w/[hãng]-[công suất]w/[model]/.
+**2. Nguồn đã dùng (truy cập 11/12/2026; thông số model hãng khác kiểm lại bằng CSV 12/12/2026 sau khi website sửa theo hãng, file 3 mục 6.4):**
+- Trang sản phẩm HLB đã mở: BUFO4-50, BUFO4-100, BUFO4-150, BUFO4-200 (quang thông, IP54, điện áp vào 85-265 V, khối lượng, cao lắp 4-5 m / 6-8 m / 8-10 m / trên 10 m, khoảng cách 3-4 m / 6-7 m); B3-100 (chóa nông 120 độ, chóa sâu 90 độ, 3,3 kg); B6-100 (100W, 13.000 lm, Ra trên 70, IP40, 165-240 V); Rạng Đông BD HB01L 500/100W (100W, 8.500 lm, Ra 80); BUFO1-100, BUFO2-100, BUFO3-100 (IP54); Philips BPLCE-200 (IP65), Philips BPLCE-250 (IP65), Philips BY239P LED180 PSU GM G2 (IP65), Philips BY688P-120, BY698P-120 G3, BY218P-200w (IP65), Rạng Đông BD HB03L 290/100W, 350/150W, 390/250W (IP65), Philips BPLCE-150 (IP40). Tất cả dạng https://denlednhaxuongcaocap.com/den-led-nha-xuong-[công suất]w/[hãng]-[công suất]w/[model]/.
 - Không nêu giá trong bài (bài khái niệm, theo outline).
 - IP theo IEC 60529, MF theo Knowledge 8.2, các phép tính kiểm lại bằng Python: 150.000 / 10.920 = 13,74 (MF 0,7); MF 0,8 cho 12,02 làm tròn 13; MF 0,6 cho 16,03 làm tròn 17; 7.280 / 200 = 36,4; 26.000 x 0,8 x 0,7 / 200 = 72,8; 1 - 100/250 = 60%; 1 - 150/400 = 62,5%.
 - Kiến thức chung (viết từ chuyên môn, không số liệu thị trường): đèn cao áp cần chấn lưu, khởi động vài phút, chứa thủy ngân; natri ánh sáng vàng; driver là bộ phận hay hỏng trước; COB và SMD; lowbay trần dưới 6 m.
@@ -246,6 +246,7 @@ Không có một con số chung, vì diện tích mỗi đèn bằng (Φ x UF x 
 **6. Schema đề xuất:** Article, FAQPage.
 
 **7. Chênh lệch trên website:**
+- Philips BPLCE-150/200w/250 website ghi hãng Philips (hàng OEM, người dùng chốt giữ nguyên tên). BY239P ghi IP65 theo datasheet Signify, không còn IP66; website hiện không có mẫu IP66.
 - Bài dùng bảng thông số chuẩn 12/12/2026 (file 3 mục 4.1; CSV 12/12) cho BUFO4: Ra trên 70, PF trên 0,95. Không dùng Ra 90, PF 0,98 trong mô tả cũ trên trang.
 - Bảng thông số BUFO4-100 ghi góc mở 90 độ, phần mô tả cùng trang ghi góc 60/90/120 độ tùy thấu kính. Bài chỉ dùng 90 độ cho hàng 100W ở bảng chọn.
 - Trang B3-100 ghi hãng tản nhiệt là "Haledco" (không viết hoa toàn bộ) và bài nêu theo chuẩn "HALEDCO".

@@ -4148,5 +4148,55 @@
   "bai": "den_highbay_la_gi",
   "vong": 1,
   "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "muc-ip-chua-theo-moi-truong",
+  "muc": "nen_sua",
+  "tieu_chi": "thuong_hieu",
+  "mo_ta": "T8 Buoc 5 xuong bui: bo 4 mau IP65 cung cong suat, chua noi con mau khac",
+  "ma": "L083",
+  "bai": "cach-chon-den-led-nha-xuong",
+  "vong": 1,
+  "ten_tieu_chi": "Thương hiệu và tuân thủ"
+ },
+ {
+  "nhan": "khang-dinh-chua-co-nguon",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "G9 Buoc 3: quang thong chip luon cao hon la khang dinh tuyet doi",
+  "ma": "L083",
+  "bai": "cach-chon-den-led-nha-xuong",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "phan-c-thieu-chi-tiet",
+  "muc": "nen_sua",
+  "tieu_chi": "cau_truc",
+  "mo_ta": "S10 Phan C chua co bang y (Knowledge muc 10)",
+  "ma": "L083",
+  "bai": "cach-chon-den-led-nha-xuong",
+  "vong": 1,
+  "ten_tieu_chi": "Cấu trúc và SEO"
+ },
+ {
+  "nhan": "y-lap-giua-cac-phan",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Khong dung ngoai troi lap: dong 177 (IP54) va FAQ dong 212",
+  "ma": "L084",
+  "bai": "den_highbay_la_gi",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
+ },
+ {
+  "nhan": "cau-qua-dai",
+  "muc": "nen_sua",
+  "tieu_chi": "giong_van",
+  "mo_ta": "Sapo dong 17 cau 2 dai 31 tu, cau 3 gan 30 tu",
+  "ma": "L084",
+  "bai": "den_highbay_la_gi",
+  "vong": 1,
+  "ten_tieu_chi": "Giọng văn"
  }
 ]
